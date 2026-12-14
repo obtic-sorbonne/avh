@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -69,7 +69,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -103,6 +108,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2025-12-05" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2025-12-04" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -232,34 +239,34 @@
           </fw>
           <div type="section">
             <head type="main" rend="align(center)">BULLETIN MENSUEL <lb/>de <lb/>L'UNION DES
-                AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril 1921<lb/>
-                et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)">SOMMAIRE</head>
-                  <list>
-                    <item>Le 11 Novembre.</item>
-                    <item>Pour les amateurs de sports.</item>
-                    <item>Recherches d'activité.</item>
-                    <item>Le Braille Magazine.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)">Notes et Informations</head>
-              </div>
-              <div type="section">
-                <head type="section" rend="align(center)">Chronique de l'U. A. G.</head>
-                  <list>
-                    <item>Entre nous.</item>
-                    <item>Procès-verbal de la séance du Conseil d'administration du 15 septembre
-                      1923.</item>
-                    <item>Section départementale des Vosges.</item>
-                    <item>Groupement régional de Limoges.</item>
-                    <item>Section départementale du Maine-et-Loire.</item>
-                    <item>Lettre de camarade.</item>
-                    <item>Renouvellement des cartes d'invalidité.</item>
-                  </list>
-                </div>
+              AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril 1921<lb/> et
+              <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)">SOMMAIRE</head>
+              <list>
+                <item>Le 11 Novembre.</item>
+                <item>Pour les amateurs de sports.</item>
+                <item>Recherches d'activité.</item>
+                <item>Le Braille Magazine.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)">Notes et Informations</head>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Entre nous.</item>
+                <item>Procès-verbal de la séance du Conseil d'administration du 15 septembre
+                  1923.</item>
+                <item>Section départementale des Vosges.</item>
+                <item>Groupement régional de Limoges.</item>
+                <item>Section départementale du Maine-et-Loire.</item>
+                <item>Lettre de camarade.</item>
+                <item>Renouvellement des cartes d'invalidité.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -281,7 +288,7 @@
               Géo Kessler ; M. Krug ; M. Lucot, député ;</p>
             <p>Mme la maréchale Maunoury; M. le docteur Morax ; M. Meyer, conseiller d'Etat ; M.
               Henry Paté, député ; M. Pierre Ramill, député ;</p>
-            <p>M* Henri-Robert, ancien bâtonnier de l'Ordre des Avocats ; Général
+            <p>Me Henri-Robert, ancien bâtonnier de l'Ordre des Avocats ; Général
               Sainte-Claire-Deville; M. Vallon; M. Vallery-Radot; M. Constant Verlot, député ; M. le
               Professeur Walther, membre de l'Académie de Médecine.</p>
             <pb n="3"/>
@@ -362,7 +369,7 @@
               dans sa coquille.</p>
             <p>Que ceux qui osent pratiquer les sports et qui désireraient participer à la réunion
               de Strasbourg donnent leur nom dès à présent.</p>
-            <p>IzaAc.</p>
+            <p>Izaac.</p>
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h5">RECHERCHE D'ACTIVITÉ</head>
@@ -422,8 +429,11 @@
               Braille abrégé orthographique, et nous donnons ci-dessous le sommaire du premier
               numéro : 1<hi rend="superscript">°</hi> L'évolution du sort de la femme égyptienne;
                 2<hi rend="superscript">°</hi> A propos du centenaire de la naissance de Pasteur;
-                3<hi rend="superscript">°</hi> Le nouveau Président des Etats-Unis; 4<hi rend="superscript">°</hi> Le sort des Berthas; 5<hi rend="superscript">°</hi> La vie
-              suspendue et prolongée; 6<hi rend="superscript">°</hi> Charles de Lesseps; 7<hi rend="superscript">°</hi> L'expédition de Kund Rasmussen chez les Esquimaux; 8<hi rend="superscript">°</hi> Le berceau des anguilles; 9<hi rend="superscript">°</hi>
+                3<hi rend="superscript">°</hi> Le nouveau Président des Etats-Unis; 4<hi
+                rend="superscript">°</hi> Le sort des Berthas; 5<hi rend="superscript">°</hi> La vie
+              suspendue et prolongée; 6<hi rend="superscript">°</hi> Charles de Lesseps; 7<hi
+                rend="superscript">°</hi> L'expédition de Kund Rasmussen chez les Esquimaux; 8<hi
+                rend="superscript">°</hi> Le berceau des anguilles; 9<hi rend="superscript">°</hi>
               Un autofrome sur le toit d'une maison. Les abonnés du Courrier Braille recevront
               régulièrement cette revue sans qu'il leur soit nécessaire d'apporter de modification à
               leur abonnement.</p>
@@ -447,7 +457,8 @@
               ressources l'a obligée à prendre cette décision.</p>
             <p>Nous adressons nos félicitations à Mme Henry ainsi qu'à sa collaboratrice, Mlle
               Chatelain, pour la tâche qu'elles ont accomplie.</p>
-            <p>L'Almanach du Combattant, 190, boulevard Haussmann, Paris ( 8<hi rend="superscript">°</hi> ), sera le livre sensationnel de 1924 paraîtra le 11 novembre 1923 avec sa
+            <p>L'Almanach du Combattant, 190, boulevard Haussmann, Paris ( 8<hi rend="superscript"
+                >°</hi> ), sera le livre sensationnel de 1924 paraîtra le 11 novembre 1923 avec sa
               revue de Dorgelès, l'immortel auteur des Croix de Bois.</p>
             <p>Ses 200 pages de Documents; 200 pages de Contes; 400 dessins; 40 bons de réduction
               acceptés par 200 industriels et commerçants.</p>
@@ -596,7 +607,8 @@
                   notre Groupement, à l'occasion du mariage célébré le 6 octobre, en l'église
                   Saint-Louis-des-Invalides, de Mlle Odile François-Marsal, avec M. Thierry de
                   Boccard, directeur de la Banque du Dauphiné à Lyon, et de celui de Mlle Andrée
-                  François-Marsal avec le lieutenant Guignabaudet, du 503<hi rend="superscript">°</hi> régiment de chars de combat, chevalier de la Légion d'honneur.</p>
+                  François-Marsal avec le lieutenant Guignabaudet, du 503<hi rend="superscript"
+                    >°</hi> régiment de chars de combat, chevalier de la Légion d'honneur.</p>
               </div>
               <div type="subsubsection">
                 <head type="subsubsection" rend="align(center)" xml:id="h13">DÉCÈS</head>
@@ -719,7 +731,8 @@
                   d'enquête, Bois, Bertrand, en remplacement de Courteix et Heuzé, réunis le 4 août,
                   après avoir entendu les plaintes formulées contre qui, porteur de ses décorations,
                   s'est rendu coupable plusieurs fois de mendicité.</p>
-                <p>Etant donné que ce dernier ne s'est pas présenté au Bureau de I'U. A. G., <pb n="17"/>
+                <p>Etant donné que ce dernier ne s'est pas présenté au Bureau de I'U. A. G., <pb
+                    n="17"/>
                   <note type="foliation">— 15 —</note> Que les excuses qu'il donne ne peuvent
                   justifier une telle conduite de la part d'un Aveugle de guerre,</p>
                 <p>Proposent au Conseil : La radiation pure et simple de l'Union, de Lagarde. - Si
@@ -776,7 +789,8 @@
                 transport, métro, tramways, Paris et province. 3<hi rend="superscript">°</hi> Emet
                 le vœu à l'unanimité que nos veuves obtiennent enfin une pension au moins égale à la
                 moitié de notre pension définitive, et considère également la nécessité du
-                relèvement du taux de la surpension allouée pour blessures multiples. 4<hi rend="superscript">°</hi> Emet le vœu de voir attribuer à titre de récompense la
+                relèvement du taux de la surpension allouée pour blessures multiples. 4<hi
+                  rend="superscript">°</hi> Emet le vœu de voir attribuer à titre de récompense la
                 Médaille Militaire à tous les Aveugles bénéficiaires de l'article 10 et blessés en
                 service; vœu déjà émis par divers Congrès importants de mutilés et estime que les
                 intéressés eux-mêmes ne doivent pas rester en arrière.</p>
@@ -786,7 +800,8 @@
                 Il fut donc décidé que cette machine resterait au siège de la section et qu'avec le
                 gracieux concours d'une personne de l'imprimerie Braille, les membres qui
                 désireraient apprendre la machine à écrire, pourront adresser leur demande au
-                Président qui leur fixera leurs jours d'étude. Il fut également décidé qu'à <pb n="19"/>
+                Président qui leur fixera leurs jours d'étude. Il fut également décidé qu'à <pb
+                  n="19"/>
                 <note type="foliation">— 17 —</note> l'avenir le compte rendu de nos réunions sera
                 adressé à tous les membres en noir et en Braille.</p>
               <p>Après avoir adressé leurs plus vifs remerciements aux Dames de France d'Epinal pour
@@ -805,11 +820,13 @@
                 confiance à la Commission des Pensions et au Bureau de l'U. A. G.</p>
               <p>Il émet en outre, les vœux suivants : 1<hi rend="superscript">°</hi> Etant donné
                 que la plupart de leurs maladies ou affections sont causées ou augmentées par la
-                cécité, tous les soins aux Aveugles de guerre devraient être gratuits. 2<hi rend="superscript">°</hi> Que le taux de la pension de réversion des veuves des
+                cécité, tous les soins aux Aveugles de guerre devraient être gratuits. 2<hi
+                  rend="superscript">°</hi> Que le taux de la pension de réversion des veuves des
                 grands mutilés soit porté à 1.200 francs et que la pension soit accordée quelle que
                 soit la date du mariage. 3<hi rend="superscript">°</hi> Que le Sénat vote rapidement
                 le projet par lequel tous les enfants des Aveugles de guerre, nés postérieurement à
-                la cessation des hostilités, soient reconnus comme Pupilles de la Nation. 4<hi rend="superscript">°</hi> Que la carte d'invalidité soit valable pour tous les
+                la cessation des hostilités, soient reconnus comme Pupilles de la Nation. 4<hi
+                  rend="superscript">°</hi> Que la carte d'invalidité soit valable pour tous les
                 transports en commun. 5<hi rend="superscript">°</hi> Qu'il ne soit plus engagé
                 aucune dépense pour Franceville mais que le Comité d'aide fonctionne dès à présent
                 comme il l'a fait pour la rue Ballu, en vue de la création d'une maison de retraite.
@@ -832,7 +849,7 @@
                 cette pet te fête.</p>
               <p>Après avoir remercié les onze camarades présents et fait connaître les regrets de
                 sept camarades qui ne peuvent assister à la réunion pour des motifs valables, Leveau
-                passe la présidence au camarade Panterne. M. le D' Vinsonneau, trésorier de notre
+                passe la présidence au camarade Panterne. M. le Dr Vinsonneau, trésorier de notre
                 section, ainsi que deux membres de notre comité de clairvoyants, par suite
                 d'empêchements, ne peuvent assister à notre réunion, mais ont tenu à nous renouveler
                 l'assurance de leur profond attachement.</p>
@@ -884,7 +901,7 @@
                 consentent une remise de 100 francs sur chacun des modèles de leur fabrication; M.
                 Ricoul nous accorde les prix suivants : bicyclette homme, 345 fr.; dame, 360 fr.
                 Nous adressons à ces deux maisons nos plus sincères remerc'ements.</p>
-              <p>En date du-11 juillet, M. le D' Vinsonneau a bien voulu accepter les fonctions de
+              <p>En date du-11 juillet, M. le Dr Vinsonneau a bien voulu accepter les fonctions de
                 trésorier de notre Section, nous lui adressons nos plus vifs remerciements.</p>
               <p>Le 8 août nous demandons au Crédit Lyonnais l'ouverture d'un compte courant au nom
                 de notre Section.</p>
@@ -893,7 +910,8 @@
                 été tentée l'année précédente sans <pb n="22"/>
                 <note type="foliation">— 20 —</note> résultat; nous n'avons pas encore connaissance
                 de la décision qui a pu être prise à cet égard.</p>
-              <p>Comité de clairvoyants. - Mmes Jauneau, Lacretelle et Querqui, ainsi que M<hi rend="superscript">e</hi> Hérard qui ont bien voulu accepter de faire partie de
+              <p>Comité de clairvoyants. - Mmes Jauneau, Lacretelle et Querqui, ainsi que M<hi
+                  rend="superscript">e</hi> Hérard qui ont bien voulu accepter de faire partie de
                 notre Comité de clairvoyants nous ont apporté leur précieuse collaboration au cours
                 de l'exercice écoulé; nous leur adressons ici l'assurance de notre vive
                 reconnaissance.</p>
@@ -902,7 +920,8 @@
               <p>Correspondance. - Au cours de l'exercice, 105 lettres ont été expédiées par nos
                 soins.</p>
               <p>Nomination du Bureau. - Sont nommés à l'unanimité pour former le nouveau Bureau de
-                la Section : Président, Panterne; Vice-Président, Cointepas; Trésorier, M. le D<hi rend="superscript">r</hi> Vinsonneau; Secrétaire, Leveau.</p>
+                la Section : Président, Panterne; Vice-Président, Cointepas; Trésorier, M. le D<hi
+                  rend="superscript">r</hi> Vinsonneau; Secrétaire, Leveau.</p>
               <p>Questions diverses. - Le camarade Chupin a émis le vou que la Section intervienne
                 auprès des députés et sénateurs du Maine-et-Loire, afin d'appuyer les démarches de
                 notre Union tendant à l'augmentation de nos pensions; ce vœu est adopté; une lettre
@@ -954,7 +973,8 @@
                 articles intéressant notre cause.</p>
             </div>
             <div type="subsection">
-              <head type="subsection" rend="align(center)" xml:id="h24">SITUATION FINANCIERE DU 1<hi rend="superscript">er</hi> OCTOBRE 1922 AU 31 JUILLET 1923</head>
+              <head type="subsection" rend="align(center)" xml:id="h24">SITUATION FINANCIERE DU 1<hi
+                  rend="superscript">er</hi> OCTOBRE 1922 AU 31 JUILLET 1923</head>
               <p>Recettes</p>
               <p>Compte Groupement du Mans : Subvention Fédération Mutilés de l'Orne. . . . . . . .
                 Fr. 100 " Intérêts sommes placées <pb n="24"/>
@@ -964,7 +984,7 @@
                 : Déficit au 1<hi rend="superscript">er</hi> octobre 1922 ..... Fr. 20 » Pourcentage
                 versé à l'U. A. G. ..... 12 " Frais de correspondance ..... 2710 Frais de
                 déplacement du délégué de l'Orne pour réunion du Mans ..... 1975 Versement à l'U. A.
-                G. du solde en caisse au Groupe- ment le 15 avril 1923 ..... 3095 Compte du
+                G. du solde en caisse au Groupement le 15 avril 1923 ..... 3095 Compte du
                 Maine-et-Loire : Frais de correspondance ..... 1625 Total ..... Fr. 12605 En caisse
                 au 31 juillet 1923 ..... 33375 Le Président : Claude Panterne.</p>
             </div>
@@ -1047,7 +1067,9 @@
               <p>Les bénéficiaires de la carte peuvent, dès maintenant, faire leur demande à la
                 mairie de leur résidence. Ils devront justifier de leur qualité par la production du
                 titre de pension et fournir une photographie de 3 centimètres sur 4.</p>
-              <p>Les nouvelles cartes délivrées, valables pour la période du 1<hi rend="superscript">er</hi> janvier 1924 au 31 décembre 1925, seront admises à dater du 1<hi rend="superscript">er</hi> décembre 1923. Les cartes actuellement en circulation,
+              <p>Les nouvelles cartes délivrées, valables pour la période du 1<hi rend="superscript"
+                  >er</hi> janvier 1924 au 31 décembre 1925, seront admises à dater du 1<hi
+                  rend="superscript">er</hi> décembre 1923. Les cartes actuellement en circulation,
                 et dont la validité normale arrive à expiration le 31 décembre 1923, seront
                 acceptées jusqu'au 31 janvier 1924.</p>
               <fw type="footer">Le Gérant: Decoese.</fw>
@@ -1065,7 +1087,7 @@
             <p>Mme Chevalier. Mme Contamin. M. Dubranle, Inspecteur des Ecoles de Rééducation.</p>
             <p>Mlle Jalaguier. Mme Kalt. Mme L'Evesque. Mme Lévy-Weiss. M. Mayer.</p>
             <p>Mme Meyer. Mme Pierre Mouraux. Mme Mus. M. Joseph Roux. M. Sollar.</p>
-            <p>D' Schneider. Mme Valton. Mme Yves.</p>
+            <p>Dr Schneider. Mme Valton. Mme Yves.</p>
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h28">COMITÉ D'AIDE</head>
@@ -1084,7 +1106,7 @@
               françaises, à Hanoī, produit d'une fête de bienfaisance donnée à Tam-Dao, 3.060 fr.
               Mlle Grauger, Chânes (Saône-et-Loire), 15 fr. - "Protection et bonne santé de notre
               famille ", 300 fr. - Notre camarade Béda, 50 fr. - Mme Auvray, Franceville, 20 fr. -
-              M. le D' Delante, Franceville, 20 fr. - M. Pierron, Antibes, 20 fr. - Collecte des
+              M. le Dr Delante, Franceville, 20 fr. - M. Pierron, Antibes, 20 fr. - Collecte des
               Anciens Poilus du 57<hi rend="superscript">°</hi> Territorial, à Beaune, 285 fr. -
               Etablissements Scheidecker, Muttersholz (Bas-Rhin), 100 fr. - Mlle Scheidecker,
               Muttersholz (Bas-Rhin), 10 fr. - Marquise de Villedeuil, Madrid, 100 fr. - M. Netman,

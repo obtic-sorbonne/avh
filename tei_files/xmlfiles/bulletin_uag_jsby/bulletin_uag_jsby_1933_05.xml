@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -67,7 +67,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -105,6 +110,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-02-10" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-02-04" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -256,51 +263,49 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Les Aveugles de Guerre en Yougoslavie.</item>
-                    <item>La réduction des pensions en Amérique.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">Informations</head>
-                  <list>
-                    <item>La Station de Boulleville.</item>
-                    <item>A propos de la Caisse Fraternelle.</item>
-                    <item>L'egion d'honneur.</item>
-                    <item>Les Amis des Soldats Aveugles.</item>
-                    <item>Dans nos Commissions.</item>
-                    <item>Pour tenir l'Annuaire à jour.</item>
-                    <item>Le «Livre de l'Aveugle» : Bulletin bibliographique.</item>
-                    <item>T. S. F.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h4">Tribune Libre</head>
-                  <list>
-                    <item>Lettre de Favret.</item>
-                    <item>Lettre de M<hi rend="superscript">me</hi>
-                      Lévy-Weis.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h5">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Entre nous.</item>
-                    <item>Cotisations.</item>
-                    <item>Procès-verbal de l'Assemblée plénière de clôture du Dimanche 2 Avril
-                      1933.</item>
-                    <item>Avis divers.</item>
-                    <item>Listes de donateurs.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Les Aveugles de Guerre en Yougoslavie.</item>
+                <item>La réduction des pensions en Amérique.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">Informations</head>
+              <list>
+                <item>La Station de Boulleville.</item>
+                <item>A propos de la Caisse Fraternelle.</item>
+                <item>L'egion d'honneur.</item>
+                <item>Les Amis des Soldats Aveugles.</item>
+                <item>Dans nos Commissions.</item>
+                <item>Pour tenir l'Annuaire à jour.</item>
+                <item>Le «Livre de l'Aveugle» : Bulletin bibliographique.</item>
+                <item>T. S. F.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Tribune Libre</head>
+              <list>
+                <item>Lettre de Favret.</item>
+                <item>Lettre de M<hi rend="superscript">me</hi> Lévy-Weis.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h5">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Caisse Fraternelle.</item>
+                <item>Entre nous.</item>
+                <item>Cotisations.</item>
+                <item>Procès-verbal de l'Assemblée plénière de clôture du Dimanche 2 Avril
+                  1933.</item>
+                <item>Avis divers.</item>
+                <item>Listes de donateurs.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -312,17 +317,17 @@
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h7">COMITÉ DE PATRONAGE</head>
-            <p><g rend="obele">†</g> M. Eugène Brieux, de l'Académie Française, Président honoraire. M. Barthou,
-              de l'Académie Française, ancien Président du Conseil M. le colonel Fabry, ancien
-              ministre. M. le général Balfourier; M. Brisac, préfet; M. J. Ridgely Carter; M. Paul
-              de Cassagnac, ancien député; M. Maurice Donnay, de l'Académie Française; M. Duco,
+            <p><g rend="obele">†</g> M. Eugène Brieux, de l'Académie Française, Président honoraire.
+              M. Barthou, de l'Académie Française, ancien Président du Conseil M. le colonel Fabry,
+              ancien ministre. M. le général Balfourier; M. Brisac, préfet; M. J. Ridgely Carter; M.
+              Paul de Cassagnac, ancien député; M. Maurice Donnay, de l'Académie Française; M. Duco,
               méccin-inspecteur; M. Fribourg, député; Miss Alice Getty; M. Justin Gobart, ancien
               ministre; Miss Grace Harper; Miss Winifred Holt; Mme Léopold Kahn; M. Krug; M. Lugol,
               sénateur; Mme la maréchale Maunoury; M. Samuel Milbank; M. le docteur Morax; M. Meyer,
-              conseiller d'Etat; M. Henry Payé, député; M. Pierre Rameil, député; M<hi rend="superscript">e</hi>
-              Henri-Roberg, de l'Académie française, ancien bâtonnier de l'Ordre des Avocats; M. le
-              général Sainte-Claire-Deville; M. le professeur Walther, membre de l'Académie de
-              Médecine.</p>
+              conseiller d'Etat; M. Henry Payé, député; M. Pierre Rameil, député; M<hi
+                rend="superscript">e</hi> Henri-Roberg, de l'Académie française, ancien bâtonnier de
+              l'Ordre des Avocats; M. le général Sainte-Claire-Deville; M. le professeur Walther,
+              membre de l'Académie de Médecine.</p>
             <pb n="3"/>
           </div>
           <div type="section">
@@ -355,7 +360,8 @@
               assombri par de grosses lunettes noires, m'attendait au petit débarcadère boueux : le
               colonel Louis Chevalier de Lovritch, président de l'Association des Aveugles de Guerre
               Yougoslaves, ancien vice-président de la F.I.D.A.C.</p>
-            <p>Ensemble, et devisant amicalement, nous gagnâmes I'Institut RoiAlexandre I<hi rend="superscript">er</hi>. Le Directeur, M. Ramadanovitch, nous attendait à la
+            <p>Ensemble, et devisant amicalement, nous gagnâmes I'Institut RoiAlexandre I<hi
+                rend="superscript">er</hi>. Le Directeur, M. Ramadanovitch, nous attendait à la
               porte. Tout en nous guidant, avec une extrême bonne grâce, par les jardins qui
               entourent les clairs pavillons de l'Institut, il nous donnait quelques renseignements
               sur l'œuvre et son activité. "La population de la Yougoslavie, dit-il, est de près de
@@ -621,11 +627,11 @@
                 francs. "Ces avantages étaient concédés aux vétérans qui se trouvaient en " parfaite
                 santé quand la guerre a pris fin. Les mutilés de guerre " étaient pensionnés
                 automatiquement et rééduqués gratuitement. En " plus de tous ces avantages, fut voté
-                en 1924, le Bonus qui permettait au porteur d'amasser au bout de vingt ans une
-                somme équiva" lente à plus d'un dollar par jour de service; en même temps, le "
-                bonus certificat " pouvait servir de garantie pour obtenir des avan" ces. Le total
-                de ces certificats ne s'élevait pas à moins de 3 mil" liards 638 millions, mais dès
-                le début de la crise, plusieurs associa" tions de vétérans réclamaient le paiement
+                en 1924, le Bonus qui permettait au porteur d'amasser au bout de vingt ans une somme
+                équiva" lente à plus d'un dollar par jour de service; en même temps, le " bonus
+                certificat " pouvait servir de garantie pour obtenir des avan" ces. Le total de ces
+                certificats ne s'élevait pas à moins de 3 mil" liards 638 millions, mais dès le
+                début de la crise, plusieurs associa" tions de vétérans réclamaient le paiement
                 immédiat du Bonus. Cette "agitation aboutit l'été passé à la marche de l'Armée du
                 Bonus sur " Washington. Malgré que l'aide apportée aux vétérans d'une façon " ou
                 d'une autre fût de 260 / 0 des dépenses nationales, ces puissantes " associations
@@ -646,7 +652,8 @@
             <div type="subsection">
               <head type="subsection" rend="align(center)" xml:id="h12">La Station de
                 Boulleville</head>
-              <p>Nous avons annoncé dans notre dernier Bulletin l'ouverture au 1<hi rend="superscript">er</hi> juillet de la station de Boulleville (Eure) que
+              <p>Nous avons annoncé dans notre dernier Bulletin l'ouverture au 1<hi
+                  rend="superscript">er</hi> juillet de la station de Boulleville (Eure) que
                 l'Office National met à notre disposition selon les volontés exprimées par Mme
                 Marthe Brandès, la donatrice de cette belle propriété.</p>
               <p>Nous avons reçu des demandes de nos camarades pour séjourner à Boulleville cet été
@@ -682,7 +689,8 @@
               <head type="subsection" rend="align(center)" xml:id="h14">Légion d'honneur</head>
               <p>Au Journal Officiel du 21 avril 1933, publiant le décret du 12 avril, sont
                 promus:</p>
-              <p>Au grade d'officier: Barbier (Pierre-Louis-Max), ancien soldat au 31<hi rend="superscript">°</hi> régiment d'infanterie;</p>
+              <p>Au grade d'officier: Barbier (Pierre-Louis-Max), ancien soldat au 31<hi
+                  rend="superscript">°</hi> régiment d'infanterie;</p>
               <p>Bergadieu (François-Jean-Pierre), ancien soldat au 7<hi rend="superscript">°</hi>
                 régiment d'infanterie coloniale;</p>
               <p>Cheutin (Jules-Alexandre), ancien soldat au 150<hi rend="superscript">°</hi>
@@ -710,8 +718,10 @@
               <note type="foliation">— 13 —</note>
               <p>Giorgetti (Ange-Paul), ancien soldat au 373<hi rend="superscript">°</hi> régiment
                 d'infanterie;</p>
-              <p>Groussier (Jacques-Edouard-Joseph), ancien sergent au 282<hi rend="superscript">°</hi> régiment d'infanterie;</p>
-              <p>Guénier (Armand-Alexandre-Etienne), ancien soldat au 25<hi rend="superscript">°</hi> régiment d'infanterie;</p>
+              <p>Groussier (Jacques-Edouard-Joseph), ancien sergent au 282<hi rend="superscript"
+                  >°</hi> régiment d'infanterie;</p>
+              <p>Guénier (Armand-Alexandre-Etienne), ancien soldat au 25<hi rend="superscript"
+                  >°</hi> régiment d'infanterie;</p>
               <p>GUYENNET (Joseph-Constant), ancien soldat au 23<hi rend="superscript">°</hi>
                 régiment d'infanterie;</p>
               <p>LE Floch (Joseph-Marie), ancien soldat au 51<hi rend="superscript">°</hi> régiment
@@ -719,7 +729,8 @@
               <p>LE GARLANTEZEC (Edouard-Marie), ancien soldat au 94<hi rend="superscript">°</hi>
                 régiment d'infanterie;</p>
               <p>MARCHE (Pierre), ancien soldat au 15<hi rend="superscript">°</hi> régiment
-                d'infanterie; MÉdard (Maurice-Léopold-Emmanuel), ancien caporal au 169<hi rend="superscript">°</hi> régiment d'infanterie;</p>
+                d'infanterie; MÉdard (Maurice-Léopold-Emmanuel), ancien caporal au 169<hi
+                  rend="superscript">°</hi> régiment d'infanterie;</p>
               <p>Michel (Léon-Raoul), ancien adjudant au 163<hi rend="superscript">°</hi> régiment
                 d'infanterie;</p>
               <p>Montfort (François-Alphonse), ancien soldat au 149<hi rend="superscript">°</hi>
@@ -838,9 +849,11 @@
                   mères; Les poules, Erckmann-Chatrian et Victor Hugo.</item>
                 <item>Le mystère Frontenac, F. Mauriac.</item>
                 <item>L'Eucharistie, Bossuet.</item>
-                <item>Restez jeunes, <hi rend="superscript">D</hi><hi rend="superscript">e</hi> V. Pauchet.</item>
+                <item>Restez jeunes, <hi rend="superscript">D</hi><hi rend="superscript">e</hi> V.
+                  Pauchet.</item>
                 <item>Souvenirs de France, Rudyard-Kipling.</item>
-                <item>Massage et rééducation, D<hi rend="superscript">rs</hi> Durey et Lucienne Meurs.</item>
+                <item>Massage et rééducation, D<hi rend="superscript">rs</hi> Durey et Lucienne
+                  Meurs.</item>
               </list>
               <p>S'adresser directement au "Livre de l'Aveugle ", 16, rue Laugier, Paris (17'), où
                 des prêts ou des échanges peuvent être effectués.</p>
@@ -1131,7 +1144,8 @@
                   grand en faveur de la veuve, sans l'ouverture de crédits supplémentaires,</p>
                 <p>Demandent pour les veuves de nos camarades une pension de 600 fr . par mois au
                   minimum. "</p>
-                <p>Adopté à l'unanimité, moins une abstention: Hourcade. Vœu n <hi rend="superscript">°</hi> 4. - "Les Aveugles de Guerre, réunis en Assemblée
+                <p>Adopté à l'unanimité, moins une abstention: Hourcade. Vœu n <hi
+                    rend="superscript">°</hi> 4. - "Les Aveugles de Guerre, réunis en Assemblée
                   Générale :</p>
                 <p>Considérant qu'à leur mort ils laissent leurs veuves dans une situation morale et
                   matérielle qui les met dans une position inférieure par rapport aux autres veuves
@@ -1151,7 +1165,8 @@
                   de 500 francs pour les frais médicaux et pharmaceutiques, et 20% pour les
                   interventions chirurgicales (soins donnés en clinique), l'abattement de 500 francs
                   à la base n'étant opéré qu'une fois dans l'année pour la même famille. "</p>
-                <p>Adopté à l'unanimité moins 2 abstentions : Cariou, Evrat. Vœu n <hi rend="superscript">°</hi> 2. - "L'Assemblée Générale institue une allocation de
+                <p>Adopté à l'unanimité moins 2 abstentions : Cariou, Evrat. Vœu n <hi
+                    rend="superscript">°</hi> 2. - "L'Assemblée Générale institue une allocation de
                   1.000 francs en faveur des membres de l'U. A. G. au moment du décès de la personne
                   indiquée sur leur fiche de Caisse Fraternelle,</p>
                 <p>Toutefois, après avis que nos camarades devront faire connaître dans un délai de
@@ -1163,7 +1178,8 @@
                 <head type="subsubsection" rend="align(center)" xml:id="h35">Commission: "Maison de
                   l'Aveugle "</head>
                 <p>Vœu n <hi rend="superscript">°</hi> 1. - "Les Aveugles de Guerre, réunis en
-                  Assemblée Générale, donnent mandat à leur Conseil d'Administration de recher- <pb n="28" break="no"/>
+                  Assemblée Générale, donnent mandat à leur Conseil d'Administration de recher- <pb
+                    n="28" break="no"/>
                   <note type="foliation">— 26 —</note> cher la réalisation de la "Maison de
                   l'Aveugle " par l'acquisition d'un terrain, ou propriété bâtie remplissant les
                   conditions énoncées dans les discussions ayant eu lieu à ce sujet et lui donnent
@@ -1199,7 +1215,9 @@
                   d'Action des personnes du monde du journalisme, des agences d'information, de la
                   radio, du cinéma, etc... "</p>
                 <p>Adopté à l'unanimité. 5. Budget. - Le budget de 1933, s'élevant aux recettes et
-                  aux dépenses à la somme de 1.178 .050 francs est adopté à l'unanimité. 6<hi rend="superscript">°</hi> Questions diverses. Vœu n <hi rend="superscript">°</hi> 1. - "Les Aveugles de Guerre, réunis en Assemblée Générale, demandent
+                  aux dépenses à la somme de 1.178 .050 francs est adopté à l'unanimité. 6<hi
+                    rend="superscript">°</hi> Questions diverses. Vœu n <hi rend="superscript"
+                    >°</hi> 1. - "Les Aveugles de Guerre, réunis en Assemblée Générale, demandent
                   que tous leurs enfants soient admis comme Pu- <pb n="29" break="no"/>
                   <note type="foliation">— 27 —</note> pilles de la Nation, quelle que soit la date
                   de leur naissance (étant entendu qu'ils désirent uniquement le bénéfice moral de

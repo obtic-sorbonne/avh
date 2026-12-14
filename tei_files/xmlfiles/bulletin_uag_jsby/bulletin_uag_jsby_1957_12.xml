@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -67,7 +67,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -106,6 +111,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-22" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-21" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -211,26 +218,26 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Nos souhaits.</item>
-                    <item>Hommage au Président.</item>
-                    <item>Nos pensions.</item>
-                    <item>Le Comité d'Entente chez le Ministre des A. C.</item>
-                    <item>Conférences à l'Institution nationale les jeunes Aveugles.</item>
-                    <item>Dans nos sections.</item>
-                    <item>Bibliothèque. Discothèque.</item>
-                    <item>Procès-verbal de la séance du Conseil du 18 octobre 1957.</item>
-                    <item>Naissances. Mariages. Décès.</item>
-                    <item>Pour tenir l'annuaire à jour.</item>
-                    <item>Cotisations.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Nos souhaits.</item>
+                <item>Hommage au Président.</item>
+                <item>Nos pensions.</item>
+                <item>Le Comité d'Entente chez le Ministre des A. C.</item>
+                <item>Conférences à l'Institution nationale les jeunes Aveugles.</item>
+                <item>Dans nos sections.</item>
+                <item>Bibliothèque. Discothèque.</item>
+                <item>Procès-verbal de la séance du Conseil du 18 octobre 1957.</item>
+                <item>Naissances. Mariages. Décès.</item>
+                <item>Pour tenir l'annuaire à jour.</item>
+                <item>Cotisations.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -449,7 +456,8 @@
             <head type="section" rend="align(center)" xml:id="h12">"LE LIVRE PARLÉ" DERNIERS
               OUVRAGES PARUS OU À PARAÎTRE</head>
             <list>
-              <head type="subsection" rend="align(center)">Collection : OEUVRES D'IMAGINATION.</head>
+              <head type="subsection" rend="align(center)">Collection : OEUVRES
+                D'IMAGINATION.</head>
               <item>S/MAG 461. — L'Étranger (A. Camus) Prix Nobel 1957 4 disques, 4 bandes
                 AFOB</item>
               <item>S/MAG 465. — Illusions perdues, BAL-ZAC 26 disques, 26 bandes AFOB</item>
@@ -930,13 +938,13 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h28">LISTE DES MEMBRES DU COMITÉ
               D'ACTION</head>
-            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M* MASSON.
+            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : Me MASSON.
               Vice-Présidentes : Mmes CONTAMIN et DU BOS. Secrétaire : M. COLLIER. Vice-Présidente
               honoraire : Mlle ARBEL. Trésorier honoraire : M. MAYER.</p>
             <p>MEMBRES</p>
-            <p>Mlle BOUILLON, Mme BRISSET, M' BRULLIARD, MM. DE CHAUMONT-QUITRY, CHEPFER, Mme
-              COLLIER, D' COUTELA, Mme DIAN, M. GUICHARD, Mlle JALAGUIER, Mme LACOUTE, Mlle LEDOUX,
-              D' RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD, délégué au
+            <p>Mlle BOUILLON, Mme BRISSET, Me BRULLIARD, MM. DE CHAUMONT-QUITRY, CHEPFER, Mme
+              COLLIER, Dr COUTELA, Mme DIAN, M. GUICHARD, Mlle JALAGUIER, Mme LACOUTE, Mlle LEDOUX,
+              Dr RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD, délégué au
               Mexique, le Président de l'Association des Anciens Combattants Français en
               Argentine.</p>
           </div>

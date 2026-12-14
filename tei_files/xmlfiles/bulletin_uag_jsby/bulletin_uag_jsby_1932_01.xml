@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -65,7 +65,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -100,6 +105,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-30" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-29" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -210,51 +217,50 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>1932.</item>
-                    <item>Maginot.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">Informations</head>
-                  <list>
-                    <item>Notre Assemblée Générale.</item>
-                    <item>"La Dette".</item>
-                    <item>Légion d'honneur.</item>
-                    <item>Aux anciens combattants de l'Yser.</item>
-                    <item>Pour tenir l'Annuaire à jour.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h4">Tribune Libre</head>
-                  <list>
-                    <item>Réflexions de fin d'année, par Hourcade.</item>
-                    <item>Lettre du camarade Doré.</item>
-                    <item>Lettre du camarade Fauconnet.</item>
-                    <item>Trois semaines à Vals, par Serre.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h5">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Entre nous.</item>
-                    <item>Cotisations.</item>
-                    <item>Procès-verbal de la réunion du Conseil d'Administration du 14 Novembre
-                      1931.</item>
-                    <item>Groupement Régional du Nord.</item>
-                    <item>Régionale de Limoges.</item>
-                    <item>Avis divers.</item>
-                    <item>Liste des donateurs.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>1932.</item>
+                <item>Maginot.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">Informations</head>
+              <list>
+                <item>Notre Assemblée Générale.</item>
+                <item>"La Dette".</item>
+                <item>Légion d'honneur.</item>
+                <item>Aux anciens combattants de l'Yser.</item>
+                <item>Pour tenir l'Annuaire à jour.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Tribune Libre</head>
+              <list>
+                <item>Réflexions de fin d'année, par Hourcade.</item>
+                <item>Lettre du camarade Doré.</item>
+                <item>Lettre du camarade Fauconnet.</item>
+                <item>Trois semaines à Vals, par Serre.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h5">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Caisse Fraternelle.</item>
+                <item>Entre nous.</item>
+                <item>Cotisations.</item>
+                <item>Procès-verbal de la réunion du Conseil d'Administration du 14 Novembre
+                  1931.</item>
+                <item>Groupement Régional du Nord.</item>
+                <item>Régionale de Limoges.</item>
+                <item>Avis divers.</item>
+                <item>Liste des donateurs.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -273,10 +279,10 @@
               Fribourg, député; Miss Alice Getty; M. Justin Godart, ancien ministre; Miss Grace
               Harper; Miss Winifred Holt; Mme Léopold Kahn; M. Krug; M. Lugol, sénateur: Mme la
               maréchale Maunoury; M. Samuel Milbank; M. le docteur Morax; M. Meyer, conseiller
-              d'Etat; M. Henry Paté, député; M. Pierre Rameil, député; M<hi rend="superscript">e</hi> Henri-Robert, de
-              l'Académie Française, ancien bâtonnier de l'Ordre des Avocats; M. le général
-              Sainte-Claire-Deville; M. Vallery-Radot; M. Constant Verlot, député; M. le professeur
-              Walther, membre de l'Académie de Médecine.</p>
+              d'Etat; M. Henry Paté, député; M. Pierre Rameil, député; M<hi rend="superscript"
+                >e</hi> Henri-Robert, de l'Académie Française, ancien bâtonnier de l'Ordre des
+              Avocats; M. le général Sainte-Claire-Deville; M. Vallery-Radot; M. Constant Verlot,
+              député; M. le professeur Walther, membre de l'Académie de Médecine.</p>
             <pb n="3"/>
           </div>
           <div type="section">
@@ -457,7 +463,8 @@
               <p>Art. 2. - Les militaires ou marins, titulaires d'une pension d'invalidité
                 définitive de 100%, avec bénéfice des articles 10 ou 12 de la loi du 31 mars 1919,
                 en raison de blessures de guerre, qui auront obtenu une distinction dans la Légion
-                d'honneur, en application des dispositions de l'article 1<hi rend="superscript">er</hi> ci-dessus, ou des lois du 26 décembre 1923 et du 23 mars 1928, pourront,
+                d'honneur, en application des dispositions de l'article 1<hi rend="superscript"
+                  >er</hi> ci-dessus, ou des lois du 26 décembre 1923 et du 23 mars 1928, pourront,
                 sur leur demande, et à la condition d'avoir l'ancienneté de grade exigée par la loi
                 du 7 juillet 1927, être promus à un nouveau grade dans l'Ordre, sans traitement,
                 sous réserve que leur candidature fera l'objet d'un examen particulier, tenant
@@ -628,7 +635,8 @@
                 durée de la vie, comme d'ailleurs les accidents que les amputés évitent
                 difficilement et qu'ils touchent 15.000 francs de pension en Belgique et en
                 Angleterre. Je vous envoie cet article. J'approuve les mutilés de demander
-                énergiquement l'amélioration de leur sort. Ils ont déjà la même pension que <pb n="15"/>
+                énergiquement l'amélioration de leur sort. Ils ont déjà la même pension que <pb
+                  n="15"/>
                 <note type="foliation">— 13 —</note> nous et auront, sans doute, satisfaction, comme
                 l'année dernière pour l'allocation. Et, cependant, ils gagnent leur vie. Ils ont
                 droit aux emplois réservés, à de grasses sinécures. Ils ont leur liberté, ne
@@ -744,7 +752,8 @@
                 aussi nettement intéressants que sur vos marchés si copieusement, si diversement et
                 complètement approvisionnés. Les villégiateurs y trouvent ainsi profit, soit
                 qu'installés en appartements ils aient à se pourvoir directement, soit que
-                pensionnaires des restaurants ou hôtels, ceux-ci les fassent béné- <pb n="19" break="no"/>
+                pensionnaires des restaurants ou hôtels, ceux-ci les fassent béné- <pb n="19"
+                  break="no"/>
                 <note type="foliation">— 17 —</note> ficier des conditions locales favorables
                 d'achats. De mes constatations propres et des renseignements recueillis à ce dernier
                 propos, c'est à juste titre que les établissements hôteliers s'autoriseraient à se
@@ -931,8 +940,8 @@
               <p>Une allocation à l'occasion de la naissance d'un enfant est accordée à une victime
                 civile.</p>
               <p>Le Conseil d'administration de l'U.A.G. informe du remboursement au pair d'une
-                obligation Ville de Paris, n<hi rend="superscript">°</hi>695.180, sortie au
-                tirage du 22 août 1931, autorise son trésorier, M. Gaston L'Evesque, à en opérer le
+                obligation Ville de Paris, n<hi rend="superscript">°</hi>695.180, sortie au tirage
+                du 22 août 1931, autorise son trésorier, M. Gaston L'Evesque, à en opérer le
                 transfert et à toucher le montant du remboursement de ladite obligation.</p>
               <pb n="25"/>
               <note type="foliation">— 23 —</note>
@@ -967,8 +976,7 @@
             </div>
             <div type="subsection">
               <head type="subsection" rend="align(center)" xml:id="h29">Avis divers</head>
-              <p>Manches à balais 1 m. 30 25, en hêtre, sapin ou bouleau. Le cent : 80
-                francs.</p>
+              <p>Manches à balais 1 m. 30 25, en hêtre, sapin ou bouleau. Le cent : 80 francs.</p>
               <p>S'adresser au camarade Marchand, Le Breuil-sur-Merize (Sarthe).</p>
               <pb n="26"/>
               <note type="foliation">— 24 —</note>

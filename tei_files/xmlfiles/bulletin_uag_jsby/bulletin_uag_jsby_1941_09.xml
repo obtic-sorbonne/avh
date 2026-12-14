@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -67,7 +67,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -104,6 +109,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2025-12-11" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2025-12-11" who="#fchiffol">Conversion du texte en XML-TEI</change>

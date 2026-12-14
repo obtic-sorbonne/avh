@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -99,6 +104,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-15" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-15" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -178,31 +185,31 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Problème urgent.</item>
-                    <item>Manifestation.</item>
-                    <item>Autres démarches.</item>
-                    <item>Opérations pouvant intéresser nos camarades amputés.</item>
-                    <item>Aveugles travailleurs.</item>
-                    <item>Une promotion.</item>
-                    <item>Section du Finistère.</item>
-                    <item>Transports Algérois.</item>
-                    <item>Avis important.</item>
-                    <item>Lectures par le disque.</item>
-                    <item>Radio.</item>
-                    <item>Naissances.</item>
-                    <item>Mariages.</item>
-                    <item>Décès.</item>
-                    <item>Souscription Général Gouraud.</item>
-                    <item>Cotisations.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Problème urgent.</item>
+                <item>Manifestation.</item>
+                <item>Autres démarches.</item>
+                <item>Opérations pouvant intéresser nos camarades amputés.</item>
+                <item>Aveugles travailleurs.</item>
+                <item>Une promotion.</item>
+                <item>Section du Finistère.</item>
+                <item>Transports Algérois.</item>
+                <item>Avis important.</item>
+                <item>Lectures par le disque.</item>
+                <item>Radio.</item>
+                <item>Naissances.</item>
+                <item>Mariages.</item>
+                <item>Décès.</item>
+                <item>Souscription Général Gouraud.</item>
+                <item>Cotisations.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -597,10 +604,11 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h21">Comité d'Action</head>
             <p>Présidents : MM. Jérôme et Jean THARAUD, de l'Académie Française.</p>
-            <p>Vice-Président : M<hi rend="superscript">e</hi> MASSON. Vice-Présidentes : Mme CONTAMIN, Mme du BOS.
-              Vice-Présidente Honoraite : Mlle ARBEL. Trésorier Honoraite : M. MAYER. Membres : M.
-              AGASSE, M. AUTERBE, <hi rend="superscript">M</hi><hi rend="superscript">e</hi> BRULLIARD, M. de
-              CHAUMONT-QUITRY, M. COLLIER, M. le Docteur COUTELA.</p>
+            <p>Vice-Président : M<hi rend="superscript">e</hi> MASSON. Vice-Présidentes : Mme
+              CONTAMIN, Mme du BOS. Vice-Présidente Honoraite : Mlle ARBEL. Trésorier Honoraite : M.
+              MAYER. Membres : M. AGASSE, M. AUTERBE, <hi rend="superscript">M</hi><hi
+                rend="superscript">e</hi> BRULLIARD, M. de CHAUMONT-QUITRY, M. COLLIER, M. le
+              Docteur COUTELA.</p>
             <p>Mlle JALAGUIER.</p>
             <pb n="12"/>
             <fw type="footer">Le Gérant: L'EVESQUE. Imp. Frébinel, Paris.</fw>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -68,7 +68,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -108,6 +113,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-02-10" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-02-04" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -239,48 +246,47 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Le Maréchal Joffre.</item>
-                    <item>L'Assemblée Générale de 1931.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">Informations</head>
-                  <list>
-                    <item>A propos des Chiens-Guides.</item>
-                    <item>Une Réunion Franco-Polonaise des Combattants.</item>
-                    <item>La Retraite du Combattant pour les étrangers naturalisés et les
-                      Alsaciens-Lorrains.</item>
-                    <item>T. S. F.</item>
-                    <item>Bibliographie.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h4">Tribune Libre</head>
-                  <list>
-                    <item>Lettre de camarade.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h5">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Entre nous.</item>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Cotisations.</item>
-                    <item>Procès-verbal de la réunion du Conseil d'Administration du 20 Décembre
-                      1930.</item>
-                    <item>Procèsverbal de l'Assemblée Générale de la Départementale de la
-                      Seine-Inférieure.</item>
-                    <item>Avis divers.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Le Maréchal Joffre.</item>
+                <item>L'Assemblée Générale de 1931.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">Informations</head>
+              <list>
+                <item>A propos des Chiens-Guides.</item>
+                <item>Une Réunion Franco-Polonaise des Combattants.</item>
+                <item>La Retraite du Combattant pour les étrangers naturalisés et les
+                  Alsaciens-Lorrains.</item>
+                <item>T. S. F.</item>
+                <item>Bibliographie.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Tribune Libre</head>
+              <list>
+                <item>Lettre de camarade.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h5">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Entre nous.</item>
+                <item>Caisse Fraternelle.</item>
+                <item>Cotisations.</item>
+                <item>Procès-verbal de la réunion du Conseil d'Administration du 20 Décembre
+                  1930.</item>
+                <item>Procèsverbal de l'Assemblée Générale de la Départementale de la
+                  Seine-Inférieure.</item>
+                <item>Avis divers.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -317,9 +323,11 @@
               Rousseau, Saillot.</p>
             <p>Excusés : Cabasson, Conan, Derunder, Fauvel, Lagarde, Robert Maurice, Satgé.</p>
             <p>Ont donné leurs pouvoirs : A Favret : Cabasson, Fauvel. A Leveau : Robert Maurice. A
-              Laffargue : Lagarde. A Noireaux : Derunder. A Bloncourt : Satgé. Ordre du Jour : 1<hi rend="superscript">°</hi> Procès-verbal de la séance du Conseil d'Administration du
+              Laffargue : Lagarde. A Noireaux : Derunder. A Bloncourt : Satgé. Ordre du Jour : 1<hi
+                rend="superscript">°</hi> Procès-verbal de la séance du Conseil d'Administration du
               15 novembre 1930. 2<hi rend="superscript">°</hi> Situations financières des mois
-              d'octobre et de novembre 1930. 3<hi rend="superscript">°</hi> Examen <hi rend="superscript">°</hi> d'un budget provisoire pour les mois de janvier, février
+              d'octobre et de novembre 1930. 3<hi rend="superscript">°</hi> Examen <hi
+                rend="superscript">°</hi> d'un budget provisoire pour les mois de janvier, février
               et mars 1931.</p>
             <p>40 Relèvement de l'allocation accordée aux enfants âgés de moins de 18 ans de nos
               camarades décédés. 5<hi rend="superscript">°</hi> Relèvement du traitement de notre
@@ -377,8 +385,8 @@
               d'octobre ? Personne ? Adoptée.</p>
             <p>L'Evesque. - Lecture de la situation financière de novembre 1930. Scapini. - Qui
               demande la parole sur la situation de novembre 1930 ? Personne ? Qui vote contre ?</p>
-            <p>Adoptée à l'unanimité. Scapini. - L'ordre du jour appelle maintenant
-              l'examen du budget pour les mois de janvier, février et mars 1931.</p>
+            <p>Adoptée à l'unanimité. Scapini. - L'ordre du jour appelle maintenant l'examen du
+              budget pour les mois de janvier, février et mars 1931.</p>
             <p>Grillet. - Pourquoi établit-on un budget provisoire ? Favret. - L'année dernière, le
               Conseil, à l'unanimité, sur la proposition d'un de nos camarades, a décidé que l'Union
               ne pouvait rester pendant trois mois sans budget. On a donc établi un budget
@@ -582,7 +590,8 @@
               celle de l'Exposition Coloniale. Corrollaire à ces propositions : proposition de
               Robert qui demande qu'on donne à la fête un éclat tout particulier. Il demande aussi
               que nous invitions les camarades des nations ex-alliées et ex-ennemies.</p>
-            <p>Par conséquent, je vais mettre les propositions aux voix, par ordre : 1<hi rend="superscript">°</hi> Sur la date; 2<hi rend="superscript">°</hi> Sur les
+            <p>Par conséquent, je vais mettre les propositions aux voix, par ordre : 1<hi
+                rend="superscript">°</hi> Sur la date; 2<hi rend="superscript">°</hi> Sur les
               personnalités qu'il conviendrait d'inviter. Bertrand. - Je demanderais au Bureau
               pourquoi il a fixé la date du 19 avril?</p>
             <p>Amblard. - Parce que Pâques étant le 5 avril, le dimanche suivant beaucoup d'enfants
@@ -635,7 +644,7 @@
               Finances.</p>
             <pb n="13"/>
             <note type="foliation">— 11 —</note>
-            <p>Laffargue. - L'avis a été favorable. IzaAc. - Il s'agit bien d'une dépense à engager
+            <p>Laffargue. - L'avis a été favorable. Izaac. - Il s'agit bien d'une dépense à engager
               après l'Assemblée Générale?</p>
             <p>Favret. - Oui, c'est un vœu que le Conseil d'Administration déposera à la prochaine
               Assemblée Générale.</p>
@@ -667,7 +676,7 @@
               demande que l'on diffère. Je sais que cela n'a pas l'air très gentil pour les enfants,
               mais il y a un intérêt supérieur, celui de faire face aux obligations que nous avons
               assumées.</p>
-            <p>IzaAc. - Je voudrais attirer l'attention du Conseil sur un fait qui n'a pas échappé à
+            <p>Izaac. - Je voudrais attirer l'attention du Conseil sur un fait qui n'a pas échappé à
               beaucoup d'entre nous. Je voudrais que nous sachions pourquoi le nombre des membres de
               l'Union ne diminue plus. Je m'imagine que la raison est la suivante : nous récupérons
               en ce moment des blessés aux yeux qui <pb n="14"/>
@@ -774,7 +783,7 @@
               titulaires.</p>
             <pb n="17"/>
             <note type="foliation">— 15 —</note>
-            <p>IzaAc. - Je demanderais que, pour ces camarades, on procède aussi à l'enquête dont
+            <p>Izaac. - Je demanderais que, pour ces camarades, on procède aussi à l'enquête dont
               nous avons parlé tout à l'heure, afin de savoir s'ils sont des récupérés des Mutilés
               des Yeux. Si nous restons plus de 2.100, nous aurons des charges financières
               considérables. Je ne dis pas de ne pas accepter les nouveaux adhérents qui remplissent
@@ -905,7 +914,8 @@
                 paraissait un article. Ce journal est Le Courrier du Centre, qui disait que, dans la
                 commune de Verneiges, venait de décéder un aveugle et que ce dernier laissait un
                 chien-guide, que le maire le remettrait volontiers à un aveugle, de guerre de
-                préférence. " Verneiges est à une vingtaine de kilomètres de Chénérailles, et <pb n="22"/>
+                préférence. " Verneiges est à une vingtaine de kilomètres de Chénérailles, et <pb
+                  n="22"/>
                 <note type="foliation">— 4 —</note> mon frère allait, le jour même, chez le maire de
                 Verneiges et ramenait le chien. "Le premier jour, j'hésitais. Le deuxième jour, je
                 commençais à faire quelques centaines de mètres. J'étais suivi, pour éviter tous
@@ -993,7 +1003,8 @@
                 <p>Article 2.</p>
                 <p>Les conditions exigées pour que les intéressés puissent prétendre à l'allocation
                   du combattant sont les suivantes : a) Etre Français. b) Avoir obtenu la carte du
-                  combattant, en exécution de l'article 4 du décret du 1<hi rend="superscript">er</hi> juillet 1930 (ancien art. 4 du décret du 28 juin 1927). c) Remplir la
+                  combattant, en exécution de l'article 4 du décret du 1<hi rend="superscript"
+                    >er</hi> juillet 1930 (ancien art. 4 du décret du 28 juin 1927). c) Remplir la
                   condition d'âge prévue par l'article 194 de la loi de finances du 16 avril 1930
                   (c'est-à-dire 50 ans).</p>
                 <p>Article 3.</p>
@@ -1001,8 +1012,9 @@
                   combattant.</p>
                 <pb n="25"/>
                 <note type="foliation">— 7 —</note>
-                <p>Les intéressés doivent produire une demande du modèle n<hi rend="superscript">°</hi>1 (voir le Bulletin de l'U. A. G. d'août-septembre 1930), annexé
-                  à l'instruction du 8 août, à laquelle sont joints : a) Un extrait de leur acte ou
+                <p>Les intéressés doivent produire une demande du modèle n<hi rend="superscript"
+                    >°</hi>1 (voir le Bulletin de l'U. A. G. d'août-septembre 1930), annexé à
+                  l'instruction du 8 août, à laquelle sont joints : a) Un extrait de leur acte ou
                   bulletin de naissance. b) Une copie certifiée conforme par le maire ou le
                   commissaire de police de leur résidence, du décret qui leur a conféré la
                   nationalité française.</p>
@@ -1028,7 +1040,8 @@
                 <p>Les conditions exigées sont : a) Avoir acquis ou recouvré la nationalité
                   française, en application du Traité de Versailles, c'est-à-dire visés par les
                   paragraphes 1 et 2 de l'annexe à la section V dudit traité. b) Avoir obtenu la
-                  carte du combattant dans les conditions prévues par l'article 2 du décret du 1<hi rend="superscript">er</hi> juillet 1930. c) Remplir la condition d'âge exigée
+                  carte du combattant dans les conditions prévues par l'article 2 du décret du 1<hi
+                    rend="superscript">er</hi> juillet 1930. c) Remplir la condition d'âge exigée
                   pour les bénéficiaires du décret du 7 août 1930. d) Etre reconnus par le ministre
                   des Pensions comme remplissant une des conditions prévues aux paragraphes 1,2 et 3
                   de l'article 2 du décret du 4 novembre 1930.</p>
@@ -1218,7 +1231,8 @@
               <p>ORDRE DU JOUR</p>
               <p>1<hi rend="superscript">°</hi> Procès-verbal de la séance du Conseil
                 d'administration du 4 octobre. 2<hi rend="superscript">°</hi> Situation financière
-                du mois de septembre 1930. 3<hi rend="superscript">°</hi> Motion Conan-Guillam. 4<hi rend="superscript">°</hi> Acceptation d'un legs. 5<hi rend="superscript">°</hi>
+                du mois de septembre 1930. 3<hi rend="superscript">°</hi> Motion Conan-Guillam. 4<hi
+                  rend="superscript">°</hi> Acceptation d'un legs. 5<hi rend="superscript">°</hi>
                 Questions diverses. 1<hi rend="superscript">°</hi> Lecture est donnée du
                 procès-verbal de la séance du Conseil d'administration du 4 octobre 1930.</p>
               <p>A la suite de la démission du directeur des services discutée au Conseil du mois
@@ -1236,26 +1250,27 @@
                 soit de fonds ayant nature de revenus, donner tous ordres de Bourse à cet égard,
                 signer toutes souscriptions. " " b) Le Conseil d'administration de l'Union des
                 Aveugles de Guerre donne pleins pouvoirs à M. Gaston L'Evesque, son trésorier, de
-                retirer les 12.230 fr. 81 composant actuellement son compte spécial n <hi rend="superscript">°</hi> 1019 au Crédit Foncier. " " c) Le Conseil
+                retirer les 12.230 fr. 81 composant actuellement son compte spécial n <hi
+                  rend="superscript">°</hi> 1019 au Crédit Foncier. " " c) Le Conseil
                 d'administration de l'Union des Aveugles de Guerre donne pleins pouvoirs à M. Gaston
                 L'Evesque, son trésorier, à l'effet de vendre les 50 actions Atchinson Topeka and
-                Santa-Fé Railway C<hi rend="superscript">°</hi>, déposées à la Banque Morgan
-                et C<hi rend="superscript">°</hi>, 14, place Vendôme, à Paris, et de disposer
-                du produit de la vente. " " d) Le Conseil d'administration de l'Union des Aveugles
-                de Guerre, à l'unanimité, donne pleins pouvoirs à M. Gaston L'Evesque, <pb n="33"/>
+                Santa-Fé Railway C<hi rend="superscript">°</hi>, déposées à la Banque Morgan et C<hi
+                  rend="superscript">°</hi>, 14, place Vendôme, à Paris, et de disposer du produit
+                de la vente. " " d) Le Conseil d'administration de l'Union des Aveugles de Guerre, à
+                l'unanimité, donne pleins pouvoirs à M. Gaston L'Evesque, <pb n="33"/>
                 <note type="foliation">— 15 —</note> son trésorier, de vendre au mieux les 175
                 obligations Caisse Autonome 41 / 2 % 1929, déposées au Crédit Foncier de France,
-                sous récépissés n<hi rend="superscript">°</hi>13.615 et 13.616 , et de
-                disposer librement des fonds, afin de compléter la somme nécessaire au versement du
-                solde des droits de succession sur le Legs Ransons. " 3<hi rend="superscript">°</hi>
-                La motion suivante est présentée par les camarades Conan et Guillam : "Le Conseil,
-                ému de la pénible situation des veuves laissées par nos camarades, lesquelles ne
-                reçoivent aucune pension lorsque le mariage est postérieur à 1921, sauf lorsque le
-                décès survient des suites de la blessure, charge son Bureau d'entreprendre de
-                pressantes démarches pour qu'une assimilation totale soit faite entre les veuves des
-                Aveugles de guerre et les veuves des tués à l'ennemi. Le Conseil, estimant que cette
-                mesure d'équité réclamée par la grande majorité de nos camarades, grèverait à peine
-                le budget, forme le vœu que le Gouvernement donne dans la prochaine loi de finances
+                sous récépissés n<hi rend="superscript">°</hi>13.615 et 13.616 , et de disposer
+                librement des fonds, afin de compléter la somme nécessaire au versement du solde des
+                droits de succession sur le Legs Ransons. " 3<hi rend="superscript">°</hi> La motion
+                suivante est présentée par les camarades Conan et Guillam : "Le Conseil, ému de la
+                pénible situation des veuves laissées par nos camarades, lesquelles ne reçoivent
+                aucune pension lorsque le mariage est postérieur à 1921, sauf lorsque le décès
+                survient des suites de la blessure, charge son Bureau d'entreprendre de pressantes
+                démarches pour qu'une assimilation totale soit faite entre les veuves des Aveugles
+                de guerre et les veuves des tués à l'ennemi. Le Conseil, estimant que cette mesure
+                d'équité réclamée par la grande majorité de nos camarades, grèverait à peine le
+                budget, forme le vœu que le Gouvernement donne dans la prochaine loi de finances
                 cette sécurité au foyer des Aveugles de guerre. »</p>
               <p>Amblard fait part des démarches déjà entreprises à ce sujet par le Bureau. Guillam
                 est d'accord. Le Conseil prend acte. 4<hi rend="superscript">°</hi> Acceptation du
@@ -1310,7 +1325,8 @@
               <p>Le Conseil examine à nouveau la possibilité d'accorder des prêts -professionnels,
                 mais ne peut y donner suite par suite des répercussions financières que la
                 généralisation d'une telle mesure entraînerait.</p>
-              <p>Favret est chargé de faire des démarches auprès du Comité Dépar- <pb n="35" break="no"/>
+              <p>Favret est chargé de faire des démarches auprès du Comité Dépar- <pb n="35"
+                  break="no"/>
                 <note type="foliation">— 17 —</note> temental des Mutilés, afin que l'échange des
                 cartes d'invalidité soit faite d'une façon plus pratique.</p>
               <p>Le camarade Gudefin attire l'attention du Conseil sur les difficultés qu'ont
@@ -1343,7 +1359,8 @@
                 d'Yvetot, Picot de Gremonville, Leroy de Fécamp, Verwort du Havre, Locquin de
                 Saint-Romain, Dupuis de Doudeville, Viel de Toussaint, Lesade de Luneray, Rost de
                 Port-Mort, Gille de Cléon, Berrod de La Remuée, Verdure de Saint-Aubin-Epinay,
-                Leblond de Deville-les-Rouen, Landais de Rouen, Féret de Sotteville, Frère de <pb n="36"/>
+                Leblond de Deville-les-Rouen, Landais de Rouen, Féret de Sotteville, Frère de <pb
+                  n="36"/>
                 <note type="foliation">— 18 —</note> Rouen, Adam de Rouen, Varnier trésorier voyant,
                 Fouré commissaire aux comptes, Boulanger secrétaire voyant.</p>
               <p>Se sont excusés : Talleur de Fauville, Godard de Rouen, Cressent d'Eu, Duval de
@@ -1405,7 +1422,8 @@
               <p>Lecture est donnée des vœux à émetire. 1<hi rend="superscript">°</hi> Vœu tendant à
                 ce qu'une indemnité soit accordée aux orphelins âgés de moins de 14 ans. Il est
                 décidé que l'indemnité sera fixée chaque année et qu'elle sera valable pour l'année
-                seulement. Pour 1930, l'indemnité est fixée à 50 francs. 2<hi rend="superscript">°</hi> Vœu du camarade Girou. "La section de la Seine-Inférieure, réunie en
+                seulement. Pour 1930, l'indemnité est fixée à 50 francs. 2<hi rend="superscript"
+                  >°</hi> Vœu du camarade Girou. "La section de la Seine-Inférieure, réunie en
                 Assemblée générale, demande que les fils des grands invalides de guerre, appelés
                 sous les drapeaux soient incorporés dans la garnison la plus proche de leur
                 résidence. "</p>
@@ -1445,7 +1463,8 @@
               <pb n="39"/>
               <note type="foliation">— 21 —</note>
               <p>Occasion: Machine à tricoter piéteuse, marque Dubied, montée sur table, pieds en
-                fonte, en très bon état, largeur 21 cm . ; jauge 25. N<hi rend="superscript">°</hi>10. Prix à débattre.</p>
+                fonte, en très bon état, largeur 21 cm . ; jauge 25. N<hi rend="superscript"
+                >°</hi>10. Prix à débattre.</p>
               <p>S'adresser au camarade Martin (Paul), 10, rue de l'Union, à La Courneuve (Seine). A
                 vendre: Vélo tendem, en état de neuf, fabriqué spécialement pour aveugle, place
                 avant pour dame.</p>

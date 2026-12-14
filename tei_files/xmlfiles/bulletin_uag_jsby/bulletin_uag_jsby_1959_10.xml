@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -71,7 +71,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -105,6 +110,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-16" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-16" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -222,31 +229,31 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Jézéquel n'est plus.</item>
-                    <item>La décoration de Léon Serre.</item>
-                    <item>Informations : <list>
-                        <item>Assemblée générale UFAC.</item>
-                        <item>Manifestation.</item>
-                        <item>Quatre mille drapeaux !</item>
-                        <item>Communiqué du Ministère des A. C.</item>
-                        <item>Remboursement de la double cotisation à la Sécurité sociale.</item>
-                      </list></item>
-                    <item>L'esprit U.A.G.</item>
-                    <item>Assurance groupe.</item>
-                    <item>Caisse de prévoyance.</item>
-                    <item>Bibliothèque. Discothèque.</item>
-                    <item>Naissances. Mariages. Décès.</item>
-                    <item>Cotisations.</item>
-                    <item>Petites annonces.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Jézéquel n'est plus.</item>
+                <item>La décoration de Léon Serre.</item>
+                <item>Informations : <list>
+                    <item>Assemblée générale UFAC.</item>
+                    <item>Manifestation.</item>
+                    <item>Quatre mille drapeaux !</item>
+                    <item>Communiqué du Ministère des A. C.</item>
+                    <item>Remboursement de la double cotisation à la Sécurité sociale.</item>
+                  </list></item>
+                <item>L'esprit U.A.G.</item>
+                <item>Assurance groupe.</item>
+                <item>Caisse de prévoyance.</item>
+                <item>Bibliothèque. Discothèque.</item>
+                <item>Naissances. Mariages. Décès.</item>
+                <item>Cotisations.</item>
+                <item>Petites annonces.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -320,7 +327,8 @@
               souvent avec attendrissement, des hommes noirs qu'il commandait.</p>
             <p>Il aurait pu rester sur cette terre lointaine, où il aurait rendu les <pb n="5"/>
               <note type="foliation">— 5 —</note> plus grands services, mais on se battait en
-              France. Il demanda à rejoindre le front et fut affecté au 33<hi rend="superscript">°</hi> d'Infanterie où, en qualité de lieutenant, il prit part aux durs combats de
+              France. Il demanda à rejoindre le front et fut affecté au 33<hi rend="superscript"
+                >°</hi> d'Infanterie où, en qualité de lieutenant, il prit part aux durs combats de
               la Somme et du Chemin des Dames. Ce fut là qu'en 1917 un obus le mit hors de combat :
               il était aveugle.</p>
             <p>Après une rééducation, au cours de laquelle beaucoup d'entre nous le connurent, il
@@ -397,8 +405,9 @@
             <p>Ce fut le mercredi 30 septembre que, dans mon bureau de Président, Serre, entouré de
               sa famille, des camarades présents, reçut de la main du Maréchal Juin, les insignes de
               Grand-Croix de la Légion d'Honneur. Parmi les membres de sa famille, se trouvait son
-              petit-fils, Enseigne de Vaisseau, qui devait partir sur le « Jeanne d'Arc » pour faire le
-              tour du monde, qui laisse tant de souvenirs chez nos jeunes officiers de marine.</p>
+              petit-fils, Enseigne de Vaisseau, qui devait partir sur le « Jeanne d'Arc » pour faire
+              le tour du monde, qui laisse tant de souvenirs chez nos jeunes officiers de
+              marine.</p>
             <p>Cérémonie intime, très touchante, qui marque combien l'esprit de l'U.A.G. est
               toujours vivace et combien, même dans les plus grandes occasions, la famille des
               aveugles de guerre est présente et unie. H. A.</p>
@@ -410,8 +419,9 @@
             <div type="subsection">
               <head type="subsection" rend="align(center)" xml:id="h8">L'ASSEMBLEE GENERALE DE
                 L'U.F.A.C.</head>
-              <p>Les 3 et 4 octobre, à la Mairie du 14<hi rend="superscript">e</hi> arrondissement de Paris, l'U.F.A.C. a
-                tenu son assemblée générale annuelle, sous la présidence de P. Manet.</p>
+              <p>Les 3 et 4 octobre, à la Mairie du 14<hi rend="superscript">e</hi> arrondissement
+                de Paris, l'U.F.A.C. a tenu son assemblée générale annuelle, sous la présidence de
+                P. Manet.</p>
               <p>Les commissions ont étudié les nombreuses questions qui leur étaient soumises,
                 elles ont rédigé ou renouvelé des vœux, lesquels ont été adoptés à la séance de
                 clôture.</p>
@@ -484,8 +494,9 @@
                 au titre d'un régime spécial de Sécurité sociale et du Code des pensions militaires
                 d'invalidité, dépasse le plafond servant de base au calcul des cotisations de
                 Sécurité sociale - l'intéressé peut demander le remboursement de la part
-                excédentaire des cotisations qu'il a versées en vertu de l'article 6 (§ 1<hi rend="superscript">er</hi>) du décret n<hi rend="superscript">°</hi> 51-318
-                du 28 février 1951 modifié.</p>
+                excédentaire des cotisations qu'il a versées en vertu de l'article 6 (§ 1<hi
+                  rend="superscript">er</hi>) du décret n<hi rend="superscript">°</hi> 51-318 du 28
+                février 1951 modifié.</p>
               <p>Art. 2. - La demande de remboursement prévue à l'article premier du présent arrêté
                 est adressée à la Caisse primaire de Sécurité sociale de la résidence du demandeur
                 ou, pour ses ressortissants, à la Caisse nationale militaire de Sécurité
@@ -500,7 +511,8 @@
                 d'une année civile et le montant d'une cotisation calculée sur la totalité de ces
                 arrérages en fonction du taux de la cotisation et du plafond fixés par la
                 législation ou la réglementation propre au régime de Sécurité sociale auquel
-                incombe, en application de l'article 6, § 2, du décret n<hi rend="superscript">°</hi> 51-318 du 28 février 1951 modifié, la charge des prestations en nature de
+                incombe, en application de l'article 6, § 2, du décret n<hi rend="superscript"
+                  >°</hi> 51-318 du 28 février 1951 modifié, la charge des prestations en nature de
                 l'assurance maladie.</p>
               <pb n="11"/>
               <note type="foliation">— 11 —</note>
@@ -697,7 +709,8 @@
               Raymond Meseager, de Puymirol (Lot-et-Garonne), le 26 septembre 1959.</p>
             <p>Françoise, petite-fille de notre camarade Chimbert, de Gémenos
               (Bouches-du-Rhône).</p>
-            <p>Isabelle, petite-fille de notre camarade le Capitaine Distinguin, de Paris 16<hi rend="superscript">e</hi>, le 25 août 1959.</p>
+            <p>Isabelle, petite-fille de notre camarade le Capitaine Distinguin, de Paris 16<hi
+                rend="superscript">e</hi>, le 25 août 1959.</p>
             <p>Nous adressons nos bien vives félicitations à nos camarades et nos vœux de prospérité
               aux bébés.</p>
           </div>
@@ -800,13 +813,15 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h31">LISTE DES MEMBRES DU COMITÉ
               D'ACTION</head>
-            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M<hi rend="superscript">e</hi> MASSON.
-              Vice-Présidentes : Mmes CONTAMIN et DU BOS. Secrétaire : M. COLLIER. Vice-Présidente
-              honoraire : Mlle ARBEL. Trésorier honoraire : M. MAYER.</p>
+            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M<hi
+                rend="superscript">e</hi> MASSON. Vice-Présidentes : Mmes CONTAMIN et DU BOS.
+              Secrétaire : M. COLLIER. Vice-Présidente honoraire : Mlle ARBEL. Trésorier honoraire :
+              M. MAYER.</p>
             <p>MEMBRES</p>
             <p>Mlle BOUILLON, Mme BRISSET, M<hi rend="superscript">e</hi> BRULLIARD, MM. DE
               CHAUMONT-QUITRY, CHEPFER, Mme COLLIER, D<hi rend="superscript">r</hi> COUTELA, Mme
-              DIAN, M. GUICHARD, Mlle JALAGUIER, Mme LACOURTE, Mlle LEDOUX, D<hi rend="superscript">r</hi> RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD, délégué
+              DIAN, M. GUICHARD, Mlle JALAGUIER, Mme LACOURTE, Mlle LEDOUX, D<hi rend="superscript"
+                >r</hi> RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD, délégué
               au Mexique, le Président de l'Association des Anciens Combattants Français en
               Argentine.</p>
           </div>

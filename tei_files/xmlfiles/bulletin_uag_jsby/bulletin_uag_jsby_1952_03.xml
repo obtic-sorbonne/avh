@@ -1,0 +1,2104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bulletin mensuel de l'Union des aveugles de guerre et Journal des soldats blessés aux
+          yeux - 32ème année 1952, n°55</title>
+        <author>L'UNION des AVEUGLES DE GUERRE</author>
+        <respStmt>
+          <resp>Numérisation par</resp>
+          <name>L'Atelier de la Villette</name>
+        </respStmt>
+        <respStmt>
+          <resp>Transcription par</resp>
+          <name>AVH</name>
+        </respStmt>
+        <respStmt>
+          <resp>Encodage par</resp>
+          <name>ObTIC</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>Association Valentin Haüy, Sorbonne Université et CNRS</authority>
+      </publicationStmt>
+      <seriesStmt>
+        <title type="main">Bulletin de l'Union des aveugles de guerre et Journal des soldats blessés
+          aux yeux (1919-1957)</title>
+        <title type="genre">Journal</title>
+        <title type="topic">Mutilés de guerre</title>
+        <title type="topic">Législation et Droits</title>
+        <title type="topic">Éducation et Culture</title>
+        <title type="topic">Vie associative</title>
+        <title type="topic">Assistance et Solidarité</title>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <country>France</country>
+            <settlement>Paris</settlement>
+            <institution>Association Valentin Haüy</institution>
+            <repository>Bibliothèque patrimoniale</repository>
+            <collection>Fonds "Aveugles de guerre"</collection>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Cet encodage est réalisé dans le cadre du Projet d'édition numérique, inclusive et
+          critique des collections de la Bibliothèque patrimoniale Valentin Haüy (Association
+          Valentin Haüy, Sorbonne Université, CNRS).</p>
+        <p>Métadonnées combinées: IA (Gemini) + SharePoint (Catalogue)</p>
+      </projectDesc>
+      <editorialDecl>
+        <hyphenation eol="none">
+          <p>Les tirets de fin de ligne n'ont pas été conservés et les mots ont été remis dans une
+            version de lecture</p>
+        </hyphenation>
+        <quotation>
+          <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
+        </quotation>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <textClass>
+        <keywords>
+          <term ref="#blesses-de-guerre">Blessés de guerre</term>
+          <term ref="#pensions-et-allocations">Pensions et Allocations</term>
+          <term ref="#ceremonies-et-memoire">Cérémonies et Mémoire</term>
+          <term ref="#livres-et-braille">Livres et Braille</term>
+          <term ref="#secours-et-mutuelles">Secours et Mutuelles</term>
+          <term ref="#associations-et-groupements">Associations et Groupements</term>
+        </keywords>
+        <classCode scheme="DDC">362.41</classCode>
+      </textClass>
+      <langUsage>
+        <language ident="fr"/>
+      </langUsage>
+      <creation>
+        <date when="1952-03-01">01/03/1952</date>
+      </creation>
+      <abstract>
+        <p>Publié en mars 1952, ce numéro fait le point sur le combat parlementaire pour imposer
+          l'indexation automatique des pensions de guerre sur le coût de la vie. Il présente
+          l'organisation des services du siège social parisien (secrétariat juridique, caisse de
+          secours, permanence administrative). Le bulletin annonce les préparatifs officiels du
+          centenaire de la mort de Louis Braille et l'hommage national prévu au Panthéon. Enfin, il
+          fait part des nouveautés de la discothèque et récapitule les mouvements d'adhésion.</p>
+      </abstract>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-14" who="#fchiffol">Ajout de nouvelles métadonnées (abstract, topic,
+        keywords)</change>
+      <change when="2026-11-20" who="#fchiffol">Corrections structurelles et génération de la table
+        des matières</change>
+      <change when="2026-11-19" who="#fchiffol">Conversion du texte en XML-TEI</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="toc">
+        <head>TABLE DES MATIÈRES </head>
+        <list>
+          <item>
+            <ref target="#h3">NOS DIFFICULTÉS</ref>
+          </item>
+          <item>
+            <ref target="#h4">NOS PENSIONS</ref>
+          </item>
+          <item>
+            <ref target="#h5">COMITE D'ENTENTE</ref>
+            <list>
+              <item>
+                <ref target="#h6">PROCES-VERBAL</ref>
+              </item>
+            </list>
+          </item>
+          <item>
+            <ref target="#h7">L'ASSEMBLEE GENERALE</ref>
+          </item>
+          <item>
+            <ref target="#h8">CANDIDATS AU RENOUVELLEMENT DU CONSEIL</ref>
+          </item>
+          <item>
+            <ref target="#h9">PROJET DE RAPPORT MORAL POUR 1951</ref>
+          </item>
+          <item>
+            <ref target="#h10">PROJET DE RAPPORT FINANCIER POUR L'ANNEE 1951</ref>
+            <list>
+              <item>
+                <ref target="#h11">COMMENTAIRES SUR LE COMPTE D'EXPLOITATION</ref>
+                <list>
+                  <item>
+                    <ref target="#h12">A. — RECETTES.</ref>
+                  </item>
+                  <item>
+                    <ref target="#h13">B. — DÉPENSES.</ref>
+                  </item>
+                </list>
+              </item>
+              <item>
+                <ref target="#h14">COMMENTAIRES SUR LA CAISSE DE PREVOYANCE</ref>
+              </item>
+              <item>
+                <ref target="#h15">COMMENTAIRES SUR LE BILAN</ref>
+              </item>
+              <item>
+                <ref target="#h16">BILAN AU 31 DECEMBRE 1951 ACTIF</ref>
+              </item>
+              <item>
+                <ref target="#h17">BILAN AU 31 DECEMBRE 1951 PASSIF</ref>
+              </item>
+              <item>
+                <ref target="#h19">BILAN DE LA CAISSE DE PREVOYANCE AU 31 DECEMBRE 1951</ref>
+              </item>
+            </list>
+          </item>
+
+          <item>
+            <ref target="#h20">COMITE BRAILLE</ref>
+          </item>
+          <item>
+            <ref target="#h21">SOUSCRIPTION BRAILLE</ref>
+          </item>
+          <item>
+            <ref target="#h22">CARNOLES - MENTON</ref>
+          </item>
+          <item>
+            <ref target="#h23">SECURITE SOCIALE</ref>
+          </item>
+          <item>
+            <ref target="#h24">CONFERENCES</ref>
+          </item>
+          <item>
+            <ref target="#h25">SUR LES ECRANS</ref>
+          </item>
+          <item>
+            <ref target="#h26">DANS NOS SECTIONS</ref>
+            <list>
+              <item>
+                <ref target="#h27">LA CONTRIBUTION DE NOS SECTIONS</ref>
+              </item>
+              <item>
+                <ref target="#h28">Section Nord et Pas-de-Calais</ref>
+              </item>
+              <item>
+                <ref target="#h29">Section de Lorraine</ref>
+              </item>
+            </list>
+          </item>
+          <item>
+            <ref target="#h30">PROCES - VERBAL DE LA SEANCE DU CONSEIL D'ADMINISTRATION DU 15
+              DECEMBRE 1951</ref>
+          </item>
+          <item>
+            <ref target="#h31">NOUVELLES ADMISSIONS</ref>
+          </item>
+          <item>
+            <ref target="#h32">BIBLIOTHÈQUE</ref>
+          </item>
+          <item>
+            <ref target="#h33">LES LECTURES PAR LE DISQUE</ref>
+            <list>
+              <item>
+                <ref target="#h34">CONFERENCES DU CAREME 1952</ref>
+              </item>
+              <item>
+                <ref target="#h35">BRAS « MICROSILLON »</ref>
+              </item>
+            </list>
+          </item>
+          <item>
+            <ref target="#h36">PETITS AVIS</ref>
+          </item>
+          <item>
+            <ref target="#h37">NAISSANCES</ref>
+          </item>
+          <item>
+            <ref target="#h38">MARIAGES</ref>
+          </item>
+          <item>
+            <ref target="#h39">DECES</ref>
+          </item>
+          <item>
+            <ref target="#h40">COTISATIONS ORDINAIRES (200 fr.) reçues du 1er au 29 février 1952
+              inclus</ref>
+          </item>
+          <item>
+            <ref target="#h41">COTISATIONS CAISSE PREVOYANCE reçues du 1er au 29 février 1952
+              inclus</ref>
+          </item>
+          <item>
+            <ref target="#h42">COTISATIONS VOLONTAIRES reçues du 1er au 29 février 1952 inclus</ref>
+          </item>
+          <item>
+            <ref target="#h43">COTISATIONS VOLONTAIRES DISCOTHEQUE reçues du 1er au 29 février 1952
+              inclus</ref>
+          </item>
+          <item>
+            <ref target="#h44">COTISATIONS VOLONTAIRES BIBLIOTHEQUE reçues du 1er au 29 février
+              1952</ref>
+          </item>
+        </list>
+      </div>
+      <div type="text">
+        <div type="main">
+          <pb n="1"/>
+          <fw type="header">32e Année. — N° 55</fw>
+          <fw type="header">
+            <hi rend="underline">MARS 1952</hi>
+            <lb/>
+            <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
+          </fw>
+          <div type="section">
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Nos difficultés.</item>
+                <item>Nos pensions.</item>
+                <item>Comité d'Entente des G.I.</item>
+                <item>L'Assemblée générale.</item>
+                <item>Projet de rapport moral.</item>
+                <item>Projet de rapport financier.</item>
+                <item>Comité Braille.</item>
+                <item>Souscription Braille.</item>
+                <item>Carnoles-Menton.</item>
+                <item>Sécurité sociale.</item>
+                <item>Sur les écrans.</item>
+                <item>Dans nos Sections.</item>
+                <item>Bibliothèque et discothèque.</item>
+                <item>Procès-verbal du 15 décembre 1951.</item>
+                <item>Naissances. Mariages. Décès.</item>
+                <item>Cotisations.</item>
+              </list>
+            </div>
+
+            <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49,
+              RUE BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 —
+              Chèque postal 160-31</fw>
+          </div>
+          <pb n="2"/>
+          <div type="section">
+            <fw type="header">32e Année. — No 55 MARS 1952</fw>
+            <fw type="header">BULLETIN MENSUEL DE L'UNION DES AVEUGLES DE GUERRE</fw>
+            <head type="section" rend="align(center)" xml:id="h3">NOS DIFFICULTÉS</head>
+            <p>La situation de la France est difficile. Les gouvernements qui se succèdent sont plus
+              ou moins violemment attaqués et accusés, soit quand ils cherchent à agir, soit qu'ils
+              pratiquent l'immobilisme.</p>
+            <p>Nous n'avons ici à évoquer ni le programme ni l'action de quelque parti que ce soit
+              et, comme vous tous, je n'ai pas le droit, à titre de Président de l'U.A.G., de
+              m'égarer dans les solutions parfois contradictoires proposées par les différents
+              groupes parlementaires. Cependant, je crois pouvoir écrire que l'un des plus graves de
+              nos défauts est de ne pas contribuer suffisamment à ce que nos parlementaires se
+              voient obligés de trouver un pouvoir exécutif qui puisse se maintenir en place assez
+              longtemps pour qu'il soit réellement responsable de ses actes.</p>
+            <p>Il y a là un danger, et qui n'est pas nouveau, puisque dès 1934 une Association de
+              Combattants avait pensé qu'il serait bon que, pratiquement comme en Angleterre, chaque
+              fois que le Gouvernement est mis en minorité, la Chambre des Communes soit
+              dissoute.</p>
+            <p>Cette solution déplairait sans doute à beaucoup de Français, et si elle n'est pas
+              adoptée dans notre pays, il faudra bien qu'un jour ou l'autre, on en trouve une autre
+              qui assure une stabilité gouvernementale sans laquelle nulle nation ne peut assurer
+              aucun progrès.</p>
+            <p>On nous expose parfois avec raison les mesures heureuses prises en faveur de certains
+              peuples, celui de la Suède par exemple, mais <pb n="3"/>
+              <note type="foliation">— 3 —</note> il ne faut pas oublier que les quelques milliers
+              de Suédois qui vivent dans un territoire vaste et riche, se sont trouvés depuis fort
+              longtemps en dehors de toute guerre.</p>
+            <p>Nous devons reconnaître que la France, ruinée une fois de plus en 1939, a pu
+              aujourd'hui enlever les mines que l'occupant avait semé à plaisir un peu partout, que
+              nos ports et nos voies ferrées ont été reconstruits, sans compter les réparations dues
+              aux immeubles privés et surtout aux anciens combattants victimes de la guerre.</p>
+            <p>Tout cela, et sans doute quelques erreurs commises, explique bien pourquoi notre
+              monnaie doit se défendre, c'est un devoir civique pour tous les citoyens — sans
+              exception — de contribuer au maximum à cette défense et certaines collectivités comme
+              l'U.A.G. peuvent très bien, sans prendre part à la lutte des partis, aider certains
+              Français à se reclasser et pour cela même à participer au relèvement de la Patrie.</p>
+            <p>Le titre obtenu par l'U.A.G. d'être « reconnue d'utilité publique » ne doit pas être
+              un texte inutile et c'est pourquoi je suis sûr qu'à la prochaine Assemblée générale
+              les questions essentielles qui nous regardent directement seront sérieusement
+              examinées, discutées et que les solutions les meilleures seront adoptées selon notre
+              règle, à la majorité.</p>
+            <p>H. IZAAC.</p>
+            <pb n="4"/>
+            <note type="foliation">— 4 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h4">NOS PENSIONS</head>
+            <p>Nous sommes arrivés à la fin du mois de février sans que la loi de Finances ait été
+              non seulement votée, mais sans que son examen ait été abordé. Il est cependant très
+              important pour nous de voir régulariser une situation qui nous a été promise par le
+              vote des deux assemblées en ce qui concerne l'allocation 8 et quoique nous ayons une
+              promesse formelle, nous serions bien heureux de savoir que nos camarades double
+              article 18, sont compris parmi les bénéficiaires de la nouvelle allocation, comme nous
+              en avons l'assurance.</p>
+            <p>Nous ne doutons pas de la bonne volonté de nos dirigeants, ni de leur sympathie, mais
+              au moment où une amélioration importante nous est formellement consentie, nous
+              souhaiterions que plus de diligence soit apportée dans la fixation définitive des
+              textes qui nous concernent. Nous savons bien que les affaires intérieures et
+              extérieures revêtent en ce moment un caractère de particulière urgence — voire de
+              gravité — mais nous pensons qu'il ne faudrait pas beaucoup de temps à nos
+              représentants pour mettre un point final au travail préparé depuis si longtemps, dont
+              les effets devraient se faire sentir dès à présent.</p>
+            <p>Nous ne manquons pas, en toute occasion, de rappeler à nos dirigeants ce que nous
+              attendons d'eux et souhaitons que sous peu nous ne parlerons plus que des modalités
+              d'exécution.</p>
+            <p>Qu'elle est lente à venir la blanche et douce aurore...</p>
+            <p>H. AMBLARD.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h5">COMITE D'ENTENTE</head>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h6">PROCES-VERBAL</head>
+              <p>
+                <hi rend="italic">Séance du 20 février 1952</hi>
+              </p>
+              <p>Le Comité d'Entente des Grands Invalides de Guerre s'est réuni le 20 février 1952,
+                à 16 h. 30, au siège des P.G.I., sous la présidence de Jugon.</p>
+              <p><hi rend="italic">Étaient présents</hi> : Adrien, Bauduin (Trépanés), Delporte,
+                Nouveau (Amputés), Duroueix, Jugon (Gueules Cassées), Gauriault, Gomy (Grands
+                Invalides), Izaac (U.A.G.), Robin (Blessés Multiples).</p>
+              <p>Amblard excusé, retenu au Comité Braille.</p>
+              <p>Le Comité d'Entente approuve les démarches effectuées auprès du Ministre des A.C.
+                et V.G. en vue d'obtenir la restitution des locaux de l'Institution des Invalides
+                actuellement détournés de leur destination par diverses administrations. Cette
+                libération des bâtiments de l'I.N.I. permettrait de recréer un centre de traitement
+                et d'hébergement des grands blessés (paraplégiques, invalides sans famille,
+                etc.).</p>
+              <pb n="5"/>
+              <note type="foliation">— 5 —</note>
+              <p>Le C.E. demande une nouvelle fois que tous les services concernant les mutilés et
+                V.G. et qui sont disséminés dans Paris, souvent fort loin les uns des autres, soient
+                regroupés à l'I.N.I., maison spécialement créée pour les anciens soldats blessés à
+                l'ennemi.</p>
+              <p>Il est signalé que les Centres interdépartementaux réclament parfois à nos
+                camarades leur titre de pension, mais ne le remplacent pas sans délai, comme il
+                conviendrait de le faire, par un autre titre ou par un certificat de paiement
+                provisoire. Cette suspension de paiement de la dotation de guerre gêne
+                considérablement les Grands Invalides qui ont le plus grand besoin de leur pension
+                pour vivre.</p>
+              <p>Une démarche sera faite en ce sens auprès de la Direction des Pensions.</p>
+              <p>Izaac fait préciser par le Comité d'Entente la nécessité d'inclure le double
+                article 18 au bénéfice de l'allocation 8.</p>
+              <p>Le C.E. étudie certaines anomalies constatées dans l'application de la loi du 29
+                juillet 1950. L'attention du Ministre sera appelée une nouvelle fois, sur ces points
+                pour lui permettre d'en tenir compte dans le projet de loi d'extension de la
+                Sécurité sociale qui est actuellement à l'étude.</p>
+              <p>Il lui sera également demandé d'intervenir pour que la loi du 29 juillet 1950, dont
+                l'application est prévue pour les G.I. de l'Algérie soit effectivement mise en
+                service pour les pensionnés et ayants-cause de grands invalides de l'Afrique du
+                Nord.</p>
+              <p>Une proposition de loi concernant l'exclusion de grands mutilés, agents des
+                offices, services publics, services concédés ou entreprises nationalisées des
+                mesures de licenciement appliquées aux fonctionnaires sera transmise à l'U.F.A.C. en
+                vue du dépôt de cette proposition par un député ou par la Commission des
+                Pensions.</p>
+              <p>Adrien fait le point de la question des sourds de guerre et réclame un appareillage
+                moderne pour ces grands invalides ainsi qu'une allocation d'entretien plus en
+                rapport avec les frais réellement supportés par eux.</p>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h7">L'ASSEMBLEE GENERALE</head>
+            <p>Notre Assemblée générale a été fixée au samedi 26 avril, à 14 h. 30, dans notre
+              maison, 49, rue Blanche.</p>
+            <p>Elle sera précédée, le vendredi toute la journée et le samedi matin, de Commissions
+              préparatoires. Le détail de ces réunions vous sera donné dans la circulaire que nous
+              adressons avec le bulletin de vote.</p>
+            <p>Nous publions ci-après la liste des camarades candidats au renouvellement du Conseil
+              d'administration par laquelle sont donnés les renseignements susceptibles d'informer
+              les votants sur la situation des candidats.</p>
+            <p>Qu'on veuille bien, en votant, se rapporter à tous ces renseignements qui ne seront
+              pas mentionnés sur le bulletin de vote, afin que celui-ci ne soit pas trop
+              volumineux.</p>
+            <pb n="6"/>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h8">CANDIDATS AU RENOUVELLEMENT DU
+              CONSEIL</head>
+            <table>
+              <row role="label">
+                <cell>NOMS ET PRÉNOMS</cell>
+                <cell>DATE ET LIEU DE NAISSANCE</cell>
+                <cell>ADRESSES</cell>
+                <cell>SITUATION DE FAMILLE</cell>
+                <cell>GRADE ET RÉGIMENT</cell>
+                <cell>ORIGINE DE LA CÉCITÉ</cell>
+                <cell>DATE ENTRÉE U.A.G.</cell>
+                <cell>RÉFORME 100% ART. 10</cell>
+                <cell>DÉCORATIONS</cell>
+                <cell>OBSERVATIONS</cell>
+              </row>
+              <row>
+                <cell>Guillermet Pierre...</cell>
+                <cell>23-1-24 Toulon (Var)</cell>
+                <cell>62, bd Port-Royal, Paris</cell>
+                <cell>Marié 3 enfants</cell>
+                <cell>Lieutenant Ecole Cherchell Brigadier</cell>
+                <cell>Obus (blessé Instruc.)</cell>
+                <cell>1947</cell>
+                <cell>24-3-47</cell>
+                <cell>M.M. C.L.H.</cell>
+                <cell/>
+              </row>
+              <row>
+                <cell>Cattaert Paul...</cell>
+                <cell>14-5-1899 Lille (Nord)</cell>
+                <cell>62, av. Bécel Vannes (Morbihan)</cell>
+                <cell>Marié 8 enfants</cell>
+                <cell>501<hi rend="superscript">e</hi> R.A.S. Soldat</cell>
+                <cell>Balle</cell>
+                <cell>début</cell>
+                <cell>8-1-19</cell>
+                <cell>M.M. O.L.H.</cell>
+                <cell>Adm. sortant Prés. Sect. Morbih</cell>
+              </row>
+              <row>
+                <cell>Satgé Charles ...</cell>
+                <cell>11-8-1889 Albi (Tarn)</cell>
+                <cell>43, Foiral Castelvieil Albi</cell>
+                <cell>Marié 1 enfant</cell>
+                <cell>410<hi rend="superscript">e</hi> Inf. Sergent</cell>
+                <cell>Grenade</cell>
+                <cell>début</cell>
+                <cell>24-9-17</cell>
+                <cell>M.M. O.L.H.</cell>
+                <cell>Adm. sortant Prés. Sect. Tarr</cell>
+              </row>
+              <row>
+                <cell>Chalendar Adrien...</cell>
+                <cell>2-1-1890 St-Hostien (Hte-Loire)</cell>
+                <cell>Le Landon, Auch (Gers)</cell>
+                <cell>Marié</cell>
+                <cell>52<hi rend="superscript">e</hi> Bat. Alp.</cell>
+                <cell>Balle</cell>
+                <cell>début</cell>
+                <cell>7-7-17</cell>
+                <cell>M.M. O.L.H.</cell>
+                <cell>Adm. sortant Prés. Sect. Gers Htes-Pyrénées</cell>
+              </row>
+              <row>
+                <cell>Cornu Emile...</cell>
+                <cell>15-7-1915 Genneton (Deux-Sèvres</cell>
+                <cell>Chemin de la Duchesse Bellevue-Rethel (Ardennes)</cell>
+                <cell>Marié 3 enfants</cell>
+                <cell>Mar.-Logis 4<hi rend="superscript">e</hi> Cuir.</cell>
+                <cell>Obus</cell>
+                <cell>1941</cell>
+                <cell>6-8-41</cell>
+                <cell>M.M. C.L.H.</cell>
+                <cell>Adm. sortant</cell>
+              </row>
+              <row>
+                <cell>Couesnon René...</cell>
+                <cell>9-12-1894 Paris</cell>
+                <cell>7, rue Florence-Blumenthal Paris (16<hi rend="superscript">e</hi>)</cell>
+                <cell>Marié</cell>
+                <cell>Soldat 150<hi rend="superscript">e</hi> R.I.</cell>
+                <cell>Balle</cell>
+                <cell>début</cell>
+                <cell>9-12-15</cell>
+                <cell>M.M. O.L.H.</cell>
+                <cell>V.-Prés. sortant</cell>
+              </row>
+              <row>
+                <cell>Almey André ...</cell>
+                <cell>10-7-1893 Le Bouscat (Gironde)</cell>
+                <cell>30, pl. Pey-Berland Bordeaux</cell>
+                <cell>Marié</cell>
+                <cell>Soldat 5<hi rend="superscript">e</hi> gr. a. Afr.</cell>
+                <cell>Obus</cell>
+                <cell>début</cell>
+                <cell>Mars 1920</cell>
+                <cell>M.M. O.L.H.</cell>
+                <cell>Prés. Sect. Bordea</cell>
+              </row>
+              <row>
+                <cell>Potereau Jean...</cell>
+                <cell>24-7-1894 St-Jean-de-Monts (Vendée)</cell>
+                <cell>St-Jean-de-Monts</cell>
+                <cell>Marié 2 enfants</cell>
+                <cell>Caporal 53<hi rend="superscript">e</hi> Inf. Col.</cell>
+                <cell>Obus</cell>
+                <cell>début</cell>
+                <cell>13-11-16</cell>
+                <cell>M.M. O.L.H.</cell>
+                <cell>V.-Prés. Sect. Oue</cell>
+              </row>
+              <row>
+                <cell>Panterne R.-Claude..</cell>
+                <cell>2-5-1887 La Meignanne (M.-et-L.)</cell>
+                <cell>14, avenue de Grammont Tours (Indre-et-Loire)</cell>
+                <cell>Marié 2 enfants</cell>
+                <cell>Sergent 232<hi rend="superscript">e</hi> R.I.</cell>
+                <cell>Balle</cell>
+                <cell>début</cell>
+                <cell>5-12-14</cell>
+                <cell>M.M. C<hi rend="superscript">e</hi> L.H.</cell>
+                <cell>Prés. Section I.-et</cell>
+              </row>
+              <row>
+                <cell>Bodin Pierre...</cell>
+                <cell>20-2-1915 Blois (Loir-et-Cher)</cell>
+                <cell>30 bis, r. Saint-Lubin, Blois</cell>
+                <cell>Célibataire</cell>
+                <cell>Mar.-log. Chef 22<hi rend="superscript">e</hi> T.A.</cell>
+                <cell>Bombe</cell>
+                <cell>1941</cell>
+                <cell>27-11-40</cell>
+                <cell>M.M. C<hi rend="superscript">e</hi> L.H.</cell>
+                <cell>Adm. sortant Prés. Sect. Loir-et-C</cell>
+              </row>
+              <row>
+                <cell>Gomez André...</cell>
+                <cell>12-11-1921 Paris</cell>
+                <cell>50, rue Paradis, Marseille</cell>
+                <cell>Marié 2 enfants</cell>
+                <cell>Cap. Chef 2<hi rend="superscript">e</hi> Zouaves</cell>
+                <cell>Balle</cell>
+                <cell>1945</cell>
+                <cell>31-12-42</cell>
+                <cell>M.M.</cell>
+                <cell/>
+              </row>
+              <row>
+                <cell>Johannsen Raymond</cell>
+                <cell>3-6-1895 Le Havre (Sne-Inf.)</cell>
+                <cell>17 bis, r. des Frères-Bonneff Champigny-s.-Marne (Seine)</cell>
+                <cell>Marié 2 enfants</cell>
+                <cell>Soldat 19<hi rend="superscript">e</hi> B.C.P.</cell>
+                <cell>Balle</cell>
+                <cell>début</cell>
+                <cell>8-11-16</cell>
+                <cell>M.M. O.L.H.</cell>
+                <cell/>
+              </row>
+              <row>
+                <cell>Guespereau Henri...</cell>
+                <cell>1-12-1904 Saumur (Maine - et-Loire)</cell>
+                <cell>11, r. Chernoviz, Paris (16<hi rend="superscript">e</hi>)</cell>
+                <cell>Marié 5 enfants</cell>
+                <cell>Lieutenant 1<hi rend="superscript">er</hi> G.D.R.</cell>
+                <cell>Balle</cell>
+                <cell>1941</cell>
+                <cell>18-10-41</cell>
+                <cell>Comm<hi rend="superscript">e</hi> L.H.</cell>
+                <cell>V.-Prés. sortant</cell>
+              </row>
+              <row>
+                <cell>Mathieu Robert...</cell>
+                <cell>9-1-1923 Nancy (M.-et-M.)</cell>
+                <cell>11, avenue Lisse Chaumont (Hte-Marne)</cell>
+                <cell>Marié 1 enfant</cell>
+                <cell>Soldat 71<hi rend="superscript">e</hi> B. Gén. Col.</cell>
+                <cell>Mine</cell>
+                <cell>1946</cell>
+                <cell>7-7-46</cell>
+                <cell>M.M. C<hi rend="superscript">e</hi> L.H.</cell>
+                <cell>Adm. sortant</cell>
+              </row>
+              <row>
+                <cell>Parent André...</cell>
+                <cell>18-5-1892 Le Souich (P.de-C.)</cell>
+                <cell>21, rue de Laghouat Paris (18<hi rend="superscript">e</hi>)</cell>
+                <cell>Marié</cell>
+                <cell>Adjudant 9<hi rend="superscript">e</hi> R.T. Alg. 2<hi rend="superscript"
+                    >e</hi> cl.</cell>
+                <cell>Grenade</cell>
+                <cell>début</cell>
+                <cell>Août 19</cell>
+                <cell>M.M. C.L.H.</cell>
+                <cell/>
+              </row>
+              <row>
+                <cell>Philippe Louis...</cell>
+                <cell>17-1-1896 Chambilly (S.-et-L.)</cell>
+                <cell>r. des Anémones « Bel Air » Mâcon (S.-et-L.)</cell>
+                <cell>Marié</cell>
+                <cell>329<hi rend="superscript">e</hi> R.I.</cell>
+                <cell>Torpille</cell>
+                <cell>début</cell>
+                <cell>10-7-17</cell>
+                <cell>M.M. O.L.H.</cell>
+                <cell>Prés. Sect. S.-et-</cell>
+              </row>
+              <row>
+                <cell>Sibiril Pierre...</cell>
+                <cell>1<hi rend="superscript">er</hi>-9-1891 Poullaouen (Finistère)</cell>
+                <cell>49, rue Blanche, Paris (9<hi rend="superscript">e</hi>)</cell>
+                <cell>Veuf 1 enfant</cell>
+                <cell>Caporal 42<hi rend="superscript">e</hi> Inf. Col.</cell>
+                <cell>Obus</cell>
+                <cell>début</cell>
+                <cell>13-9-16</cell>
+                <cell>M.M. O.L.H.</cell>
+                <cell>Adm. sortant</cell>
+              </row>
+              <row>
+                <cell>Bois Paul...</cell>
+                <cell>21-12-1884 Rahart (Loir-et-Cher)</cell>
+                <cell>5, rue Pierre-Brossolette Eaubonne (S.-et-O.)</cell>
+                <cell>Marié 2 enfants</cell>
+                <cell>Soldat 246<hi rend="superscript">e</hi> R.I.</cell>
+                <cell>Service commandé</cell>
+                <cell>début</cell>
+                <cell>4-2-18</cell>
+                <cell>M.M. C.L.H.</cell>
+                <cell>Adm. sortant</cell>
+              </row>
+              <row>
+                <cell>Lardière Roger...</cell>
+                <cell>20-9-1894 St-Bonnet-sur-Garonne (Charente-Maritime)</cell>
+                <cell>63, r. Saint-Martin, Cognac</cell>
+                <cell>Marié 6 enfants</cell>
+                <cell>2<hi rend="superscript">e</hi> Fusillier Marin</cell>
+                <cell>Obus</cell>
+                <cell>début</cell>
+                <cell>12-12-14</cell>
+                <cell>M.M. O.L.H.</cell>
+                <cell/>
+              </row>
+            </table>
+            <pb n="7"/>
+            <note type="foliation">— 7 —</note>
+            <p>
+              <hi rend="italic">Nous portons à la connaissance des membres de l’U.A.G., la teneur de
+                quelques notes personnelles qui nous ont été adressées par certains candidats.</hi>
+            </p>
+            <p>PANTERNE (René-Claude), né le 2 mai 1887.</p>
+            <p>Blessé, cécité complète, le 17 octobre 1914. Sergent infanterie, Commandeur de la
+              Légion d’Honneur.</p>
+            <p>Président de la Section interdépartementale d’Indre-et-Loire et du Loir-et-Cher.</p>
+            <p>Fait partie de l’Union depuis le début et assiste aux réunions du Conseil
+              d’administration.</p>
+            <p>Défendra énergiquement toutes les revendications ayant trait à l’amélioration du sort
+              des aveugles de guerre et de leurs familles.</p>
+            <p>Fera l’impossible pour que les pensions des veuves des aveugles de guerre soient
+              égales à celles des fonctionnaires et préconise qu’il soit apporté une aide efficace
+              aux orphelins.</p>
+            <p>Collaborera à maintenir la bonne harmonie existante entre tous les membres de
+              l’U.A.G., apportant le concours de sa section, à la prospérité de l’Union en
+              général.</p>
+            <p>PHILIPPE (Louis), président de la Section départementale de Saône-et-Loire, serait
+              heureux d’apporter sa collaboration au Conseil d’administration, dont il suit
+              assidûment les réunions.</p>
+            <p>Dans sa section, il rassemble les camarades du département dans un esprit fraternel.
+              Il s’attache particulièrement au résultat de notre propagande générale pour contribuer
+              à la prospérité des services sociaux de l’U.A.G. Il souhaite également voir améliorer
+              le sort des aveugles de guerre.</p>
+            <p>LARDIERE (Roger) (1914-1918), à Cognac, six enfants.</p>
+            <p>l’Union depuis le début, ancien directeur de cinéma.</p>
+            <p>A mené dans sa région une action de propagande qui s’avère utile pour l’U.A.G.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h9">PROJET DE RAPPORT MORAL POUR
+              1951</head>
+            <p>Chers camarades,</p>
+            <p>Dans cette suite de rapports qui, à notre gré, défilent trop vite avec les ans, nous
+              sommes toujours amenés à considérer la situation faite aux aveugles de guerre ; c’est
+              là notre principale préoccupation, y étant obligés par les conditions économiques.</p>
+            <p>Nous nous étions quittés l’année dernière dans l’espoir de voir se réaliser la parité
+              de nos pensions avec les traitements de fonctionnaires d’une part, et de voir établir
+              le rapport constant avec ces mêmes traitements. Ceci devait nous assurer un équilibre
+              qui avait été rompu par les événements de guerre et les fatales perturbations qui
+              s’ensuivirent.</p>
+            <pb n="8"/>
+            <note type="foliation">— 8 —</note>
+            <p>Nous avons eu la satisfaction de voir nos efforts récompensés, grâce à la
+              persévérance de nos associations, de leurs dirigeants et la compréhension des pouvoirs
+              publics et nous pouvons dire que dans l'ensemble, les possibilités de vie qui nous
+              étaient accordées en 1938 nous étaient rendues en cette fin de 1951. Notre Ministre
+              des Pensions eut à cœur de mener à bien cette tâche et nous rappellerons pour mémoire
+              les résultats obtenus :</p>
+            <p>5 % le 1<hi rend="superscript">er</hi> mars ; 12,50 % au 1<hi rend="superscript"
+                >er</hi> juillet ; 13 % au 25 décembre ;</p>
+            <p>auxquels venaient s'ajouter les 13 % au 10 septembre, justifiés par un réajustement
+              des traitements de fonctionnaires.</p>
+            <p>Nous remercions ici, M. Jacquinot et aussi tous ceux qui ont pris part à cette œuvre
+              de redressement nécessaire qui doit apporter dans nos vies une plus grande sécurité du
+              lendemain, pour lequel jusqu'ici nous nourrissons de vives inquiétudes.</p>
+            <p>Les pensionnés de guerre ont donc vu leurs pensions revalorisées mais nous, aveugles
+              de guerre, désirions depuis longtemps voir reconnaître une atténuation à cette
+              privation de liberté qui a toujours pesé si lourdement sur nos existences.</p>
+            <p>D'accord avec le Comité d'Entente, nous avons introduit une demande d'allocation dont
+              le bénéfice nous aurait permis de dédommager des concours qui nous sont de plus en
+              plus nécessaires, au fur et à mesure que nous et nos compagnes avançons dans la
+              vie.</p>
+            <p>C'est avec une grande joie qu'en cette fin d'année 1951, nous avons vu notre nouveau
+              Ministre, M. Temple, nous soutenir et faire accepter par le Parlement l'établissement
+              d'une allocation 8 destinée tout spécialement aux aveugles de guerre et aussi à
+              quelques catégories de grands invalides. Grand fut notre étonnement de voir écarter du
+              bénéfice de cette allocation nos camarades bénéficiaires du double article 18 et nous
+              eûmes peu de peine à convaincre notre Ministre de cette erreur, que notre camarade
+              Jézéquel fit réparer par le Sénat dans sa séance du 27 décembre. Si le bénéfice de
+              cette allocation a été étendu un peu plus que nous ne le demandions, il n'en reste pas
+              moins vrai que nous avons fait reconnaître là un besoin d'aider d'une façon
+              particulière ceux qui ont recours aux soins constants d'une tierce personne.</p>
+            <p>Nous exprimons nos remerciements à M. Temple, aussi bien qu'à des organisations comme
+              l'U.F.A.C. qui ont fait leur, cette demande d'allocation, et ce fut un grand réconfort
+              pour nous de sentir l'appui effectif et désintéressé de nombreux anciens combattants.
+              En ce début d'année 1952, nous attendons avec confiance d'ailleurs le vote de la loi
+              de Finances qui établira d'une façon définitive cette allocation n° 8.</p>
+            <p>On peut donc dire que 1951 fut l'aboutissement de cette campagne qui nous fit souvent
+              — trop souvent même — manifester notre mécontentement et il faut souhaiter que 1952
+              soit le dernier volet de ce triptique constitué par nos pensions, celles de nos veuves
+              et celles des non-statutaires.</p>
+            <pb n="9"/>
+            <note type="foliation">— 9 —</note>
+            <p>En effet, notre préoccupation majeure maintenant est le sort de nos veuves, dont les
+              pensions améliorées sont encore bien insuffisantes et puis l'attribution du statut à
+              ceux qui en sont privés. Devons-nous ajouter qu'une économie saine et stable
+              consoliderait singulièrement toutes ces améliorations et nous permettrait de nous
+              tourner résolument vers d'autres questions que nous avons dû négliger, étant absorbés
+              par celles qui étaient vraiment vitales.</p>
+            <p>Le bénéfice de la Sécurité sociale nous a été apporté par le décret d'administration
+              publique du 28 février 1951. Aidés par notre ami Jézéquel, nous y avons fait inclure
+              les veuves de nos camarades, mais que de lacunes dans l'application de cette loi, que
+              de déceptions pour bien des camarades qui croyaient en profiter bien simplement ! Il
+              restera encore beaucoup à faire pour que le plein effet de ces avantages nous soient
+              définitivement accordés.</p>
+            <p>Nous aurons ainsi répondu aux vœux les plus importants émis par les assemblées de nos
+              réunions départementales où nos camarades accueillent avec tant d'amitié les délégués
+              du Bureau, nos sections étant les chaînons de cet ensemble qu'est notre Association
+              qui reçoit toujours de nouveaux venus, aussi bien d'Indochine que certains blessés
+              attardés de 39-45.</p>
+            <p>A ceux-ci, nous procurons une rééducation qui leur servira certainement dans
+              l'avenir. Ils auront puisé, pensons-nous, au cours de leur séjour rue Blanche, en plus
+              des connaissances techniques que nous nous efforçons de leur donner, ce sentiment de
+              camaraderie qui nous fut si précieux et qui, nous en sommes persuadés, les soutiendra
+              au cours de leur vie.</p>
+            <p>Une entente très amicale existe entre l'Office National et nous, pour cette œuvre de
+              rééducation. Notre Président est membre depuis longtemps du Conseil d'administration
+              de l'Office et assure ces bons rapports d'intime collaboration.</p>
+            <p>Il est, en effet, très intéressant et très utile de prendre part aux délibérations
+              des différents Comités, dont nous faisons partie, soit pour y défendre nos droits,
+              soit pour rechercher les moyens d'élever le niveau spirituel des Anciens Combattants
+              ou des aveugles. Nous avons tenu nos camarades au courant de toutes les réunions du
+              Comité d'Entente des Grands Invalides, où notre sort matériel était en jeu.</p>
+            <p>Nous ajouterons les réunions de l'U.F.A.C. où notre Président n'a rencontré que
+              sympathie au regard des questions nous concernant.</p>
+            <p>Le monde des aveugles qui, dans l'ensemble, souhaite une protection sociale efficace,
+              nous a trouvés prêts à appuyer un effort d'émancipation qui est étudié au Comité
+              National, présidé par Izaac, ainsi qu'au Comité Central pour les aveugles
+              travailleurs, où Couesnon nous représente. Il en est de même à l'Organisation Mondiale
+              des Aveugles, où le Secrétaire général de l'U.A.G. fait partie du Bureau.</p>
+            <p>Nous rappelons que nous sommes présents à la Banque Française des Yeux, où les
+              questions de prophylaxie de la cécité sont sérieusement abordées et nous serions
+              contents de savoir que par suite des <pb n="10"/>
+              <note type="foliation">— 10 —</note> efforts de cette organisation, des hommes plus
+              heureux que nous retrouvent une partie de vision.</p>
+            <p>L'entr'aide nous paraît de plus en plus indispensable et dans ce climat social,
+              l'effort collectif semble être une formule plus efficace. C'est pourquoi l'U.A.G. se
+              fait un devoir d'élargir encore l'action fraternelle entreprise depuis longtemps.</p>
+            <p>Nous avons, bien entendu, obtenu le bénéfice de la Sécurité sociale, mais nous avons
+              dit combien était insuffisante l'application des mesures que nous attendions, aussi
+              notre Caisse maladie est heureusement intervenue dans des cas où certains de nos
+              camarades avaient dépensé des sommes importantes et non remboursées.</p>
+            <p>Cette Caisse a versé, pendant 1951, 970.694 fr. de subsides et notre Caisse de
+              solidarité qui intervient dans des cas urgents ou particuliers a contribué, dans le
+              soulagement de bien des misères, pour une somme de 251.000 francs.</p>
+            <p>Nous indiquerons le rôle efficace, surtout par sa rapidité, de notre Caisse de décès.
+              Les veuves de nos camarades reçoivent l'allocation de 10.000 francs, qui est peu de
+              chose maintenant, mais qui représente néanmoins la volonté de manifester une sympathie
+              agissante au moment du décès.</p>
+            <p>Cinquante-deux camarades nous ont quittés pendant 1951 et nous avons versé 459.000
+              francs à leurs veuves. Parmi ces disparus, vingt-cinq étaient de la Caisse de
+              Prévoyance, laquelle fonctionne toujours de façon très satisfaisante ; 250.000 francs
+              ont été versés.</p>
+            <p>Avant la guerre, ces allocations étaient d'une certaine importance, mais il faut
+              reconnaître que depuis la Libération l'aide apportée est assez minime, aussi
+              avons-nous pris l'initiative de créer parmi nous une assurance-groupe pour nous
+              permettre de donner, au moment du décès, une somme plus substantielle, si nécessaire
+              en ces moments de désarroi. Notre camarade Guillam a mis à l'établissement de cette
+              assurance tout son cœur et son activité, et nous l'en remercions.</p>
+            <p>On peut imaginer aisément tous les problèmes que pose le fonctionnement de notre
+              association, ce qui réclame un travail suivi que notre personnel, toujours dévoué à
+              notre cause, exécute ponctuellement. Une correspondance abondante nous parvient
+              quotidiennement. Le développement de ces échanges est un sûr témoignage de l'utilité
+              de notre organisation ; nous essayons de la rendre toujours plus efficiente et nous
+              nous efforçons de communiquer à tous les nouvelles susceptibles de les intéresser par
+              la voie de notre bulletin.</p>
+            <p>Si cette publication mensuelle est toujours le lien entre les aveugles de guerre, que
+              dire de notre maison de la rue Blanche, qui reçoit tous ceux d'entre nous venant à
+              Paris pour des raisons diverses ? Nous la voulons de plus en plus accueillante, afin
+              qu'elle soit ce que nous avons toujours souhaité, la maison de famille confortable et
+              reposante. Elle s'est d'ailleurs révélée trop petite, prouvant ainsi, à notre grande
+              joie, combien elle est nécessaire.</p>
+            <p>Nous y avons reçu de nombreux camarades et 20.093 repas ont été servis, alors qu'en
+              1950 nous n'en comptions que 16.470. Nous devons <pb n="11"/>
+              <note type="foliation">— 11 —</note> noter le séjour de certains aveugles de guerre
+              étrangers qui nous ont dit regretter que semblable réalisation n'ait pas été accomplie
+              dans leur pays.</p>
+            <p>Il nous est agréable de rappeler l'utilité des différents services que cette maison
+              abrite, tout d'abord notre bibliothèque Braille, dont l'activité ne s'est aucunement
+              ralentie sous la direction toujours dévouée de Mme Contamin.</p>
+            <p>Quarante et un livres ont été transcrits, formant un total de 243 volumes, et nous
+              devons remercier M. Raverat, qui, au nom de l'American Foundation for the Blind, a
+              subventionné la transcription de ces ouvrages.</p>
+            <p>Nous nous sommes efforcés, en engageant le personnel nécessaire, d'accélérer l'envoi
+              de ces livres à nos camarades, qui trouvent dans la lecture cet excellent dérivatif
+              aux longues heures de solitude, atténuée, pour beaucoup d'entre nous, par l'audition
+              de disques que notre studio édite régulièrement. Vingt-quatre ouvrages, représentés
+              par 1.200 disques, ont été enregistrés. Nous avons pu fournir cette année, dans des
+              conditions exceptionnelles, des appareils d'écoute qui donnent une audition quasi
+              parfaite.</p>
+            <p>Nous avons enregistré également quelques ouvrages techniques pour nos camarades
+              masseurs ou étudiants et nous espérons leur avoir rendu ainsi un service dans la
+              poursuite de leurs travaux.</p>
+            <p>Toute cette activité cesse momentanément à la période des vacances et il est
+              maintenant possible de mettre à la disposition de nos camarades nos pavillons de
+              Franceville, complètement restaurés.</p>
+            <p>Bien des anciens ont repris avec plaisir le chemin de la Normandie et des nouveaux
+              ont fait la connaissance de nos établissements nous disant leur satisfaction.
+              Cinquante-cinq camarades et leur famille ont pu se reposer l'été dernier, et nous
+              remercions à nouveau Mme Dollat de l'aide qu'elle nous a apportée pour l'aménagement
+              intérieur de nos maisons.</p>
+            <p>L'American Foundation for the Blind a contribué à ce redressement en nous versant le
+              complément de sommes généreusement promises.</p>
+            <p>Depuis la Libération, nous pensons avec regret au Manestou de Sainte-Maxime, qui,
+              fortement endommagé, ne pouvait plus être mis à notre disposition. Cependant, un
+              séjour sur la Côte d'Azur avait été si profitable à nos camarades que nous avons saisi
+              la première occasion de leur redonner cette possibilité. Une maison fut achetée à
+              Carnolès, près de Menton. L'installation en est achevée et bientôt nous pourrons
+              recevoir six familles à la fois dans cet endroit abrité et reposant.</p>
+            <p>On conçoit aisément que, pour faire face à toutes ces charges, des ressources
+              importantes soient nécessaires. Nous devons nous les procurer par nous-mêmes et notre
+              ami M. L'Evesque assume toujours ses fonctions de trésorier avec le même dévouement.
+              Les Français ne nous refusent heureusement pas leur appui et la diffusion de <pb
+                n="12"/>
+              <note type="foliation">— 12 —</note> notre calendrier nous procure les subsides
+              indispensables à toute l'œuvre d'entraide entreprise depuis longtemps.</p>
+            <p>Nous remercions les camarades qui nous ont aidés dans cette œuvre et nous voudrions
+              surtout dire notre reconnaissance à notre Comité d'Action, animé par Mme Contamin,
+              assistée de Mme du Bos, ainsi que de nombreuses personnes sympathiques à notre
+              mouvement.</p>
+            <p>Nous constatons aussi, parmi nos amis, des délégués à l'étranger : M. Carrut au
+              Brésil, M. Dubernard au Mexique et quelques correspondants en Argentine et en Uruguay.
+              Ils font connaître l'U. A. G. et aimer les aveugles de guerre dans ces pays
+              lointains.</p>
+            <p>Nous voyons ainsi que notre Association recueille en France comme à l'étranger des
+              sympathies qu'elle croit devoir mériter, et si 1951 nous a apporté des résultats
+              substantiels, nous pouvons espérer que l'année 1952 pourra nous donner ce complément
+              de satisfactions que nous attendons pour nous-mêmes et pour notre Groupement, où les
+              vocables « d'anciens et de nouveaux » n'existent pas, les aveugles de guerre étant
+              réunis pour partager les mêmes soucis, les mêmes joies, les mêmes préoccupations et le
+              même idéal.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h10">PROJET DE RAPPORT FINANCIER POUR
+              L'ANNEE 1951</head>
+            <p>Conformément à l'article 9 des statuts, nous avons l'honneur de vous rendre compte de
+              la situation financière de l'Union des Aveugles de Guerre au 31 décembre 1951, telle
+              qu'elle résulte des opérations au cours de l'exercice.</p>
+            <table>
+              <head rend="align(center)">RECETTES AU COURS DE L'EXERCICE 1951</head>
+              <row role="label">
+                <cell>Recette</cell>
+                <cell>Sommes</cell>
+              </row>
+              <row>
+                <cell>Dons et legs (dont Loterie Nationale pour 1.000.000). Fr.</cell>
+                <cell>2.626.900</cell>
+              </row>
+              <row>
+                <cell>Cotisations ordinaires et volontaires des membres titulaires</cell>
+                <cell>452.048</cell>
+              </row>
+              <row>
+                <cell>Intérêt de l'argent placé</cell>
+                <cell>1.618.302</cell>
+              </row>
+              <row>
+                <cell>Propagande (dont Loterie Nationale pour 500.000)</cell>
+                <cell>36.041.262</cell>
+              </row>
+              <row>
+                <cell>Groupements régionaux</cell>
+                <cell>335.544</cell>
+              </row>
+              <row>
+                <cell>Profit sur réalisation des valeurs</cell>
+                <cell>142.379</cell>
+              </row>
+              <row>
+                <cell>Divers</cell>
+                <cell>38.581</cell>
+              </row>
+              <row>
+                <cell>Total</cell>
+                <cell>41.255.016</cell>
+              </row>
+            </table>
+            <pb n="13"/>
+            <note type="foliation">— 13 —</note>
+            <table>
+              <head>DEPENSES AU COURS DE L'EXERCICE 1951 Entraide sociale :</head>
+              <row role="label">
+                <cell>Dépense</cell>
+                <cell>Sommes (Fr.)</cell>
+              </row>
+              <row>
+                <cell>Allocations décès U. A. G.</cell>
+                <cell>459.000</cell>
+              </row>
+              <row>
+                <cell>Allocations caisse maladie</cell>
+                <cell>970.694</cell>
+              </row>
+              <row>
+                <cell>Allocations aux camarades ayant leur pension supprimée.</cell>
+                <cell>96.000</cell>
+              </row>
+              <row>
+                <cell>Allocations caisse solidarité</cell>
+                <cell>251.000</cell>
+              </row>
+              <row>
+                <cell>Allocations aux sinistrés</cell>
+                <cell>18.000</cell>
+              </row>
+              <row>
+                <cell>Bibliothèque et journaux</cell>
+                <cell>998.447</cell>
+              </row>
+              <row>
+                <cell>Amortissement matériel Lect. Disque</cell>
+                <cell>700.000</cell>
+              </row>
+            </table>
+            <table>
+              <head>DEPENSES AU COURS DE L'EXERCICE 1951 Frais généraux :</head>
+              <row role="label">
+                <cell>Dépense</cell>
+                <cell>Sommes</cell>
+              </row>
+              <row>
+                <cell>Abonnement au téléphone et taxes</cell>
+                <cell>211.399</cell>
+              </row>
+              <row>
+                <cell>Chauffage, éclairage</cell>
+                <cell>1.324.230</cell>
+              </row>
+              <row>
+                <cell>Timbres, correspondance et frais de poste</cell>
+                <cell>142.980</cell>
+              </row>
+              <row>
+                <cell>Bulletins et circulaires</cell>
+                <cell>573.936</cell>
+              </row>
+              <row>
+                <cell>Fournitures de bureau</cell>
+                <cell>548.325</cell>
+              </row>
+              <row>
+                <cell>Assemblée générale</cell>
+                <cell>472.104</cell>
+              </row>
+              <row>
+                <cell>Frais déplacements membres du Bureau</cell>
+                <cell>711.000</cell>
+              </row>
+              <row>
+                <cell>Déplacements des administrateurs</cell>
+                <cell>259.610</cell>
+              </row>
+              <row>
+                <cell>Personnel administratif</cell>
+                <cell>2.725.804</cell>
+              </row>
+              <row>
+                <cell>Assurances et impôts</cell>
+                <cell>60.990</cell>
+              </row>
+              <row>
+                <cell>Courses</cell>
+                <cell>35.664</cell>
+              </row>
+              <row>
+                <cell>Fonctionnement maison</cell>
+                <cell>1.510.099</cell>
+              </row>
+              <row>
+                <cell>Frais de banque et gestion financière</cell>
+                <cell>214.695</cell>
+              </row>
+              <row>
+                <cell>Souscriptions et cotisations</cell>
+                <cell>46.293</cell>
+              </row>
+              <row>
+                <cell>Rééducation</cell>
+                <cell>381.424</cell>
+              </row>
+              <row>
+                <cell>Exploitation maison de Franceville</cell>
+                <cell>134.740</cell>
+              </row>
+              <row>
+                <cell>Entretien des immeubles</cell>
+                <cell>1.475.660</cell>
+              </row>
+              <row>
+                <cell>Hôtel, restaurant, foyer</cell>
+                <cell>1.781.515</cell>
+              </row>
+              <row>
+                <cell>Total</cell>
+                <cell>16.103.609</cell>
+              </row>
+            </table>
+            <table>
+              <head rend="align(center)">RECETTES ET DEPENSES DE LA CAISSE DE PREVOYANCE</head>
+              <row role="label">
+                <cell>Intitulé</cell>
+                <cell>Sommes (Fr.)</cell>
+              </row>
+              <row>
+                <cell>Intérêts et cotisations Caisse de Prévoyance</cell>
+                <cell>632.806</cell>
+              </row>
+              <row>
+                <cell>Allocations décès Caisse de Prévoyance</cell>
+                <cell>250.000</cell>
+              </row>
+              <row>
+                <cell>Excédent de recettes</cell>
+                <cell>Fr. 382.806</cell>
+              </row>
+            </table>
+            <pb n="14"/>
+            <note type="foliation">— 14 —</note>
+
+
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h11">COMMENTAIRES SUR LE COMPTE
+                D'EXPLOITATION</head>
+              <div type="subsubsection">
+                <head type="subsubsection" rend="align(center)" xml:id="h12">A. — RECETTES.</head>
+                <p>Notre portefeuille-titres a produit cette année près de 300.000 fr. d'intérêts de
+                  plus que l'an passé. L'incidence de cette augmentation est due non seulement à des
+                  placements faits en cours d'année, mais encore à des arbitrages qui ont eu
+                  notamment pour but d'augmenter nos revenus.</p>
+                <p>Le profit sur réalisation de valeurs provient de la différence entre le montant
+                  du remboursement et la valeur d'achat des titres.</p>
+                <p>Les dons et legs n'ont produit cette année que 2.626.900 francs. L'année
+                  prochaine, ce poste sera sensiblement plus élevé, car indépendamment des dons et
+                  legs qui pourraient être éventuellement réalisés pendant l'exercice 1952, nous
+                  enregistrerons l'encaissement du legs Gonchon dont la délivrance va incessamment
+                  intervenir. Son importance vous sera connue au cours de l'année, lorsqu'il sera
+                  rendu compte au Conseil d'administration de sa réalisation.</p>
+              </div>
+              <div type="subsubsection">
+                <head type="subsubsection" rend="align(center)" xml:id="h13">B. — DÉPENSES.</head>
+                <p>Les services de l'entraide sociale ont réparti, au cours de cet exercice,
+                  1.794.694 francs d'allocations diverses.</p>
+                <p>Les frais généraux s'élèvent à 8.837.129 francs et n'appellent aucune observation
+                  spéciale, car leur majoration a subi normalement la hausse du coût de la vie.</p>
+                <p>La Commission des finances a d'ailleurs eu connaissance tous les mois du détail
+                  des frais généraux en entrées et en sorties et a pu, de ce fait, présenter toutes
+                  les remarques et demander toutes les explications désirables relativement aux
+                  dépenses engagées.</p>
+              </div>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h14">COMMENTAIRES SUR LA CAISSE
+                DE PREVOYANCE</head>
+              <p>Le bilan spécial établi pour la Caisse de Prévoyance ne présente, cette année,
+                aucune particularité. Néanmoins, nous estimons intéressant de vous signaler que
+                depuis la création de la Caisse (1938) il a été encaissé pour 6.254.494 francs de
+                cotisations. L'intérêt des fonds placés a produit une somme de 1.397.822 fr., ce
+                qui, ajouté aux 400.000 fr. avancés par l'U.A.G., représente un total de recettes de
+                8.052.316 fr., d'où il y a lieu de déduire le montant des allocations-décès versées
+                depuis l'origine jusqu'au 31 décembre 1951, soit 3.184.925 fr. Le solde créditeur
+                résultant de ces deux postes représente 4.867.391 francs.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h15">COMMENTAIRES SUR LE
+                BILAN</head>
+              <p>Vous voyez figurer aux Immobilisations de l'actif la maison de repos de Menton, que
+                nous avons achetée, conformément aux directives qui nous avaient été données tant
+                par l'Assemblée générale que <pb n="15"/>
+                <note type="foliation">— 15 —</note> par le Conseil d'administration. L'aménagement
+                de cette maison va être terminé et nous sommes sûrs qu'elle plaira à tous ceux de
+                nos camarades qui y séjourneront avec leur famille.</p>
+              <p>Il vous est apparu certainement que les disponibilités financières de votre
+                Groupement au 31 décembre 1951, telles qu'elles résultent des écritures portées à
+                l'actif du bilan, présentaient une importance inaccoutumée. Il faut l'attribuer au
+                succès remporté grâce à la sage propagande organisée par votre Bureau, avec
+                l'approbation de votre Conseil d'administration.</p>
+              <p>Nous avons, avant le 31 décembre 1951, réalisé une première tranche de notre
+                programme de placements : 1° en achetant une maison de repos à Menton et en
+                l'équipant du matériel et du mobilier nécessaires à son fonctionnement normal ; 2°
+                en souscrivant plusieurs millions de valeurs de premier ordre à des cours
+                intéressants ; 3° en mettant en report, à plusieurs reprises, une grosse partie de
+                nos disponibilités financières que nous ne voulions pas laisser
+                improproductives.</p>
+              <p>Une deuxième tranche de notre programme de placements devait consister dans l'achat
+                d'un immeuble. Cette acquisition nous avait paru intéressante et utile à la vie de
+                votre Groupement. Malheureusement, cette opération n'a pu être réalisée pour des
+                raisons totalement indépendantes de notre volonté.</p>
+              <p>Nous nous proposons donc d'acheter des valeurs, destinées à accroître notre
+                portefeuille-titres, et une étude sérieuse est en cours, grâce au bienveillant
+                concours de spécialistes des questions boursières.</p>
+              <p>D'ailleurs, nous nous devons de conserver des disponibilités suffisantes pour
+                assurer la bonne marche de l'Association et faire face, non seulement à nos dépenses
+                journalières croissantes, mais aussi tenir les engagements que nous avons pris
+                vis-à-vis des veuves de nos camarades et de tous ceux d'entre nous qui bénéficient
+                des services de l'entraide sociale.</p>
+              <p>Nos recettes, qui ont répondu à nos espérances, ont été particulièrement
+                importantes à la fin de l'exercice, ce qui ne nous a pas permis d'effectuer des
+                placements pouvant figurer au nombre des écritures comptables dont nous vous rendons
+                compte dans ce rapport.</p>
+              <p>Il est d'ailleurs dans les intentions de votre Bureau de conserver jusqu'à notre
+                prochaine Assemblée générale une sorte de masse de manœuvre qui puisse nous
+                permettre d'exécuter sans délai les décisions qui pourraient être prises sur la
+                proposition des camarades lors de cette réunion. Il nous a fallu tenir compte
+                également, comme vous pouvez le voir d'ailleurs dans le bilan, de certaines dépenses
+                engagées et qui n'ont pu être réglées avant la clôture de l'exercice.</p>
+              <p>En ce qui concerne le passif, nous vous faisons remarquer que l'achat de nos
+                valeurs aussi bien que nos opérations d'arbitrage nous ont permis, malgré la dureté
+                des temps présents, d'amenuiser quelque peu le fonds de réserves pour fluctuations
+                de valeur.</p>
+              <p>Le poste des Valeurs à la dotation n'a pas sensiblement varié, mais il sera, au
+                cours du prochain exercice, considérablement accru <pb n="16"/>
+                <note type="foliation">— 16 —</note> du montant de la réalisation du Legs Gonchon,
+                le décret d'autorisation nous faisant obligation de placer la totalité de cette
+                libéralité à la dotation.</p>
+              <p>La prudence avec laquelle votre Bureau, secondé par votre Conseil d'administration,
+                a utilisé ou doit utiliser nos excédents de recettes trouve sa justification dans
+                l'étude que nous avons faite des conditions économiques et de la politique
+                financière des dirigeants de notre pays.</p>
+              <p>La sagesse de nos décisions ne doit pas être interprétée comme le symbole de la
+                conduite d'esprits timorés. Nous avons en effet le souci de gérer avec un soin
+                méticuleux le patrimoine de l'U. A. G., que nous essayons de grossir chaque année
+                par des recettes nouvelles afin de pouvoir améliorer au maximum le bien-être moral
+                et matériel de l'aveugle de guerre.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h16">BILAN AU 31 DECEMBRE 1951
+                ACTIF</head>
+              <table>
+                <head rend="align(center)"><hi rend="italic">Immobilisations</hi> :</head>
+                <row role="label">
+                  <cell>Intitulé</cell>
+                  <cell>Sommes (Fr.)</cell>
+                </row>
+                <row>
+                  <cell>Immeubles Ballu et Franceville</cell>
+                  <cell>Fr. 412.250</cell>
+                </row>
+                <row>
+                  <cell>Immeuble Maison de l'Aveugle</cell>
+                  <cell>2.290.872</cell>
+                </row>
+                <row>
+                  <cell>Notre participation terrain rue Blanche</cell>
+                  <cell>1.000.000</cell>
+                </row>
+                <row>
+                  <cell>Matériel et mobilier Maison de l'Aveugle</cell>
+                  <cell>258.598</cell>
+                </row>
+                <row>
+                  <cell>Stock matériel et install. Lect. par le Disque</cell>
+                  <cell>1.422.327</cell>
+                </row>
+                <row>
+                  <cell>Maison de repos Menton</cell>
+                  <cell>9.014.045</cell>
+                </row>
+                <row>
+                  <cell>Valeur portefeuille à la dotation</cell>
+                  <cell>6.433.389</cell>
+                </row>
+                <row>
+                  <cell>Total</cell>
+                  <cell>20.831.881</cell>
+                </row>
+              </table>
+              <table>
+                <head rend="align(center)">B. — <hi rend="italic">Disponibilités</hi> :</head>
+                <row role="label">
+                  <cell>Intitulé</cell>
+                  <cell>Sommes (Fr.)</cell>
+                </row>
+                <row>
+                  <cell>Caisse (non compris Caisse Prévoyance)</cell>
+                  <cell>8.794.854</cell>
+                </row>
+                <row>
+                  <cell>B. N. C. I.</cell>
+                  <cell>1.038.292</cell>
+                </row>
+                <row>
+                  <cell>Crédit Foncier (disponible)</cell>
+                  <cell>607.882</cell>
+                </row>
+                <row>
+                  <cell>Crédit Foncier (capitaux réservés)</cell>
+                  <cell>449.170</cell>
+                </row>
+                <row>
+                  <cell>Chèques postaux</cell>
+                  <cell>1.923.375</cell>
+                </row>
+                <row>
+                  <cell>Compte courant Sargenton (agent de change)</cell>
+                  <cell>669.625</cell>
+                </row>
+                <row>
+                  <cell>Compte courant Couturier (agent de change)</cell>
+                  <cell>147.377</cell>
+                </row>
+                <row>
+                  <cell>Couturier compte de reports</cell>
+                  <cell>7.683.471</cell>
+                </row>
+                <row>
+                  <cell>Couturier opération reports en cours</cell>
+                  <cell>834.382</cell>
+                </row>
+                <row>
+                  <cell>Total</cell>
+                  <cell>22.148.428</cell>
+                </row>
+              </table>
+              <table>
+                <head rend="align(center)">C. — <hi rend="italic">Réalisable</hi> :</head>
+                <row role="label">
+                  <cell>Intitulé</cell>
+                  <cell>Sommes (Fr.)</cell>
+                </row>
+                <row>
+                  <cell>Portefeuille disponible</cell>
+                  <cell>28.144.940</cell>
+                </row>
+                <row>
+                  <cell>Prêts maladie</cell>
+                  <cell>137.000</cell>
+                </row>
+                <row>
+                  <cell>Prêts exceptionnels</cell>
+                  <cell>686.472</cell>
+                </row>
+                <row>
+                  <cell>Prêts maisons</cell>
+                  <cell>33.985</cell>
+                </row>
+                <row>
+                  <cell>Appareils Lectures par le Disque</cell>
+                  <cell>1.002.734</cell>
+                </row>
+                <row>
+                  <cell>Matières premières travail aveugles</cell>
+                  <cell>49.419</cell>
+                </row>
+                <row>
+                  <cell>Franceville, dommages de guerre à récupérer</cell>
+                  <cell>2.049.149</cell>
+                </row>
+                <row>
+                  <cell>Total</cell>
+                  <cell>32.103.699</cell>
+                </row>
+                <row>
+                  <cell>Total des actifs</cell>
+                  <cell>75.084.008</cell>
+                </row>
+              </table>
+              <pb n="17"/>
+              <note type="foliation">— 17 —</note>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h17">BILAN AU 31 DECEMBRE 1951
+                PASSIF</head>
+              <table>
+                <head rend="align(center)">A. — <hi rend="italic">Dotation</hi> :</head>
+                <row role="label">
+                  <cell>Intitulé</cell>
+                  <cell>Sommes (Fr.)</cell>
+                </row>
+                <row>
+                  <cell>Immeubles Ballu-Franceville-Blanche</cell>
+                  <cell>2.703.122</cell>
+                </row>
+                <row>
+                  <cell>Terrain rue Blanche</cell>
+                  <cell>1.000.000</cell>
+                </row>
+                <row>
+                  <cell>Fonds Brieux</cell>
+                  <cell>343.500</cell>
+                </row>
+                <row>
+                  <cell>Fonds Kahn</cell>
+                  <cell>13.284</cell>
+                </row>
+                <row>
+                  <cell>Legs Antola</cell>
+                  <cell>22.339</cell>
+                </row>
+                <row>
+                  <cell>Réserve spéciale pour Franceville</cell>
+                  <cell>872.500</cell>
+                </row>
+                <row>
+                  <cell>Rachat de cotisations</cell>
+                  <cell>62.110</cell>
+                </row>
+                <row>
+                  <cell>Valeurs à la dotation</cell>
+                  <cell>6.048.752</cell>
+                </row>
+                <row>
+                  <cell>Total</cell>
+                  <cell>11.065.607</cell>
+                </row>
+                <row>
+                  <cell>Amortissement matériel Lect. par Disque</cell>
+                  <cell>700.000</cell>
+                </row>
+                <row>
+                  <cell>Entrepreneurs à régler</cell>
+                  <cell>991.418</cell>
+                </row>
+                <row>
+                  <cell>Total</cell>
+                  <cell>1.691.418</cell>
+                </row>
+              </table>
+
+              <table>
+                <head rend="align(center)">C. — <hi rend="italic">Réserves</hi> :</head>
+                <row role="label">
+                  <cell>Intitulé</cell>
+                  <cell>Sommes (Fr.)</cell>
+                </row>
+                <row>
+                  <cell>Fonds de réserve fluctuations de valeurs</cell>
+                  <cell>3.623.420</cell>
+                </row>
+                <row>
+                  <cell>Fonds de réserve des services U. A. G.</cell>
+                  <cell>58.703.563</cell>
+                </row>
+                <row>
+                  <cell>Total</cell>
+                  <cell>62.326.983</cell>
+                </row>
+                <row>
+                  <cell>Total des passifs</cell>
+                  <cell>75.084.008</cell>
+                </row>
+              </table>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h19">BILAN DE LA CAISSE DE
+                PREVOYANCE AU 31 DECEMBRE 1951</head>
+              <table>
+                <head rend="align(center)">ACTIF</head>
+                <row role="label">
+                  <cell>Intitulé</cell>
+                  <cell>Sommes (Fr.)</cell>
+                </row>
+                <row>
+                  <cell>Fonds à la Dotation</cell>
+                  <cell>800.430</cell>
+                </row>
+                <row>
+                  <cell>Fonds disponibles en valeurs</cell>
+                  <cell>3.937.722</cell>
+                </row>
+                <row>
+                  <cell>Compte courant Sargenton (agent de change)</cell>
+                  <cell>77.564</cell>
+                </row>
+                <row>
+                  <cell>En caisse espèces à U. A. G.</cell>
+                  <cell>103.483</cell>
+                </row>
+                <row>
+                  <cell>Dépréciation des valeurs disponibles</cell>
+                  <cell>618.314</cell>
+                </row>
+                <row>
+                  <cell>Total</cell>
+                  <cell>5.537.513</cell>
+                </row>
+              </table>
+              <table>
+                <head rend="align(center)">PASSIF</head>
+                <row role="label">
+                  <cell>Intitulé</cell>
+                  <cell>Sommes (Fr.)</cell>
+                </row>
+                <row>
+                  <cell>Fonds à la dotation</cell>
+                  <cell>800.430</cell>
+                </row>
+                <row>
+                  <cell>Compte général (portefeuille et trésorerie)</cell>
+                  <cell>4.118.769</cell>
+                </row>
+                <row>
+                  <cell>Provision fluctuations de valeurs disponibles</cell>
+                  <cell>618.314</cell>
+                </row>
+                <row>
+                  <cell>Total</cell>
+                  <cell>5.537.513</cell>
+                </row>
+              </table>
+              <pb n="18"/>
+              <note type="foliation">— 18 —</note>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h20">COMITE BRAILLE</head>
+            <p>Le 12 février eut lieu, au Ministère de la Santé publique, une réunion présidée par
+              M. Ribère, ministre de la Santé publique et de la Population. Les représentants des
+              principales associations, œuvres d'aveugles ou pour aveugles, étaient présents. Les
+              délégués de l'U. A. G. étaient Izaac et Amblard.</p>
+            <p>La question à l'ordre du jour était la célébration du centenaire de la mort de Louis
+              Braille. Il fut évoqué l'organisation de la translation des cendres de Braille au
+              Panthéon, le 29 juin, de diverses cérémonies devant se tenir à cette époque, à la
+              Sorbonne, Notre-Dame et le Palais de Chaillot.</p>
+            <p>Une Commission de Travail fut désignée pour mettre au point ces diverses
+              manifestations, qui, l'on s'en doute, nécessitent de nombreuses démarches et
+              études.</p>
+            <p>Le 20 février, la Commission de Travail — dont Amblard fait partie — s'est réunie et
+              a poursuivi l'étude de toutes ces questions. Elle se réunira périodiquement, afin de
+              donner au centenaire de Louis Braille tout l'éclat qu'il mérite.</p>
+            <p>Nous avons publié, dans notre bulletin de février, un poème intitulé <hi
+                rend="italic">Hommage à Braille</hi> , qui avait été revu par notre camarade
+              Masselier. Celui-ci nous prie de mentionner que ce poème est dû à une aveugle civile,
+              Mme Germaine Toussaint, d'Ivry-sur-Seine.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h21">SOUSCRIPTION BRAILLE</head>
+            <p>
+              <hi rend="italic">Un appel a été adressé à nos camarades, dans un de nos précédents
+                bulletins, afin qu'ils apportent leur contribution à la souscription que les membres
+                du Comité National pour la Protection Sociale des Aveugles ont lancé à l'occasion du
+                centenaire de la mort de Louis Braille.</hi>
+            </p>
+            <p>
+              <hi rend="italic">Nous avons déjà reçu certaines sommes dont nous donnons le détail
+                ci-après et nous pensons que quelques-uns d'entre nous, qui sont redevables à
+                Braille de bien des heures de plaisir, tiendront à contribuer à s'associer à cette
+                commémoration.</hi>
+            </p>
+            <p>Favret René 500, Izaac Henri 1.000, Amblard Henri 1.000, Drapeau 200, Guillermet
+              1.000, Sibiril 500, Mézières 500, Muret 200, Charles Henri 200, Duc Pierre 500,
+              Guillam Edmond 500, Couesnon René 500, Henaux Célestin 500, Hachez 300, Laffargue
+              Aristide 300, Roy Georges 200, Sampite Henri 500, Cornu Emile 200, Planquette Paul
+              200, Fauvel Albert 500, Guespereau 1.000, Grillet 100, Viguier Henri 500, Panterne
+              500, Gousse 200, Becker René 300, <pb n="19"/>
+              <note type="foliation">— 19 —</note> Briant 400, Holveck Georges 200, Morizet Charles
+              1.000, Lecallonnec Pierre 500, Notelet Raymond 200, Quere Yves 500, Blanpain Germain
+              500, Angel Louis 500, Despinardes Jules 500, Coublucq Jean 200, Drion Georges 300,
+              Lissillour Isidore 200, Gauthier Edmond 300, Khidas Mohamed 100, Perroux Lucien 500,
+              Vérité 500, Biray Marcel 1.000, Bouval Louis 500, Antoine Louis 1.000, Le Dain Joseph
+              300, Favre Camille 200, Fereyre Ernest 150, Le Gouar Francis 1.000, Hannequin Jules
+              100, Lennoz Louis 500, Rochiccioli Jérôme 500, Rimont J.-M. 500, Padellec H. 200,
+              Serre Léon 200, Fessard 300, Lemoine 200, Sigault Jean 100, Nicotte Henri 200, Guégan
+              Albert 50, Grosdidier 1.000, Crouzilhac Clément 300, Arnould Arsène 100, Vidry 300,
+              Terras Jean 200, Lantres 300, Lacombe Achille 300.</p>
+            <p>Lardinais Claude 200, Rosant René 500, Izembard 200, Piollet 200, Taillepied Paul
+              500, Thoumelin Lucien 100, Schneider Georges 200, Vallery 300, Lesaffre 1.000, Moiroud
+              200, Briffaut Julien 500, Jacquet Pierre 200, Théodule 200, Maguet 200, Devèze 200,
+              Glorieux 500, Vve Edmond Girault 200, Breton 500, Herbet Fernand 100, Pialoux Henri
+              100, Raynaud Victor 200, Riau Joseph 300, Deville Pierre 400, Cardot Désiré 500,
+              Desseignes Emile 200, Defour Louis 500, Hadot 200, Bignonnet Georges 1.000, Charlat
+              500, Cabasson Maurice 300, Lutz Victor 500, Ogé Fernand 500, Chupin 100, Gay Louis
+              200, Girou Auguste 100, Petit Joseph 500, Tessier Elie 1.000, Tremège 300.</p>
+            <p>Theret Georges 100, Meyer Lucien 200, Nehou Lucien 250, Pagenel Albert 1.000,
+              Thiberge Gustave 100, Coat Jacques 100, Faucon Louis 500, Soquet Michel 500, Carrier
+              Elie 300, Morisot André 200, Pérot Jean 300, Guerry 200, Kribs Victor 300, Pernod René
+              300, Briaudet Léon 500, Pardanaud Jules 100, Herb Marcel 500, Beauchemin 300, Coutarel
+              Jean 500, Barrey 200, Deluy Jean 100, Darnaud-Guilhem 200, Auffret Joseph 200, Cassat
+              Gustave 300, Céré-Labourdette 500, Le Moal 500, Neveux Gilbert 500, Poirson Georges
+              200, Salvanes Léon 500, Vernet Gabriel 200, Blum Gaston 200, Branger Henri 100,
+              Forment Philippe 500, Gautier Louis 200, Nicolas François 300, Mombœuf Adrien 100,
+              Dubos Pierre 200, Pallier 400, Phénix André 300, Veyrat Jean 300, Loulergue 300.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h22">CARNOLES - MENTON</head>
+            <p>A peine avons-nous annoncé la possibilité de séjourner dans notre nouvelle maison de
+              Carnolès-Menton que de nombreuses demandes nous sont parvenues.</p>
+            <p>De ce fait, six camarades et les leur pourront séjourner en mars ; en avril, en
+              raison des vacances de Pâques, il sera tenu compte des conditions de scolarité et par
+              la suite, nous sommes persuadés que ce lieu de repos aura beaucoup de succès parmi
+              nous.</p>
+            <pb n="12"/>
+            <note type="foliation">— 20 —</note>
+            <p>Nous le devons à la clairvoyance du Conseil et de l’Assemblée qui ont souhaité
+              l’acquisition de cette maison et nous devons indiquer ici combien notre ami Satgé,
+              président de la Section du Tarn, nous a aidés dans les diverses opérations qui ont
+              suivi l’achat, en surveillant les transformations et aménagements qui devaient être
+              apportés.</p>
+            <p>Nous le remercions vivement de toute la peine qu’il a prise, ainsi que Mme Satgé, et
+              si nous pouvons ouvrir en mars, nous lui sommes redevable d’avoir mis la dernière
+              main, en compagnie récemment de Fauvel qui l’a aidé dans cette tâche. C’est là un
+              travail d’équipe qui est bien dans la ligne de l’U.A.G. et nous sommes persuadés que
+              tous nos camarades, grâce à cet esprit de solidarité trouveront à Carnolès, plaisir,
+              repos et santé.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h23">SECURITE SOCIALE</head>
+            <p>Nous recevons de nombreuses demandes de renseignements au sujet du paiement des
+              cotisations à la Sécurité sociale.</p>
+            <p>Nous devons, en effet, payer 1 % sur le montant de nos pensions, étant bien entendu
+              que le plafond des sommes imposables nous est appliqué comme pour les salariés. C’est
+              donc environ une somme de 4.000 francs que nous devrons payer, mais nous répétons à
+              tous nos camarades qu’aucune cotisation ne nous a été demandée, qu’aucune retenue n’a
+              été faite et nous devons attendre que les services des Finances donnent des ordres
+              pour que ces cotisations nous soient décomptées.</p>
+            <p>Cependant, que nos camarades se rassurent, le bénéfice de la Sécurité sociale nous
+              est bien appliqué pour les affections reconnues après le 1<hi rend="superscript"
+                >er</hi> novembre 1950, sans qu’il nous soit opposé un non-paiement de cotisations
+              que nous sommes prêts à payer.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h24">CONFERENCES</head>
+            <p>
+              <hi rend="italic">Il est prévu à l’Institution des Jeunes Aveugles, 56, boulevard des
+                Invalides, à 20 h. 45, deux conférences :</hi>
+            </p>
+            <p>Le 21 mars, sur <hi rend="italic">Vercingétorix</hi> , par M. Petiot, professeur
+              agrégé au Lycée Carnot.</p>
+            <p>Le 4 avril, <hi rend="italic">Voyage parmi les astres</hi> , par Mme Y. Campinon,
+              professeur agrégé au Lycée Jules-Ferry.</p>
+            <p>Ces conférences sont organisées par les soins de l’Association « Pour nos Aveugles »,
+              « La Lumière par le Livre ».</p>
+            <pb n="21"/>
+            <note type="foliation">— 21 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h25">SUR LES ECRANS</head>
+            <p>Depuis un certain temps, on projette sur les écrans parisiens deux films auxquels
+              nous devons nous intéresser parce qu'ils traitent des aveugles en général, et
+              singulièrement des questions de rééducation. L'un, <hi rend="italic">La Nouvelle
+                Aurore</hi> , nous vient d'Amérique ; l'autre, <hi rend="italic">La Nuit est mon
+                Royaume</hi> , est français.</p>
+            <p>Nous allons d'abord, pour nos camarades qui n'ont pas vu ces films, en exposer aussi
+              brièvement que possible le sujet, puis nous essayerons d'en dégager les défauts et les
+              qualités.</p>
+            <p><hi rend="italic">La Nouvelle Aurore</hi> rapporte l'histoire d'un sergent américain,
+              Larry Nevins, blessé d'une balle à la tête durant la campagne de Tunisie. Nevins,
+              après un séjour dans une antenne chirurgicale de première urgence, est évacué sur
+              l'hôpital de Valley-Forge, en Pensylvanie, centre de rééducation des aveugles de
+              guerre d'outre-Atlantique. Comme on lui a caché son état, il arrive au centre avec
+              l'espoir entretenu par ceux qui le soignent de subir des mains d'un grand spécialiste
+              une opération qui lui rendra la vue.</p>
+            <p>Mais ce chirurgien lui avoue son impuissance à faire des miracles. En apprenant qu'il
+              est aveugle pour toujours, Nevins, au cours d'une crise de désespoir, veut se
+              suicider. Un infirmier l'en dissuade en lui faisant comprendre qu'il n'est pas pour
+              cela un homme fini. C'est alors la réadaptation progressive pendant laquelle Larry
+              apprend à se diriger, à lire, en un mot à se débrouiller.</p>
+            <p>Pendant ses instants de loisirs, Larry fait connaissance d'une jeune employée, Judy
+              Greene, qui s'emploie à lui redonner confiance. Ils s'aiment, mais Nevins, se
+              considérant comme fiancé avec une amie d'enfance, Chris Paterson, décide de n'avoir
+              entre eux que des liens amicaux.</p>
+            <p>Il passe brillamment ses examens de fin de stage. Sa joie est ternie par une querelle
+              avec son meilleur ami, Joe Morgan, aveugle comme lui à la suite d'une réflexion sur
+              les « noirs » : Morgan était noir et il l'ignorait.</p>
+            <p>C'est dans ces conditions que Larry va passer sa convalescence dans sa famille. Il
+              constate avec peine que ses amis lui témoignent de la pitié au lieu de lui manifester
+              leur joie de le revoir. Ses parents le dorlotent comme un enfant et cachent mal leur
+              peine. Chris ne semble accepter qu'avec résignation l'idée d'un mariage parce que cela
+              était convenu de longue date entre leurs familles. M. Paterson, industriel enrichi
+              grâce à la guerre, lui propose une place dans ses usines tout en lui avouant qu'il ne
+              le fait que par pitié à l'égard de sa fille ; il n'a pas confiance dans le rendement
+              d'un aveugle. Nevin refuse et propose alors à Chris de tout quitter pour l'aider à se
+              créer une situation. Elle n'en a pas le courage.</p>
+            <p>Il rentre à Valley Forge, où il retrouve Judy et se réconcilie avec Morgan. Sur les
+              conseils d'un avocat aveugle en renom, il entre-<pb n="22" break="no"/>
+              <note type="foliation">— 22 —</note>prend de travailler pour suivre la même voie. Ce
+              vieil avocat lui assure qu'il surmontera toutes les difficultés avec beaucoup de
+              volonté et l'aide efficiente de Judy, et lui fait comprendre que ses moyens
+              intellectuels seront accrus au fur et à mesure, la cécité obligeant à des méthodes
+              plus rationnelles de travail.</p>
+            <p><hi rend="italic">La Nuit est mon Royaume</hi> présente trois catégories d'aveugles :
+              accidentel, naissance, progressif.</p>
+            <p>Raymond Pinsard, chauffeur de locomotive, a les yeux brûlés par un jet de vapeur dans
+              un accident. Là aussi, un médecin lui assure qu'une opération lui rendra la vue dans
+              un délai d'un an. Pinsard en est persuadé et il compte les mois, les jours, avec
+              impatience. Il repousse les prévenances de son entourage, de sa mère qui croit
+              retrouver en lui un petit garçon. La certitude de sa guérison lui fait bannir l'idée
+              d'une rééducation.</p>
+            <p>Sœur Gabrielle, qui, perdant la vue lentement mais sûrement consacre sa vie à la
+              réadaptation des aveugles, réussit par ruse à lui faire connaître un centre de
+              rééducation. Sa visite au centre permet aux spectateurs de voir, trop rapidement,
+              hélas ! les divers ateliers d'apprentissage : brosserie, cannage, ébénisterie,
+              accordage, etc. Sous les directives d'un aveugle plus ancien, Pinsard construit de ses
+              propres mains un appareil de radio.</p>
+            <p>Il suit en amateur les cours de Braille, mais on s'aperçoit très vite qu'il est
+              surtout attiré par son professeur, Mlle Loiseau, jeune et jolie aveugle de naissance.
+              Mais l'économe du centre, lui aussi amoureux de la jeune fille, dans un moment
+              d'énervement, dévoile à Pinsard ce que le docteur n'avait pas osé lui dire. Sous ce
+              choc, il veut se jeter sous un train, mais on l'en empêche à temps.</p>
+            <p>Cette fois encore, il faut toute la patience et l'habileté de sœur Gabrielle,
+              maintenant entièrement aveugle, pour le ramener au centre. Il a la ferme intention d'y
+              suivre les cours avec application et le film s'achève sur une image qui ne laisse
+              aucun doute sur l'union prochaine de Mlle Loiseau et de son élève.</p>
+            <p>A en croire certains voyants, le jeu de Jean Gabin (Pinsard) serait moins naturel que
+              celui d'Arthur Kennedy, alias Larry Nevins S'il fallait classer ces deux films, ma
+              préférence irait à <hi rend="italic">La Nouvelle Aurore</hi> .</p>
+            <p>Ils ont tous deux des défauts : le principal, à mon sens, réside en ce que les deux
+              héros veulent se suicider. Devant une vérité aussi pénible, chacun réagit plus ou
+              moins bien, et c'est cela qu'on a sans doute voulu faire sentir au public. Mais je
+              suis bien persuadé que seule une infime minorité d'aveugles ont été simplement
+              effleurés par l'idée de mettre fin à leurs jours. Peut-être faut-il voir une critique
+              à l'égard des médecins qui assurent l'aveugle d'une guérison certaine, leur préparant
+              ainsi un réveil plus pénible.</p>
+            <p>Nous y trouvons aussi des défauts de détail : citons, par exemple, une réplique tirée
+              de <hi rend="italic">La Nouvelle Aurore</hi> : « Il faudra que vous me rasiez tous les
+              jours » ; nous savons bien que tout aveugle peut se raser seul.</p>
+            <pb n="23"/>
+            <note type="foliation">— 23 —</note>
+            <p>Enfin, nulle part on explique ce qu'est le braille. Or, si l'on sait en général qu'il
+              est un système d'écriture formée de points en relief, on s'imagine que son principe en
+              est terriblement compliqué. Il eût été souhaitable de démontrer au public, sous le
+              couvert d'une première leçon, que le braille est basé sur un système enfantin.</p>
+            <p>Mais leurs qualités indiscutables en font deux excellents films. Tout y est traité
+              par touches légères sans trop insister, en un mot le mélodrame est évité. Les
+              problèmes de la réadaptation sont clairement exposés, le film américain s'attaquant
+              avant tout au côté matériel, physique de la rééducation, alors que les questions
+              d'instruction sont mises en lumière dans le film français. Les résultats sont probants
+              : les aveugles mènent une vie normale.</p>
+            <p>Le principal mérite de ces films réside en ce que l'on y présente les aveugles comme
+              des hommes qui n'y voient pas, certes, mais avant tout comme des hommes. Les
+              commentaires entendus à la fin du spectacle me permettent de penser que le public
+              réagit.</p>
+            <p>Qu'il me soit permis de souhaiter que les producteurs s'appliquent à tourner un film
+              consacré à l'aveugle dans la vie que lui ouvre la rééducation et le reclassement. Car
+              il faut que le public comprenne enfin que, selon une formule du docteur Kessler, « les
+              aveugles sont des hommes extraordinaires qui veulent un destin ordinaire ».</p>
+            <p>P. GUILLERMET.</p>
+          </div>
+
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h26">DANS NOS SECTIONS</head>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h27">LA CONTRIBUTION DE NOS
+                SECTIONS</head>
+              <p>Depuis la publication de notre dernier bulletin, nous avons reçu :</p>
+              <p>De la Section <hi rend="italic">Ouest</hi> : 20.000 francs.</p>
+              <p>Nous en remercions le président.</p>
+              <p>D'autre part, nous signalons que notre camarade Satgé, président de la Section du
+                Tarn, nous a apporté 45 kilos de laine qu'il a récoltée auprès des industriels de
+                Mazamet, sollicités par lui.</p>
+              <p>C'est là un cadeau d'une très grosse valeur qui sera fort utile pour la confection
+                de tapis que nos jeunes élèves en rééducation rue Blanche confectionnent avec
+                habileté.</p>
+              <p>Nous remercions vivement Satgé de son incessante activité pour nous aider dans nos
+                différentes entreprises.</p>
+              <pb n="24"/>
+              <note type="foliation">— 24 —</note>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h28">Section Nord et
+                Pas-de-Calais</head>
+              <p>Les camarades rattachés à cette section sont cordialement invités à se rendre à la
+                réunion annuelle fixée au JEUDI 3 AVRIL.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h29">Section de Lorraine</head>
+              <p>La Section de Lorraine fait savoir à ses membres que les maisons ci-après
+                consentent des réductions de :</p>
+              <p>10 % : <hi rend="italic">Chaussures Saint-Nicolas</hi> , 48, rue Saint-Nicolas,
+                Nancy.</p>
+              <p>5 % : <hi rend="italic">Chemiserie Gilbert Causin</hi> , 18, rue Gustave-Simon,
+                Nancy.</p>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h30">PROCES - VERBAL DE LA SEANCE DU
+              CONSEIL D'ADMINISTRATION DU 15 DECEMBRE 1951</head>
+            <p>La séance est ouverte sous la présidence d’Izaac, à 11 h. 30.</p>
+            <p>Amblard, Bertrand, Bois, Cabasson, Cattaert, Céré-Labourdette, Chalendar, Cornu,
+              Couesnon, Fauvel, Favret, Guespereau, Guibert, Guillam, Izaac, Laffargue, Leveau,
+              L’Evesque, Mathieu, Muller, Nicolaï, Raveleau, Roy Georges, Satgé, Sibiril.</p>
+            <p><hi rend="italic">Excusés</hi> :</p>
+            <p>Brusson (pouvoirs à Izaac).</p>
+            <p>Bodin.</p>
+            <p>Chapas.</p>
+            <p>Derunder (pouvoirs à Amblard).</p>
+            <p>Robin (pouvoirs à Amblard).</p>
+            <p>Les présidents de sections assistent à la séance, ainsi que les camarades suivants
+              :</p>
+            <p>Berthet, Defranceschi, Grillet, Hénaux, Parent.</p>
+            <p>Le procès-verbal de la séance du 20 octobre est adopté à l’unanimité.</p>
+            <p>Après lecture du rapport de Bois, président de la Commission des Finances, la
+              situation d’octobre est adoptée à l’unanimité.</p>
+            <p>A propos du rapport de Bois sur la situation financière de novembre, la manière
+              d’attribuer aux élèves les sommes qui leur sont <pb n="25"/>
+              <note type="foliation">— 25 —</note> dues par la rééducation est évoquée. Le Bureau
+              examinera la proposition de Chapas à ce sujet.</p>
+            <p>La situation est adoptée à l'unanimité.</p>
+            <p><hi rend="italic">Pensions.</hi> — Le Président examine avec le Conseil la création
+              de l'allocation 8. C'est bien entendu, dit-il, un succès après les démarches
+              entreprises par nous. Il s'étonne cependant que le texte qui nous fut lu chez le
+              Ministre ait été modifié et que la Chambre ait étendu le bénéfice de cette
+              allocation.</p>
+            <p>D'autre part, l'éviction des camarades bi-manchots au bénéfice de cette mesure fut
+              pour le moins surprenante.</p>
+            <p>Le Bureau a pris ses dispositions pour que Jézéquel dépose un amendement au Sénat,
+              afin de comprendre les double article 18 parmi les bénéficiaires, ce qui est d'accord
+              avec le Ministre des Pensions.</p>
+            <p>Céré et Georges Roy expriment leur indignation que le Conseil partage. Laffargue
+              constate avec amertume que des intérêts extérieurs ont fait galvauder cette nouvelle
+              allocation, comme il en fut de l'article 10.</p>
+            <p>Guillam fait une communication d'ordre technique sur l'assurance groupe.</p>
+            <p>La séance est levée à midi 15.</p>
+            <p>La séance est reprise à 14 h. 45.</p>
+            <p>
+              <hi rend="italic">Sont présents :</hi>
+            </p>
+            <p>Amblard, Bertrand, Bodin, Bois, Cabasson, Cattaert, Céré-Labourdette, Chalendar,
+              Chapas, Cornu, Couesnon, Fauvel, Favret, Guespereau, Guibert, Guillam, Izaac,
+              Laffargue, Leveau, L'Evesque, Mathieu, Muller, Nicolaï Jean, Raveleau, Robin, Roy
+              Georges, Satgé, Sibiril.</p>
+            <p>
+              <hi rend="italic">Excusés :</hi>
+            </p>
+            <p>Brusson (pouvoirs au Président).</p>
+            <p>Derunder (pouvoirs à Amblard).</p>
+            <p>A la reprise de la séance, il est donné lecture du projet du Gouvernement, ayant pour
+              but la création de l'allocation 8, comprenant certains bénéficiaires qui primitivement
+              ne devaient pas figurer parmi eux.</p>
+            <p>Après cette lecture, Fauvel pense qu'on pourrait demander le doublement de
+              l'allocation 8 pour les non-statutaires. Il est fait remarquer que les deux demandes
+              de l'Union étaient : l'allocation 8 et le bénéfice du statut pour ceux qui en sont
+              privés. Cette dernière proposition n'a pas été retenue, et il faut que l'allocation 8
+              soit votée par le Sénat, en y comprenant nos camarades bi-manchots.</p>
+            <pb n="26"/>
+            <note type="foliation">— 26 —</note>
+            <p>Laffargue, Roy, Céré prennent part à la discussion et une motion est ainsi votée
+              :</p>
+            <p>« Le Conseil donne mandat à son Bureau d’obtenir par tous les moyens l’allocation 8
+              pour les double article 18 dont l’invalidité correspond à celle déterminée par le vote
+              de la Chambre. »</p>
+            <p>Le Président tient à ajouter que, au cours des nombreuses discussions, le Bureau a
+              toujours insisté pour l’amélioration du sort des veuves et essaiera d’obtenir une
+              mesure spéciale en faveur des veuves de grands invalides.</p>
+            <p><hi rend="italic">Propagande.</hi> — Amblard donne des renseignements sur la
+              propagande en cours et les ressources de l’Union. Des possibilités de placement sont
+              envisagées par Chapas avec le Bureau et Nicolaï souhaite que l’on précise le plus
+              possible au public nos buts très particuliers.</p>
+            <p>Raveleau et Fauvel font ressortir le concours que peuvent apporter les Présidents de
+              sections pour cette propagande.</p>
+            <p><hi rend="italic">Questions intérieures.</hi> — Il est proposé un tour d’horizon sur
+              l’aménagement de la maison et les réalisations.</p>
+            <p>L’insonorisation pourrait être encore améliorée par un système d’impostes.</p>
+            <p>Quant au chauffage, plusieurs suggestions sont apportées par Fauvel et Panterne. Le
+              Bureau aura à étudier les possibilités d’amélioration et une distribution d’eau chaude
+              pendant l’inter-saison.</p>
+            <p>Le Conseil charge le Secrétaire général de faire examiner l’installation de chauffage
+              et propose un plan.</p>
+            <p>Il est ensuite parlé de la gérance de la maison. Les administrateurs font des
+              suggestions et leurs remarques peuvent être un guide pour la direction.</p>
+            <p>Le Bureau est autorisé à acheter quelques meubles et il lui est demandé de faire
+              réviser l’installation téléphonique.</p>
+            <p>Pour l’Assemblée générale de 1952, la date du 26 avril est adoptée.</p>
+            <p><hi rend="italic">Menton.</hi> — Il est demandé à Satgé de faire un succinct exposé
+              sur les travaux d’aménagement de notre maison de Menton. Ce dernier pense que les
+              transformations pourraient être achevées vers la fin janvier et que l’on pourra songer
+              ensuite à une inauguration. La majorité du matériel est en place ; quelques légères
+              acquisitions restent encore à faire. Le Conseil remercie Satgé.</p>
+            <pb n="27"/>
+            <note type="foliation">— 27 —</note>
+            <p><hi rend="italic">Questions diverses.</hi> — L'organisation des cérémonies du Onze
+              Novembre est évoquée et plusieurs camarades se plaignent du peu d'attention qui est
+              apporté à la délégation de l'U. A. G. Ce fait est d'autant plus choquant qu'une
+              association dite « Union des Aveugles de la Résistance » a apporté une certaine
+              confusion parmi les délégations.</p>
+            <p>Robin proteste à propos de ces incidents en insistant sur le fait qu'à l'U.A.G. il y
+              a beaucoup de résistants et que l'opinion publique se trouve parfois égarée et propose
+              la motion suivante :</p>
+            <p>« Le Conseil d'administration donne mandat et tous pouvoirs à « son Bureau pour
+              entreprendre des démarches en vue de faire modifier l'appellation d'un certain
+              groupement dit « Union des Aveugles de la Résistance », cette appellation équivoque
+              portant préjudice à « l'Union des Aveugles de Guerre, vis-à-vis de l'opinion publique.
+              »</p>
+            <p>Nicolaï et Leveau ont apporté à cette rédaction leurs suggestions.</p>
+            <p>Cette proposition est adoptée.</p>
+            <p>Cattaert demande quelques explications au sujet de la rééducation, notamment sur la
+              fabrication des paniers en cellophane qui a été interrompue.</p>
+            <p>Le Président fait connaître que ce n'est pas là vraiment un métier et que les
+              occupations plus rentables sont poussées de façon sérieuse. Le tissage a été établi.
+              Il indique que tout doit se passer dans un esprit de camaraderie, mais qu'il y a
+              néanmoins un minimum de discipline à observer.</p>
+            <p>Les camarades entendent avec intérêt les déclarations du Bureau, persuadé qu'il fait
+              ce qu'il peut pour les jeunes camarades. Laffargue demande la clôture de cette
+              discussion. Le Bureau, ayant la confiance du Conseil, doit seul être chargé de
+              réglementer la rééducation.</p>
+            <p><hi rend="italic">Legs.</hi> — Après avoir pris connaissance des démarches faites par
+              le Trésorier auprès de M. Billiard, exécuteur testamentaire de Mme Gonchon, le Conseil
+              d'administration décide à l'unanimité d'autoriser son trésorier, M. Gaston L'Evesque,
+              à réaliser cette libéralité et notamment lui donne pleins pouvoirs pour retirer de la
+              Caisse des Dépôts et Consignations les fonds provenant de la liquidation de la
+              succession Gonchon et pour faire, en général, tout le nécessaire.</p>
+
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h31">NOUVELLES ADMISSIONS</head>
+              <p><hi rend="italic">Membre titulaire définitif</hi> : Fagon Maurice, 15, rue Ornano,
+                Lyon.</p>
+              <p><hi rend="italic">Membre titulaire provisoire</hi> : Putinier Jacques, 9, rue de
+                Civry, Paris (16<hi rend="superscript">e</hi>).</p>
+              <p>La séance est levée à 17 h. 45.</p>
+              <pb n="28"/>
+              <note type="foliation">— 28 —</note>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h32">BIBLIOTHÈQUE</head>
+            <list>
+              <head rend="align(center)">ROMANS</head>
+              <item>246 — Graham Creene, La Fin d'une Liaison, 7 vol. Ampl.</item>
+              <item>418 — Simon Pierre-H., Les Raisins Verts, 8 vol. Abr.</item>
+              <item>453 — Lagerkvist Par (Prix Nobel), Barrabas (traduit du suédois), 3 vol.
+                Ampl.</item>
+            </list>
+            <list>
+              <head rend="align(center)">GUERRE</head>
+              <item>2376 — Michemer James,Pacifique Sud, 9 vol. Ampl.</item>
+            </list>
+            <list>
+              <head rend="align(center)">GEOGRAPHIE — VOYAGES</head>
+              <item>3412 — Heyerdahl Thor,L'Expédition du « Kon-Tiki », 8 vol. Ampl.</item>
+            </list>
+          </div>
+
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h33">LES LECTURES PAR LE DISQUE</head>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h34">CONFERENCES DU CAREME
+                1952</head>
+              <p>Nous avons la joie d'accueillir, cette année encore, dans notre studio
+                d'enregistrement, notre grand ami, le Révérend Père Riquet qui, depuis cinq ans,
+                avec la même gentillesse et le même dévouement, consent à venir chaque jeudi du
+                Carême, pour lire à l'intention de nos camarades, devant notre micro, la Conférence
+                qu'il prononcera le dimanche suivant, de la première chaire épiscopale de France, à
+                Notre-Dame de Paris.</p>
+              <p>Dès la fin du Carême, nous inscrirons donc à notre catalogue la suite des six
+                conférences pour 1952 : « Le Christ, Sauveur des Hommes ». L'ensemble comportera
+                douze disques.</p>
+              <p>De plus, notre Service technique se propose de capter sur disques, directement de
+                Notre-Dame, l'émission radiophonique de ces conférences.</p>
+              <p>Pour ceux, nombreux parmi les camarades, qui admirent le magnifique talent du grand
+                orateur sacré et qui désireraient acquérir un ou plusieurs de ces disques, ils
+                constitueront pour eux un souvenir précieux et un document de grande valeur, dignes
+                de figurer à la place d'honneur dans leur discothèque personnelle.</p>
+              <p>Nous communiquerons dans le prochain Bulletin les conditions d'achat de ces
+                enregistrements.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h35">BRAS « MICROSILLON »</head>
+              <p>Nous avons la grande satisfaction de constater que la majorité des auditeurs des «
+                Lectures par le Disque » a compris l'intérêt que comporte, pour eux comme pour
+                l'Association, l'équipement sur leur appareil d'écoute d'un bras ultra-léger «
+                microsillon ».</p>
+              <pb n="29"/>
+              <note type="foliation">— 29 —</note>
+              <p>Il ne reste plus qu'une dizaine de camarades à convaincre, à qui, malgré cela, nous
+                continuerons à prêter les anciens disques.</p>
+              <p>Nous espérons toutefois que cette note les décidera à nous permettre de clore notre
+                liste des auditeurs sur « microsillon ».</p>
+              <p>Un grand merci à l'avance.</p>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h36">PETITS AVIS</head>
+            <p>Grands vins apéritifs de Rivesaltes, doux et reconstituants, 21°, garantis naturels.
+              En caisses de 12 ou 24 litres, en fûts ou bonbonnes, toutes taxes comprises,
+              emballages perdus.</p>
+            <p>Grands Vins d'Alsace, les plus grands crus, par caisses de 12 ou 24 bouteilles,
+              toutes taxes comprises, à partir de 200 francs.</p>
+            <p>Ecrire au camarade Toutain, représentant, Grande-Rue, <hi rend="italic">Briouze</hi>
+              (Orne).</p>
+            <p><hi rend="italic">Offres du camarade Lacotas</hi> , représentant, Azerat (Dordogne)
+              :</p>
+            <p>Vins d'appellation contrôlée, expédiés par l'Union Vinicole de Saint-Emilion : <hi
+                rend="italic">Rouges</hi> 1950 ; Bordeaux, 10°, le litre, 77 fr. ; 11°, le litre, 83
+              fr. ; Montagne Saint-Emilion, 11°, le litre, 93 fr. ; Fronsac, 11°, le litre, 93
+              francs.</p>
+            <p><hi rend="italic">Blancs</hi> 1950. — Bordeaux sec, 11°, le litre, 86 fr. ; 10° + 2,
+              doux, le litre, 97 francs.</p>
+            <p>Ces prix au litre nu, congé compris, fût consigné en sus départ. Expédition en
+              barrique de 225 litres ou demi-barrique. Pour expédition en quart de barrique
+              d'environ 55 litres, supplément de 3 francs au litre. Paiement contre
+              remboursement.</p>
+            <p><hi rend="italic">Toile des Vosges</hi> . — Le camarade Auguste Petitdidier, 118, rue
+              Marietton, Lyon, se tient à la disposition de nos adhérents pour fournir <hi
+                rend="italic">tout linge de maison</hi> , échantillons et prix sur demande, 5 % de
+              remise.</p>
+            <p>La Maison Charles Guyard et Fils, 21, rue Ligner, Paris (20e), fait des conditions
+              aux aveugles de guerre pour tout achat de fourrures.</p>
+            <p>Il est rappelé à nos camarades qu'un <hi rend="italic">carnet d'achats</hi> , avec
+              liste de fournisseurs consentant différentes remises, est à leur disposition dans nos
+              bureaux.</p>
+            <p>On demande une chambre, une cuisine, à Paris, pour le fils de notre camarade O.
+              Camuset. Lui faire propositions directement, à Chargey-les-Gray (Haute-Saône).</p>
+            <p>Recherche pour ma jeune fille fonctionnaire une chambre meublée, eau courante si
+              possible, indépendante, et facilité cuisine. Indiquer prix au camarade Cance, route de
+              Viars, Gaillac (Tarn).</p>
+            <p>A vendre : vélocar motorisé, état neuf, prix intéressant. S'adresser au camarade P.
+              Moley, rue du Beuvray, Autun (Saône-et-Loire).</p>
+            <pb n="30"/>
+            <note type="foliation">— 30 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h37">NAISSANCES</head>
+            <p>
+              <hi rend="italic">Nous apprenons la naissance de :</hi>
+            </p>
+            <p>Patrick, petit-fils de notre camarade Jean Coutarel, de Cournon-d'Auvergne
+              (Puy-de-Dôme), le 29 septembre 1951.</p>
+            <p>Françoise, petite-fille de notre camarade André Le Cocq, de Brest (Finistère), le 31
+              janvier 1952.</p>
+            <p>Nicole, petite-fille de notre camarade Auguste Simonet, de Besançon (Doubs), le 6
+              janvier 1952.</p>
+            <p>Claude Gudefin, petit-fils de notre camarade Marcel Gudefin, décédé, de Paris, le 7
+              février 1952.</p>
+            <p>
+              <hi rend="italic">A nos camarades, nous adressons nos plus vives félicitations et nos
+                vœux de prospérité aux bébés.</hi>
+            </p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h38">MARIAGES</head>
+            <p>
+              <hi rend="italic">Nous sommes heureux d'annoncer le mariage de nos camarades :</hi>
+            </p>
+            <p>Le capitaine Gabriel Olié (Indochine), de la Légion étrangère, à Sidi-Bel-Abbès
+              (Algérie), avec Mme P. Limouzin, le 14 février 1952.</p>
+            <p>Roger Delamare (39-45), de Paris, avec Mme Magdeleine Cadoret, le 23 février
+              1952.</p>
+            <p>
+              <hi rend="italic">Egalement le mariage des enfants de nos camarades :</hi>
+            </p>
+            <p>Léopold Thèbes, de Courgenay (Yonne), avec Mlle Ernestine Kremer, le 31 janvier
+              1952.</p>
+            <p>Odette Lévy, de Tlemcen (Algérie), avec M. Simon Rouche, le 30 janvier 1952.</p>
+            <p>
+              <hi rend="italic">Nous envoyons nos félicitations aux parents et faisons des vœux pour
+                le bonheur des nouveaux mariés.</hi>
+            </p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h39">DECES</head>
+            <p>
+              <hi rend="italic">Nous avons à déplorer le décès de nos camarades :</hi>
+            </p>
+            <p>Alfred Suscillon, de Sedan (Ardennes), le 5 février 1952 ;</p>
+            <p>Antoine Delforge, de Denain (Nord), le 7 février 1952 ;</p>
+            <p>Jean-Baptiste Plenacoste, de Villefranche-de-Rouergue (Aveyron), le 2 février 1952
+              ;</p>
+            <p>Jean Gallo, de Maussane (Bouches-du-Rhône), le 13 février 1952 ;</p>
+            <p>Paul Falaise, de Gargenville (Seine-et-Oise), le 18 février 1952 ;</p>
+            <p>Pierre Blondeau, de Paris, février 1952.</p>
+            <p>
+              <hi rend="italic">On été atteints dans leurs affections, nos camarades :</hi>
+            </p>
+            <p>Esnest Adam, de Toul (Meurthe-et-Moselle), sa fille Suzanne, le 11 février 1952.</p>
+            <p>
+              <hi rend="italic">Nous adressons aux familles éprouvées notre affectueuse
+                sympathie.</hi>
+            </p>
+            <pb n="31"/>
+            <note type="foliation">— 31 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h40">COTISATIONS ORDINAIRES (200 fr.)
+              reçues du 1er au 29 février 1952 inclus</head>
+            <p>Aldrin René, Alloi Jean, Anson Eugène, Auclair Auguste, Auliac Antoine, Avizou Elie,
+              Barnabé Claude, Batot Onésime, Beauval Joseph, Béquart Paul, Bernheim Georges, Bézard
+              Henri, Blum Gaston, Boche Joseph, Bodènes Pierre, Bosquet Pierre, Boulanger Camille,
+              Briaudet Léon, Briel Eugène, Brunon Victor, Bugnet Benoît, Burnier J.-Cláude, Calvez
+              Laurent, Carré Charles, Casile Claude, Cassat Gustave, Chanteclair Louis, Charrière
+              Alphonse, Cheutet Jean, Collet André, Coniat Edouard, Corlobe Armand, Cros Jacques,
+              David Léopold, Mme Debeuns, Delattre Léon, Delille Albert, Dessartre Maurice, Diagne
+              Paul, Dillinger Eugène, Dubois Aimé, Dupont Eugène, Durand Michel, Emo Emile, Fayolle
+              Anasthase, Fehse François, Fleck Xavier, Fournier Edouard, Franc Joseph, Frémiot
+              Auguste.</p>
+            <p>Gary Maurice, Ghighi Georges, Girault Marcel, Godio Jean, Goussin J.-Baptiste,
+              Gromelle Roger, Guillouche Lucien, Hathat Abdelkader, Mme Hellec Simone, Hocq Robert,
+              Horlon Arthur, Huc Pierre, Huot Marcel, Laffargue Aristide, Lamaury Pierre, Landais
+              Léopold, Lannuzel Félix, Lautwein Edouard, Lemarie Georges, Lenoir Robert, Le Roux
+              Jean, Lorriaux Victor, Mabon François, Marcon Léon, Maréchal Lucien, Marquet Louis,
+              Mathey Adolphe, Mauduit Pierre, Mautemps Paul, Ménager Fernand, Menetrez Emile,
+              Meunier Georges, Meunier Joseph, Michel Adolphe, Mithouard Marcel, Monceaux Louis,
+              Montorcier Antoine, Morisot André, Mouisset Antoine, Navarron Blaise, Nestier Albert,
+              Neveux Gilbert, Odoul André, Pardanaud Jules, Peil Nicolas, Petit Joseph, Mme Vve
+              Plenacoste, Prudent Henri.</p>
+            <p>Queffurust J.-Louis, Rio Jean, Robillard Louis, Roillet Jean, Roque Léonce, Roques
+              Joseph, Rousseau Lucien, Rubin Joseph, Saïah Tahar, Salmon Maurice, Samuel Charles,
+              Saynmiard Emile, Schott Alfred, Serra Michel, Sursin Léon, Ternissien Charles,
+              Valadeau Pierre, Vaudelin Claudius, Vavasseur André, Verdon Roger, Vernhes Justin,
+              Vincent Jules, Virot Georges, Wagner Rémy, Zimmermann.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h41">COTISATIONS CAISSE PREVOYANCE
+              reçues du 1er au 29 février 1952 inclus</head>
+            <p>Anson Eugène 500, Bérain Ulysse 500, Brunon Victor 500, Cassat Gustave 500,
+              Chanteclair Louis 500, Corlobe Armand 400, Dessartre Maurice 400, Dubessay Louis 500,
+              Fayolle Anasthase 500, Garceau Augustin 500, Gromelle Roger 500, Marquet Louis 275,
+              Moisan Mathurin 500, Monceaux Louis 500, Odoul André 500, Roque Léonce 275, Samuel
+              Charles 275, Ternissien Charles 500, Vavasseur André 1.500, Zimmermann 500.</p>
+            <pb n="32"/>
+            <note type="foliation">— 32 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h42">COTISATIONS VOLONTAIRES reçues du
+              1er au 29 février 1952 inclus</head>
+            <p>Anson Eugène 100, Barnabé Claude 200, Mme Vve Benoît 200, Bernheim Georges 446, Blum
+              Gaston 300, Burnier J.-Claude 100, Calvez Laurent 300, Casile Claude 800, Catillon
+              Georges 50 Mme Vve Chaigneau 200, Cheutet Jean 300, Collet André 100, Mme Vve Cousin
+              200, Cros Jacques 50, Dessartre Maurice 400, Diagne Paul 100, Dillinger Eugène 300,
+              Dubessay Louis 200, Dubois Aimé 100, Fleck Xavier 50, Fournier Edouard 800, Gary
+              Maurice 100, Gautier Louis 200, Godio Jean 100.</p>
+            <p>Hocq Robert 600, Horlon Arthur 100, Lamaury Pierre 200, Mme Vve Lavole 200, Ledez
+              J.-Baptiste 300, Lenoir Robert 200, Mabon François 1.300, Marcon Léon 100, Marquet
+              Louis 360, Mauduit Pierre 300, Menetrez Emile 100, Meunier Joseph 100, Montorcier
+              Antoine 50, Nestier Albert 300, Neveux Gilbert 800, Odoul André 300, Petit Joseph 300,
+              Mme Vve Peyron 2.000, Mme Vve Richaud 300, Roques Joseph 800, Saïah Tahar 600, Serra
+              Michel 100, Théret Georges 200, Valadeau Pierre 300, Mme Vve Vayne 300, Wagner Rémy
+              100.</p>
+            <p>Nous remercions bien vivement tous nos camarades qui veulent bien nous adresser des
+              cotisations volontaires, faisant preuve ainsi d'un esprit de solidarité.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h43">COTISATIONS VOLONTAIRES
+              DISCOTHEQUE reçues du 1er au 29 février 1952 inclus</head>
+            <p>Arnold Georges 500, Casile Claude 500, Deluy Jean 200, Fehse François 300, Figon
+              Maurice 500, Grattepain Albert 200, Groupe masseurs 1.000, Morisot André 200, Pallier
+              Joseph 300, Violet Alexandre 200.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h44">COTISATIONS VOLONTAIRES
+              BIBLIOTHEQUE reçues du 1er au 29 février 1952</head>
+            <p>Blum Gaston 300, Deluy Jean 300, Faucon Louis 500, Morisot André 200, Pallier Joseph
+              200.</p>
+            <p>Nous remercions bien vivement tous nos camarades qui veulent bien nous adresser des
+              cotisations volontaires, faisant preuve ainsi d'un esprit de solidarité.</p>
+            <fw type="footer">Le Gérant : G. L'EVESQUE Imp. Dubois et Bauer. — Paris</fw>
+          </div>
+
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

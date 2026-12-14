@@ -1,0 +1,981 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bulletin mensuel de l'Union des aveugles de guerre et Journal des soldats blessés aux
+          yeux - 31ème année 1951, n°52</title>
+        <author>L'UNION des AVEUGLES DE GUERRE</author>
+        <respStmt>
+          <resp>Numérisation par</resp>
+          <name>L'Atelier de la Villette</name>
+        </respStmt>
+        <respStmt>
+          <resp>Transcription par</resp>
+          <name>AVH</name>
+        </respStmt>
+        <respStmt>
+          <resp>Encodage par</resp>
+          <name>ObTIC</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>Association Valentin Haüy, Sorbonne Université et CNRS</authority>
+      </publicationStmt>
+      <seriesStmt>
+        <title type="main">Bulletin de l'Union des aveugles de guerre et Journal des soldats blessés
+          aux yeux (1919-1957)</title>
+        <title type="genre">Journal</title>
+        <title type="topic">Mutilés de guerre</title>
+        <title type="topic">Législation et Droits</title>
+        <title type="topic">Vie associative</title>
+        <title type="topic">Éducation et Culture</title>
+        <title type="topic">Assistance et Solidarité</title>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <country>France</country>
+            <settlement>Paris</settlement>
+            <institution>Association Valentin Haüy</institution>
+            <repository>Bibliothèque patrimoniale</repository>
+            <collection>Fonds "Aveugles de guerre"</collection>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Cet encodage est réalisé dans le cadre du Projet d'édition numérique, inclusive et
+          critique des collections de la Bibliothèque patrimoniale Valentin Haüy (Association
+          Valentin Haüy, Sorbonne Université, CNRS).</p>
+        <p>Métadonnées combinées: IA (Gemini) + SharePoint (Catalogue)</p>
+      </projectDesc>
+      <editorialDecl>
+        <hyphenation eol="none">
+          <p>Les tirets de fin de ligne n'ont pas été conservés et les mots ont été remis dans une
+            version de lecture</p>
+        </hyphenation>
+        <quotation>
+          <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
+        </quotation>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <textClass>
+        <keywords>
+          <term ref="#blesses-de-guerre">Blessés de guerre</term>
+          <term ref="#pensions-et-allocations">Pensions et Allocations</term>
+          <term ref="#ceremonies-et-memoire">Cérémonies et Mémoire</term>
+          <term ref="#livres-et-braille">Livres et Braille</term>
+          <term ref="#associations-et-groupements">Associations et Groupements</term>
+        </keywords>
+        <classCode scheme="DDC">362.41</classCode>
+      </textClass>
+      <langUsage>
+        <language ident="fr"/>
+      </langUsage>
+      <creation>
+        <date when="1951-12-01">01/12/1951</date>
+      </creation>
+      <abstract>
+        <p>Ce bulletin de décembre 1951 analyse le vote de la loi de finances et les rajustements
+          d'indices de pension obtenus pour l'année 1952. Il relate la participation cérémonielle
+          des aveugles de guerre aux commémorations du 11 Novembre sous l'Arc de Triomphe. Le texte
+          met en avant la solidarité internationale avec les anciens combattants aveugles
+          britanniques (St. Dunstan's), publie le catalogue récapitulatif annuel du livre parlé et
+          formule les vœux de la présidence à la communauté.</p>
+      </abstract>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-14" who="#fchiffol">Ajout de nouvelles métadonnées (abstract, topic,
+        keywords)</change>
+      <change when="2026-11-25" who="#fchiffol">Corrections structurelles et génération de la table
+        des matières</change>
+      <change when="2026-11-25" who="#fchiffol">Conversion du texte en XML-TEI</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="toc">
+        <head>TABLE DES MATIÈRES</head>
+        <list>
+          <item>
+            <ref target="#h3">SOUHAITS</ref>
+          </item>
+          <item>
+            <ref target="#h4">PENSIONS L'ALLOCATION</ref>
+          </item>
+          <item>
+            <ref target="#h5">LE COMITE D'ENTENTE CHEZ LE MINISTRE DES ANCIENS COMBATTANTS</ref>
+          </item>
+          <item>
+            <ref target="#h6">DECRET N° 51-1304 DU 13 NOVEMBRE 1951</ref>
+          </item>
+          <item>
+            <ref target="#h7">LA FORCLUSION</ref>
+          </item>
+          <item>
+            <ref target="#h8">LA FETE DU SOUVENIR</ref>
+          </item>
+          <item>
+            <ref target="#h9">VISITE DES COMBATTANTS D'OUTRE-MER</ref>
+          </item>
+          <item>
+            <ref target="#h10">LA BRITISH LEGION ET L'U.F.A.C.</ref>
+          </item>
+          <item>
+            <ref target="#h11">SECURITE SOCIALE</ref>
+          </item>
+          <item>
+            <ref target="#h12">LA PROPAGANDE EN AMERIQUE</ref>
+          </item>
+          <item>
+            <ref target="#h13">LEGION D'HONNEUR</ref>
+          </item>
+          <item>
+            <ref target="#h14">DANS NOS SECTIONS</ref>
+            <list>
+              <item>
+                <ref target="#h15">SECTION REGIONALE DE SAVOIE-HAUTE-SAVOIE Journée des Cannes
+                  Blanches</ref>
+              </item>
+            </list>
+          </item>
+          <item>
+            <ref target="#h16">NECROLOGIE</ref>
+          </item>
+          <item>
+            <ref target="#h17">BIBLIOTHÈQUE</ref>
+          </item>
+          <item>
+            <ref target="#h18">LES LECTURES PAR LE DISQUE</ref>
+            <list>
+              <item>
+                <ref target="#h19">DISTRIBUTION DES DISQUES « MICROSILLON »</ref>
+              </item>
+              <item>
+                <ref target="#h20">ELECTROPHONES « MICROSILLON »</ref>
+              </item>
+            </list>
+          </item>
+          <item>
+            <ref target="#h21">PETITS AVIS</ref>
+          </item>
+          <item>
+            <ref target="#h22">NAISSANCES</ref>
+          </item>
+          <item>
+            <ref target="#h23">DECES</ref>
+          </item>
+          <item>
+            <ref target="#h24">COTISATIONS</ref>
+          </item>
+          <item>
+            <ref target="#h25">COTISATIONS ORDINAIRES (200 francs) Reçues du 1er novembre au 30
+              novembre 1951 inclus</ref>
+          </item>
+          <item>
+            <ref target="#h26">COTISATIONS CAISSE PREVOYANCE Reçues du 1er octobre au 30 octobre
+              1951 inclus</ref>
+          </item>
+          <item>
+            <ref target="#h27">COTISATIONS VOLONTAIRES Reçues du 1er octobre au 30 octobre 1951
+              inclus</ref></item>
+          <item>
+            <ref target="#h28">COTISATIONS VOLONTAIRES BIBLIOTHEQUE Reçues du 1er octobre au 30
+              octobre 1951 inclus</ref></item>
+          <item>
+            <ref target="#h29">COTISATIONS VOLONTAIRES DISCOTHEQUE Reçues du 1er octobre au 30
+              octobre 1951 inclus</ref>
+          </item>
+        </list>
+      </div>
+      <div type="text">
+        <div type="main">
+          <pb n="1"/>
+          <fw type="header">31e Année. — N° 52</fw>
+          <fw type="header">
+            <hi rend="underline">DECEMBRE 1951</hi>
+            <lb/>
+            <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
+          </fw>
+          <div type="section">
+            <div type="section">
+              <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
+                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
+                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Souhaits.</item>
+                <item>Pensions.</item>
+                <item>La Fête du Souvenir.</item>
+                <item>Visite des Combattants d'OutreMer.</item>
+                <item>La British Legion et l'U.F.A.C.</item>
+                <item>Sécurité sociale.</item>
+                <item>La propagande en Amérique.</item>
+                <item>Légion d'Honneur.</item>
+                <item>Dans nos Sections.</item>
+                <item>Bibliothèque. Discothèque.</item>
+                <item>Naissances. Décès.</item>
+                <item>Cotisations.</item>
+              </list>
+            </div>
+          </div>
+          <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
+            BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
+            postal 160-31</fw>
+          <div type="section">
+            <pb n="2"/>
+            <fw type="header">31<hi rend="superscript">e</hi> Année. — N° 52 DÉCEMBRE 1951</fw>
+            <fw type="header">BULLETIN MENSUEL DE L'UNION DES AVEUGLES DE GUERRE</fw>
+            <head type="section" rend="align(center)" xml:id="h3">SOUHAITS</head>
+            <p>En toute objectivité il ne faut pas se plaindre, en tant qu'Aveugles de Guerre, de
+              l'année qui vient de s'écouler. Bien qu'à l'heure où nous écrivons ces lignes le
+              budget des Anciens Combattants ne soit pas encore voté, nous pouvons tous croire qu'au
+                1<hi rend="superscript">er</hi> janvier 1952 notre situation matérielle sera
+              nettement améliorée.</p>
+            <p>Comme premier souhait nous dirons que la monnaie française doit rester au moins
+              stable si elle ne peut s'améliorer, afin que tous les pauvres diables — dont nous
+              sommes — ne subissent pas un sort cruel comme cela s'est toujours produit au cours de
+              l'histoire.</p>
+            <p>D'autre part, beaucoup de Français s'imaginent, peut-être avec quelques raisons, que
+              les dangers de guerre sont moindres qu'il y a un an. Sans oublier que la Paix sur la
+              terre est aujourd'hui plus que jamais indivisible et que malheureusement le sang
+              français coule en Indochine et en Corée, le sentiment et la raison peuvent faire
+              croire qu'une Paix totale pourrait être instaurée et organisée en 1952. C'est là
+              certainement le vœu que nous-mêmes, avec tous les Anciens Combattants, voudrions voir
+              se réaliser.</p>
+            <p>Il nous reste à souhaiter selon l'aimable tradition, une bonne année nouvelle à tous
+              les Aveugles de Guerre et à leur famille, aux veuves que beaucoup d'entre nous ont
+              laissées, à tous les amis de notre Association et particulièrement aux membres du
+              Comité d'action.</p>
+            <p>H. IZAAC.</p>
+            <pb n="3"/>
+            <note type="foliation">— 3 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h4">PENSIONS L'ALLOCATION</head>
+            <p>L'allocation 8 a été votée le mardi 27 novembre par l'Assemblée Nationale, lors de la
+              discussion du budget des Anciens Combattants.</p>
+            <p>Nous faisions prévoir le fait dans notre dernier bulletin, où nous annoncions la
+              promesse qui nous avait été donnée par M. Temple, notre Ministre, de réaliser en
+              faveur d'une catégorie de très grands mutilés une amélioration sensible de leur
+              sort.</p>
+            <p>Nous devons donc nous réjouir de ce que cette nouvelle allocation, qui doit nous
+              permettre de reconquérir un peu de liberté, soit accordée par l'Assemblée Nationale et
+              le sera certainement par le Conseil de la République. Sans doute eussions-nous préféré
+              en voir le montant fixé à 150.000 francs; comme nous l'avions demandé, alors qu'il a
+              été ramené à 100.000 francs; cependant, en raison des difficultés que rencontrent les
+              différents budgets dans leur établissement à l'heure actuelle, nous pouvons nous
+              estimer satisfaits.</p>
+            <p>Notre joie aurait été complète si nous avions vu le Parlement voter exactement ce
+              que, d'accord avec le Comité d'Entente, il avait été décidé, c'est-à-dire une
+              allocation qui soit au bénéfice de ceux qui ont véritablement besoin d'une tierce
+              personne, et nous avons mentionné très exactement les catégories qui étaient les
+              suivantes : aveugles, amputés de deux bras au-dessus du coude, les amputés des deux
+              cuisses et les paraplégiques.</p>
+            <p>Il n'y avait aucune confusion, et c'était bien une supercatégorie de grands blessés
+              qu'on devait établir.</p>
+            <p>Or, qu'avons-nous vu voter ? Une allocation en faveur des aveugles, puis des amputés
+              doubles, ou amputés des deux membres, paraplégiques, ce qui constitue un élargissement
+              très sensible de cette catégorie. Loin de nous de dire que des blessés comme nous
+              venons d'indiquer ne sont pas sérieusement touchés, néanmoins, l'allocation 8 perd, de
+              ce fait, une grande partie de sa signification, car selon le dire même de certains
+              intéressés, il y a un bon nombre de bénéficiaires qui, heureusement pour eux, n'ont
+              pas le handicap total qui était déterminé par le projet initial.</p>
+            <p>Et puis, chose absolument surprenante, nous trouvons dans le dernier alinéa du projet
+              une clause qui exclut du bénéfice de l'allocation 8 les double article 18,
+              c'est-à-dire nos camarades bi-manchots. Ceci est tout simplement monstrueux. Qui a pu
+              remanier ainsi le texte adopté par le Comité, accepté par M. le Ministre et M. le
+              Président du Conseil, texte qui nous fut lu lors de la première entrevue au Minis-<pb
+                n="4" break="no"/>
+              <note type="foliation">— 4 —</note>tère et que nous avons retrouvé complètement
+              défiguré au moment de l'application ? Nous le demandons et personne ne sait.</p>
+            <p>Nous avons protesté auprès de M. Temple à l'audience du 29 novembre, et celui-ci,
+              convaincu par notre argument, accepte de soutenir un amendement qui serait déposé au
+              Conseil de la République, lors du budget des anciens combattants.</p>
+            <p>Bien entendu, nous avons demandé à notre ami Jézéquel de soutenir cet amendement qui
+              tend tout simplement à supprimer l'alinéa qui refuse l'allocation 8 à ceux d'entre
+              nous qui nous sont les plus chers, et nous pensons bien qu'au Luxembourg on se rendra
+              aux arguments que présentera notre ami.</p>
+            <p>Nous avons donc l'allocation 8, mais pourquoi faut-il qu'il y ait cette ombre au
+              tableau qui nous empêche de nous réjouir pleinement de l'aboutissement d'efforts
+              depuis si longtemps soutenus et qui devaient marquer d'une façon précise la place que
+              nous et quelques autres camarades, très grands mutilés, devons occuper dans la
+              hiérarchie de la blessure.</p>
+            <p>H. AMBLARD.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h5">LE COMITE D'ENTENTE CHEZ LE
+              MINISTRE DES ANCIENS COMBATTANTS</head>
+            <p>Le Comité d'Entente s'est réuni le 29 novembre.</p>
+            <p><hi rend="italic">Etaient présents</hi> : Adrien, Amblard, Bauduin, Delporte, Doby,
+              Duroueix, Gauriault, Izaac, Nouveau, Régnier, Robin.</p>
+            <p>La question à l'ordre du jour était l'allocation 8.</p>
+            <p>Les membres du Comité se sont étonnés de la façon dont était présenté le projet
+              d'allocation à l'Assemblée Nationale. Le bénéfice de cette allocation se trouvant
+              étendu à d'autres catégories que celles fixées précédemment et, d'autre part, les
+              double article 18 (ex-double article 10) ne sont pas compris parmi les
+              bénéficiaires.</p>
+            <p>Le Comité décide de demander immédiatement une audience à M. Temple, ce qui est
+              accordé. Les délégués se rendent au Ministère et font part de leur déception. M.
+              Temple promet aux délégués de soutenir devant le Conseil de la République un
+              amendement qui tendra à inclure les double article 18 parmi les bénéficiaires de la
+              nouvelle allocation.</p>
+            <pb n="5"/>
+            <note type="foliation">— 5 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h6">DECRET N° 51-1304 DU 13 NOVEMBRE
+              1951</head>
+            <p>portant constatation du coefficient de majoration devant être appliqué aux pensions
+              et accessoires de pensions des bénéficiaires du code des pensions militaires
+              d'invalidité et des victimes de la guerre.</p>
+            <p><hi rend="bold">ARTICLE PREMIER.</hi> — Le montant des pensions de guerre, des
+              majorations pour enfants, des allocations spéciales aux grands mutilés et aux grands
+              invalides, des indemnités de soins aux tuberculeux, des allocations spéciales aux
+              enfants infirmes, des pensions de veuves, des pensions d'ascendants, visées aux
+              articles 9, 16, 19, 20, 31, 41, 50 à 52, 72 à 74 du code des pensions militaires
+              d'invalidité et des victimes de la guerre, est majoré de 13 %.</p>
+            <p><hi rend="bold">ART. 2.</hi> — Cette majoration s'applique :</p>
+            <p>1° A compter du 10 septembre 1951, au montant des pensions, majorations et
+              accessoires visés à l'article premier, en vigueur depuis le 1<hi rend="superscript"
+                >er</hi> juillet 1951 ;</p>
+            <p>2° A compter du 25 décembre 1951, au montant desdites pensions et de leurs
+              accessoires qui, en application des articles 2 et 5 de la loi n° 51-632 du 24 mai
+              1951, devait entrer en vigueur à partir de cette date.</p>
+            <p>L'article premier indique donc que 13 % sont applicables sur le montant de nos
+              pensions et allocations dont le taux était fixé au 1<hi rend="superscript">er</hi>
+              juillet 1951.</p>
+            <p>L'article 2 dit également que 13 % d'augmentation sont octroyés aux pensions et
+              accessoires sur le montant des taux en vigueur au moment de la publication de la loi
+              du 24 mai. Or, ces taux étaient ceux fixés au 1<hi rend="superscript">er</hi> mars
+              dernier.</p>
+            <p>Il y aura certainement quelques complications pour le calcul des augmentations de
+              rappels, mais d'après ce décret, nous avons donc 13 % d'augmentation sur le taux au
+                1<hi rend="superscript">er</hi> juillet, puis 13 % sur les taux du 1<hi
+                rend="superscript">er</hi> mars.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h7">LA FORCLUSION</head>
+            <p>Nous avons signalé dans notre Bulletin de juillet les dispositions de la loi du 24
+              mai qui abolit (articles 16, 17 et 18) les conditions de délais en matière de pension
+              concernant les malades.</p>
+            <p>La circulaire d'application de cette loi étant parue, nous croyons bon de rappeler
+              que dorénavant, la forclusion quinquennale ne peut plus être opposée, les demandes de
+              pension ou de révision — quelle que soit la nature de l'infirmité ou la maladie ayant
+              entraîné l'invalidité ou le décès — sont recevables.</p>
+            <p>Les dispositions de la loi du 24 mai 1951 concernent les demandes <pb n="6"/>
+              <note type="foliation">— 6 —</note> de pension ou d'accessoires de pension ou de
+              révision pour aggravation, quelle que soit la date à laquelle remonte l'origine des
+              infirmités. Ces mesures ne concernent pas la prescription des arrérages et elles n'ont
+              pas pour effet de supprimer les délais de recours contentieux impartis devant les
+              juridictions de pensions. Comme nous l'avions dit, ces dispositions s'appliquent aux
+              accessoires de la pension et aux diverses modifications apportées au guide barème.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h8">LA FETE DU SOUVENIR</head>
+            <p>Dans la douceur d'un beau dimanche d'automne, le souvenir de l'armistice de 18 est
+              revenu une fois encore parmi nous. Si l'oubli a gagné du terrain au cours de ces
+              trente-trois dernières années, il n'a pu envahir le cœur de ceux qui ont vu souffrir
+              et mourir, ont souffert eux-mêmes et souffrent encore souvent de leurs blessures,
+              mais, au 11 novembre 1918, toute souffrance finissait ou semblait finir, c'est
+              pourquoi cette date reste une fête malgré tout le sang dont nous l'avons payée.</p>
+            <p>Les rangs des anciens s'éclaircissent chaque année et nous voyons s'opérer, au sein
+              de notre Union des Aveugles de Guerre, une relève sacrée ; fraternellement unis par la
+              même blessure, on sent en ce jour d'armistice qu'il n'y a plus de jeunes ou d'anciens,
+              ceux de 39-45, ceux d'Indochine ont rejoint moralement leurs aînés, tous ensemble
+              communient dans le culte du sol français.</p>
+            <p>Dès le matin, nous étions nombreux à l'Arc de Triomphe pour la minute de silence,
+              plus nombreux encore, nos camarades se groupaient dans l'après-midi avenue
+              Raymond-Poincaré, afin de s'associer au solennel hommage rendu au Maréchal Foch,
+              hommage des combattants au chef qui leur a donné la victoire. L'écho de cette
+              cérémonie porté par les ondes a pu venir jusqu'à vous quel que soit votre éloignement,
+              la présence du Chef de l'Etat y associait la Nation tout entière.</p>
+            <p>Notre délégation venait immédiatement derrière celle des anciens soldats de la France
+              d'Outre-Mer, arrivés à Paris la veille par avion, sur l'initiative de leur Ministre,
+              M. Jacquinot, et que le pays désirait particulièrement honorer en ce 11 Novembre. A
+              leur passage et au nôtre les applaudissements crépitaient nous montrant que le peuple
+              de Paris vibre toujours au rappel des heures glorieuses du passé.</p>
+            <p>Selon la tradition, pour terminer cette journée, un dîner amical réunit dans notre
+              maison de la rue Blanche, 120 convives et la plus franche gaieté ne cessa de régner.
+              Après que les membres du Bureau eurent remercié les camarades présents de leur
+              fidélité, la danse vint rappeler à tous que le 11 Novembre était réellement une
+              fête.</p>
+            <p>Edmond GUILLAM.</p>
+            <pb n="7"/>
+            <note type="foliation">— 7 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h9">VISITE DES COMBATTANTS
+              D'OUTRE-MER</head>
+            <p>A l'occasion de l'inauguration de la statue du Maréchal Foch, qui coïncidait avec les
+              fêtes du 11 novembre, l'U.F.A.C. avait convié un certain nombre de représentants,
+              anciens combattants, des associations d'Outre-Mer, à participer à ces cérémonies.</p>
+            <p>Ce fut là une preuve tangible de la fraternité qui unit nos frères d'Outre-Mer à ceux
+              de la Métropole et cette initiative a certainement eu le plus heureux effet en
+              resserrant — s'il en est besoin— les liens qui nous unissent à nos camarades des pays
+              lointains.</p>
+            <p>Ces diverses cérémonies eurent leur aboutissement dans un dîner qui fut réservé à ces
+              représentants à l'Union des Aveugles de Guerre, le jeudi 15 novembre.</p>
+            <p>M. Jacquinot, ministre de la France d'Outre-Mer et que nous ne pouvons oublier
+              d'avoir été notre ministre, présidait ce dîner, assisté de M. Chapron, son chef de
+              Cabinet, ainsi que de M. Marion, représentant M. Temple, retenu à son Ministère pour
+              remettre la cravate de Commandeur à M. Périès, directeur des Pensions.</p>
+            <p>Nous eûmes la joie d'avoir à l'Union quinze représentants, soit de l'A.O.F., soit du
+              Cameroun, soit de Madagascar. Nous n'avons pas consigné les paroles précises qui
+              furent prononcées à l'issue de ce dîner, cependant, nous avons été très touchés des
+              propos que les délégués de ces territoires d'Outre-Mer ont tenus. Le délégué du
+              Cameroun fut vraiment touchant lorsqu'il exprima sa joie et son émotion d'avoir été
+              reçu à Paris et d'avoir visité des lieux historiques.</p>
+            <p>Quant à celui de Madagascar, il nous frappa par la façon poétique avec laquelle il
+              s'exprima. Un proverbe malgache — a-t-il rappelé — dit que : on apprécie davantage la
+              lumière quand on est dans l'obscurité, et comme son camarade, il voulut bien déclarer
+              à quel point il ressentait la douceur d'être en France. Le délégué de l'A.O.F. affirma
+              que se trouver en France était être chez soi et devant les camarades de l'U.A.G. qui
+              étaient présents, ainsi que les membres du Bureau, il ajouta qu'il n'y avait qu'un
+              seul idéal dépourvu de tout esprit de couleur ou d'opinion ; l'amour de la patrie. Ces
+              paroles se concrétisèrent dans notre grande salle de réunion où nous nous retrouvâmes
+              pour écouter quelques mots d'Engrand, président de l'U.F.A.C., et de Jourdan, son
+              secrétaire général et où tous, d'un même cœur, chantèrent la <hi rend="italic"
+                >Marseillaise</hi> .</p>
+            <p>Nous pensons que de telles réunions sont bienfaisantes et réconfortantes pour ceux
+              qui placent tout leur espoir dans l'unité des anciens combattants de la France tout
+              entière.</p>
+            <pb n="8"/>
+            <note type="foliation">— 8 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h10">LA BRITISH LEGION ET
+              L'U.F.A.C.</head>
+            <p>Le 21 novembre, deux dirigeants de la British Legion, le colonel Crossfield et le
+              commandant Ritten-Smith, venaient prendre contact avec quelques dirigeants de
+              l'U.F.A.C. pour parler amicalement des relations existant entre les anciens
+              combattants français et britanniques.</p>
+            <p>A cette petite réunion prenaient part, du côté français : Engrand, président de
+              l'U.F.A.C., Jourdan, Debacq, Manet, Gentin et Amblard, de l'U.A.G.</p>
+            <p>Un large et fraternel échange de vues eut lieu ; il fut reconnu souhaitable de faire
+              apparaître — autant que les anciens combattants puissent le faire — les raisons qui
+              militent en faveur de la continuation d'un rapprochement franco-anglais et de
+              contribuer ainsi à une meilleure entente des peuples. Si la tâche est parfois
+              difficile, il faut néanmoins persévérer dans la voie de compréhension mutuelle afin
+              que des pays civilisés puissent donner un exemple au monde plongé dans le trouble et
+              l'anxiété.</p>
+            <p>Un dîner amical rassembla ensuite ces délégués au siège de la 2<hi rend="superscript"
+                >e</hi> D.B., où des toasts et des souhaits amicaux furent échangés.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h11">SECURITE SOCIALE</head>
+            <p>Nous sommes encore saisis de demandes de renseignements de camarades qui ne se sont
+              pas encore fait immatriculer à la Sécurité sociale. Ils ne bénéficient pas ainsi des
+              avantages des remboursements, aussi nous rappelons que tous nos camarades ont intérêt
+              à demander à être inscrits à la Sécurité sociale, en s'adressant à l'Office
+              départemental des Anciens Combattants de leur département. Cet organisme leur enverra
+              une demande de renseignements qu'ils devront retourner à cet Office.</p>
+            <p>Il est bien entendu que lorsqu'un camarade est immatriculé, sa femme et ses enfants à
+              charge peuvent bénéficier des remboursements de la Sécurité sociale, comme tout
+              citoyen salarié.</p>
+            <p>Il est dans l'intérêt de tous d'être immatriculé à la Sécurité sociale, en regrettant
+              que les victimes civiles ne puissent encore y avoir droit.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h12">LA PROPAGANDE EN AMERIQUE</head>
+            <p>Nous relevons dans le Bulletin de l'Association des Aveugles de Guerre Américains, un
+              article qui n'est pas dépourvu de piquant, signé L.-H. Greenwood, donnant son
+              impression sur certaines organisations qui sollicitent le public américain en faveur
+              des aveugles de guerre.</p>
+            <p>On voit que, là comme ailleurs, l'aveugle de guerre peut être exploité, et en ce qui
+              nous concerne, nous nous félicitons d'avoir pris nous-mêmes la direction d'une
+              propagande propre à nous procurer <pb n="9"/>
+              <note type="foliation">— 9 —</note> des ressources qui sont ensuite utilisées selon le
+              désir de nos assemblées.</p>
+            <p>Nous publions une grande partie de l'article de notre camarade américain que nous
+              avons traduit à l'intention de nos lecteurs qui, nous l'espérons, seront intéressés
+              par la question.</p>
+            <p>La moisson des agences privées, dont l'existence même est néfaste, aussi bien aux
+              aveugles qu'au public, ne semble pas être en régression.</p>
+            <p>Il est choquant de voir ces organisations « traire » le public de fonds pour
+              alimenter des œuvres qui, au mieux, ne sont que de pâles copies des activités déjà
+              établies.</p>
+            <p>Il apparaît qu'il y a un nombre croissant de personnes qui considèrent les aveugles
+              comme leur fonds de commerce. Sans aucun égard pour les aveugles, ces gens montent des
+              affaires et commencent à taper le monde. Armés de statistiques fantaisistes et la
+              rengaine de la « Nuit Eternelle », ces équipes douteuses demandent au citoyen
+              américain d'aider à fournir tout, allant du chien à la lunette noire.</p>
+            <p>Un grand nombre de ces officines ne se contentent pas de leur propre capacité de
+              profiter du désir universel d'aider les handicapés, ils éprouvent le besoin de
+              s'aboucher avec ce qu'on appelle des « leveurs de fonds » qui sont prêts, laissant de
+              côté tout scrupule, de lancer par téléphone une campagne pour solliciter ou même
+              opérer par chantage auprès d'un philanthrope.</p>
+            <p>Des mains de ces gens, l'aveugle ne peut attendre que peu de choses, peut-être une
+              chienne pleine, une vieille carte de Noël, ou la chance de déguster une glace avec un
+              maussade bénévole. Il risque toutefois de perdre de sa dignité — à moins qu'il n'ait
+              un pouvoir suffisant d'évasion.</p>
+            <p>Pour être équitable à l'égard des saines organisations qui s'occupent réellement du
+              bien-être des aveugles — et non du leur — il faudrait un contrôle de toutes les
+              entreprises typhlophiles.</p>
+            <p>H. A.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h13">LEGION D'HONNEUR</head>
+            <p>Nous avons eu le grand plaisir d'apprendre la promotion au grade de Commandeur dans
+              la Légion d'Honneur, de M. Périès, directeur des Pensions au Ministère des Anciens
+              Combattants.</p>
+            <p>M. Périès, qui est amputé de guerre (1914-1918) s'est toujours montré un ami des
+              grands invalides et nous nous réjouissons de cette promotion en lui exprimant nos plus
+              vives félicitations.</p>
+            <p>Nous avons relevé avec joie la nomination au grade de Chevalier dans la Légion
+              d'Honneur, de notre camarade Raymond Peyskens, à qui nous adressons nos bien vives
+              félicitations.</p>
+            <p>Nous félicitons notre camarade Marcel Prost qui vient d'être nommé Membre de la
+              Société des Auteurs et Compositeurs à Paris.</p>
+            <pb n="10"/>
+            <note type="foliation">— 10 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h14">DANS NOS SECTIONS</head>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h15">SECTION REGIONALE DE
+                SAVOIE-HAUTE-SAVOIE Journée des Cannes Blanches</head>
+              <p>Bien que le temps fut défavorable, la Journée du 14 octobre dernier a été un
+                succès, et bien que limité, ce succès a notablement renfloué la caisse de notre
+                Section et comme je vous l'ai laissé entendre lors de notre dernière assemblée
+                générale du 9 septembre dernier, une certaine somme sera réservée pour les veuves en
+                complément des versements faits par l'U.A.G.</p>
+              <p>Je veux remercier ici les camarades Pernod François, Letant, pour leur concours
+                dévoué et le résultat magnifique qu'ils ont obtenu. Je remercie également les
+                camarades Riau et Favier qui, n'ayant pu se rendre utile, ont versé une certaine
+                somme au profit de la Section. A tous, M. le Commandant Darrouzet, trésorier,
+                adresse ses vives et sincères félicitations.</p>
+              <p>Je profite de ce petit compte rendu pour adresser à chacun des membres de la
+                Section, ainsi qu'à leur famille, mes vœux les meilleurs pour 1952.</p>
+              <p>Louis FINET.</p>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h16">NECROLOGIE</head>
+            <p>Nous apprenons avec regret le décès de notre camarade Fonchy, président de notre
+              Section régionale de Limoges.</p>
+            <p>Il avait pris la direction de ce groupement à la suite de la disparition de notre
+              camarade Lagarde, en 1939, et dans des circonstances difficiles. Pendant la guerre, il
+              s'était employé à assurer le ravitaillement de ses camarades.</p>
+            <p>Avec lui, nous avons récemment fait un effort pour redonner de la vigueur à sa
+              section et la réunion de Limoges, en juin dernier, nous avait rempli de plaisir et
+              d'espoir.</p>
+            <p>Fonchy nous avait fait savoir qu'il avait l'intention de se rendre à la réunion des
+              présidents de notre Section en décembre, et voilà que la mort le fauche d'une façon
+              subite. Nous sommes désolés de la disparition de ce camarade et nous exprimons à Mme
+              Fonchy, ainsi qu'à ses enfants, nos plus vives condoléances.</p>
+            <pb n="11"/>
+            <note type="foliation">— 11 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h17">BIBLIOTHÈQUE</head>
+            <list>
+              <head rend="align(center)">ROMANS</head>
+              <item>627. Delamare (George). — <hi rend="italic">Dans l'ombre de Mayerling</hi>
+                (histoire romancée), 5 vol. ampl.</item>
+              <item>628. Zweig (Stéphan). — <hi rend="italic">La Pitié dangereuse</hi> , 10 vol.,
+                ampl.</item>
+              <item>629. Wallace (Edgar). — <hi rend="italic">La Porte aux sept serrures</hi> (roman
+                policier) (Don du Livre de l'Aveugle), 8 vol., abr.</item>
+            </list>
+            <list>
+              <head rend="align(center)">HISTOIRE</head>
+              <item>3233. Lavisse (Ernest). — <hi rend="italic">Etudes sur l'Histoire de Prusse</hi>
+                , 7 vol., abr.</item>
+              <item>3234. Droz (J.). — <hi rend="italic">Histoire de l'Allemagne</hi> (Dons du Livre
+                de l'Aveugle), 3 vol., abr.</item>
+            </list>
+            <list>
+              <head type="section" rend="align(center)">VOYAGES</head>
+              <item>3411. Capitaine Lacroix. — <hi rend="italic">Les derniers grands voiliers</hi> ,
+                9 vol., ampl.</item>
+              <item>3407. Franck-Liotard (A.). — <hi rend="italic">L'expédition en Terre Adélie</hi>
+                (1949-1951), 2 vol., ampl.</item>
+            </list>
+            <list>
+              <head rend="align(center)">OUVRAGES SUR LES AVEUGLES</head>
+              <item>2699. Pierre-Henri. —La Vie des Aveugles, 3 vol., ampl.</item>
+            </list>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h18">LES LECTURES PAR LE DISQUE</head>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h19">DISTRIBUTION DES DISQUES «
+                MICROSILLON »</head>
+              <p>Les jours de distribution des disques « Microsillon » pour les camarades de la
+                région parisienne, sont fixés désormais les <hi rend="italic">mardi</hi> et <hi
+                  rend="italic">vendredi</hi> , de 14 h. à 17 heures, 3<hi rend="superscript">e</hi>
+                étage.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h20">ELECTROPHONES « MICROSILLON
+                »</head>
+              <p>La vente des deux premières séries d'électrophones « Microsillon » est terminée. La
+                troisième série est en cours de fabrication et sera livrable en janvier 1952.</p>
+              <p>Par suite des hausses récentes dans le matériel électrique nécessaire à
+                l'équipement de ces appareils, le prix de 15.000 francs est porté dorénavant à
+                17.000 francs.</p>
+              <p>Les camarades qui nous ont passé commande avant le 1<hi rend="superscript">er</hi>
+                octobre, et qui n'ont pas acquitté le montant après réception de notre avis, ne
+                pourront pas bénéficier de l'ancien prix.</p>
+              <pb n="12"/>
+              <note type="foliation">— 12 —</note>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h21">PETITS AVIS</head>
+            <p>Les camarades nés dans les Pyrénées-Orientales sont priés de se faire connaître.</p>
+            <p>ECHANGERAIS appartement, 4 belles pièces, plein centre de Paris (Arts-et-Métiers)
+              contre pavillon 3-4 pièces avec jardin, Midi de préférence, région Pau. Ecrire au
+              camarade P. Buonsolazzi, 16, rue de Montmorency, Paris (3°).</p>
+            <p>A VENDRE. Dans bonne maison de deux étages, 2 appartements en copropriété, bon état,
+              eau, gaz, électricité, dont un de 3 pièces, 1<hi rend="superscript">er</hi> étage,
+              l’autre de 2 pièces rez-de-chaussée. Un appartement libre, prix pour l’ensemble :
+              550.000 fr. Proximité car et train. Ecrire : Mme Dediego, 5, rue Gabriel-Péri,
+              L’Arbresle (Rhône).</p>
+            <p>A VENDRE. Accordéon Mauglin, 5 rangées de 20 basses, 4 voix, 4 registres, 1947, en
+              bon état. Prix : 60.000. S’adresser : Mme Michel, 185, rue de Vaugirard, Paris.</p>
+            <p>PRENDRAIS aveugle de guerre en pension. Ecrire : Mme Mignot, à Passy-sur-Marne par
+              Jaulgonne (Aisne).</p>
+            <p>PRENDRAIS aveugle de guerre en pension. Ecrire : Mme Dieudonné, 8, rue des
+              Bouches-de-Perthes, Reims (Marne).</p>
+            <p>l’égal des vins de Porto, buvez un apéritif bien français, Vins de Rives Saltes
+              garantis naturels Cam del Ray 21 degrés ou Champ du Roy, en fûts ou bonbonnes, en
+              casiers de 12 ou 15 ou 24 litres. Ces derniers, franco de toutes taxes, emballages
+              perdus. Ecrire : Camarade Toutain, représentant, Grande-Rue, Briouze (Orne).</p>
+            <p>
+              <hi rend="italic">Du camarade A. Lacotas, représentant Azerat (Dordogne), 1<hi
+                  rend="superscript">er</hi> décembre 1951 :</hi>
+            </p>
+            <p>Je remercie en bloc les nombreux camarades qui m’ont fait confiance pour leurs achats
+              de vins.</p>
+            <p>A ceux qui m’ont questionné sur la qualité des vins, je réponds que les expéditions
+              sont faites en congé d’origine avec garantie de degrés et qu’il n’est pas possible de
+              donner de meilleures assurances.</p>
+            <p>Question paiement, je le regrette, mais étant donné qu’elle consent ses plus bas
+              prix, la Maison est tenue de faire contre remboursement pour ne pas s’exposer à des
+              retards de règlement.</p>
+            <p>Pour éviter tout malentendu, je saurais gré aux camarades de bien préciser les
+              conditions d’achat dans leurs lettres de commandes. Exemple : une demi-barrique vin
+              rouge Parsac-Saint-Emilion 11°, 1950, à 87 fr. le litre nu, fût consigné en sus, port
+              dû. Contre remboursement.</p>
+            <p>Dans le précédent Bulletin, il fallait lire : vins rouges A. C., récolte 1950.</p>
+            <p>Bordeaux supérieur 12°, ou Parsac-Saint-Emilion 11° ou Montagne-<pb n="13" break="no"/>
+              <note type="foliation">— 13 —</note>Saint-Emilion 11°, ou Médoc 11°, litre nu 87 fr.,
+              tous droits, taxe unique forfaitaire compris, expédition barrique de 225 litres ou
+              demie, bon logement, consigne en sus, départ, paiement contre remboursement.
+              Étiquettes fournies seulement sur demande à raison de deux francs l'unité.</p>
+            <p>Pour Paris et banlieue, la maison fait périodiquement des expéditions sur wagons
+              complets, réduisant ainsi le coût du port.</p>
+            <p>Le camarade Jandot peut fournir le catalogue braille de la bibliothèque de l'A.V.H.
+              Romans : ouvrages de Philosophie, Poésie, Théologie, Géographie, Voyages, Mémoires,
+              Souvenirs, Correspondance, Histoire, Guerre 1914-18, Histoire de France, Histoire
+              générale, Biographie historique, Questions historiques, Histoire religieuse, Manuels
+              d'histoire, Sélection sur demande par chapitre ou par auteur. Liste des auteurs sur
+              demande.</p>
+            <p>Ecrire en braille de préférence, Eugène Jandot, Saint-André-les-Alpes
+              (Basses-Alpes).</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h22">NAISSANCES</head>
+            <p>
+              <hi rend="italic">Nous apprenons la naissance de :</hi>
+            </p>
+            <p>Joëlle, fille de notre camarade René Pernod, de Bellegarde (Ain), le 3 novembre
+              1951.</p>
+            <p>Christian, fils de notre camarade Marius Tailpied, de Carrouges (Orne), le 28 octobre
+              1951.</p>
+            <p>Alain, petit-fils de notre camarade Paul Bois d'Eaubonne (Seine-et-Oise), le 6
+              novembre 1951 (fils de Roxane).</p>
+            <p>Liliane, petite-fille de notre camarade Alfred Ledroit, d'Angers (Maine-et-Loire),
+              novembre 1951.</p>
+            <p>A nos camarades, nous adressons nos plus vives félicitations et nos vœux de
+              prospérité aux bébés.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h23">DECES</head>
+            <p>
+              <hi rend="italic">Nous avons à déplorer le décès de nos camarades :</hi>
+            </p>
+            <p>Benoît Tavernier, de Torcieu (Ain), le 26 octobre 1951.</p>
+            <p>Louis Garcelon, de Paris, le 16 novembre 1951.</p>
+            <p>Robert Gautier, de Sours (Eure-et-Loir), le 19 novembre 1951.</p>
+            <p>Joseph Junot, de Le Col-Augan (Morbihan), le 30 juillet 1951.</p>
+            <p>Maximilien Garnier, de Cherbourg (Manche), le 17 novembre 1951.</p>
+            <p>Jean Redonnet, de Cierp (Haute-Garonne), le 19 novembre 1951.</p>
+            <p>Jean Mariotti, d'Argelès - sur - Mer (Pyrénées - Orientales), le 30 octobre 1951.</p>
+            <pb n="14"/>
+            <note type="foliation">— 14 —</note>
+            <p>Auguste Leblond, de Deville-les-Rouen (Seine-Inférieure), novembre 1951.</p>
+            <p>Martial Fonchy, de Limoges (Haute-Vienne), le 26 novembre 1951.</p>
+            <p>
+              <hi rend="italic">Ont été atteints dans leurs affections, nos camarades :</hi>
+            </p>
+            <p>Marius Bicheron, de Mazargues-Marseille (Bouches-du-Rhône), sa femme, novembre
+              1951.</p>
+            <p>Firmin Gary, de Millau (Aveyron), sa femme, le 21 octobre 1951.</p>
+            <p>Louis Loulergue, de Felletin (Creuse), sa mère, le 10 octobre 1951.</p>
+            <p>Nous exprimons aux familles éprouvées notre affectueuse sympathie.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h24">COTISATIONS</head>
+            <p>Nous demandons à nos camarades de bien vouloir s’acquitter le plus rapidement
+              possible du paiement de leur <hi rend="italic">cotisation pour l’année</hi> 1952. <hi
+                rend="italic">Cette cotisation est fixée à 200 francs.</hi></p>
+            <p>Les camarades inscrits à la Caisse de Prévoyance qui auraient négligé de nous envoyer
+              leur règlement au 11 novembre, comme prévu, voudront bien se mettre à jour dès que
+              possible pour ne pas faire perdre aux bénéficiaires le bénéfice de l’allocation au
+              décès.</p>
+            <p>
+              <hi rend="italic">Ne pas omettre de donner le détail du versement au dos du mandat
+                pour éviter toute erreur dans l’affectation des sommes envoyées.</hi>
+            </p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h25">COTISATIONS ORDINAIRES (200
+              francs) Reçues du 1<hi rend="superscript">er</hi> novembre au 30 novembre 1951
+              inclus</head>
+            <p>Albert Henri, Albert Victor, Alix Frédéric, Angel Louis, Ardhuin Eugène, Arhuro
+              Alfred, Atlani Lucien, Aubert Alfred, Aubin Paul, Aumasson Léon, Azéma Joseph,
+              Bachelet Clodomir, Balansa Joseph, Barbet Paul, Barbier Jean-Marcellin, Barrat
+              Prosper, Barthélémy Etienne, Bastion Antoine, Baudoin Victor, Beaubras Paul, Beaudufe
+              Simon, Becker Augustin, Becker René, Béguin Irénée, Benoît Edouard, Berlemont Félix,
+              Berlinghiéri Louis, Bernard Michel, Berrie Célectin, Bertrand Fernand, Bertrand
+              Marcellin, Bescond Pierre, Bignon Georges, Billoud Louis, Blanchet Bernard, Blanpain
+              Germain, Bloch Charles, Bobon Victor, Boehrer Charles, Bompuis Marc, Boucher Emile,
+              Bouillard Léonard, Boulert Romain, Bourdon Louis, Bouvet Joseph, Boyenval Fleury,
+              Brioul Julien, Briez Marcel, Brinon Raoul, Bucaille Michel, Buckel Georges, Buizza
+              Joseph, Buonsolazzi Pierre, Burgard Hippolyte, Busquet, Buy Benoît, Calmès Firmin,
+              Canler Jean, Cantarel Firmin, Cartoux Elie, Catoire Marcel, <pb n="15"/>
+              <note type="foliation">— 15 —</note> Ceysson Aimé, Chatillon Marcel, Chambost
+              J.-Marie, Chapouille Joseph, Chaput Robert, Chabronnel Emile, Chardon René, Charles
+              Henri, Charrière Stéphane, Chavestelon Antoine, Cholau Marcel, Chomarat Jean, Chusseau
+              Clément, Coat Jacques, Cochet Victor, Collenille Maurice, Colombat Charles, Colombel
+              Maurice, Combarre Charles, Conan Albert, Contoux François, Corbel Yves, Couesnon René,
+              Coupez René, Courtand Georges, Cressent Jules, Crozon François, Cullet Jean, David
+              Joseph, Declereq Jules, Delage Gaston, Delmas Georges, Delmas Louis, De Moya Honoré,
+              Dentroux Joseph, De Roose Georges, Desigaud Claudius, Desseignes Charles, Domenger
+              Pierre, Doré Léon, Dubost Pierre, Duchamp Jules, Dufourg Jean, Dupont Julien, Dupuy
+              Marius, Duquenne Gaëtan, Dussaud Ismel,</p>
+            <p>Epstein Abraham, Equerre Henri, Escala Jacques, Fabre Irénée, Fabre Lucien, Fagnon
+              Léon, Faucon Louis, Favereau Maurice, Ferbos Paul, Ferezou Gabriel, Ferrari Louis,
+              Feugray Joseph, Feutre Louis, Fillère Félix, Fillonneau Victor, Fonchy Martial,
+              Fournier Urbain, Fraisse Emmanuel, François Maurice, Frapsauce Alexandre, Fraysse
+              élix, Fusilier Joseph, Gagner Delphin, Gallard Pierre, Garrec Jean, Gatillon Eugène,
+              Gauthier Auguste, Gerbod Camille, Germa Fernand, Gillot Ghislain, Giloux Paul, Ginder
+              Henri, Gironnet Odilon, Girou Auguste, Glorieux Adolphe, Gomy Georges, Graff Robert,
+              Grattepain Albert, Gréard Henri, Grobi Jean, Grossemy Georges, Gruner Jean, Guérin
+              Gaston, Guihard Louis, Guilhot Elie, Guillemin Marcel, Gillet Louis, Guth Désiré,
+              Guyot André, Hadot Gaston, Harter Paul, Hébert Georges, Hennebiceq René, Huet Francis,
+              Huet Henri, Izembard Ernest, Jeannin René, Johannsen Raymond, Jonchier Claude, Josse
+              Vincent, Joudrain André, Kerangall Vincent, Kalfous Albert, Kalitka Raymond, Karli
+              Charles, Kold Alfred, Laclau Joseph, Lafay Antoine, Lamy Ernest, Lancieux J.-Baptiste,
+              Langel Jean, Laporte Guy, Lapôtre Léon, Lappe Pierre, Larber Vincent, Laurent Jean,
+              Lebard Jean, Le Barzic Ernest, Leblanc Alfred, Leblond Maurice, Lebrun Georges, Le
+              Carret Alphonse, Le Coq André, Ledez J.-B., Ledieu Louis, Lefelvre Georges, Le Gleau
+              Furey, Le Hetet Emile, Lelée Emile, Lembeye Jean, Lemerle Alphonse, Le Mire Ernest, Le
+              Nahuec Jean, Lenfant Emile, Lennoz Grattin-Louis, Leroy Alfred, Lesage Jean, Le Serrec
+              Yves, Leuzy René, Leveau Désiré, Leveau Robert, Lévy Mimoun, L'Hermitte Jean, Liénart
+              Charles, Liotaud Jean-Baptiste, Loizeau Armand, Loquin Eugène, Loulergue Louis, Luc
+              Julien, Mangard Maximin, Marceau Armand, Marchal Charles, Marchand Désiré, Marchand
+              Paul, Marceau Armand.</p>
+            <p>Martin Louis, Martin Marcel, Martin Roger, Massot Alfred, Mauconduit Joseph, Maurin
+              Raymond, Médard Maurice, Metzger Léon, Michel Achille, Miquellis Eugène, Molinié
+              Bernard, Mondoloni Pierre, Monnier Félix, Montellier Francisque, Morand Henri, Moricel
+              Constant, Morin Albert, Morizet Charles, Moteau Jean, Moulard Kléber, Moulin Emile,
+              N'Doye Oumar, Nicodème Jules, Nicolas François, Nicomette Arthur, Niess Richer,
+              Noirjean Charles, Obitz Adrien, Oceis Emile, Padellec Hippolyte, Padois François,
+              Paillisse Aimé, <pb n="16"/>
+              <note type="foliation">— 16 —</note> Pasquier Alexandre, Mme Patin Yvonne, Peltier
+              Oscar, Penin Georges, Pérot Jean, Perret Claudius, Perrin Antoine, Passerieu Aimé,
+              Pelletier Alix, Perrot Michel, Petit Adrien, Petit Jacques, Petit Joseph, Philippe
+              Louis, Pierre Maurice, Pinaquy Clément, Plateau André, Poirson Georges, Portebois
+              Joseph, Polette Louis, Potereau Jean, Poubane Pierre, Préot Alfred, Quinet Maxence,
+              Radet Robert, Rain, Raphel Marcellin, Rasèle Edouard, Raveleau Marcel, Régnier Pierre,
+              Rémy Jules, Renaud Charles, Renaud Charles, Riotté André, Ristori Antoine, Rivemale
+              Joseph, Robinet Jean, Roche Abel, Rochet Philippe, Rochette Alexandre, Roget
+              Alexandre, Rolland Pierre, Rost Ernest, Rosse Alfred, Roussigne Joseph, Roux Louis,
+              Royneau Alfred, Ruffenach Eugène, Ruiz Pierre, Ruppert Robert, Sabier Richard, Salaun
+              Victor, Salles Auguste, Samuel J.-Marie, Schambion Robert, Scherrer Léon, Schœttel
+              Alexandre, Sciellour François, Scotto di Rinaldi Dominique, Seingrist François, Serre
+              Léon, Serret Léon, Sidos Meslier, Simon Joseph, Sindt François, Spenle Robert, Storme
+              Charles, Suscillon Alfred, Teissier Henri, Terras Jean, Théodule Paul, Thiberge
+              Gustave, Toudic Jean, Tourres Simon, Tremège Emile, Trubert Abel.</p>
+            <p>Vachon Louis, Valdant Paul, Mme Vandevelde Aimée, Vasseur Désiré, Vaxelaire Lucien,
+              Verdelet, Vernet Maurice, Viard-Gaudin maire, Vidil Victor, Viguier Paul, Volat
+              Gilbert, Waigel Albert, Warin Louis.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h26">COTISATIONS CAISSE PREVOYANCE
+              Reçues du 1<hi rend="superscript">er</hi> octobre au 30 octobre 1951 inclus</head>
+            <p>Alaux Jean 500, Albert Henri 500, Albert Victor 500, Alibert Fernand 400, Alix
+              Frédéric 400, Almey André 500, Angel Louis 500, Arthuin Eugène 275, Arhuro Alfred 500,
+              Artel François 500, Atlani Lucien 275, Aubrt Alfred 400, Aubin Paul 500, Aumasson Léon
+              500, Aumont Victor 500, Bachelet Clodomir 400, Bakour Ismaël 500, Barbier
+              Jean-Marcellin 500, Baretge Laurent 500, Baron François 500, Barrat Prosper 500,
+              Barrey Charles 500, Barthélemy Etienne 500, Bastion Antoine 500, Baudoin Victor 500,
+              Bazas Jean 500, Beaubras Paul 500, Beancourt 500, Beaudufe Simon 500, Becker René 500,
+              Beguin Irénée 500, Benoit Edouard 500, Berlemont Félix 500, Berrie Célestin 400,
+              Besset Jules 500, Bezard Henri 500, Bicheron Marius 500, Bignon Georges 500, Billoud
+              Louis 500, Biray Marcel 500, Blanchet Bernard 275, Blanpain Germain, 325, Bloch
+              Charles 400, Bompuiss Marc 400, Bonnichon Auguste 500, Boucher Emile 500, Bouillard
+              Léonard 500, Boulert Romain 500, Bouvet Joseph 500, Boyenval Fleury 500, Brioul Julien
+              400, Briez Marcel 500, Briffaut Julien 500, Brinon Raoul 500, Broutin Ernest 500, Brun
+              Joseph 500, Buckel Georges 500, Buizza Joseph 275, Buy Benoit 500, Calmes Firmin 500,
+              Cantarel Fir-<pb n="17" break="no"/>
+              <note type="foliation">— 17 —</note>min 500, Capitaine Eugène 500, Caron Germain 500,
+              Cartoux Elie 500, Chatillon Marcel 400, Chalendar Adrien 500, Chambost J.-Marie 500,
+              Chanut Charles 500, Chapouillie Joseph 500, Charbonnel Emile 500, Chardon René 400,
+              Charles Henri 500, Charrier Paul 500, Charrière Stéphane 500, Chavastelon Antoine 500,
+              Chenenaille Adrien 500, Cholau Marcel 500, Chomarat Jean 500, Chupin Jean 500,
+              Chusseau Clément 500, Cladier Charles 500, Clairet Alcide 500, Coat Jacques 500,
+              Cochet Victor 500, Coignoux Hippolyte 500, Colleuille Maurice 500, Colombat Charles
+              500, Combarre Charles 500, Conan Albert 500, Coniat Edouard 500, Corbel Yves 500,
+              Cornet Joseph 500, Cordier Ernest 500, Couesnon René 500, Coupez Henri 500, Cressent
+              Jules 500, Crozon François 500, Cullet Jean 500, Declercq Jules 500, Decogne Louis
+              500, Delacourt Joseph 500, Delafosse 500, Delage 400, Delmas Georges 500, Delmas Louis
+              500, Dentroux Joseph 500, Desigaud Claudius 500, Despinardes Jules 500, Desseignes
+              Charles 500, Detoc Victor 500, Domenger Pierre 500, Dore Léon 500, Dormont André 400,
+              Dubost Pierre 500, Debreuil Olivier 500, Duchamp Jules 500, Duche Jules 500, Dufour
+              Jean 500, Dufourc Pierre 400, Dufourg Jean 500, Dupont Julien 400, Dupuy Marius 500,
+              Durand Paul 500, Dussaud Ismel 500, Dutaud Emile 500, Emo Emile 500, Epstein Abraham
+              400, Equerre Henri 400, Erb Jules 500, Evrat Louis 500, Fabre Irénée 500, Fagnon Léon
+              500, Farcy Georges 400, Faucon Louis 400, Fauconnet Victor 500, Favereau Maurice 500,
+              Favret René 500, Feugray Joseph 325, Feutre Louis 500, Fonchy Martial 500, Fourcade
+              J.-Marie 500, Fourment Emile 400, Fournier Urbain 500, Fraisse Emmanuel 500, François
+              Maurice 500, Trapsauce Alexandre 400, Fraysse Félix 500, Freidinger Georges 500,
+              Gaetti Séraphin 500, Gagner Delphin 500, Gallard Pierre 400, Gambert François 500,
+              Garrec Jean 500, Gatillon Eugène 500, Gauch Victor 500, Gautier Alexandre 500,
+              Gauthier Auguste 500, Gauthier Edmond 400, Germa Fernand 500, Gillot Ghislain 400,
+              Giloux Paul 500, Ginder Henri 400, Gironnet Odilon 500, Girou Auguste 500, Glorieux
+              Adolphe 500, Graglia Joseph 500, Grand Albert 400, Grattepain Albert 500, Grcard Henri
+              500, Gresset Joseph 500, Grobi Jean 500, Guérin Gaston 500, Guihard Louis 500, Guilhot
+              Elie 500, Guillemin Marcel 500, Guillet Henri 500, Gillet Louis 500, Guillot Georges
+              500, Guillou Louis 500, Guth Désiré 500, Guy Louis, 500.</p>
+            <p>Hachez Eugène 500, Hadot Gaston 500, Harter Paul 500, Hébert Georges 500, Hebreard
+              Louis 500, Hennebicq René 400, Herbet Fernand 500, Hubert Georges 500, Huet Francis
+              500, Huet Henri 500, Izembard Ernest 500, Jaffoi Fernand 500, Jannot Joseph 400,
+              Jeannin René 500, Jezequel Yves 500, Johannsen Raymond 500, Josse Vincent 500,
+              Jouquelaird Camille 500, Jourdain Robert 500, Jumqua J.-Marie 500, Kerangall Vincent
+              500 Kolb Alfred 500, Caclau Joseph 500, Lacour Laurent 500, Laine Louis 450, Lallemant
+              Georges 500, Lallemant Joseph 500, Lamy Ernest 500, Lanciaux J.-Baptiste 500, Lancon
+              Horace 500, Langel Jean 500, Lansquenet Emile 500, Lapotre Léon 500, Lappe Pierre 500,
+              Lardans Gaston 500, Larde 500, Larher <pb n="18"/>
+              <note type="foliation">— 18 —</note> Vincent 500, Launay Raphaël 500, Laurent Jean
+              500, Le Barzie Ernest 500, Leblanc Alfred 500, Leblond Maurice 500, Le Borgne Jean
+              500, Le Borgne Laurent 500, Lebrun Georges 500, Le Callonnec Pierre 500, Le Carret
+              Alphonse 500, Lecomte Fernand 500, Lécuyer Clovis 500, Le Dain Joseph 500, Ledieu
+              Louis 500, Lefelvre Georges, 500, Léger Jules 500, Le Hetet Emile 500, Le Lann
+              François 400, Lelée Emile 500, Lemerle Alphonse 500, Le Mire Ernest 500, Le Nahuec
+              Jean 500, Lenfant Emile 500, Lenglare Léon 400, Lennoz Grattin Louis 500, Le Roux
+              J.-Jacques 500, Leroy Alfred 500, Lesage Jean 500, Le Serrec Yves 500, Letellier
+              Michel 500, Leuzy René 500, Leveau Désiré 500, Leveau Robert 400, Mimoun Lévy 500,
+              L'Hermitte Jean 500, Lissillour Isidore 500, Loizeau Armand 500, Loquin Eugène 400,
+              Louesdon Gabriel 500, Loulergue Louis 500, Luc Julien 400, Lutz Victor 500, Marceau
+              Armand 500, Marchal Charles 500, Marchand Désiré 400, Marchand Paul 500, Marceau Armnd
+              500, Maros François 500, Martin Louis 500, Martin Marcel 500, Martin Paul 500, Martin
+              Pierre 500, Martin Roger 550, Massaly Henri 500, Masse Jean 400, Massot Alfred 500,
+              Mauconduit Joseph 500, Médard Maurice 400, Michel Achille 500, Milhas Abel 500,
+              Molinie Bernard 500, Monnier Félix 500, Monsch Lucien 500, Montfaucon François 500,
+              Morand Henri 500, Moret Marcel 500, Moriel Constant 500, Morin Albert 500, Morizet
+              Charles 500, Moteau Jean 500, Moulin Emile 500, Mousty Jean 500, Nicolas François 500,
+              Nicomette Arthur 500, Noé Eugène 500, Noirjean Charles 500, Obitz Adrien 500, Oecis
+              Emile 500, Padellec Hippolyte 500, Padois François 500, Pagenel Albert 500, Paget
+              Maxime 400, Paillisse Aimé 500, Pardanaud Jules 500, Pasquier Alexandre 500, Peltier
+              Oscar 500, Penin Georges 400, Perot Jean 500, Perret Claudius 500, Perrin Antoine 500,
+              Passerieu Aimé 500, Pelletier Alix 500, Perroux Lucien 500, Petit Adrien 500, Petit
+              Jacques 500, Pierre Maurice 500, Pinardon Joseph 500, Plateau André 500, Poirson
+              Georges 500, Portebois Joseph 500, Pote-reau Jean 500, Poubane Pierre 500, Pousse
+              Joseph 500, Prune Arthur 500, Quehen Antoine 500, Querre Yves 500, Radet Robert 500,
+              Rain 500, Ramspacher Alois 500, Raphel Marcellin 400, Rascle Edouard 500, Raveleau
+              Marcel 500, Régnier Pierre 500, Rémy Jules 500, Renaudineau Henri 500, Renauld Charles
+              500, Revol Claudius 400, Riau Joseph 500, Ribourtout Maurice 500, Riffaud Edouard 500,
+              Rivemale Joseph 500, Robinet Jean 500, Roche Abel 500, Rochet Philippe 500, Rochette
+              Alexandre 500, Roger Maurice 500, Roget Alexandre 500, Rohaut Marius 275, Rondeau
+              J.-Baptiste 500, Rosant René 500, Rost Ernest 500, Roulet Fernand 500, Roussigne
+              Joseph 500, Roux Louis 500, Roy Jean 400, Royneau Alfred 500, Ruffenach Eugène 275,
+              Sabier Richard 500, Saint-Marty Jean 500, Salaüm Victor 325, Salettes Zéphirin 500,
+              Salles Auguste 500, Salvanes Léon 500, Samuel J.-Marie 500, Sauton François 500,
+              Schambion Robert 275, Schoettel Alexandre 500, Sciellour François 500.</p>
+            <p>Scotti Di Rinaldi Dominique 500, Seguy Antonin 500, Serre Léon 500, Sérret Léon 500,
+              Simon Joseph 500, Stephan J.-Louis 500, <pb n="19"/>
+              <note type="foliation">— 19 —</note> Storme Charles 500, Suscillon Alfred 500, Sursin
+              Pierre 500, Taillepied Paul 500, Tauziet Jean 500, Teilhet Théodore 500, Terras Jean
+              500, Théodule Paul 500, Théret Georges 500, Thiberge Gustave 500, Thierry Pierre 500,
+              Thoumelin Lucien 325, Thuet Paul 500, Toudic Jean 500, Tourres Simon 500, Trémeau
+              Pierre 500, Trémège Emile 500, Trubert Abel 500, Vachon Louis 500, Valadeau Pierre
+              500, Valdant Paul 500, Vanderstreneen Albert 500, Mme Vandevelde Aimée 275, Vasseur
+              Désiré 500, Vaxelaire Lucien 500, Vernet Gabriel 500, Vernet Maurice 500, Veyrat Jean
+              500, Viala Léopold 500, Viard-Gaudin Marie 500, Vidal Etienne 400, Vidil Victor 500,
+              Viguier Paul 500, Villefayot Léon 500, Vion Claude 500, Vochel Fernand 500, Warin
+              Louis 500.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h27">COTISATIONS VOLONTAIRES Reçues du
+                1<hi rend="superscript">er</hi> octobre au 30 octobre 1951 inclus</head>
+            <p>Alix Frédéric 200, Atlani Lucien 25, Baron François 200, Barrey Charles 500,
+              Barthélemy Etienne 100, Beaubras Paul 100, Beaudufe Simon 500, Becker Augustin 300,
+              Berrie Célestin 100, Bertrand Marcellin 100, Bignon Georges 100, Blanpain Germain 300,
+              Bouvet Joseph 300, Brinoin Raoul 300, Buizza Joseph 175, Busquet 300, Chatillon Marcel
+              600, Charrier Paul 100, Clairet Alcide 300, Corbel Yves 50, Delacourt Joseph 500,
+              Delafosse Gratien 200, Delfieux Antonin 200, Delmas Louis 100, Dentroux Joseph 200, De
+              Roose Georges 300, Dore Léon 300, Dubost Pierre 100, Duchamp Jules, Dupont Julien 50,
+              Erb Jules 150, Escala Jacques 100, Garrec Jean 100, Gauthier Edmond 100, Gerbod
+              Camille 300, Ginder Henri 100, Glorieux Adolphe 100, Grand Albert 600, Grüner Jean
+              200, Hachez Eugène 200, Jaffiol Fernand 100, Jourdain Robert 100, Kalfous Albert 800,
+              Lancon Horace 200, Lappe Pierre 100, Larde 200, Le Carret Alphonse 200, Lécuyer Clovis
+              500, Ledez J.-Baptiste 100, Le Gleau Furcy 800, Le Lann François 200, Lelée Emile 300,
+              Lembeye Jean 100, Lenglare Léon 200, Leroy Alfred 200, Lesage Jean 300, Letellier
+              Michel 200, Leuzy René 300, Mimoun Lévy 125, Liotaud J.-B. 400, Louesdon Gabriel 200,
+              Marceau Armand 300, Martin Roger 50, Metzger Léon 100, Miquellis Eugène 200, Molinie
+              Bernard 50, Mondoloni Pierre 50, Moricel Constant 100, Morizet Charles 100, N'Doye
+              Oumar 200, Nicodème Jules 200, Noirjean Charles 200, Paillisse Aimé 200, Penin Georges
+              400, Perroux Lucien 200, Raphel Marcellin 100, Riau Joseph 200, Rosant René 200, Rosse
+              Alfred 100, Roulet Fernand 200, Ruiz Pierre,</p>
+            <p>Sibiril Pierre 200, Simon Joseph 300, Spenle Robert 200, Suscillon Alfred 60, Sursin
+              Pierre 158, Tauziet Jean 200, Terras Jean 100, Tourres Simon 100, Vachon Louis 300,
+              Mme Vandevelde Aimée 25, Vernet Gabriel 200.</p>
+            <pb n="20"/>
+            <note type="foliation">— 20 —</note>
+            <p>Nous relevons avec émotion les cotisations volontaires des veuves de nos camarades
+              Heroin Albert 200, Hutinet Albert 500, Le Poul 200, Truchot 200, qui expriment leurs
+              sentiments d’attachement à l’U.A.G.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h28">COTISATIONS VOLONTAIRES
+              BIBLIOTHEQUE Reçues du 1<hi rend="superscript">er</hi> octobre au 30 octobre 1951
+              inclus</head>
+            <p>Buizza Joseph 175, Couesnon René 300, Erb Jules 150, Favret René 200, Glorieux
+              Adolphe 200, Jannot Joseph 600, Kalfous Albert 250, Kalitka Raymond 400, Lebrun
+              Georges 100, Mimoun Lévy 125, Perot Jean 300, Rain 250, Royneau Alfred 200, Serre Léon
+              200, Speule Robert 200, Vaxelaire Lucien 300, Vidil Victor 200.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h29">COTISATIONS VOLONTAIRES
+              DISCOTHEQUE Reçues du 1<hi rend="superscript">er</hi> octobre au 30 octobre 1951
+              inclus</head>
+            <p>Bachelet Clodomir 200, Briez Marcel 300, Buizza Joseph 175, Chardon René 200,
+              Colombel Maurice 300, Coupez Henri 500, Gomy Georges 300, Grossemy Georges 200, Jannot
+              Joseph 600, Kalfous Albert 250, Kalitka Raymond 400, Mimoun Lévy 125, Maurin Raymond
+              200, Rain 250, Ruiz Pierre 300, Salaün Victor 675, Thiberge Gustave 200.</p>
+            <p>Nous remercions bien vivement tous nos camarades qui veulent bien nous adresser des
+              cotisations volontaires, faisant preuve ainsi d’un esprit de solidarité.</p>
+            <fw type="footer">Le Gérant : G. L'EVESQUE <hi rend="italic">Imp. Dubois et Bauer. —
+                Paris</hi></fw>
+          </div>
+
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

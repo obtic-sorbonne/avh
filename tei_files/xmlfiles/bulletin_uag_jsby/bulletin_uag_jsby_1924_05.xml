@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -65,7 +65,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -98,6 +103,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2025-12-08" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2025-12-08" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -194,31 +201,30 @@
           </fw>
           <div type="section">
             <head type="main" rend="align(center)">BULLETIN MENSUEL <lb/>de <lb/>L'UNION DES
-                AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril 1921<lb/>
-                et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)">SOMMAIRE</head>
-                  <list>
-                    <item>Les Pensions.</item>
-                    <item>Changement de carnets.</item>
-                    <item>Pour les militaires de carrière.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)">Notes et Informations</head>
-              </div>
-              <div type="section">
-                <head type="section" rend="align(center)">Chronique de l'U. A. G.</head>
-                  <list>
-                    <item>Entre nous.</item>
-                    <item>Procès-verbal de la séance du Conseil d'Administration du 8 mars
-                      1924.</item>
-                    <item>Compte rendu de la réunion des masseurs du 2 avril 1924.</item>
-                    <item>Légion d'honneur.</item>
-                    <item>Listes de camarades.</item>
-                  </list>
-                </div>
+              AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril 1921<lb/> et
+              <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)">SOMMAIRE</head>
+              <list>
+                <item>Les Pensions.</item>
+                <item>Changement de carnets.</item>
+                <item>Pour les militaires de carrière.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)">Notes et Informations</head>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Entre nous.</item>
+                <item>Procès-verbal de la séance du Conseil d'Administration du 8 mars 1924.</item>
+                <item>Compte rendu de la réunion des masseurs du 2 avril 1924.</item>
+                <item>Légion d'honneur.</item>
+                <item>Listes de camarades.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -241,7 +247,7 @@
               Mme Géo Kessler ; M. Krug ; M. Lugol, sénateur ;</p>
             <p>Mme la maréchale Maunoury; M. le docteur Morax ; M. Meyer, conseiller d'Etat ; M.
               Henry Pate, député ; M. Pierre Rameil, député ;</p>
-            <p>M・ Henri-Robert, ancien bâtonnier de l'Ordre des Avocats ; Général
+            <p>Me Henri-Robert, ancien bâtonnier de l'Ordre des Avocats ; Général
               Sainte-Claire-Deville; M. Vallery-Radot; M. Constant Verlot, député ; M. le Professeur
               Walther, membre de l'Académie de Médecine</p>
             <pb n="3"/>
@@ -287,7 +293,8 @@
               envoyer leur carnet d'allocation 5 bis, sous pli recommandé avec avis de réception à
               leur Sous-Intendance. Bien entendu, il faudra noter le numéro de l'ancien carnet en
               cas de perte dans les bureaux.</p>
-            <p>Il est entendu qu'on touchera sur la base de 5.000 francs du 1<hi rend="superscript">er</hi> avril au 1<hi rend="superscript">er</hi> mai 1924, et sur la base de 7.000
+            <p>Il est entendu qu'on touchera sur la base de 5.000 francs du 1<hi rend="superscript"
+                >er</hi> avril au 1<hi rend="superscript">er</hi> mai 1924, et sur la base de 7.000
               francs du 1<hi rend="superscript">er</hi> mai 1924 jusqu'à la fin du trimestre.</p>
             <p>Nous tenons ici à remercier M. le Ministre des Pensions, M. l'Intendant Zaigue et le
               commandant Lardy, qui font toute diligence pour que - les carnets soient entre les
@@ -310,7 +317,8 @@
             <p>Art. 62. - En aucun cas, et pour quelque cause que ce soit, une veuve ne pourra
               cumuler sur sa tête deux pensions de réversion au titre de la présente loi. Il en est
               de même des orphelins.</p>
-            <p>Art. 68. - Les veuves pourvues d'un emploi public ou d'un bureau de tabac de 1<hi rend="superscript">er</hi> classe, en raison des services rendus par leur mari,
+            <p>Art. 68. - Les veuves pourvues d'un emploi public ou d'un bureau de tabac de 1<hi
+                rend="superscript">er</hi> classe, en raison des services rendus par leur mari,
               devront opter entre le maintien de l'emploi ou du bureau de tabac et l'allocation
               annuelle prévue par le présent article.</p>
             <pb n="5"/>
@@ -323,7 +331,8 @@
               obtenir une mise à la retraite anticipée. L'âge et la durée des services à partir
               desquels cette demande sera recevable seront ceux appliqués aux autres bénéficiaires
               de la loi de leur catégorie, déduction faite d'un nombre d'années égal à la moitié des
-              années de services accomplies pendant la campagne 1914-1919; 2<hi rend="superscript">°</hi> Si, par suite de l'exercice de leurs fonctions, les infirmités ou maladies
+              années de services accomplies pendant la campagne 1914-1919; 2<hi rend="superscript"
+                >°</hi> Si, par suite de l'exercice de leurs fonctions, les infirmités ou maladies
               contractées dans la zone des armées pendant la guerre 19141919 par les bénéficiaires
               de la présente loi, viennent à s'aggraver au point de les mettre dans l'impossibilité
               de continuer leurs fonctions, ils pourront, par extension des dispositions de
@@ -331,7 +340,8 @@
               durée de leur activité.</p>
             <p>Le taux de cette pension est celui prévu par ledit article 21, accru de la
               liquidation des bénéfices de campagnes; 3<hi rend="superscript">°</hi> Ils peuvent
-              invoquer le bénéfice de l'article 14 de la présente loi ; 4<hi rend="superscript">°</hi> Le droit à la revision ou à la constitution des pensions conformément aux
+              invoquer le bénéfice de l'article 14 de la présente loi ; 4<hi rend="superscript"
+                >°</hi> Le droit à la revision ou à la constitution des pensions conformément aux
               dispositions du présent article est ouvert : a) Aux titulaires de pensions déjà
               liquidées ou à leurs ayants droit ; b) Aux ayants droit de fonctionnaires décédés
               avant la promulgation de la présente loi.</p>
@@ -673,12 +683,15 @@
                 d'Artillerie d'Afrique.</p>
               <p>Roy (René-François-Joseph), sous-lieutenant au 24<hi rend="superscript">°</hi> rég.
                 d'Artillerie de campagne, retraité pour blessures de guerre.</p>
-              <p>Au grade de chevalier : Benharoche (Moïse), ex-sergent au 51<hi rend="superscript">°</hi> rég. d'Infanterie. Bonnardin (Benoit), ex-caporal au 408<hi rend="superscript">°</hi> rég. d'Infanterie. Collanges (Antoine-Emile), ex-caporal
+              <p>Au grade de chevalier : Benharoche (Moïse), ex-sergent au 51<hi rend="superscript"
+                  >°</hi> rég. d'Infanterie. Bonnardin (Benoit), ex-caporal au 408<hi
+                  rend="superscript">°</hi> rég. d'Infanterie. Collanges (Antoine-Emile), ex-caporal
                 au 9<hi rend="superscript">°</hi> rég. de marche de Zouaves.</p>
               <p>Denos (Jean-Baptiste), ex-soldat au 53<hi rend="superscript">°</hi> bataillon de
                 Chasseurs. Fabre (Antoine-Augustin), ex-soldat au 22<hi rend="superscript">°</hi>
                 rég. d'Inf. coloniale. Houpert (Paul), ex-soldat au 13<hi rend="superscript">°</hi>
-                rég. d'Infanterie. Karli (Charles), dit Pinaud, ex-soldat au 11<hi rend="superscript">°</hi> rég. d'Art. de camp. Lacourt (Laurent-Joséphin),
+                rég. d'Infanterie. Karli (Charles), dit Pinaud, ex-soldat au 11<hi
+                  rend="superscript">°</hi> rég. d'Art. de camp. Lacourt (Laurent-Joséphin),
                 ex-soldat au 248<hi rend="superscript">°</hi> rég. d'Infanterie. Meunier
                 (Maxime-Aimable-Désiré), ex-soldat au 101<hi rend="superscript">°</hi> rég. d'Inf.
                 Ploy (Pierre-François), ex-soldat au 42<hi rend="superscript">°</hi> rég.
@@ -761,7 +774,7 @@
             <p>Mme Chevalier. Mme Contamin. M. Dubranle, Inspecteur des Finles de Rééducatitn.</p>
             <p>Mlle Jalaguier. Mme Henri. Mme Kalt. Mme L'Evesque. Mme Lévy-Weiss. M. Mayer.</p>
             <p>Mme Meyer. Mme Pierre Mouraux. Mme Mus. M. Joseph Roux. M. Sollar.</p>
-            <p>D' Schneider. Mme Valton Mme Yves</p>
+            <p>Dr Schneider. Mme Valton Mme Yves</p>
             <pb n="20"/>
             <note type="foliation">— 18 —</note>
           </div>

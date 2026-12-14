@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -70,7 +70,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -109,6 +114,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-28" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-26" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -317,29 +324,29 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Souhaits.</item>
-                    <item>Nos pensions.</item>
-                    <item>A l'étranger.</item>
-                    <item>Nos Journées de Solidarité.</item>
-                    <item>Vignettes gratuites et attributions d'essence.</item>
-                    <item>Distinctions.</item>
-                    <item>Dernier hommage.</item>
-                    <item>Avis.</item>
-                    <item>Le Livre Parlé et notre Studio.</item>
-                    <item>Procès-verbal du Conseil d'administration du 13 octobre 1956.</item>
-                    <item>Dans nos Sections.</item>
-                    <item>Pour tenir l'Annuaire à jour.</item>
-                    <item>Nassances. Mariages. Décès.</item>
-                    <item>Cotisations et Caisse de Prévoyance.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Souhaits.</item>
+                <item>Nos pensions.</item>
+                <item>A l'étranger.</item>
+                <item>Nos Journées de Solidarité.</item>
+                <item>Vignettes gratuites et attributions d'essence.</item>
+                <item>Distinctions.</item>
+                <item>Dernier hommage.</item>
+                <item>Avis.</item>
+                <item>Le Livre Parlé et notre Studio.</item>
+                <item>Procès-verbal du Conseil d'administration du 13 octobre 1956.</item>
+                <item>Dans nos Sections.</item>
+                <item>Pour tenir l'Annuaire à jour.</item>
+                <item>Nassances. Mariages. Décès.</item>
+                <item>Cotisations et Caisse de Prévoyance.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -399,7 +406,8 @@
               budget, ce qui représente une situation assez étrange, vu la procédure employée cette
               année. Nous en sommes à ce point où il n'y a pas un sou de voté pour les anciens
               combattants et victimes de la guerre. Il faudra donc que le Gouvernement prenne des
-              mesures pour que les crédits soient affectés au paiement des pensions à partir du 1<hi rend="superscript">er</hi> janvier prochain. On ne trouve dans ce budget que les
+              mesures pour que les crédits soient affectés au paiement des pensions à partir du 1<hi
+                rend="superscript">er</hi> janvier prochain. On ne trouve dans ce budget que les
               sommes nécessaires à faire face aux exigences du rapport constant, mais rien n'est
               prévu en faveur des grands invalides, ni des veuves et ceci, nous le déplorons
               fortement.</p>
@@ -447,7 +455,8 @@
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h7">RETRAITE DU COMBATTANT</head>
-            <p>Les taux de la retraite du combattant sont ainsi fixés, à partir du 1<hi rend="superscript">er</hi> juillet 1956 :<list>
+            <p>Les taux de la retraite du combattant sont ainsi fixés, à partir du 1<hi
+                rend="superscript">er</hi> juillet 1956 :<list>
                 <item>De 50 à 55 ans Fr. 530</item>
                 <item>De 55 à 60 ans 1.272</item>
                 <item>De 60 à 65 ans 3.500</item>
@@ -462,7 +471,8 @@
             <p>Le Ministre des Anciens Combattants et Victimes de Guerre, communique :</p>
             <p>Pour dissiper toute équivoque en ce qui concerne le payement des pensions militaires
               d'invalidité et des victimes de guerre dont l'échéance tombe au cours du dernier
-              trimestre 1956, il est précisé que tout arrérage échéant après le 1<hi rend="superscript">er</hi> novembre 1956 sera réglé au taux nouveau, avec paiement
+              trimestre 1956, il est précisé que tout arrérage échéant après le 1<hi
+                rend="superscript">er</hi> novembre 1956 sera réglé au taux nouveau, avec paiement
               du rappel afférent à l'année en cours.</p>
             <p>Ces échéances sont les suivantes, en dehors de celles des titres provisoires, qui
               dépendent uniquement du point de départ de la pension :</p>
@@ -615,7 +625,8 @@
                 aux fonctionnaires des cadres des administrations de l'Etat soit étendue aux
                 fonctionnaires des cadres des administrations départementales ou communales.</p>
               <p>Il est rappelé que le C. E. a demandé que les voyages pour se rendre aux stations
-                thermales ou pour en revenir soient remboursés au tarif de 1<hi rend="superscript">er</hi> classe.</p>
+                thermales ou pour en revenir soient remboursés au tarif de 1<hi rend="superscript"
+                  >er</hi> classe.</p>
               <p>Le délégué de la Fédération des Trépanés proteste contre la non-acceptation dans
                 les stations thermales des blessés crâniens avec crises.</p>
               <p>La Fédération des P.G.I. désire que l'on accepte de loger à l'extérieur des
@@ -900,12 +911,15 @@
               d'aveugle et pourtant le Father Carroll ne sous-estime pas le handicap du demivoyant
               mais voudrait une confusion qui nuit aux deux catégories et propose une réunion
               d'experts.</p>
-            <p>Il faut noter qu'aux Etats-Unis la cécité est reconnue pour 20 / 200<hi rend="superscript">es</hi>, soit 1 / 10<hi rend="superscript">e</hi> au lieu de 1 /
+            <p>Il faut noter qu'aux Etats-Unis la cécité est reconnue pour 20 / 200<hi
+                rend="superscript">es</hi>, soit 1 / 10<hi rend="superscript">e</hi> au lieu de 1 /
                 20<hi rend="superscript">e</hi> en France. Voici la définition actuelle américaine
               :</p>
             <p>Une acuité centrale de 20 / 200<hi rend="superscript">es</hi> ou moins dans le
-              meilleur cil, avec verre correcteur - ou acuité centrale supérieure à 20 / 200<hi rend="superscript">es</hi> s'il y a un défaut du champ visuel dans lequel le champ
-              périphérique est réduit au point où le plus large diamètre sous-tend un angle de 20<hi rend="superscript">°</hi> maximum dans le meilleur cil.</p>
+              meilleur cil, avec verre correcteur - ou acuité centrale supérieure à 20 / 200<hi
+                rend="superscript">es</hi> s'il y a un défaut du champ visuel dans lequel le champ
+              périphérique est réduit au point où le plus large diamètre sous-tend un angle de 20<hi
+                rend="superscript">°</hi> maximum dans le meilleur cil.</p>
             <pb n="18"/>
             <note type="foliation">— 18 —</note>
           </div>
@@ -972,17 +986,17 @@
               trois coups allaient être frappés à... 2 heures! et, le décor ainsi brossé et mis en
               place, je laisse aux Autorités le soin de dire ce que furent ces deux jours.</p>
             <p>Nos Journées de Solidarité ont eu lieu le vendredi 23 et le samedi 24 novembre
-              dernier, bien préparées par notre Comité d'Action, à la tête duquel M<hi rend="superscript">me</hi> Juin s'est dépensée sans
-              compter ainsi que M<hi rend="superscript">me</hi>
-              Contamin.</p>
+              dernier, bien préparées par notre Comité d'Action, à la tête duquel M<hi
+                rend="superscript">me</hi> Juin s'est dépensée sans compter ainsi que M<hi
+                rend="superscript">me</hi> Contamin.</p>
             <p>Ces Journées eurent un grand succès. Nos camarades, soit par l'intermédiaire de leurs
               sections, soit isolément nous avaient fait parvenir de très intéressants envois qui
               ont garni avec bonheur les différents comptoirs. On aurait pu reconstituer une très
               originale carte gastronomique de la France, en considérant toutes les bonnes choses de
               nos diverses provinces.</p>
             <p>Nous voulons ici remercier toutes les dames qui, autour de la Maréchale Juin et de
-                M<hi rend="superscript">me</hi> Contamin se sont
-              dévouées pour que cette manifestation soit une complète réussite.</p>
+                M<hi rend="superscript">me</hi> Contamin se sont dévouées pour que cette
+              manifestation soit une complète réussite.</p>
             <pb n="20"/>
             <note type="foliation">— 20 —</note>
             <p>Ce fut une réussite en effet et si la température ne s'était pas subitement abaissée
@@ -1297,7 +1311,8 @@
                 chaque semaine au service liquidateur pour dégager les dossiers.</p>
               <p>Amblard fait également savoir que les nouveaux barèmes doivent être incessamment
                 mis à notre disposition; il attend d'avoir les chiffres officiels et nos services
-                feront le nécessaire pour que, très rapidement, les taux en vigueur au 1<hi rend="superscript">er</hi> janvier et au 1<hi rend="superscript">er</hi> juillet
+                feront le nécessaire pour que, très rapidement, les taux en vigueur au 1<hi
+                  rend="superscript">er</hi> janvier et au 1<hi rend="superscript">er</hi> juillet
                 1956 soient communiqués aux camarades.</p>
               <p>Notre Président Izaac ayant résilié ses fonctions du Bureau de l'U.F.A.C., Amblard
                 l'a remplacé au Conseil d'administration, puis a été ensuite élu comme représentant
@@ -2017,13 +2032,13 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h59">LISTE DES MEMBRES DU COMITÉ
               D'ACTION</head>
-            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M* MASSON.
+            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : Me MASSON.
               Vice-Présidentes : Mmes CONTAMIN et DU BOS. Secrétaire : M. COLLIER. Vice-Présidente
               honoraire : Mlle ARBEL. Trésorier honoraire : M. MAYER.</p>
             <p>MEMBRES</p>
-            <p>Mlle BOUILLON, Mme BRISSET, M' BRULLIARD, MM. DE CHAUMONT-QUITRY, CHEPFER, CLAVERIE,
-              Mme COLLIER, D' COUTELA, Mme' DIAN, M. GUICHARD, Mlle JALAGUIER, Mme LACOURTE, Mlle
-              LEDOUX, D' RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD,
+            <p>Mlle BOUILLON, Mme BRISSET, Me BRULLIARD, MM. DE CHAUMONT-QUITRY, CHEPFER, CLAVERIE,
+              Mme COLLIER, Dr COUTELA, Mme' DIAN, M. GUICHARD, Mlle JALAGUIER, Mme LACOURTE, Mlle
+              LEDOUX, Dr RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD,
               délégué au Mexique, le Président de l'Association des Anciens Combattants Français en
               Argentine.</p>
           </div>

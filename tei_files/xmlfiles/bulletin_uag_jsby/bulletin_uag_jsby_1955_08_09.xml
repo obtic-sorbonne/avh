@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -100,6 +105,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-16" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-16" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -215,29 +222,29 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Pensions.</item>
-                    <item>Fourment, Président de la Section de Toulouse.</item>
-                    <item>Caisse de Prévoyance.</item>
-                    <item>Maisons de repos.</item>
-                    <item>Constructions pour les grands invalides.</item>
-                    <item>Les aveugles de guerre britanniques à Paris.</item>
-                    <item>Lettre du Centre de Transfusion Sanguine.</item>
-                    <item>Légion d'Honneur.</item>
-                    <item>Mérite Combattant.</item>
-                    <item>Dans nos Sections.</item>
-                    <item>Mutuelle de la Loire-Inférieure.</item>
-                    <item>Pour tenir l'annuaire à jour.</item>
-                    <item>Naissances - Mariages - Décès.</item>
-                    <item>Cotisations.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Pensions.</item>
+                <item>Fourment, Président de la Section de Toulouse.</item>
+                <item>Caisse de Prévoyance.</item>
+                <item>Maisons de repos.</item>
+                <item>Constructions pour les grands invalides.</item>
+                <item>Les aveugles de guerre britanniques à Paris.</item>
+                <item>Lettre du Centre de Transfusion Sanguine.</item>
+                <item>Légion d'Honneur.</item>
+                <item>Mérite Combattant.</item>
+                <item>Dans nos Sections.</item>
+                <item>Mutuelle de la Loire-Inférieure.</item>
+                <item>Pour tenir l'annuaire à jour.</item>
+                <item>Naissances - Mariages - Décès.</item>
+                <item>Cotisations.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -298,11 +305,11 @@
               1954. Depuis sont intervenus d'autres décrets pour le reclassement de la fonction
               publique.</p>
             <p>Reprenons ce que nous avons déjà dit : Le 1<hi rend="superscript">er</hi> janvier
-              1955 3,27 % Le 1<hi rend="superscript">er</hi> octobre 1955  3,17 % soit au
-              total 6,55 % toujours sur le taux en vigueur au 1<hi rend="superscript">er</hi>
-              juillet 1954. A partir du 1<hi rend="superscript">er</hi> janvier 1956 l'augmentation
-              devra être de 10,54 %, le 1<hi rend="superscript">er</hi> juillet 1956 de 14,18 % et
-              le 1<hi rend="superscript">er</hi> juillet 1957 de 24,36 %.</p>
+              1955 3,27 % Le 1<hi rend="superscript">er</hi> octobre 1955 3,17 % soit au total 6,55
+              % toujours sur le taux en vigueur au 1<hi rend="superscript">er</hi> juillet 1954. A
+              partir du 1<hi rend="superscript">er</hi> janvier 1956 l'augmentation devra être de
+              10,54 %, le 1<hi rend="superscript">er</hi> juillet 1956 de 14,18 % et le 1<hi
+                rend="superscript">er</hi> juillet 1957 de 24,36 %.</p>
             <p>Tout ceci nous promet encore des barêmes à publier, ce qui est loin de nous rebuter,
               mais nous ne les publierons que lorsque nous aurons en main les chiffres officiels,
               afin qu'aucune confusion ne puisse s'établir.</p>
@@ -432,7 +439,8 @@
               été adressée à notre Secrétaire général, afin que les grands mutilés puissent faire
               construire une maison avec une pièce supplémentaire, tout en conservant le bénéfice de
               la prime maximum :</p>
-            <p>Ministère du Logement et de la Reconstruction AT/FHL/ACL/AC2/N <hi rend="superscript">°</hi> 7638 27 avril 1955. Monsieur le Secrétaire Général, Vous avez bien voulu
+            <p>Ministère du Logement et de la Reconstruction AT/FHL/ACL/AC2/N <hi rend="superscript"
+                >°</hi> 7638 27 avril 1955. Monsieur le Secrétaire Général, Vous avez bien voulu
               appeler mon attention sur la situation particulière des grands invalides de guerre
               qui, par suite de leur état, doivent disposer dans leur logement, d'une pièce
               supplémentaire pour la personne qui les assiste.</p>
@@ -569,8 +577,7 @@
               <p>Expriment le vou que les veuves, ayant consacré la plus grande partie de leur vie
                 comme tierce personne au service notamment des aveugles, perçoivent lors du décès de
                 leur mari, une année entière de pension et d'allocations, et continuent de
-                bénéficier, annuellement de l'allocation n<hi rend="superscript">°</hi>
-                8.</p>
+                bénéficier, annuellement de l'allocation n<hi rend="superscript">°</hi> 8.</p>
               <p>Ils assurent les dirigeants de l'Union de leur inaltérable attachement, en
                 reconnaissance du travail qu'ils accomplissent pour le plus grand bien de tous.</p>
               <p>Cette motion a été adoptée à l'unanimité.</p>
@@ -721,13 +728,15 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h30">LISTE DES MEMBRES DU COMITÉ
               D'ACTION</head>
-            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M<hi rend="superscript">e</hi> MASSON.
-              Vice-Présidentes : Mmes CONTAMIN et DU BOS. Secrétaire : M. COLLIER. Vice-Présidente
-              honoraire : Mlle ARBEL. Trésorier honoraire : M. MAYER.</p>
+            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M<hi
+                rend="superscript">e</hi> MASSON. Vice-Présidentes : Mmes CONTAMIN et DU BOS.
+              Secrétaire : M. COLLIER. Vice-Présidente honoraire : Mlle ARBEL. Trésorier honoraire :
+              M. MAYER.</p>
             <p>MEMBRES</p>
             <p>Mlle BOUILLON, M<hi rend="superscript">e</hi> BRULLIARD, MM. DE CHAUMONTQUITRY,
               CHEPFER, CLAVERIE, Mme COLLIER, D <hi rend="superscript">r</hi> COUTELA, Mme DIAN,
-              Mlle FRON, M. GUICHARD, Mlle JALAGUIER, Mme LACOURTE, Mlle LEDOUX, D<hi rend="superscript">r</hi> RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué au Brésil,
+              Mlle FRON, M. GUICHARD, Mlle JALAGUIER, Mme LACOURTE, Mlle LEDOUX, D<hi
+                rend="superscript">r</hi> RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué au Brésil,
               DUBERNARD, délégué au Mexique, le Président de l'Association des Anciens Combattants
               Français en Argentine.</p>
           </div>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -102,6 +107,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-28" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-26" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -254,47 +261,46 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
-                  <list>
-                    <item>Les pensions : rajustement, action en cours.</item>
-                    <item>Le Comité d'Entente.</item>
-                    <item>Visite du Président des Aveugles de Guerre Yougoslaves.</item>
-                    <item>Inventions et procédés pratiques à l'usage des aveugles.</item>
-                    <item>Le Livre Parlé : Règlement, Notice pour adapter le phonographe aux
-                      différents voltages.</item>
-                    <item>Loterie Nationale.</item>
-                    <item>Avis aux pensionnés de guerre.</item>
-                    <item>Notre Conseil juridique.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Entre nous.</item>
-                    <item>Procès-verbal de la réunion du Conseil d'administration du 3 juillet
-                      1937.</item>
-                    <item>Compte rendu de l'Assemblée annuelle de la Départementale du Finistère, le
-                      8 juillet.</item>
-                    <item>Procès-verbal de l'Assemblée de la Départementale du Tarn, le 3
-                      octobre.</item>
-                    <item>Procès-verbal de la réunion de la Régionale du Nord, le 3 octobre.</item>
-                    <item>Procès-verbal de la réunion de la Section Gers et Hautes-Pyrénées, le 24
-                      octobre.</item>
-                    <item>Compte rendu de la réunion de la Départementale de la Seine-Inférieure, le
-                      3 octobre.</item>
-                    <item>Compte rendu de l'Assemblée extraordinaire de la Seine-Inférieure, le 3
-                      octobre 1937.</item>
-                    <item>Avis divers.</item>
-                    <item>Listes de donateurs.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
+              <list>
+                <item>Les pensions : rajustement, action en cours.</item>
+                <item>Le Comité d'Entente.</item>
+                <item>Visite du Président des Aveugles de Guerre Yougoslaves.</item>
+                <item>Inventions et procédés pratiques à l'usage des aveugles.</item>
+                <item>Le Livre Parlé : Règlement, Notice pour adapter le phonographe aux différents
+                  voltages.</item>
+                <item>Loterie Nationale.</item>
+                <item>Avis aux pensionnés de guerre.</item>
+                <item>Notre Conseil juridique.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Caisse Fraternelle.</item>
+                <item>Entre nous.</item>
+                <item>Procès-verbal de la réunion du Conseil d'administration du 3 juillet
+                  1937.</item>
+                <item>Compte rendu de l'Assemblée annuelle de la Départementale du Finistère, le 8
+                  juillet.</item>
+                <item>Procès-verbal de l'Assemblée de la Départementale du Tarn, le 3
+                  octobre.</item>
+                <item>Procès-verbal de la réunion de la Régionale du Nord, le 3 octobre.</item>
+                <item>Procès-verbal de la réunion de la Section Gers et Hautes-Pyrénées, le 24
+                  octobre.</item>
+                <item>Compte rendu de la réunion de la Départementale de la Seine-Inférieure, le 3
+                  octobre.</item>
+                <item>Compte rendu de l'Assemblée extraordinaire de la Seine-Inférieure, le 3
+                  octobre 1937.</item>
+                <item>Avis divers.</item>
+                <item>Listes de donateurs.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -306,16 +312,17 @@
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h6">Comité de Patronage</head>
-            <p><g rend="obele">†</g> M. Brieux, de l'Académie Française, Président honoraire; <g rend="obele">†</g> M. Barthou,
-              ancien Président du Conseil; M. le colonel Fabry, Député, ancien Ministre; <g rend="obele">†</g> M.
-              le général Balfourier; M. Brisac, Préjet; M. J. Ridgely-Carter; M. Paul de Cassagnac,
-              ancien Député; M. Maurice Donnay, de l'Acadé. mie française; M. Duco,
-              Médecin-Inspecteur; M. Fribourg, Député; Miss Alice Getty; M. Justin Godart, ancien
-              Ministre; Miss Grace Harper; Miss Winifred Holt; Mme Léopold Kahn; M. Krug; M. Lugol,
-              ancien Sénateur; Mme la maréchale Maunoury; M. Samuel Milbank; M. Meyer, Conseiller
-              d'Etat; M. Henry Paté, Député; <g rend="obele">†</g> M<hi rend="superscript">°</hi> Henri-Robert, de
-              l'Académie française, ancien Batonnier de l'Ordre des Avocats; M. le général
-              Sainte-Claire-Deville; <g rend="obele">†</g> M. Vallery-Radot;</p>
+            <p><g rend="obele">†</g> M. Brieux, de l'Académie Française, Président honoraire; <g
+                rend="obele">†</g> M. Barthou, ancien Président du Conseil; M. le colonel Fabry,
+              Député, ancien Ministre; <g rend="obele">†</g> M. le général Balfourier; M. Brisac,
+              Préjet; M. J. Ridgely-Carter; M. Paul de Cassagnac, ancien Député; M. Maurice Donnay,
+              de l'Acadé. mie française; M. Duco, Médecin-Inspecteur; M. Fribourg, Député; Miss
+              Alice Getty; M. Justin Godart, ancien Ministre; Miss Grace Harper; Miss Winifred Holt;
+              Mme Léopold Kahn; M. Krug; M. Lugol, ancien Sénateur; Mme la maréchale Maunoury; M.
+              Samuel Milbank; M. Meyer, Conseiller d'Etat; M. Henry Paté, Député; <g rend="obele"
+                >†</g> M<hi rend="superscript">°</hi> Henri-Robert, de l'Académie française, ancien
+              Batonnier de l'Ordre des Avocats; M. le général Sainte-Claire-Deville; <g rend="obele"
+                >†</g> M. Vallery-Radot;</p>
             <pb n="3"/>
           </div>
           <fw>BULLETIN MENSUEL DE L'UNION DES AVEUGLES DE GUERRE N° 10 - NOVEMBRE 1937</fw>
@@ -468,7 +475,8 @@
             <p>Etaient présents pour l'U.A.G. : Conan, Leveau. Un exposé de la situation
               particulière des grands invalides est fait à M. Thomas.</p>
             <p>Toutes les Associations : 1<hi rend="superscript">°</hi> Sont d'accord avec la
-              Confédération en ce qui concerne la demande de réajustement général des pensions; 2<hi rend="superscript">°</hi> Demandent un traitement tout à fait spécial pour le
+              Confédération en ce qui concerne la demande de réajustement général des pensions; 2<hi
+                rend="superscript">°</hi> Demandent un traitement tout à fait spécial pour le
               réajustement de leurs allocations de grands invalides; 3<hi rend="superscript">°</hi>
               Demandent que l'extension du statut marche de pair avec les deux premières
               revendications. M. Thomas est d'accord, en principe, mais ne peut rien promettre tant
@@ -490,7 +498,8 @@
               Combattants ont fait preuve de la plus grande abnégation, le Conseil d'administration
               n'entend pas que cette attitude soit interprétée comme une marque de faiblesse.</p>
             <p>Il décide en conséquence : 1<hi rend="superscript">°</hi> D'insister à nouveau auprès
-              du gouvernement pour que les crédits envisagés soient notablement relevés ; 2<hi rend="superscript">°</hi> D'intensifier son action auprès des Commissions et des
+              du gouvernement pour que les crédits envisagés soient notablement relevés ; 2<hi
+                rend="superscript">°</hi> D'intensifier son action auprès des Commissions et des
               groupes parlementaires pour que satisfaction soit donnée aux légitimes revendications
               des Anciens Combattants et Victimes de la Guerre.</p>
             <p>Résolu à poursuivre sans défaillance son action pour le rajustement des pensions de
@@ -588,7 +597,8 @@
               saillante, viendra appuyer le creux de son poinçon sur les différentes pointes
               destinées à constituer la ligne qu'il désire tracer sur son papier. Le creux du
               poinçon, qui devra épouser la forme des pointes saillantes, possèdera un bord
-              légèrement arrondi ou aplati, mais surtout non tranchant; 9<hi rend="superscript">°</hi> Etablir une ligne droite saillante dans le même sens que la précédente vers
+              légèrement arrondi ou aplati, mais surtout non tranchant; 9<hi rend="superscript"
+                >°</hi> Etablir une ligne droite saillante dans le même sens que la précédente vers
               le milieu de la hauteur de la planche à dessin, à l'aide cette fois d'un fil
               métallique non lisse si possible, et surtout très bien tendu. Dans ce cas on tracera
               une ligne droite sur le papier, non plus avec un poinçon creux, mais avec une sorte de
@@ -610,13 +620,15 @@
               métallique qui les traverse devront pouvoir s'immobiliser à l'aide d'un écrou de
               serrage placé sous la planche à dessin.</p>
             <p>Examinons maintenant comment on devra se servir pratiquement de cet appareil :</p>
-            <p>J'ai un petit dessin géométrique à tracer, je me sers de la ligne n<hi rend="superscript">°</hi>1, avec pointes et poinçon creux, je trace des lignes
+            <p>J'ai un petit dessin géométrique à tracer, je me sers de la ligne n<hi
+                rend="superscript">°</hi>1, avec pointes et poinçon creux, je trace des lignes
               conformément aux dimensions demandées à l'aide d'instruments de mesure <pb n="11"/>
               <note type="foliation">— 9 —</note> gradués existant déjà ou faciles à confectionner.
               J'emploie une petite équerre ordinaire pour établir les lignes perpendiculaires à
               celle que je viens de tracer, ou je me sers d'un rapporteur gradué quand il ne s'agit
               pas d'angles droits.</p>
-            <p>Si j'ai une ligne assez longue à tracer, j'emploie la ligne saillante n<hi rend="superscript">°</hi>2 avec le poinçon à gouttière, qui me permet un tr.::ail
+            <p>Si j'ai une ligne assez longue à tracer, j'emploie la ligne saillante n<hi
+                rend="superscript">°</hi>2 avec le poinçon à gouttière, qui me permet un tr.::ail
               plus rapide.</p>
             <p>Si je dois dessiner un demi-cercle, j'écarte les deux bornes se trouvant en bas de ma
               planche à dessin, de façon à obtenir le diamètre indiqué ; du centre de ce diamètre,
@@ -658,17 +670,20 @@
                 spécialement consenti par le ministre des P.T.T., les emprunteurs devront retourner
                 leurs disques dans l'emballage qu'ils auront reçu et se servir de l'étiquette
                 contenue dans la boîte en carton. Le tarif postal consenti pour le Livre Parlé est
-                le même que pour le Braille (France et colonies seulement); 6<hi rend="superscript">°</hi> Les lecteurs ne pourront emprunter qu'un seul livre complet à la fois. Ils
+                le même que pour le Braille (France et colonies seulement); 6<hi rend="superscript"
+                  >°</hi> Les lecteurs ne pourront emprunter qu'un seul livre complet à la fois. Ils
                 devront le renvoyer dans un délai de quinze jours ; 7<hi rend="superscript">°</hi>
                 Tout changement d'adresse devra être notifié immédiatement à l'Association à
                 laquelle l'intéressé s'adresse. 8<hi rend="superscript">°</hi> L'emprunteur est
                 personnellement et financièrement responsable des disques qui lui sont confiés ;
                   9<hi rend="superscript">°</hi>. Avoir soin de toujours remettre les disques dans
                 leur pochette en papier et les placer à plat dans leur boîte en carton, cela
-                contrairement aux disques du commerce, qui doivent être gardés verticalement ; 10<hi rend="superscript">°</hi> N'employer strictement que les aiguilles adoptées par le
+                contrairement aux disques du commerce, qui doivent être gardés verticalement ; 10<hi
+                  rend="superscript">°</hi> N'employer strictement que les aiguilles adoptées par le
                 Comité et qui accompagnent chaque envoi ; 11<hi rend="superscript">°</hi> Les
                 emprunteurs du Livre Parlé s'engagent formellement à ne pas permettre à une personne
-                voyante de se servir des disques qui leur ont été prêtés ; 12<hi rend="superscript">°</hi> Le Comité Français du Livre Parlé se réserve le droit de suspendre l'envoi
+                voyante de se servir des disques qui leur ont été prêtés ; 12<hi rend="superscript"
+                  >°</hi> Le Comité Français du Livre Parlé se réserve le droit de suspendre l'envoi
                 de disques à toute personne qui ne se conformerait pas strictement à ce règlement.
                 La décision du Comité est sans appel. N. B. - Ayant constaté à différentes reprises
                 que bien des camarades affranchissent le retour des disques à un tarif très
@@ -719,13 +734,15 @@
               recommandées, pneumatiques, etc...) envoyées par les Victimes de Guerre à ces organes,
               mais il est indispensable que l'adresse soit mise très exactement.</p>
             <p>Bien mentionner : Section Départementale des Pensions de... (département, puis mettre
-              l'adresse). (Pour la Seine : 10, quai de la Rapée, Paris-17<hi rend="superscript">e</hi>.)</p>
+              l'adresse). (Pour la Seine : 10, quai de la Rapée, Paris-17<hi rend="superscript"
+                >e</hi>.)</p>
             <pb n="14"/>
             <note type="foliation">— 12 —</note>
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h21">NOTRE CONSEIL JURIDIQUE</head>
-            <p>Nous sommes heureux de faire savoir à nos camarades que M<hi rend="superscript">e</hi> Hugonnet, avocat à la Cour de Paris, qui nous conseille utilement pour la
+            <p>Nous sommes heureux de faire savoir à nos camarades que M<hi rend="superscript"
+                >e</hi> Hugonnet, avocat à la Cour de Paris, qui nous conseille utilement pour la
               bonne marche de notre Association, se tient à la disposition de nos camarades au cas
               of ils auraient besoin de consulter un avocat.</p>
             <p>Nous prions les membres de l'U.A.G. qui désirent faire appel aux conseils éclairés de
@@ -789,7 +806,8 @@
                   une veuve.</p>
                 <p>Notre camarade Pautel (Joseph), de Locminé (Morbihan), décédé le 8 octobre 1937 ,
                   à l'âge de quarante-huit ans.</p>
-                <p>Né le 6 juin 1889 , à La Prenessaye (Morbihan), soldat au 1<hi rend="superscript">er</hi> régiment de légion étrangère, blessé le 13 septembre 1918, au Moulin
+                <p>Né le 6 juin 1889 , à La Prenessaye (Morbihan), soldat au 1<hi rend="superscript"
+                    >er</hi> régiment de légion étrangère, blessé le 13 septembre 1918, au Moulin
                   Laffaut, notre camarade fut réformé à 100%, article 10 , pour cécité complète.
                   Officier de la Légion d'honneur, titulaire de la Croix de guerre et de la Médaille
                   militaire, il laisse une veuve et deux enfants.</p>
@@ -802,7 +820,8 @@
                 <p>De la belle-mère de notre camarade Marcellin Croisé-Riolon, de La
                   Chapelle-Saint-Laurent (Deux-Sèvres), décédée le 26 septembre 1937 , dans sa
                   soixante-quatrième année.</p>
-                <p>Du père de notre camarade Millet (Aimé), de Poitiers (Vienne), décédé le 1<hi rend="superscript">er</hi> octobre, à l'âge de quatre-vingt-quatre ans.</p>
+                <p>Du père de notre camarade Millet (Aimé), de Poitiers (Vienne), décédé le 1<hi
+                    rend="superscript">er</hi> octobre, à l'âge de quatre-vingt-quatre ans.</p>
                 <p>De la sour de notre camarade Becker, de Paris, décédée le 17 août, à l'âge de
                   quarante-six ans.</p>
                 <p>De la fille de notre camarade Pinaquy (Clément), du Perreux, décédée le 15
@@ -1220,7 +1239,8 @@
                 absolument parfaits, de s'adresser à lui pour l'exécution de leurs ordres, qui
                 seront faits par les soins des producteurs de l'Hérault.</p>
               <p>Tarif à ce jour : Vin rouge 9<hi rend="superscript">°</hi> 5,2 fr. 55 ; vin rouge
-                  10<hi rend="superscript">°</hi>, 2 fr. 60 ; vin blanc 10<hi rend="superscript">°</hi>, 2 fr. 85 .</p>
+                  10<hi rend="superscript">°</hi>, 2 fr. 60 ; vin blanc 10<hi rend="superscript"
+                  >°</hi>, 2 fr. 85 .</p>
               <p>Ces prix s'entenent au litre nu. Vins expédiés en barrique de 220 litres environ,
                 majoration de o fr. o5 au litre pour envois en demi-barrique. Franco de port et de
                 régie sur gare destinataire. Logement : les futs sont consignés et repris au même
@@ -1739,7 +1759,7 @@
               <p>Dans l'extension du statut, il y a trois amendements, dont un nous regarde; il
                 n'intéresse qu'une dizaine de camarades ici, c'est l'article 69 qui n'est pas trop
                 solide, la Confédération le soutiendra. Cela donne à réfléchir.</p>
-              <p>IzaAc. - Je crois que nous devons voir Bloncourt prochainement pour un petit
+              <p>Izaac. - Je crois que nous devons voir Bloncourt prochainement pour un petit
                 supplément concernant quelques camarades ne ressortissant pas de l'article 69.</p>
               <p>Conan. - Bloncourt a déjà reçu les renseignements, il se tient en contact étroit
                 avec nous; du reste, il fait partie de la Commission des Pensions de la Chambre.</p>
@@ -1769,7 +1789,8 @@
                 lettres, mais il ne l'a pas fait. Or, quelques jours après, il me demandait de
                 l'accompagner à une audience qu'il avait sollicitée du Président du Conseil et qu'il
                 n'a, du reste, pas obtenue. J'ai répondu qu'il ne m'était pas possible d'accompagner
-                un Groupement qui n'était pas l'U.A.G. elle-même, que nous avions suffisam- <pb n="52" break="no"/>
+                un Groupement qui n'était pas l'U.A.G. elle-même, que nous avions suffisam- <pb
+                  n="52" break="no"/>
                 <note type="foliation">— 18 —</note> ment conscience de prendre en mains les
                 intérêts des exclus et j'ai fait remarquer à Béda qu'il aurait dû nous mettre au
                 courant de ses intentions. Je dois dire que c'est à l'Union qu'il a envoyé des
@@ -1947,7 +1968,7 @@
                   1<hi rend="superscript">°</hi> le réajustement des pensions, comme pour tout le
                 monde; 2<hi rend="superscript">°</hi> une augmentation tout à fait spéciale en leur
                 faveur.</p>
-              <p>IzaAc. - L'Assemblée Générale dernière nous a chargés de répandre cette idée de
+              <p>Izaac. - L'Assemblée Générale dernière nous a chargés de répandre cette idée de
                 favoriser plus spécialement nos veuves, qui n'ont pu bénéficier d'emplois réservés
                 et sont, de ce fait, dans une situation défavorable par rapport aux autres
                 veuves.</p>
@@ -1962,7 +1983,7 @@
                 pourrait en parler.</p>
               <p>Brusson. - Qui ne risque rien n'a rien ; nous avons bien lutté pour nous-mêmes,
                 pourquoi ne lutterions-nous pas pour nos compagnes?</p>
-              <p>IzaAc. - Personnellement, je n'y vois pas d'inconvénient, mais il faut laisser à
+              <p>Izaac. - Personnellement, je n'y vois pas d'inconvénient, mais il faut laisser à
                 notre Président et à notre Secrétaire Général le soin d'en parler le moment
                 opportun.</p>
               <p>Bois. - En ce qui concerne le projet Chalendar, il ne faut pas oublier que nous
@@ -1996,7 +2017,8 @@
                 la plus méritante est la veuve du moment, non pas que celles qui sont veuves depuis
                 dix ans ne soient pas méritantes, mais celle d'aujourd'hui est une femme de 45 à 50
                 ans qui n'a plus d'espoir de se refaire une nouvelle situation. De plus, son mari
-                avait jusque là une pension relativement réduite; je sais bien qu'avec les <pb n="60"/>
+                avait jusque là une pension relativement réduite; je sais bien qu'avec les <pb
+                  n="60"/>
                 <note type="foliation">— 26 —</note> effets bienfaisants du statut la situation est
                 un peu meilleure maintenant, mais la mort du camarade est quelque chose de terrible
                 dans un foyer où les économies n'ont pas pu se réaliser.</p>
@@ -2025,7 +2047,7 @@
               <note type="foliation">— 27 —</note>
               <p>Evrat. - Au cas où la veuve viendrait à décéder aussitôt après son mari, s'il reste
                 des enfants en bas-âge, qui bénéficierait de l'allocation prévue?</p>
-              <p>IzaAc. - C'est la personne désignée sur la fiche de caisse mutuelle.</p>
+              <p>Izaac. - C'est la personne désignée sur la fiche de caisse mutuelle.</p>
               <p>Courteix. - Evrat a raison de poser cette question. Du moment que vous votez
                 quelque chose en faveur des veuves, logiquement, les ayants-droit en sont
                 exclus.</p>
@@ -2185,7 +2207,8 @@
                 suivantes concernant les Legs Guieu et Harlé :</p>
               <p>Legs Guieu. - « Après avoir pris connaissance des dispositions « testamentaires en
                 date du 27 juin 1929 de Mme Léchelle, Henriette« Louise, épouse de M. Guieu,
-                Frédéric-Laurent, avec lequel elle de« meurait à Oran, place Sébastopol, n <hi rend="superscript">°</hi> 10, où elle est décédée le 28 « juin 1931, par
+                Frédéric-Laurent, avec lequel elle de« meurait à Oran, place Sébastopol, n <hi
+                  rend="superscript">°</hi> 10, où elle est décédée le 28 « juin 1931, par
                 lesquelles elle lègue à la mort de son mari, sur ses « biens personnels et sur ceux
                 revenant de sa part de communauté, une « somme de dix mille francs (10.000) aux
                 Aveugles de Guerre, « Le Conseil d'Administration de l'Union des Aveugles de Guerre
@@ -2199,7 +2222,10 @@
                 universelle l'Administration de « l'Assistance Publique, avenue Victoria, à Paris, à
                 charge par elle de « pourvoir aux frais de sépulture et d'entretien de sa tombe, un
                 legs « particulier étant fait hors part aux petits malades de Berck, le reste « de
-                l'avoir de Mme Harlé devra être partagé en trois parties égales : « 1<hi rend="superscript">°</hi> Les Aveugles de Guerre de la rue Ballu, « 2<hi rend="superscript">°</hi> Les Orphelins d'Auteuil, 40, rue Lafontaine, « 3<hi rend="superscript">°</hi> La Société Centrale de Sauvetage des Naufragés, 1, rue
+                l'avoir de Mme Harlé devra être partagé en trois parties égales : « 1<hi
+                  rend="superscript">°</hi> Les Aveugles de Guerre de la rue Ballu, « 2<hi
+                  rend="superscript">°</hi> Les Orphelins d'Auteuil, 40, rue Lafontaine, « 3<hi
+                  rend="superscript">°</hi> La Société Centrale de Sauvetage des Naufragés, 1, rue
                 de « Bourgogne, « Le Conseil d'Administration de l'Union des Aveugles de Guerre «
                 accepte à l'unanimité ces dispositions testamentaires et donne tous <pb n="68"/>
                 <note type="foliation">— 34 —</note> « pouvoirs à son trésorier pour encaisser le

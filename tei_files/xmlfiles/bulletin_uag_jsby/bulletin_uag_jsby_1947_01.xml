@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -105,6 +110,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-22" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-21" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -201,30 +208,30 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>1. Avis important.</item>
-                    <item>2. Réouverture de la Maison des Aveugles de Guerre.</item>
-                    <item>3. Miss Helen Keller.</item>
-                    <item>4. Distinctions.</item>
-                    <item>5. Situation de nos veuves au regard de l'allocation aux * Vieux».</item>
-                    <item>6. Procès - verbal de la Séance du Conseil d'Administration du 17 Octobre
-                      1946.</item>
-                    <item>7. Bibliothèque.</item>
-                    <item>8. Compte-rendu de l'Assemblée Générale de la Section Départementale de la
-                      Seine-Inférieure.</item>
-                    <item>9. Compte-rendu de l'Assemblée Générale de la Section Départementale du
-                      Finistère.</item>
-                    <item>10. Petits Avis.</item>
-                    <item>11. Naissances ; Mariages; Décès.</item>
-                    <item>12. A retourner d'urgence à l'U. A. G.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>1. Avis important.</item>
+                <item>2. Réouverture de la Maison des Aveugles de Guerre.</item>
+                <item>3. Miss Helen Keller.</item>
+                <item>4. Distinctions.</item>
+                <item>5. Situation de nos veuves au regard de l'allocation aux * Vieux».</item>
+                <item>6. Procès - verbal de la Séance du Conseil d'Administration du 17 Octobre
+                  1946.</item>
+                <item>7. Bibliothèque.</item>
+                <item>8. Compte-rendu de l'Assemblée Générale de la Section Départementale de la
+                  Seine-Inférieure.</item>
+                <item>9. Compte-rendu de l'Assemblée Générale de la Section Départementale du
+                  Finistère.</item>
+                <item>10. Petits Avis.</item>
+                <item>11. Naissances ; Mariages; Décès.</item>
+                <item>12. A retourner d'urgence à l'U. A. G.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -368,7 +375,8 @@
             <p>Les requérants doivent être de nationalité française, résider sur le territoire de la
               France métropolitaine, ne pas bénéficier d'une pension au titre d'une législation de
               Sécurité Sociale, ni d'une allocation aux vieux travailleurs salariés, être âgés de 65
-              ans (ou de 60 à 65 ans en cas d'inaptitude au travail), avant le 1<hi rend="superscript">er</hi> Septembre 1946, pour pouvoir prétendre aux deux fractions
+              ans (ou de 60 à 65 ans en cas d'inaptitude au travail), avant le 1<hi
+                rend="superscript">er</hi> Septembre 1946, pour pouvoir prétendre aux deux fractions
               de l'allocation temporaire, <pb n="7"/>
               <note type="foliation">— 5 —</note> ou avant le 1<hi rend="superscript">er</hi>
               Décembre 1946, pour pouvoir prétendre à la deuxième fraction. En outre, l'allocation
@@ -529,7 +537,8 @@
               Guilleminot, baraquement II, Dunkerque. DIAGNE Paul, Leval, par Aulnoy (Nord). EVANNO
               Alphonse, Bourg-Médréac (I.-et-V.). GLAZIOU Yves, 6, rue de Kergomar, Lannion
               (Côtes-du-Nord). LOZANO Jean-Pierre. 41, rue de Chalons, Fère-Champenoise (Marne).
-              MARTIN Roger, 7, rue Jules-Barbier, Saint-Raphaël. MULLER Emile, Greining n<hi rend="superscript">°</hi>13, Poste-Frisming (Moselle). POUILLE Maurice, 70, rue
+              MARTIN Roger, 7, rue Jules-Barbier, Saint-Raphaël. MULLER Emile, Greining n<hi
+                rend="superscript">°</hi>13, Poste-Frisming (Moselle). POUILLE Maurice, 70, rue
               d'Ignauval, Sainte-Adresse (SeineInférieure). SALAUN Victor, Hôtel des Invalides, 6,
               boulevard des Invalides, Paris. TONADRE Jean, Aiguillon (Lot-et-Garonne). VILLETTE
               Robert, Guignicourt (Aisne). Membres Associés : BOMBEKE Etienne, 148, rue Saint-Denis,
@@ -735,7 +744,8 @@
               <head type="subsection" rend="align(center)" xml:id="h20">SUPPLEMENTS
                 ALIMENTAIRES</head>
               <p>Nous sommes heureux de pouvoir informer nos Camarades titulaires du Statut, au
-                titre du décret du 17 Juin 1938, qu'ils pourront prétendre, à dater du 1<hi rend="superscript">er</hi> Mars 1947, aux mêmes suppléments alimentaires dont
+                titre du décret du 17 Juin 1938, qu'ils pourront prétendre, à dater du 1<hi
+                  rend="superscript">er</hi> Mars 1947, aux mêmes suppléments alimentaires dont
                 bénéficient déjà nos Camarades ayant le Statut au titre de la loi du 22 Mars
                 1935.</p>
               <pb n="19"/>
@@ -792,7 +802,8 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h21">NAISSANCES DANS LES FAMILLES DE
               NOS CAMARADES</head>
-            <p>BEZARD Henri, de Langeais (I.-et-L.), son fils Michel (cinquième enfant), le 1<hi rend="superscript">er</hi> Décembre 1946.</p>
+            <p>BEZARD Henri, de Langeais (I.-et-L.), son fils Michel (cinquième enfant), le 1<hi
+                rend="superscript">er</hi> Décembre 1946.</p>
             <p>CERDAN Robert (1939-46), d'Oran, son fils Alain, le 6 Décembre 1946.</p>
             <p>GABAS François (1939-46), de Marignac (Haute-Garonne), son fils André-Charles, le 7
               Septembre 1946.</p>

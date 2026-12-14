@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -104,6 +109,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-02-16" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-02-11" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -211,30 +218,30 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>M. Vincent Auriol, Président d'Honneur de l'U. A. G.</item>
-                    <item>Assemblée Générale 1947.</item>
-                    <item>Plan de Sécurité Sociale.</item>
-                    <item>Rapport Moral 1946.</item>
-                    <item>Rapport Financier</item>
-                    <item>Avis aux Camarades frappés de forclusion pour réclamer le bénéfice du
-                      Statut.</item>
-                    <item>La Greffe de la Cornée.</item>
-                    <item>Distinctions.</item>
-                    <item>Informations Générales.</item>
-                    <item>Naissances. - Mariages. - Décès.</item>
-                    <item>Bibliothèque et Discothèque.</item>
-                    <item>Lettre du Camarade Serre au Ministre des A. C.</item>
-                    <item>Cotisations.</item>
-                    <item>Souscription Gouraud.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>M. Vincent Auriol, Président d'Honneur de l'U. A. G.</item>
+                <item>Assemblée Générale 1947.</item>
+                <item>Plan de Sécurité Sociale.</item>
+                <item>Rapport Moral 1946.</item>
+                <item>Rapport Financier</item>
+                <item>Avis aux Camarades frappés de forclusion pour réclamer le bénéfice du
+                  Statut.</item>
+                <item>La Greffe de la Cornée.</item>
+                <item>Distinctions.</item>
+                <item>Informations Générales.</item>
+                <item>Naissances. - Mariages. - Décès.</item>
+                <item>Bibliothèque et Discothèque.</item>
+                <item>Lettre du Camarade Serre au Ministre des A. C.</item>
+                <item>Cotisations.</item>
+                <item>Souscription Gouraud.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -347,7 +354,8 @@
               personne est considéré comme son employeur.</p>
             <p>Si la femme d'un aveugle n'a aucune activité professionnelle, elle doit être
               immatriculée et payer une cotisation de conjoint (sauf si elle a plus de 65 ans ou
-              plus de 60 ans et remplissant les conditions indiquées plus haut, 3<hi rend="superscript">°</hi> alinéa). Sa cotisation de conjoint est calculée selon le
+              plus de 60 ans et remplissant les conditions indiquées plus haut, 3<hi
+                rend="superscript">°</hi> alinéa). Sa cotisation de conjoint est calculée selon le
               minimum de la pension de vieillesse servie à partir de 65 ans. Le taux de cette
               cotisation est de 9%.</p>
             <p>En ce qui concerne les Allocations familiales, nous attendons toujours la mise en

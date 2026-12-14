@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -100,6 +105,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-22" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-21" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -213,32 +220,32 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Nos pensions.</item>
-                    <item>La poursuite d'une chose juste.</item>
-                    <item>M. Quinson reçoit le Comité d'entente.</item>
-                    <item>Commission des Vœux.</item>
-                    <item>Comité d'Entente des Grands Invalides.</item>
-                    <item>Ceux d'Algérie.</item>
-                    <item>Nos Journées de Solidarité.</item>
-                    <item>Sécurité Sociale.</item>
-                    <item>Assurance Groupe.</item>
-                    <item>Comité National pour la Protection Sociale des Aveugles.</item>
-                    <item>Légion d'Honneur. Distinction.</item>
-                    <item>Nos Maisons de Repos.</item>
-                    <item>Dans nos Sections.</item>
-                    <item>Naissances. Mariages. Décès.</item>
-                    <item>Pour tenir l'Annuaire à jour.</item>
-                    <item>Cotisations.</item>
-                    <item>Petites Annonces.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Nos pensions.</item>
+                <item>La poursuite d'une chose juste.</item>
+                <item>M. Quinson reçoit le Comité d'entente.</item>
+                <item>Commission des Vœux.</item>
+                <item>Comité d'Entente des Grands Invalides.</item>
+                <item>Ceux d'Algérie.</item>
+                <item>Nos Journées de Solidarité.</item>
+                <item>Sécurité Sociale.</item>
+                <item>Assurance Groupe.</item>
+                <item>Comité National pour la Protection Sociale des Aveugles.</item>
+                <item>Légion d'Honneur. Distinction.</item>
+                <item>Nos Maisons de Repos.</item>
+                <item>Dans nos Sections.</item>
+                <item>Naissances. Mariages. Décès.</item>
+                <item>Pour tenir l'Annuaire à jour.</item>
+                <item>Cotisations.</item>
+                <item>Petites Annonces.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -365,8 +372,8 @@
               A.C. et V.G. ... Durouex signale que le Centre Maxilo-facial, qui fonctionne à
               Lariboisière, présente des inconvénients du fait de son éloignement de l'Institution
               Nationale des Invalides. Il avait été envisagé d'installer ce centre dans les locaux
-              du n<hi rend="superscript">°</hi>8, boulevard des Invalides, lesquels sont
-              occupés, actuellement, par divers services du Ministère de la Défense Nationale.</p>
+              du n<hi rend="superscript">°</hi>8, boulevard des Invalides, lesquels sont occupés,
+              actuellement, par divers services du Ministère de la Défense Nationale.</p>
             <p>Régnier rappelle que M. Vincent Badie, ancien ministre, avait chargé M. Chapron,
               directeur de son Cabinet, d'entreprendre des démarches auprès du Ministère de la
               Défense Nationale en vue de la libération des locaux du 8 , boulevard des
@@ -377,8 +384,10 @@
               être installés les Centres Maxilo-facial et Oculaires, mais encore des chambres
               permettant d'héberger un nombre important d'invalides de guerre. M. le Ministre sera
               saisi par le C.E. de cette question.</p>
-            <p>Deux propositions faites par la Fédération des Blessés Multiples et Impotents : 1<hi rend="superscript">°</hi> la représentation des assujettis du régime de la loi du 29
-              juillet 1950 aux Commissions de première instance et d'appel de la S.S. : 2<hi rend="superscript">°</hi> une demande d'exonération pour les mutilés réformés à 100%
+            <p>Deux propositions faites par la Fédération des Blessés Multiples et Impotents : 1<hi
+                rend="superscript">°</hi> la représentation des assujettis du régime de la loi du 29
+              juillet 1950 aux Commissions de première instance et d'appel de la S.S. : 2<hi
+                rend="superscript">°</hi> une demande d'exonération pour les mutilés réformés à 100%
               de la taxe mensuelle de 300 trancs imposée aux abonnés du téléphone qui désirent que
               leur numéro ne figure pas dans l'annuaire feront l'objet d'une étude complémentaire et
               seront réexaminées à une séance ultérieure. ... Régnier et Delporte signalent la
@@ -451,7 +460,8 @@
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h10">SÉCURITE SOCIALE</head>
-            <p>Nous signalons à nos camarades que le plafond sur lequel se calcule depuis le 1<hi rend="superscript">er</hi> janvier 1958 le montant des cotisations à la Sécurité
+            <p>Nous signalons à nos camarades que le plafond sur lequel se calcule depuis le 1<hi
+                rend="superscript">er</hi> janvier 1958 le montant des cotisations à la Sécurité
               sociale a été porté à 600,000 francs par an.</p>
             <p>En conséquence, le prélèvement trimestriel sur nos pensions s'élèvera à 1.875
               francs.</p>
@@ -469,7 +479,9 @@
               capital global de 101.600 .000 francs et vous êtes tous en possession de la formule de
               chèque postal vous permettant d'acquitter la prime du premier semestre. Nous vous
               prions de bien vouloir faire ce règlement rapidement, mais dans tous les cas ne jamais
-              vous inquiéter si la formule vous parvient un peu après le 1<hi rend="superscript">er</hi> janvier ou le 1<hi rend="superscript">er</hi> juillet, car dès le 1<hi rend="superscript">er</hi> janvier de chaque année, la garantie continue à
+              vous inquiéter si la formule vous parvient un peu après le 1<hi rend="superscript"
+                >er</hi> janvier ou le 1<hi rend="superscript">er</hi> juillet, car dès le 1<hi
+                rend="superscript">er</hi> janvier de chaque année, la garantie continue à
               jouer.</p>
             <p>Nous portons toute notre attention à l'application des clauses du contrat passé entre
               notre Union et la Cie La Nationale et si, en 1957, nous avons heureusement enregistré
@@ -579,7 +591,8 @@
             <head type="section" rend="align(center)" xml:id="h17">DEMANDE DE SÉJOUR</head>
             <p>(A REMPLIR ET A NOUS ADRESSER AVANT LE 15 MARS, DERNIER DELAI)</p>
             <p>AMELIE-LES-BAINS - CARNOLES - FRANCEVILLE EN JUILLET - AOUT - SEPTEMBRE</p>
-            <p>Rayer les localités et mois non demandés. Les locations sont faites du 1<hi rend="superscript">er</hi> au 30 ou 31 de chaque mois, les chevauchements sur deux
+            <p>Rayer les localités et mois non demandés. Les locations sont faites du 1<hi
+                rend="superscript">er</hi> au 30 ou 31 de chaque mois, les chevauchements sur deux
               mois n'étant pas possibles.</p>
             <p>NOM Prénoms Adresse Accompagné de : (Indiquer le degré de parenté, l'âge et le sexe
               des enfants mineurs.) Le camarade peut être accompagné de sa femme ou de son guide et
@@ -607,7 +620,8 @@
             <head type="section" rend="align(center)" xml:id="h19">NAISSANCES</head>
             <p>Nous apprenons la naissance de : Maryline, petite-fille de notre camarade André
               Morlet, de Laval-sur-Tourbe, par Suippes (Marne), le 18 octobre 1957 ;</p>
-            <p>Philippe, petit-fils de notre camarade Camille Genieis, de Castres (Tarn), le 1<hi rend="superscript">er</hi> septembre 1957 ;</p>
+            <p>Philippe, petit-fils de notre camarade Camille Genieis, de Castres (Tarn), le 1<hi
+                rend="superscript">er</hi> septembre 1957 ;</p>
             <p>Philippe, petit-fils de notre camarade François Le Moal, de Paris, le 6 janvier 1958
               ;</p>
             <p>Martine, petite-fille de notre camarade François Cochon, de Guemappes
@@ -619,7 +633,8 @@
             <head type="section" rend="align(center)" xml:id="h20">MARIAGES</head>
             <p>Nous apprenons avec joie le mariage de nos camarades : Perek Valentin, de Wallers
               (Nord), avec Mlle Lucia Ecckhout, le 13 février 1958 ;</p>
-            <p>Chapas Etienne, de Vesoul (Haute-Saône), avec Mlle Marie-Claire Lefils, le 1<hi rend="superscript">er</hi> février 1958.</p>
+            <p>Chapas Etienne, de Vesoul (Haute-Saône), avec Mlle Marie-Claire Lefils, le 1<hi
+                rend="superscript">er</hi> février 1958.</p>
             <p>Nous adressons nos vives félicitations à nos camarades et nos vœux de bonheur aux
               jeunes époux.</p>
             <pb n="16"/>
@@ -890,15 +905,16 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h31">LISTE DES MEMBRES DU COMITÉ
               D'ACTION</head>
-            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M<hi rend="superscript">e</hi> MASSON.
-              Vice-Présidentes : Mmes CONTAMIN et DU BOS. Secrétaire : M. COLLIER. Vice-Présidente
-              honoraire : Mlle ARBEL. Trésorier honoraire : M. MAYER.</p>
+            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M<hi
+                rend="superscript">e</hi> MASSON. Vice-Présidentes : Mmes CONTAMIN et DU BOS.
+              Secrétaire : M. COLLIER. Vice-Présidente honoraire : Mlle ARBEL. Trésorier honoraire :
+              M. MAYER.</p>
             <p>MEMBRES</p>
-            <p>Mlle BOUILLON, Mme BRISSET, M<hi rend="superscript">e</hi> BRULLIARD, MM. DE CHAUMONT-QUITRY, CHEPFER, Mme
-              COLLIER, D<hi rend="superscript">r</hi> COUTELA, Mme DIAN, M. GUICHARD, Mlle
-              JALAGUIER, Mme LACOUTE, Mlle LEDOUX, D' RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué
-              au Brésil, DUBERNARD, délégué au Mexique, le Président de l'Association des Anciens
-              Combattants Français en Argentine.</p>
+            <p>Mlle BOUILLON, Mme BRISSET, M<hi rend="superscript">e</hi> BRULLIARD, MM. DE
+              CHAUMONT-QUITRY, CHEPFER, Mme COLLIER, D<hi rend="superscript">r</hi> COUTELA, Mme
+              DIAN, M. GUICHARD, Mlle JALAGUIER, Mme LACOUTE, Mlle LEDOUX, Dr RICORD, Mmes ROUX,
+              TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD, délégué au Mexique, le Président de
+              l'Association des Anciens Combattants Français en Argentine.</p>
           </div>
 
           <fw>Le Gérant : G. L'EVESQUE Imp. Dubois et Bauer, - Paris</fw>

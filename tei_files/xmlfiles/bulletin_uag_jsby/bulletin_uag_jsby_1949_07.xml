@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -65,7 +65,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -100,6 +105,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-22" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-21" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -203,21 +210,21 @@
               Chèque postal 160-31</fw>
             <div type="section">
               <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                <list>
-                  <item>Pourquoi nous avons manifesté?</item>
-                  <item>Nouveau taux des pensions.</item>
-                  <item>Barème.</item>
-                  <item>Visite des Aveugles de guerre australiens.</item>
-                  <item>Distinctions.</item>
-                  <item>Avis divers.</item>
-                  <item>P. V. des conseils des 5-5-49 et 7-7-49 de l'Assemblée générale du 7 mai
-                    1949.</item>
-                  <item>Naissances.</item>
-                  <item>Mariages.</item>
-                  <item>Décès.</item>
-                  <item>Cotisations.</item>
-                </list>
-              </div>
+              <list>
+                <item>Pourquoi nous avons manifesté?</item>
+                <item>Nouveau taux des pensions.</item>
+                <item>Barème.</item>
+                <item>Visite des Aveugles de guerre australiens.</item>
+                <item>Distinctions.</item>
+                <item>Avis divers.</item>
+                <item>P. V. des conseils des 5-5-49 et 7-7-49 de l'Assemblée générale du 7 mai
+                  1949.</item>
+                <item>Naissances.</item>
+                <item>Mariages.</item>
+                <item>Décès.</item>
+                <item>Cotisations.</item>
+              </list>
+            </div>
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h3">POURQUOI NOUS AVONS

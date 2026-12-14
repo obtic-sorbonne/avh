@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -68,7 +68,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -106,6 +111,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-02-16" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-02-11" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -249,31 +256,31 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Lendemain d'Assemblée Générale</item>
-                    <item>Elections</item>
-                    <item>Pensions</item>
-                    <item>Visite de M. Mitterand</item>
-                    <item>La Flamme</item>
-                    <item>Allocations Familiales</item>
-                    <item>Carte de Transport</item>
-                    <item>Bibliothèque et Discothèque</item>
-                    <item>Charbon.</item>
-                    <item>P. V. du 21 février 1947</item>
-                    <item>Distinctions</item>
-                    <item>Concours Bocquet</item>
-                    <item>Dans nos Sections</item>
-                    <item>Naissances - Mariages - Décès</item>
-                    <item>Cotisations</item>
-                    <item>Souscription Gouraud</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Lendemain d'Assemblée Générale</item>
+                <item>Elections</item>
+                <item>Pensions</item>
+                <item>Visite de M. Mitterand</item>
+                <item>La Flamme</item>
+                <item>Allocations Familiales</item>
+                <item>Carte de Transport</item>
+                <item>Bibliothèque et Discothèque</item>
+                <item>Charbon.</item>
+                <item>P. V. du 21 février 1947</item>
+                <item>Distinctions</item>
+                <item>Concours Bocquet</item>
+                <item>Dans nos Sections</item>
+                <item>Naissances - Mariages - Décès</item>
+                <item>Cotisations</item>
+                <item>Souscription Gouraud</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -567,7 +574,8 @@
               faveur, l'année dernière.</p>
             <p>La réponse a été affirmative. Il est indiqué que nos camarades peuvent recevoir,
               comme l'année dernière, l'attribution réservée aux pensionnés 100% pour soins,
-              c'est-à-d' re 200 kilogs de charbon pour la période d'été ( 1<hi rend="superscript">er</hi> avril au 31 octobre) sur simple présentation de la carte à double barre
+              c'est-à-d' re 200 kilogs de charbon pour la période d'été ( 1<hi rend="superscript"
+                >er</hi> avril au 31 octobre) sur simple présentation de la carte à double barre
               bleue, ainsi qu'il est mentionné dans le fascicule bleu (à l'usage des mairies), page
               32, paragraphe 26.</p>
             <p>Nous remercions M. le Directeur Départemental du Charbon de la Seine de bien vouloir
@@ -1322,7 +1330,8 @@
             <p>Présidents : MM. Jérôme et Jean THARAUD, de l'Académie Française. Vice-Président :
                 <hi rend="superscript">M</hi>^{<hi rend="superscript">c</hi>} MASSON.
               Vice-Présidentes : Mme CONTAMIN, Mme du BOS. Vice-Présidente Honoraire : Mlle ARBEL.
-              Trésorier Honoraire : M. MAYER. Membres : M. AGASSE, M. AUTERBE, <hi rend="superscript">M</hi>^{<hi rend="superscript">c</hi>} BRULLIARD, M. de
+              Trésorier Honoraire : M. MAYER. Membres : M. AGASSE, M. AUTERBE, <hi
+                rend="superscript">M</hi>^{<hi rend="superscript">c</hi>} BRULLIARD, M. de
               CHAUMONT-QUITRY, M. COLLIER, M. le Docteur COUTELA, Mlle JALAGUIER.</p>
             <pb n="32"/>
           </div>

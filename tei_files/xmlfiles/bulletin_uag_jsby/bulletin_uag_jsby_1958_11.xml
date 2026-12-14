@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -67,7 +67,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -102,6 +107,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-30" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-29" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -232,32 +239,32 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Il y a quarante ans, l'U.A.G. était formée.</item>
-                    <item>Retour aux origines.</item>
-                    <item>A l'U.F.A.C.</item>
-                    <item>Comité d'entente.</item>
-                    <item>Petites cérémonies familiales.</item>
-                    <item>La décoration de M. Pierre Régnier.</item>
-                    <item>Distinctions.</item>
-                    <item>Nos délégations.</item>
-                    <item>Informations diverses.</item>
-                    <item>Bibliothèque.</item>
-                    <item>Dans nos sections.</item>
-                    <item>Procès-verbal du 21 juin 1958.</item>
-                    <item>Pour tenir l'Annuaire à jour.</item>
-                    <item>Décès.- Naissances.</item>
-                    <item>Caisse Prévoyance.</item>
-                    <item>Cotisations.</item>
-                    <item>Petite annonce.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Il y a quarante ans, l'U.A.G. était formée.</item>
+                <item>Retour aux origines.</item>
+                <item>A l'U.F.A.C.</item>
+                <item>Comité d'entente.</item>
+                <item>Petites cérémonies familiales.</item>
+                <item>La décoration de M. Pierre Régnier.</item>
+                <item>Distinctions.</item>
+                <item>Nos délégations.</item>
+                <item>Informations diverses.</item>
+                <item>Bibliothèque.</item>
+                <item>Dans nos sections.</item>
+                <item>Procès-verbal du 21 juin 1958.</item>
+                <item>Pour tenir l'Annuaire à jour.</item>
+                <item>Décès.- Naissances.</item>
+                <item>Caisse Prévoyance.</item>
+                <item>Cotisations.</item>
+                <item>Petite annonce.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -500,10 +507,10 @@
               soit maintenu, dans le prochain gouvernement, un ministère des A. C. et des V. G.</p>
             <p>Doby évoque les dernières mesures fiscales parmi lesquelles figure une taxe civique
               proportionnelle à la contribution mobilière.</p>
-            <p>L'ordonnance n<hi rend="superscript">°</hi>53-653 du 31 juillet 1958 ayant
-              indiqué que les modalités de cette nouvelle mesure seraient fixées ultérieurement par
-              décret et ce décret n'ayant pas encore paru, le Comité d'Entente ne peut, pour le
-              moment, discuter utilement à ce sujet.</p>
+            <p>L'ordonnance n<hi rend="superscript">°</hi>53-653 du 31 juillet 1958 ayant indiqué
+              que les modalités de cette nouvelle mesure seraient fixées ultérieurement par décret
+              et ce décret n'ayant pas encore paru, le Comité d'Entente ne peut, pour le moment,
+              discuter utilement à ce sujet.</p>
             <p>Enfin, une demande d'intervention ayant pour objet d'obtenir un <pb n="10"/>
               <note type="foliation">— 10 —</note> droit absolu de maintien dans l'activité des
               militaires de carrière réformés pour blessures ou maladie n'est pas retenue en raison
@@ -516,7 +523,8 @@
               FAMILIALES</head>
             <p>Dans notre salle des fêtes notre Président a procédé à la remise de décorations au
               cours de plusieurs cérémonies intimes d'un caractère très émouvant.</p>
-            <p>En effet, le dimanche 5 octobre notre camarade Adolphe Glorieux, du 43<hi rend="superscript">e</hi> Régiment d'Infanterie, blessé le 23 septembre 1916 à
+            <p>En effet, le dimanche 5 octobre notre camarade Adolphe Glorieux, du 43<hi
+                rend="superscript">e</hi> Régiment d'Infanterie, blessé le 23 septembre 1916 à
               Comble (Somme), reçut la Cravate de Commandeur de la Légion d'Honneur.</p>
             <p>Parmi les anciens de la guerre 14-18, Glorieux fut l'un des plus éprouvés et Amblard,
               dans son allocution, lui dit son admiration et souligna l'exemple de courage et de
@@ -614,7 +622,8 @@
               <p>Le Directeur de l'Office National a informé MM. les Préfets que comme en 1957 - ils
                 devront délivrer l'attestation contre laquelle une vignette gratuite sera remise par
                 les bureaux d'Enregistrement aux grands mutilés de guerre.</p>
-              <p>Les attestations pourront être retirées aux Offices départementaux à partir du 1<hi rend="superscript">er</hi> novembre et à là même date, les bureaux
+              <p>Les attestations pourront être retirées aux Offices départementaux à partir du 1<hi
+                  rend="superscript">er</hi> novembre et à là même date, les bureaux
                 d'Enregistrement seront en mesure de satisfaire les bénéficiaires.</p>
               <p>Nous rappelons que les Aveugles de Guerre, non imposables sur le revenu, sont
                 exonérés de la taxe frappant les postes de télévision, même s'ils possèdent un
@@ -658,10 +667,10 @@
               <p>Le 21 septembre 1958, la section « Gers-Hautes-Pyrénées » de l'Union des Aveugles
                 de Guerre a tenu son assemblée générale dans la salle de réunions de l'Union,
                 fédérale gersoise, à Auch.</p>
-              <p>La séance est ouverte à 10 h. 30, par Chalendar, président de section,
-                qui remercie Couesnon, délégué national, d'avoir bien voulu répondre à son
-                invitation, ainsi que les représentants des sections voisines, puis procède à
-                l'appel, des membres présents.</p>
+              <p>La séance est ouverte à 10 h. 30, par Chalendar, président de section, qui remercie
+                Couesnon, délégué national, d'avoir bien voulu répondre à son invitation, ainsi que
+                les représentants des sections voisines, puis procède à l'appel, des membres
+                présents.</p>
               <p>Délégué de l'Union des Aveugles de Guerre : Couesnon. Etaient présents: Albespy
                 (Aveyron) ; Monnier (Haute-Garonne) ; Raveleau (LoireInférieure) ; Satgé (Tarn) ;
                 Chalendar, Bordeneuve, Corregor, Duffoureq, Dupouts, Junqua, Lacour, Massé, Milhas,
@@ -885,7 +894,8 @@
               s'opposent pas à ce que la décision soit reportée au Conseil d'octobre.</p>
             <p>ADMISSION DES NOUVEAUX MEMBRES</p>
             <p>Membres titulaires définitifs Grimaud Alexandre, rue Bourlago, Pordic
-              (Côtes-du-Nord). Midy Charles, 6, rue Rosa-Bonheur, Paris (15 <hi rend="superscript">°</hi> ). Pons René, villa «La Réjouissance », Saint-Clair-Sète (Hérault). Membre
+              (Côtes-du-Nord). Midy Charles, 6, rue Rosa-Bonheur, Paris (15 <hi rend="superscript"
+                >°</hi> ). Pons René, villa «La Réjouissance », Saint-Clair-Sète (Hérault). Membre
               titulaire provisoire Defaye Jean, U.A.G. Membres associés Bertrand Marcel, 131, rue de
               Rennes, Clamart (Seine). Vaquet François, La Darterie, Vouvray-sur-Loir (Sarthe).</p>
             <p>Questions diverses</p>
@@ -908,7 +918,8 @@
               Clermont-Ferrand (Puy-de-Dôme).</p>
             <p>Com Pierre, 23, rue Georges-Clemenceau, Sannois (Seine-et-Oise). Dardie Gabriel, 161,
               avenue du Colonel-Teyesier, Albi (Tarn). Delcey François, H.L.M., avenue du Stade,
-              Lous-le-Sannier (Jura). Gomy Georges, 77, boulevard Lefebvre, Paris ( 15<hi rend="superscript">°</hi> ). Lardière Roger, La Mouillère, Jonzac
+              Lous-le-Sannier (Jura). Gomy Georges, 77, boulevard Lefebvre, Paris ( 15<hi
+                rend="superscript">°</hi> ). Lardière Roger, La Mouillère, Jonzac
               (Charente-Maritime). Léonard Robert, rue Salengro, Raou-l'Etape (Vorges). Louis
               Robert, 291, cité des Combattants, Vitry-sur-Seine (Seine). Masselier Albert, 17,
               avenue de Gaulle, Menton (Alpes-Maritimes). Penev François, Bar du Vieux-Moulin, rue
@@ -949,7 +960,8 @@
           </div>
 
           <div type="section">
-            <head type="section" rend="align(center)" xml:id="h26">COTISATIONS reçues du 1<hi rend="superscript">er</hi> octobre au 28 octobre 1958 inclus</head>
+            <head type="section" rend="align(center)" xml:id="h26">COTISATIONS reçues du 1<hi
+                rend="superscript">er</hi> octobre au 28 octobre 1958 inclus</head>
             <div type="subsection">
               <head type="subsection" rend="align(center)" xml:id="h27">COTISATIONS ORDINAIRES (200
                 francs)</head>
@@ -1139,9 +1151,10 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h34">LISTE DES MEMBRES DU COMITÉ
               D'ACTION</head>
-            <p>Présidents : le Maréchal et Mine la Maréchale JUIN. Vice-Président : M<hi rend="superscript">e</hi>
-              MASSON. Vice-Présidentes : Mmes CONTAMIN et DU BOS. Secrétaire : M. COLLIER.
-              Vice-Présidente honoraire : Mlle ARBEL. Trésorier honoraire : M. MAYER.</p>
+            <p>Présidents : le Maréchal et Mine la Maréchale JUIN. Vice-Président : M<hi
+                rend="superscript">e</hi> MASSON. Vice-Présidentes : Mmes CONTAMIN et DU BOS.
+              Secrétaire : M. COLLIER. Vice-Présidente honoraire : Mlle ARBEL. Trésorier honoraire :
+              M. MAYER.</p>
             <p>MEMBRES</p>
             <p>Mlle BOUILLON, Mme BRISSET, Me BRULLIARD, MM. DE CHAUMONT-QUITRY, CHEPFER, Mme
               COLLIER, D<hi rend="superscript">r</hi> COUTELA, Mme DIAN, M. GUICHARD, Mlle

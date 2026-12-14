@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -68,7 +68,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -102,6 +107,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-28" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-26" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -332,28 +339,28 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>L'Assemblée générale 1956.</item>
-                    <item>Le travail des aveugles.</item>
-                    <item>Le décès de M. Ribière.</item>
-                    <item>Nos journées de solidarité.</item>
-                    <item>Sécurité sociale.</item>
-                    <item>Exemption de service en Afrique du Nord.</item>
-                    <item>Légion d'honneur.</item>
-                    <item>Nos maisons de repos.</item>
-                    <item>Bibliothèque.</item>
-                    <item>Procès-verbal de la séance du Conseil du 18 février 1956.</item>
-                    <item>Dans nos sections. Mariages. Naissances. Décès.</item>
-                    <item>Pour tenir l'annuaire à jour.</item>
-                    <item>Cotisations.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>L'Assemblée générale 1956.</item>
+                <item>Le travail des aveugles.</item>
+                <item>Le décès de M. Ribière.</item>
+                <item>Nos journées de solidarité.</item>
+                <item>Sécurité sociale.</item>
+                <item>Exemption de service en Afrique du Nord.</item>
+                <item>Légion d'honneur.</item>
+                <item>Nos maisons de repos.</item>
+                <item>Bibliothèque.</item>
+                <item>Procès-verbal de la séance du Conseil du 18 février 1956.</item>
+                <item>Dans nos sections. Mariages. Naissances. Décès.</item>
+                <item>Pour tenir l'annuaire à jour.</item>
+                <item>Cotisations.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -535,13 +542,13 @@
             <pb n="8"/>
             <note type="foliation">— 11 —</note>
             <p>Le Comité d'Action a été rééln ainsi qu'il suit : Présidents: M. le Maréchal Juin et
-              Mme la Maréchale Juin. Vice-Président : M<hi rend="superscript">e</hi> Masson. Vice-Présidentes : Mme Contamin, Mme du Bos.
-              Secrétaire : M. Collier. Vice-Présidente honoraire : Mlle Arbel. Membres : Mlle
-              Bouillon, Mme Brisset, M" Brulliard, M. de Chau-mont-Quitry, M. Chepfer, M. Claverie,
-              Mme Collier, D' Coutela, Mme Dian, M. Guichard, Mlle Jalaguier, Mme Lacourte, Mlle
-              Ledoux, D' Ricord, Mme Roux, Mme Talbot, M. Carrut, délégué au Brésil ; M. Dubernard,
-              délégué au Mexique ; le Président de l'Association des Anciens Combattants Français en
-              Argentine.</p>
+              Mme la Maréchale Juin. Vice-Président : M<hi rend="superscript">e</hi> Masson.
+              Vice-Présidentes : Mme Contamin, Mme du Bos. Secrétaire : M. Collier. Vice-Présidente
+              honoraire : Mlle Arbel. Membres : Mlle Bouillon, Mme Brisset, M" Brulliard, M. de
+              Chau-mont-Quitry, M. Chepfer, M. Claverie, Mme Collier, D' Coutela, Mme Dian, M.
+              Guichard, Mlle Jalaguier, Mme Lacourte, Mlle Ledoux, D' Ricord, Mme Roux, Mme Talbot,
+              M. Carrut, délégué au Brésil ; M. Dubernard, délégué au Mexique ; le Président de
+              l'Association des Anciens Combattants Français en Argentine.</p>
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h6">LISTE DES POUVOIRS</head>
@@ -787,7 +794,8 @@
                   la France », prisonnier non rentré ou disparu ;</item>
                 <item>avoir un frère présent sous les drapeaux en Afrique du Nord. »</item>
               </list></p>
-            <p>Une note complémentaire nous apprend que l'article 11 du décret n <hi rend="superscript">°</hi> 56-351 du 4 avril 1956 (J. O. 5 avril 1956, page 3329)
+            <p>Une note complémentaire nous apprend que l'article 11 du décret n <hi
+                rend="superscript">°</hi> 56-351 du 4 avril 1956 (J. O. 5 avril 1956, page 3329)
               étend aux jeunes gens ayant la seule qualité de Pupille de la Nation les dispositions
               applicables à ceux dont un ascendant du premier degré, un frère ou une sœur est « Mort
               pour la France ».</p>
@@ -961,8 +969,8 @@
               <head rend="align(center)">GUERRE</head>
               <item>2352. Lefèvre René, Raz de Marée, 5 vol. Amplifié.</item>
               <item>2371. Clostermann (Pierre), Le Grand Cirque, 10 vol. Amplifié.</item>
-              <item>2313. Pierrefeu (Jean de), G.Q.G. Secteur n<hi rend="superscript">°</hi>1,13$ vol. Abrégé, 2
-                exempl.</item>
+              <item>2313. Pierrefeu (Jean de), G.Q.G. Secteur n<hi rend="superscript">°</hi>1,13$
+                vol. Abrégé, 2 exempl.</item>
             </list>
             <list>
               <head rend="align(center)">GEOGRAPHIE - VOYAGES</head>
@@ -1205,7 +1213,8 @@
                 Paris à l'Assemblée générale de l'Union. Elle renouvelle les vœux exprimés les
                 années précédentes :</p>
               <list>
-                <item>En priorité, le triplement de l'allocation $n<hi rend="superscript">°</hi> 8$.</item>
+                <item>En priorité, le triplement de l'allocation $n<hi rend="superscript">°</hi>
+                  8$.</item>
                 <item>La revalorisation de la situation des veuves de grands invalides.</item>
                 <item>L'octroi d'une réduction substantielle sur les transports aériens.</item>
               </list>
@@ -1513,9 +1522,9 @@
                 Gabrielle, président du Centre de Réforme ; M. Testut, repré- <pb n="32" break="no"/>
                 <note type="foliation">— 32 —</note> sentant le Ministre des Pensions. Il remercie
                 aussi le Vice-Président Muller d'être venu de Paris.</p>
-              <p>Il parle ensuite de <hi rend="superscript">M</hi><hi rend="superscript">e</hi> Chardiny, grand bienfaiteur
-                de la régionale ; il regrette son absence, due probablement à sa santé très
-                éprouvée.</p>
+              <p>Il parle ensuite de <hi rend="superscript">M</hi><hi rend="superscript">e</hi>
+                Chardiny, grand bienfaiteur de la régionale ; il regrette son absence, due
+                probablement à sa santé très éprouvée.</p>
               <p>Il témoigne sa satisfaction en constatant la fidélité de Chalton, Président de
                 l'Association des Gucules Cassées, toujours là, à la réunion annuelle, ainsi que
                 Jacquet, Président de notre Section de l'Isère et Philippe, Président de notre
@@ -1666,7 +1675,8 @@
               de présenter dans le bulletin.</p>
 
             <div type="subsection">
-              <head type="subsection" rend="align(center)" xml:id="h43">1<hi rend="superscript">er</hi> couplet (Il pleut Bergère)</head>
+              <head type="subsection" rend="align(center)" xml:id="h43">1<hi rend="superscript"
+                  >er</hi> couplet (Il pleut Bergère)</head>
               <p>Nous allons faire ensemble Un p'tit tour d'horizon Frères que vous en semble Sur
                 nos jolies Stations Le Bureau nous invite A prend' des précautions Partons, partons
                 bien vite Vers nos beaux pavillons.</p>
@@ -1696,7 +1706,8 @@
               <note type="foliation">— 37 —</note>
             </div>
             <div type="subsection">
-              <head type="subsection" rend="align(center)" xml:id="h47">5<hi rend="superscript">°</hi> COUPLET (Cadet Roussel)</head>
+              <head type="subsection" rend="align(center)" xml:id="h47">5<hi rend="superscript"
+                  >°</hi> COUPLET (Cadet Roussel)</head>
               <p>Quant à Boulleville, c'est l'idéal Pour celui qui aime le calme Le Directeur est
                 épatant Ainsi qu'les plats du restaurant On fait des promenades dans l'pare On
                 s'eroit châtelain, ah ! que c'est bath Ah ! ah ! ah ! mais vraiment Boulleville est
@@ -1710,14 +1721,16 @@
                 vainqueurs.</p>
             </div>
             <div type="subsection">
-              <head type="subsection" rend="align(center)" xml:id="h49">7<hi rend="superscript">°</hi> COUPLET (Ma Normandie)</head>
+              <head type="subsection" rend="align(center)" xml:id="h49">7<hi rend="superscript"
+                  >°</hi> COUPLET (Ma Normandie)</head>
               <p>Je sais où va ma préférence quand il s'agit de nos maisons C'est celle qui se
                 trouve rue Blanche, vous devinez, c'est notre Union. Là nous sentons que nous sommes
                 frères Oui, c'est bien notre Maison Mère J'aime à y revenir toujours C'est la maison
                 du merveilleux séjour.</p>
             </div>
             <div type="subsection">
-              <head type="subsection" rend="align(center)" xml:id="h50">8<hi rend="superscript">°</hi> COUPLET (Refrain de la Madelon)</head>
+              <head type="subsection" rend="align(center)" xml:id="h50">8<hi rend="superscript"
+                  >°</hi> COUPLET (Refrain de la Madelon)</head>
               <p>Quand on arrive au 49, rue Blanche On est heureux comme des poissons dans l'eau On
                 peut déposer sa canne blanche Et filer jusqu'au bistro (jusqu'au bistro) Là on
                 retrouve ses bons vieux camarades Et boire avec eux, c'est si bon, Ah ! c'qu'on est
@@ -1792,7 +1805,7 @@
             <p>MULLER Emile, 5, route de Silzheim, REMELFING (Moselle). TERRIER Henri, 132, avenue
               du 15<hi rend="superscript">°</hi>-Corps, Toulon (Var). POPOFF Stéphan, 38, rue
               Briffaut, Marseille (Bouches-duRhône).</p>
-            <p>VERGNOLLE Roger, rue du Docteur- Chanteloube, Port-SainteMarie (Lot-et-Garonne).</p>
+            <p>VERGNOLLE Roger, rue du Docteur-Chanteloube, Port-SainteMarie (Lot-et-Garonne).</p>
             <pb n="41"/>
             <note type="foliation">— 41 —</note>
           </div>
@@ -1898,11 +1911,11 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h63">LISTE DES MEMBRES DU COMITÉ
               D'ACTION</head>
-            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M* MASSON.
+            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : Me MASSON.
               Vice-Présidentes : Mmes CONTAMIN et DU BOS. Secrétaire : M. COLLIER. Vice-Présidente
               honoraire : Mlle ARBEL. Trésorier honoraire : M. MAYER.</p>
             <p>MEMBRES</p>
-            <p>Mlle BOUILLON, Mme BRISSET, M' BRULLIARD, MM. DE CHAUMONT-QUITRY, CHEPFER, CLAVERIE,
+            <p>Mlle BOUILLON, Mme BRISSET, Me BRULLIARD, MM. DE CHAUMONT-QUITRY, CHEPFER, CLAVERIE,
               Mme COLLIER, D<hi rend="superscript">r</hi> COUTELA, Mme' DIAN, M. GUICHARD, Mlle
               JALAGUIER, Mme LACOURTE, Mlle LEDOUX, D<hi rend="superscript">r</hi> RICORD, Mmes
               ROUX, TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD, délégué au Mexique, le

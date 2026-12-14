@@ -1,0 +1,1536 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bulletin mensuel de l'Union des aveugles de guerre et Journal des soldats blessés aux
+          yeux - 31ème année 1951, n°42</title>
+        <author>L'UNION des AVEUGLES DE GUERRE</author>
+        <respStmt>
+          <resp>Numérisation par</resp>
+          <name>L'Atelier de la Villette</name>
+        </respStmt>
+        <respStmt>
+          <resp>Transcription par</resp>
+          <name>AVH</name>
+        </respStmt>
+        <respStmt>
+          <resp>Encodage par</resp>
+          <name>ObTIC</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>Association Valentin Haüy, Sorbonne Université et CNRS</authority>
+      </publicationStmt>
+      <seriesStmt>
+        <title type="main">Bulletin de l'Union des aveugles de guerre et Journal des soldats blessés
+          aux yeux (1919-1957)</title>
+        <title type="genre">Journal</title>
+        <title type="topic">Mutilés de guerre</title>
+        <title type="topic">Législation et Droits</title>
+        <title type="topic">Santé et Soins</title>
+        <title type="topic">Vie associative</title>
+        <title type="topic">Assistance et Solidarité</title>
+        <title type="topic">Éducation et Culture</title>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <country>France</country>
+            <settlement>Paris</settlement>
+            <institution>Association Valentin Haüy</institution>
+            <repository>Bibliothèque patrimoniale</repository>
+            <collection>Fonds "Aveugles de guerre"</collection>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Cet encodage est réalisé dans le cadre du Projet d'édition numérique, inclusive et
+          critique des collections de la Bibliothèque patrimoniale Valentin Haüy (Association
+          Valentin Haüy, Sorbonne Université, CNRS).</p>
+        <p>Métadonnées combinées: IA (Gemini) + SharePoint (Catalogue)</p>
+      </projectDesc>
+      <editorialDecl>
+        <hyphenation eol="none">
+          <p>Les tirets de fin de ligne n'ont pas été conservés et les mots ont été remis dans une
+            version de lecture</p>
+        </hyphenation>
+        <quotation>
+          <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
+        </quotation>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <textClass>
+        <keywords>
+          <term ref="#blesses-de-guerre">Blessés de guerre</term>
+          <term ref="#pensions-et-allocations">Pensions et Allocations</term>
+          <term ref="#securite-sociale">Sécurité sociale</term>
+          <term ref="#sante-et-protheses">Santé et Prothèses</term>
+          <term ref="#maisons-de-repos">Maisons de repos</term>
+          <term ref="#livres-et-braille">Livres et Braille</term>
+          <term ref="#associations-et-groupements">Associations et Groupements</term>
+        </keywords>
+        <classCode scheme="DDC">362.41</classCode>
+      </textClass>
+      <langUsage>
+        <language ident="fr"/>
+      </langUsage>
+      <creation>
+        <date when="1951-01-01">01/01/1951</date>
+      </creation>
+      <abstract>
+        <p>Paru en janvier 1951, ce bulletin détaille les actions revendicatives de l'U.A.G.
+          exigeant l'alignement des pensions de guerre sur les traitements de la fonction publique
+          afin d'enrayer l'inflation. Il fait le point sur l'intégration des aveugles de guerre au
+          régime général de la Sécurité sociale et sur la participation active de l'association à la
+          fondation de la Banque des Yeux pour la recherche sur la greffe de cornée. Le document
+          présente le rapport de gestion du centre de vacances de Franceville et publie les
+          procès-verbaux du Conseil d'Administration, le suivi des cotisations ainsi que le bilan de
+          la bibliothèque Braille.</p>
+      </abstract>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-14" who="#fchiffol">Ajout de nouvelles métadonnées (abstract, topic,
+        keywords)</change>
+      <change when="2026-11-20" who="#fchiffol">Corrections structurelles et génération de la table
+        des matières</change>
+      <change when="2026-11-19" who="#fchiffol">Conversion du texte en XML-TEI</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="toc">
+        <head>TABLE DES MATIÈRES</head>
+        <list>
+          <item>
+            <ref target="#h3">CONSEIL D'ADMINISTRATION</ref>
+            <list>
+              <item>
+                <ref target="#h4">BUREAU</ref>
+              </item>
+              <item>
+                <ref target="#h5">MEMBRES</ref>
+              </item>
+
+            </list>
+          </item>
+          <item>
+            <ref target="#h6">REMERCIEMENTS</ref>
+          </item>
+          <item>
+            <ref target="#h7">Assemblée Générale de l'U.F.A.C. 1950</ref>
+          </item>
+          <item>
+            <ref target="#h8">MOTION INTERNATIONALE</ref>
+          </item>
+          <item>
+            <ref target="#h9">EUROPE</ref>
+          </item>
+          <item>
+            <ref target="#h10">REARMEMENT</ref>
+          </item>
+          <item>
+            <ref target="#h11">APPEL</ref>
+          </item>
+          <item>
+            <ref target="#h12">LA BANQUE DES YEUX. « LA NUIT S'ACHEVE ».</ref>
+          </item>
+          <item>
+            <ref target="#h13">LA SECURITE SOCIALE</ref>
+          </item>
+          <item>
+            <ref target="#h14">FRANCEVILLE</ref>
+            <list>
+              <item>
+                <ref target="#h15">REGLEMENT DE FRANCEVILLE</ref>
+              </item>
+            </list>
+          </item>
+          <item>
+            <ref target="#h16">LEGION D'HONNEUR</ref>
+          </item>
+          <item>
+            <ref target="#h17">DOCUMENTATION ET INFORMATIONS DIVERSES</ref>
+            <list>
+              <item>
+                <ref target="#h18">AU COMITE INTERNATIONAL POUR LA PROTECTION SOCIALE DES
+                  AVEUGLES</ref>
+              </item>
+              <item>
+                <ref target="#h19">PROLONGATION DE VALIDITE DE LA CARTE DE COMBATTANT</ref>
+              </item>
+              <item>
+                <ref target="#h20">ATTENTION AUX CARTES D'INVALIDITE</ref>
+              </item>
+              <item>
+                <ref target="#h21">CARTE DE CECITE</ref>
+              </item>
+              <item>
+                <ref target="#h22">TAXE RADIOPHONIQUE</ref>
+              </item>
+              <item>
+                <ref target="#h23">PROCES-VERBAL DE LA SEANCE DU CONSEIL D'ADMINISTRATION DU 13
+                  OCTOBRE 1950</ref>
+                <list>
+                  <item>
+                    <ref target="#h24">ADMISSION DE NOUVEAUX MEMBRES</ref>
+                  </item>
+                </list>
+              </item>
+              <item>
+                <ref target="#h25">PROCES-VERBAL DE LA SEANCE DU CONSEIL D'ADMINISTRATION DU 1er
+                  DECEMBRE 1950</ref>
+              </item>
+              <item>
+                <ref target="#h26">NOTE A L'ATTENTION DES PRESIDENTS DE SECTIONS</ref>
+              </item>
+            </list>
+          </item>
+          <item>
+            <ref target="#h27">BIBLIOTHÈQUE</ref>
+            <list>
+              <item>
+                <ref target="#h28">LISTE DES LIVRES NOUVEAUX</ref>
+              </item>
+              <item>
+                <ref target="#h29">OUVRAGES EN INTEGRAL RETRANSCRITS EN AMPLIFIE</ref>
+              </item>
+
+            </list>
+          </item>
+          <item>
+            <ref target="#h30">LES LECTURES PAR LE DISQUE</ref>
+            <list>
+              <item>
+                <ref target="#h31">TOURNE-DISQUES AMERICAINS</ref>
+              </item>
+            </list>
+          </item>
+          <item>
+            <ref target="#h32">PETITS AVIS</ref>
+          </item>
+          <item>
+            <ref target="#h33">NAISSANCES</ref>
+          </item>
+          <item>
+            <ref target="#h34">MARIAGES</ref>
+          </item>
+          <item>
+            <ref target="#h35">DÉCÈS</ref>
+          </item>
+          <item>
+            <ref target="#h36">COTISATIONS 200 francs</ref>
+          </item>
+          <item>
+            <ref target="#h37">COTISATIONS ORDINAIRES (200 fr.) Reçues du 31-11-50 au 22-12-50
+              inclus</ref>
+          </item>
+          <item>
+            <ref target="#h38">COTISATIONS CAISSE PREVOYANCE Reçues du 31-11-50 au 22-12-50
+              inclus</ref>
+          </item>
+          <item>
+            <ref target="#h39">COTISATIONS VOLONTAIRES Reçues du 31-11-50 au 22-12-50 inclus</ref>
+          </item>
+          <item>
+            <ref target="#h40">COTISATIONS VOLONTAIRES DISCOTHEQUE</ref>
+          </item>
+          <item>
+            <ref target="#h41">COTISATIONS VOLONTAIRES BIBLIOTHEQUE</ref>
+          </item>
+          <item>
+            <ref target="#h42">COMITÉ D'ACTION</ref>
+          </item>
+        </list>
+      </div>
+      <div type="text">
+        <div type="main">
+          <pb n="1"/>
+          <div type="section">
+            <fw type="header">31e Année. — N° 42</fw>
+            <fw type="header">
+              <hi rend="underline">JANVIER 1951</hi>
+              <lb/>
+              <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
+            </fw>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Remerciements, Vœux. </item>
+                <item>Assemblée générale de l'U. F. A. C. 1950. </item>
+                <item>La Banque des Yeux, « La nuit s'achève ». </item>
+                <item>La Sécurité sociale. </item>
+                <item>Franceville. </item>
+                <item>Légion d'Honneur. </item>
+                <item>Documentation et informations diverses. </item>
+                <item>Au Comité International pour la protection sociale des Aveugles. </item>
+                <item>Carte de combattant. </item>
+                <item>Carte d'invalidité. </item>
+                <item>Carte de cécité. </item>
+                <item>Taxe radiophonique. </item>
+                <item>Procès - verbaux des séances du Conseil d'administration des 13- 10-50 et
+                  1er-12-50. </item>
+                <item>Bibliothèque et Discothèque. </item>
+                <item>Naissances - Mariages - Décès. </item>
+                <item>Cotisations.</item>
+              </list>
+            </div>
+            <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49,
+              RUE BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 —
+              Chèque postal 160-31</fw>
+          </div>
+          <pb n="2"/>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h3">CONSEIL D'ADMINISTRATION</head>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h4">BUREAU</head>
+              <p>Président : H. IZAAC.</p>
+              <p>Vice-Présidents : R. COUESNON ;</p>
+              <p>H. GUESPEREAU ;</p>
+              <p>E. GUILLAM.</p>
+              <p>Secrétaire général : H. AMBLARD.</p>
+              <p>Trésorier : G. L'EVESQUE.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h5">MEMBRES</head>
+              <p>F. BERTRAND, E. BLONCOURT, P. BODIN, P. BOIS, J. BRUSSON, M. CARASSON, P. CATTAERT,
+                J. CÉRÉ-LABOURDETTE, A CHALENDAR, E. CHAPAS, E. CORNU, P. DERUNDER, A FAUVEL, R.
+                FAVRET, A. LAFFARGUE, D. LEVEAU, R. MATHIEU, G. MULLER, J. NICOLAÏ, M. RAVELEAU, G.
+                ROBIN, G. ROY, C. SATGE, P. SIBIRIL.</p>
+              <pb n="3"/>
+              <fw type="header">31e Année. — N° 42 JANVIER 1951</fw>
+              <fw type="header">BULLETIN MENSUEL DE L'UNION DES AVEUGLES DE GUERRE</fw>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h6">REMERCIEMENTS</head>
+            <p>Les membres du Bureau et le Conseil d'Administration de l'Union des Aveugles de
+              Guerre remercient vivement les nombreux camarades qui leur ont adressé des vœux à
+              l'occasion de la nouvelle année.</p>
+            <p>Très sensibles à ces marques d'attachement, les dirigeants de l'Union y trouvent un
+              réconfort et un encouragement pour poursuivre avec confiance la tâche qui leur a été
+              assignée.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h7">Assemblée Générale de l'U.F.A.C.
+              1950</head>
+            <p>L'Assemblée générale de l'U.F.A.C. a eu lieu les 16 et 17 décembre. Notre Association
+              avait désigné trois délégués : Amblard, Chapas, Izaac.</p>
+            <p>Cette assemblée avait des questions très importantes à son ordre du jour, parmi
+              lesquelles l'adoption des statuts définitifs avec le règlement intérieur qui les
+              accompagnait.</p>
+            <p>Nous ne détaillerons pas pour le moment les résolutions adoptées ou les vœux issus de
+              cette assemblée. Que nos camarades sachent cependant que l'U.A.G. garde un siège sur
+              le plan national au Conseil d'administration et que, d'après la réunion de ce dernier,
+              elle conserve une place au Bureau.</p>
+            <p>Le Président pour 1951 est notre camarade Engrand, qui avait succédé à Viala au cours
+              de l'année 1950, lequel a été acclamé comme Président honoraire de l'U.F.A.C. Notre
+              camarade Morel, qui assume la lourde charge de Président du Rassemblement
+              international des anciens combattants, est remplacé au secrétariat général par notre
+              vieil ami Jourdan. Le trésorier sortant, Largeault, a refusé obstinément de continuer
+              ses fonctions et se trouve remplacé par notre jeune camarade Gentin, de la 2<hi
+                rend="superscript">e</hi> D. B.</p>
+            <pb n="4"/>
+            <note type="foliation">— 4 —</note>
+            <p>Lors de notre propre Assemblée générale, le 21 avril prochain, nous pourrons discuter
+              de l'action menée par l'U.F.A.C. Parmi les vœux, il en est un qui a été présenté par
+              Amblard, relatif aux articles 10 de la loi du 31 mars 1919. Nous nous contentons ici
+              de publier le vœu général issu de la Commission des Droits ainsi que la résolution
+              adoptée, au sujet de la situation internationale, qui a été longuement et
+              minutieusement discuté en commission où siégeait notre camarade Chapas. Il a été
+              adopté en séance plénière, à la quasi unanimité, ce dont nous devons nous réjouir.</p>
+            <p>Vous pourrez lire ci-dessous le texte de ces deux résolutions.</p>
+            <p>II. IZAAC.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h8">MOTION INTERNATIONALE</head>
+            <p>L.U.F.A.C.,</p>
+            <p>
+              <hi rend="italic">Confirmant sa doctrine, réitérée à l'occasion de la Journée de
+                Défense de la Paix du 7 mai 1950 :</hi>
+            </p>
+            <p>Regrette que les relations entre les Gouvernements tendent à s'écarter de la Charte
+              de San Francisco en empêchant un fonctionnement normal de l'O.N.U., celle-ci ne
+              pouvant aboutir à ses fins pacifiques que par la délégation simultanée d'une partie de
+              la souveraineté nationale des Etats, et par l'admission dans son sein de tous les pays
+              acceptant les obligations de la Charte, se déclarant capables de les remplir et
+              disposés à le faire ;</p>
+            <p>Constate que le conflit coréen a surgi sans qu'aucune plainte préalable d'une des
+              parties ait été soumise aux hautes instances internationales de l'O.N.U. empêchant
+              ainsi toute enquête, toute négociation, toute médiation et tout arbitrage pour laisser
+              libre cours à la violence armée à laquelle le Conseil de Sécurité de l'O.N.U. a opposé
+              la force de la loi internationale ;</p>
+            <p>Soucieuse de la paix sur le Continent asiatique comme dans toutes les autres parties
+              du monde, la grande Union des Anciens Combattants de France demande instamment à
+              l'O.N.U. de rendre effectif dans le plus court délai possible l'arrêt des hostilités,
+              d'obtenir, par la négociation et l'arbitrage, un règlement pacifique de tous les
+              différends permettant le rétablissement de la paix.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h9">EUROPE</head>
+            <p>L'U.F.A.C.,</p>
+            <p>
+              <hi rend="italic">Résolue à favoriser l'entente entre toutes les nations :</hi>
+            </p>
+            <p>Souhaite que les accords partiels conclus par certains pays soient étendus à tous les
+              Etats afin de préparer une Europe sans frontière, où les hommes, les idées et les
+              biens pourront circuler dans une pleine liberté ;</p>
+            <p>Emet le vœu que tous les accords régionaux européens soient intégrés dans le cadre de
+              la Charte des Nations Unies et aboutissent par un effort d'ensemble à la consolidation
+              de la communauté internationale.</p>
+            <pb n="5"/>
+            <note type="foliation">— 5 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h10">REARMEMENT</head>
+            <p>L'U.F.A.C.,</p>
+            <p>Regrettant qu'aucun pas n'ait été fait dans la voie du désarmement simultané,
+              progressif et contrôlé qui demeure le meilleur des moyens pour de bonnes relations
+              entre les peuples et, considérant qu'au contraire, le développement des forces armées
+              crée une menace pour l'existence de tous les peuples :</p>
+            <p>S'élève contre tout réarmement allemand capable de restaurer le potentiel de guerre
+              de l'Allemagne et contre toute mesure tendant à supprimer le contrôle des alliés ou
+              susceptible de compromettre la sécurité de la France ;</p>
+            <p>Condamnant toute politique d'agression, proclame le devoir absolu pour notre pays de
+              défendre l'intégrité de son territoire et de contribuer dans la mesure de ses moyens à
+              l'effort commun pour le maintien de la paix mondiale dans le cadre des Nations Unies
+              ;</p>
+            <p>Considère de plus en plus urgente la création d'une force internationale à la
+              disposition de l'O.N.U. ; demande que les peuples supportent des charges
+              proportionnées à leurs ressources sans qu'il soit permis à l'un d'entre eux de
+              prétendre à une autonomie d'état-major ou d'organisation économique ou militaire.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h11">APPEL</head>
+            <p>L'U.F.A.C.,</p>
+            <p>Adjure les gouvernements, des pays les plus grands comme ceux des pays les plus
+              petits, de rechercher la solution pacifique de tous les différends au moyen de
+              conférences ou d'accords afin de préparer et de conclure rapidement des traités de
+              paix avec l'Autriche, l'Allemagne et le Japon, de mettre fin aux propagandes
+              bellicistes, à la fermeture des frontières, aux autarcies économiques, idéologiques et
+              culturelles pour faire place à la concorde, à la réconciliation, au travail, aux
+              échanges, à la féconde collaboration de tous les peuples dans l'organisation des
+              Nations Unies.</p>
+            <p>(17 décembre 1950.)</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h12">LA BANQUE DES YEUX. « LA NUIT
+              S'ACHEVE ».</head>
+            <p>Le mercredi 6 décembre, un grand gala avait lieu le soir au Palais de Chaillot,
+              organisé par la Banque des Yeux.</p>
+            <p>On sait que cet organisme nouvellement créé a été fondé par l'élite des médecins
+              ophtalmologistes, appuyé par l'Association des Mutilés des Yeux et l'Union des
+              Aveugles de Guerre.</p>
+            <p>Si, en ce qui nous concerne, nous n'avons que peu de chance de profiter de cette
+              institution, il était du devoir de notre Association de participer pleinement à
+              l'évolution de la kératoplastie, connue plus communément sous le nom de greffe de la
+              cornée.</p>
+            <p>En effet, chez les aveugles de guerre, les délabrements causés par les <pb n="6"/>
+              <note type="foliation">— 6 —</note> blessures reçues sont tels, qu'une greffe de
+              cornée a peu de chance de réussir. Néanmoins, dans le monde des aveugles, il y a
+              possibilité pour un petit nombre seulement de recouvrer une vision partielle, grâce à
+              l'habileté et à la science de nos médecins.</p>
+            <p>Nous devons donc encourager cette campagne qui a plusieurs buts, notamment de
+              favoriser l'essor de la recherche, créer des laboratoires et amener le public à
+              coopérer de plusieurs façons à l'amélioration de l'étude destinée à apporter, en
+              certains cas, une guérison inattendue.</p>
+            <p>Il nous a donc été permis, en cette soirée du 6 décembre, d'assister, en même temps
+              qu'un public très nombreux, à ce que nous pouvons appeler l'officialisation de la
+              Banque des Yeux. Le Président de la République, le Ministre de la Santé et le Ministre
+              des Anciens Combattants étaient présents.</p>
+            <p>Le programme qui nous était offert était de choix, d'abord en sa partie artistique,
+              puis un film s'intitulant « La nuit s'achève » fut projeté devant l'assistance du
+              Palais de Chaillot, comble en cette occasion. Nous, les aveugles, ne sommes pas
+              évidemment des habitués du cinéma, mais « le parlant » nous tenait au courant des
+              différentes péripéties du scénario qui nous était présenté.</p>
+            <p>Il s'agissait d'une aventure qui se passait en Afrique du Nord, dans une mine de
+              phosphate. Un jeune chef mineur fut blessé et devint momentanément aveugle. Il
+              s'ensuit des scènes un peu mélo où une jeune fille éprise entend de cet aveugle des
+              paroles amères. L'auditoire était certainement impressionné et même ému par les accès
+              de révolte de ce jeune homme, qui, pour nous, chevronnés de la cécité, avaient un
+              accent de déjà entendu.</p>
+            <p>Personnellement, je pense qu'il n'était pas mauvais que le public assistât à la
+              violente et pathétique réaction de celui qui se croit définitivement plongé dans le
+              noir et qui refuse avec une noblesse un peu sauvage les élans affectueux d'une jeune
+              fille qui ne veut pas se détacher, malgré le handicap sérieux que constitue cette
+              blessure.</p>
+            <p>Il se passe alors une chose qui, croyons-nous, est nouvelle dans le cinéma, la
+              projection d'une opération réelle de greffe de cornée. J'ai senti pendant quelques
+              instants l'assistance attentive, suspendue on peut dire, au bistouri du praticien.
+              Aucun souffle n'était perceptible dans cette grande salle qui éclata en
+              applaudissements à la fin de l'intervention.</p>
+            <p>La remarque que je me permets de faire est que, dans le dialogue passionné qui
+              s'échange, il est promis à ce jeune homme qu'il recouvrera la vue et il était même dit
+              que l'on peut redonner des yeux aux aveugles. Je crains que si ce film est projeté
+              dans les salles publiques il ne donne lieu à des espoirs qui pourraient être déçus.
+              Quoi qu'il en soit, il est bon que l'attention générale soit attirée sur les aveugles,
+              leurs difficultés et les épreuves par lesquelles ils passent avant de se réadapter et
+              si, en reprenant le titre de ce film « La nuit s'achève », une espérance peut se faire
+              jour, nous voulons croire que ceux qui ont vu cette projection auront une pensée pour
+              ceux dont la nuit se prolonge, se prolonge pour toujours.</p>
+            <p>H. AMBLARD.</p>
+            <pb n="7"/>
+            <note type="foliation">— 7 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h13">LA SECURITE SOCIALE</head>
+            <p>Malgré les efforts conjugués des associations et du Comité d'Entente, le décret
+              portant règlement d'administration publique devant fixer les modalités d'application
+              de la loi qui nous accorde la sécurité sociale n'est pas encore paru.</p>
+            <p>Cependant, nous rappelons que le bénéfice de cette loi nous est acquis le 1er
+              novembre dernier et nous répétons à nos camarades l'avertissement déjà publié, leur
+              conseillant de conserver leurs notes de médecin et pharmacien, et de se procurer des
+              feuilles maladies à la caisse de sécurité la plus proche, en vue de se faire
+              rembourser dès que les services voudront bien nous faire profiter de cette loi.</p>
+            <p>Il découle de ceci que, dès à présent, notre caisse maladie se trouve allégée d'une
+              certaine charge de remboursements qui étaient opérés par nos soins, mais, comme nos
+              camarades ne perçoivent pas encore le montant des prestations de la sécurité sociale,
+              nous leur faisons connaître que nous pourrons leur consentir un prêt en attendant
+              l'époque du remboursement légal.</p>
+            <p>Nous recevons une circulaire du Ministre des A.C. adressée aux Préfets et donnant des
+              instructions qui corroborent les renseignements mentionnés plus haut.</p>
+            <p>Voici cette circulaire :</p>
+            <p>« La loi n° 50-879 du 29 juillet 1950 étendant le bénéfice de la sécurité sociale aux
+              grands invalides de guerre, aux veuves des grands invalides de guerre et aux orphelins
+              de guerre, publiée au Journal Officiel du 30 juillet 1950, prévoit à son article 6
+              qu'un décret portant règlement d'administration publique sera pris pour son
+              application.</p>
+            <p>« En attendant la publication de ce texte, il apparaît nécessaire, la loi entrant en
+              vigueur à dater du 1er novembre 1950, de conseiller utilement vos ressortissants dans
+              le but de sauvegarder les droits qui viennent de leur être ouverts. Les informations
+              qui suivent vous guideront dans cette tâche.</p>
+            <p>« D'ores et déjà, il ne paraît pas contestable que les catégories ci-après de
+              victimes militaires de guerre soient appelées à bénéficier des assurances sociales
+              :</p>
+            <p>« a) les grands invalides de guerre et hors-guerre dont le taux de l'invalidité
+              pensionnée est d'au moins 85 % ;</p>
+            <p>« b) si elles ne sont pas remariées :</p>
+            <p>« Les veuves pensionnées des grands invalides de guerre désignés ci-dessus, à
+              condition toutefois que l'invalidité de ces derniers résulte d'un fait de guerre,</p>
+            <p>« Les veuves pensionnées autres que les précédentes dont les maris sont décédés de
+              blessures, de suites de blessures reçues au cours d'événements de guerre ou
+              d'affections contractées ou aggravées à l'occasion du service en période de guerre
+              ;</p>
+            <p>c) Les orphelins complets, soit qu'ils n'aient pas atteint l'âge de 14 ans, soit que
+              leur incapacité de travailler ait été reconnue. Les condi-<pb n="8" break="no"/>
+              <note type="foliation">— 8 —</note>tions du décès de l'un de leurs ascendants doivent
+              être celles prévues en ce qui concerne les invalides du paragraphe b.</p>
+            <p>« Bien que l'article 2 impose aux grands invalides et aux veuves de « guerre la
+              condition de n'être pas « assurés sociaux » pour se considérer bénéficiaires de la
+              loi, il semble, dès maintenant, que ceux d'entre eux définis ci-dessus et titulaires,
+              d'autre part, d'une retraite ou d'une pension d'ancienneté comportant assujettissement
+              aux assurances sociales (cas des fonctionnaires, des militaires de carrière, des
+              retraités des assurances sociales et de leurs veuves), pourront bénéficier également
+              de la loi du 29 juillet 1950 qui leur ouvre, en outre, droit aux prestations « des
+              assurances « longue maladie » et « maternité », tout en restant soumis à leur régime
+              spécial.</p>
+            <p>« Il vous appartient, en tout état de cause, d'informer dès maintenant l'ensemble de
+              ces victimes de guerre, visées par la loi du 29 juillet 1950, d'avoir à constituer
+              sans retard, à l'aide des formules du régime général des assurances sociales, les
+              dossiers afférents aux soins dont leur état de santé pourrait se réclamer, afin de
+              s'en prévaloir, dès leur immatriculation, auprès de leur caisse primaire d'assurances
+              sociales et d'obtenir ultérieurement le versement des prestations correspondantes.
+              »</p>
+            <p>L. JACQUINOT.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h14">FRANCEVILLE</head>
+            <p>Dans notre station de Franceville, nous pourrons, l'été prochain, tenir à la
+              disposition de nos camarades la quasi totalité des appartements.</p>
+            <p>Le Conseil, dans sa séance du 1er décembre, a mis au point le règle- ment, afin que
+              soient déterminées les conditions d'admission à France- ville et les diverses
+              réglementations nécessaires à la bonne marche de ce centre.</p>
+            <p>Nous publions ci-après le règlement adopté.</p>
+
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h15">REGLEMENT DE
+                FRANCEVILLE</head>
+              <p>Art. 1er. — L'Établissement de Franceville est ouvert aux membres de l'Union des
+                Aveugles de guerre, pendant toute l'année, comme station de repos. Ils y seront
+                acceptés dans l'ordre suivant : 1° membres titulaires ; 2° membres associés. Quant
+                aux veuves, elles pourront faire toute demande en dehors des mois d'été. Il est
+                placé sous la protection des camarades qui y séjournent. Les personnes atteintes de
+                maladies contagieuses ne pourront y séjourner.</p>
+              <p>Art. 2. — Un gardien désigné par le Conseil et dans des conditions déterminées par
+                lui, est chargé de l'entretien des locaux, de tenir la comp- tabilité du matériel et
+                du mobilier.</p>
+              <p>Art. 3. — Le Conseil d'administration arrête chaque année le prix de location des
+                appartements.</p>
+              <p>Art. 4. — « Les aveugles de guerre devront adresser leur demande de séjour au
+                secrétaire général de l'Union, le 1er mars de chaque année au plus tard, en
+                indiquant la période de leur choix, ainsi que le nombre, l'âge et la parenté des
+                enfants qu'ils désirent emmener. Chaque cama-<pb n="9" break="no"/>
+                <note type="foliation">— 9 —</note>rade n'aura droit pour lui et sa famille qu'à un
+                seul logement. Pour la répartition des logements il sera tenu compte du nombre
+                d'enfants et de la période de scolarité. Seront ensuite reçues les demandes
+                présentées par les camarades accompagnés d'enfants mariés. Dans ce cas, une
+                indemnité journalière supplémentaire leur sera demandée. La durée du séjour sera en
+                principe de un mois. Cette période pourra être renouvelée dans la limite des locaux
+                disponibles.</p>
+              <p>Les camarades qui ne se conformeraient pas strictement à cet article verraient
+                refuser l'accès de Franceville aux personnes n'ayant pas droit d'y séjourner. »</p>
+              <p>Art. 5. — Dans le cas où il y aurait plus de demandes que de places disponibles et
+                où plusieurs camarades demanderaient une location pour les mêmes périodes, il sera
+                procédé à un tirage au sort.</p>
+              <p>Ce tirage aura lieu au plus tard le 15 mars et les camarades seront aussitôt
+                prévenus ; ils devront faire connaître leur acceptation ou leur refus au secrétariat
+                de l'Union, le 1<hi rend="superscript">er</hi> avril de chaque année au plus tard.
+                Le classement se fera ensuite selon le nombre de jours pendant lesquels l'intéressé
+                aura profité d'un logement.</p>
+              <p>Art. 6. — Si, pour une raison quelconque, un camarade ayant accepté la location ne
+                pouvait se rendre à Franceville, il devrait prévenir, au moins 15 jours avant la
+                date fixée pour l'entrée en jouissance, les bureaux de l'Union qui désigneraient un
+                autre camarade.</p>
+              <p>Art. 7. — Au cas où un camarade désigné se trouverait dans l'impossibilité de
+                profiter des locaux mis à sa disposition et n'en aviserait pas l'Union, laissant
+                ainsi, par sa faute, un logement inoccupé — sauf en cas de force majeure — il ne
+                pourrait, pendant trois ans, solliciter une attribution de logement et devrait
+                acquitter 50 % du montant de la location.</p>
+              <p>Art. 8. — Aucun camarade ne pourra occuper un appartement sans en avoir reçu
+                l'autorisation de l'Union. Toutefois, si le gérant se trouvait dans l'obligation de
+                mettre un local à la disposition d'un membre de l'Union, il devrait en aviser le
+                siège immédiatement.</p>
+              <p>Art. 9. — Pour l'hygiène des locaux, il est interdit d'amener à Franceville des
+                animaux d'aucune sorte, chien, chat, etc., exception faite pour le chien de garde du
+                gardien et éventuellement un chien-guide authentique déclaré à l'U.A.G. et dont le
+                propriétaire aura été rééduqué.</p>
+              <p>Art. 10. — Les camarades qui viendront séjourner dans l'établissement s'engagent à
+                ne pas occuper plus de place que celles prévues par le mobilier du logement attribué
+                et devront, à leur arrivée, prendre en charge le mobilier et le matériel existant
+                dans chaque pièce qu'ils occuperont. Ils feront constater les manquants ainsi que
+                les objets détériorés qui pourraient exister. Ils devront rembourser les objets
+                manquants et détériorés, sauf pour les grosses réparations dont le montant sera
+                acquitté à l'Union.</p>
+              <p>Art. 11. — Les occupants devront, pendant la durée de leur séjour, tenir les lieux
+                qui leur sont confiés en parfait état de propreté. En fin de séjour, ils
+                acquitteront, au Bureau de l'Union, le prix de leur location. En cas de litige de
+                toutes sortes, le Bureau sera qualifié pour les régler et en un mot assurer le bon
+                fonctionnement de la station de Franceville.</p>
+              <p>Nous ajoutons quelques précisions afin de commenter les intentions du Conseil. En
+                effet, nous reprenons maintenant le cours normal de <pb n="10"/>
+                <note type="foliation">— 10 —</note> notre activité à Franceville et, faisant appel
+                aux candidatures de ceux d'entre nous qui seraient désireux d'effectuer un séjour
+                dans nos pavillons, nous donnons, dès à présent, des renseignements afin que nos
+                camarades pensent à la saison prochaine et établissent leur plan pour les
+                vacances.</p>
+              <p>Tout d'abord, le prix de journée a été fixé à 150 francs.</p>
+              <p>Il est entendu que les dépenses du Gaz Butane restent à la charge du locataire.</p>
+              <p>Nous tenons à préciser que le souci du Conseil a été de rendre service au plus
+                grand nombre possible, aussi, en cette année 1950, nous trouvant en face d'un
+                problème nouveau, les intérêts de deux générations ont été considérés. En effet, si
+                les anciens ont maintenant fort peu d'enfants mineurs, il n'en est pas de même des
+                nouveaux qui ont des jeunes enfants pour lesquels l'air de la mer peut être
+                salutaire.</p>
+              <p>D'autre part, il y a bien des anciens qui sont grand-pères et qui ont la charge de
+                leurs petits-enfants. Il serait bien sévère de les priver de cette présence pendant
+                les vacances.</p>
+              <p>Le Conseil n'a donc pas voulu établir un règlement rigide et a proposé un article 4
+                assez souple, afin que le Bureau et la Commission qui répartiront les logements
+                puissent les affecter au mieux des intérêts de tous. Ce sera là une expérience et
+                nous verrons, après la saison prochaine, si des modifications doivent être apportées
+                à ce règlement, le Conseil voulant se rendre compte, au préalable, des besoins
+                actuels de nos camarades.</p>
+              <p>Il désire également conserver un bonne tenue à notre centre de Franceville, et si
+                cela n'est pas exactement mentionné dans le règlement, il reste entendu que le
+                respect du matériel de Franceville est laissé aux bons soins des occupants. Il ne
+                devra pas être mis de matelas par terre, par exemple, et les ustensiles de cuisine
+                ne devront pas être utilisés à la plage.</p>
+              <p>Nous publierons dans notre prochain bulletin une feuille que les camarades,
+                désireux d'effectuer un séjour à Franceville, devront remplir et nous retourner le
+                plus tôt possible.</p>
+              <p>Lors de la répartition, les camarades seront avisés et certains avis et
+                recommandations leur seront adressés.</p>
+              <p>Nous sommes persuadés que Franceville retrouvera son animation de jadis et le
+                Conseil sera heureux de savoir que nos camarades auront pu, comme autrefois, passer
+                des vacances saines et agréables.</p>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h16">LEGION D'HONNEUR</head>
+            <p>Nous sommes heureux d'apprendre les promotions et nominations dans l'ordre de la
+              Légion d'Honneur des camarades ci-après :</p>
+            <p>
+              <hi rend="italic">Au grade d'Officier :</hi>
+            </p>
+            <p>LE ROUX Charles-Henri.</p>
+            <p>
+              <hi rend="italic">Au grade de Chevalier :</hi>
+            </p>
+            <p>DANIS Gilbert.</p>
+            <p>A tous nous adressons nos plus vives félicitations.</p>
+            <pb n="11"/>
+            <note type="foliation">— 11 —</note>
+          </div>
+
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h17">DOCUMENTATION ET INFORMATIONS
+              DIVERSES</head>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h18">AU COMITE INTERNATIONAL POUR
+                LA PROTECTION SOCIALE DES AVEUGLES</head>
+              <p>Le Conseil d'Administration du Comité National pour la Protection Sociale des
+                Aveugles a désigné notre camarade Amblard pour représenter les aveugles français,
+                quelle que soit l'origine de la cécité, en remplacement de M. Guinot,
+                démissionnaire, au Comité International pour la Protection sociale des aveugles,
+                issu de la Conférence d'Oxford de 1949.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h19">PROLONGATION DE VALIDITE DE
+                LA CARTE DE COMBATTANT</head>
+              <p>Un arrêté en date du 13 décembre 1950 (J. O. du 14-12-50) prolonge de trois années
+                la durée de validité de la carte du combattant. Par conséquent, les cartes qui sont
+                en notre possession et qui ont plus de 5 ans de date sont prolongées comme le
+                précise l'article ci-après :</p>
+              <p>« Art. 1<hi rend="superscript">er</hi>. — A titre exceptionnel, demeureront
+                valables jusqu'au « 1<hi rend="superscript">er</hi> janvier 1953 les cartes du
+                combattant du modèle déterminé par « l'arrêté du 3. juillet 1933 et ayant plus de
+                cinq ans de date. »</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h20">ATTENTION AUX CARTES
+                D'INVALIDITE</head>
+              <p>Nous croyons utile de rappeler à nouveau à nos camarades d'avoir soin de vérifier
+                la date de validité de leur carte de chemin de fer.</p>
+              <p>On sait que ces cartes d'invalidité, dont la durée est de cinq ans, doivent être
+                échangées par les soins de l'intéressé et que les demandes sont à adresser à la
+                mairie, environ deux mois avant la date d'expiration.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h21">CARTE DE CECITE</head>
+              <p>L'ordonnance du 3 juillet 1945 exige que tous les aveugles, quelle que soit
+                l'origine de la cécité, aient une carte spéciale dite « Carte de Cécité ».</p>
+              <p>Cette carte d'ailleurs peut être fort utile, pour certaines régions, aux aveugles
+                de guerre, en ce qui concerne particulièrement les transports routiers.</p>
+              <p>En conséquence, nous invitons tous nos camarades à se procurer cette carte s'ils ne
+                l'ont déjà, en la demandant dans les mairies de leur <pb n="12"/>
+                <note type="foliation">— 12 —</note> domicile. Les mairies doivent transmettre cette
+                demande au Préfet du département qui doit délivrer la carte.</p>
+              <p>Il est à noter que la carte à double barre bleue fournie par les Offices
+                Départementaux des anciens combattants suffit à prouver que l'intéressé est bien
+                aveugle, sans qu'il soit nécessaire d'avoir un certificat médical puisque cette
+                carte à double barre bleue n'a pu être délivrée qu'après une visite médicale
+                constatant la cécité totale ou la cécité pratique.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h22">TAXE RADIOPHONIQUE</head>
+              <p>Nos camarades se souviendront qu'ils doivent demander le renouvellement de leur
+                carte d'exemption de la redevance radiophonique chaque année entre le 15 et le 31
+                décembre.</p>
+              <p>Ne pas omettre de joindre à cette demande une copie légalisée du certificat de
+                réforme, modèle 10 ou 15, ou de la notification ministérielle.</p>
+              <p>Nous rappelons l'adresse du Centre de la Redevance pour la Seine qui est à Paris :
+                37, rue Dussoubs (2<hi rend="superscript">e</hi>).</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h23">PROCES-VERBAL DE LA SEANCE
+                DU CONSEIL D'ADMINISTRATION DU 13 OCTOBRE 1950</head>
+              <p>La séance est ouverte à 9 h. 30 sous la présidence d'Izaac.</p>
+              <p>Sont présents : Ambard, Bloncourt, Bodin, Bois, Brusson, Cabasson, Cattaert, Céré,
+                Chalendar, Chapas, Cornu, Couesnon, Derunder, Fauvel, Favret, Guillam, Guespereau,
+                Izaac, Laffargue, Leveau, L'Evesque, Mathieu, Muller, Nicolai, Raveleau, Robin, Roy,
+                Satgé, Sibiril.</p>
+              <p><hi rend="italic">Excusé</hi> : Bertrand ; pouvoirs à Leveau.</p>
+              <p><hi rend="italic">Assistent à la séance</hi> : Grillet, Philippe.</p>
+              <p>Le Président exprime à Guillam la sympathie du Conseil pour le décès de sa femme,
+                bien connue de tous, et adresse également quelques paroles à Bodin pour le décès de
+                sa mère. Il félicite ensuite Mathieu à l'occasion de son mariage.</p>
+              <p>Le procès-verbal de la séance du Conseil du 16 juin est adopté à l'unanimité.</p>
+              <p>
+                <hi rend="italic">Situations financières de juin, juillet, août et septembre.</hi>
+              </p>
+              <p>Après lecture du rapport de Bois, Laffargue, Céré, Leveau et Brusson présentent
+                quelques observations ou demandent des renseignements. Sur le rendement du timbre,
+                Fauvel fait remarquer que, dans certaines sections, ce placement a bénéficié de la
+                propagande faite par les Présidents. Il en sera donc tenu compte.</p>
+              <p>Les situations financières sont adoptées à l'unanimité.</p>
+              <pb n="13"/>
+              <note type="foliation">— 13 —</note>
+              <p><hi rend="italic">Pensions.</hi> — Le Président rappelle toutes les tractations et
+                démarches bien connues de tous, regrettant que 25 % n'aient pas été accordés dès le
+                  1<hi rend="superscript">er</hi> janvier, comme nous l'avions demandé. Il se
+                félicite cependant que 10 % aient été donnés en plus au 25 décembre, soit en tout 35
+                %. La parité n'étant pas atteinte, il craint la reconduction du budget pour l'année
+                suivante. Izaac fait part de bruits émanant de certains anciens combattants qui ne
+                comprennent pas la situation des grands mutilés. En résumant l'action des délégués
+                de l'Union, il indique que tous nos efforts ont porté pour l'ensemble des pensions,
+                spécialement pour les doubles articles 10 et les veuves.</p>
+              <p>Bois reconnaît les efforts faits par les délégués et enregistre avec satisfaction
+                l'amélioration des pensions des veuves. Il aimerait qu'une situation spéciale soit
+                faite en faveur de celles des grands invalides.</p>
+              <p>Nicolai tient à rappeler que, dans bien des pays, les mutilés jusqu'à 30 % n'ont
+                pas obtenu de pension, ce qui justifiera en France une considération particulière
+                pour les grands invalides. Il parle aussi de la situation des non statutaires, à
+                quoi Amblard, résumant la dernière entrevue du Ministre, dit qu'après les grandes
+                questions de pensions, Izaac a demandé que l'effort vers la parité soit continué, le
+                Secrétaire général a insisté pour que la situation des non statutaires soit
+                considérée sérieusement. Le Ministre s'y est montré favorable en principe, alors que
+                des réserves ont été faites à l'endroit des victimes civiles au sujet de la sécurité
+                sociale. Chez les non statutaires, il y a d'authentiques anciens combattants, dit
+                Nicolai. Izaac et Couesnon soulignent l'opposition des Finances.</p>
+              <p>Cattaert fait part de l'action de l'U.F.A.C. dans les départements où une
+                manifestation doit se dérouler au début de novembre pour l'augmentation des
+                pensions. Il trouve cette action prématurée. Nicolai voudrait qu'il ne soit pas
+                question d'augmentation, ce qui serait impopulaire, mais de la parité qui a été
+                promise. Izaac indique qu'à Paris une manifestation est prévue pour le 26 novembre
+                contre la reconduction du budget. Robin se joint aux déclarations de Nicolai et
+                redoute l'action générale contraire aux intérêts des grandes victimes. Quant à
+                Cattaert, il est sceptique sur l'action des sections départementales de l'U.F.A.C.
+                Nicolai et Robin insistent à nouveau sur les besoins des très grands mutilés qui
+                doivent être considérés d'une façon particulière.</p>
+              <p>L'affargue tient à sérier les questions. Au sujet des non statutaires, il souligne
+                que le Gouvernement, ayant donné une pension à des aveugles qui auraient fait de la
+                résistance, alors qu'ils n'ont pas risqué leurs yeux, il est inadmissible que le
+                statut ne soit pas accordé à des militaires qui ont perdu la vue en service et dont
+                beaucoup sont d'authentiques combattants. Il se prononce ensuite pour notre attitude
+                au sein de l'U.F.A.C. qui doit tendre à réclamer la parité intégrale.</p>
+              <p>Brusson voudrait connaître les intentions du gouvernement afin d'être en mesure
+                d'établir un plan d'action.</p>
+              <p>Cornu ayant évoqué un décret du Conseil d'Etat sur le rapport constant, Fauvel
+                suggère de ne pas parler des débats parlementaires au sujet du statut, mais rappelle
+                les faits nouveaux qui permettent des interventions efficaces. Il désirerait, comme
+                ce fut demandé, l'attribution d'une année de pension à nos veuves après le décès du
+                camarade, et propose de rechercher le moyen d'obtenir l'allocation 8 ou un avantage
+                correspondant en améliorant l'allocation du statut. Ceci amène Izaac à regretter la
+                carence du Ministère pour la Commission des Barèmes.</p>
+              <p>Pour les non statutaires, Cornu parle de la responsabilité de l'employeur en cas
+                d'accident, ce qui serait un argument, cependant, Amblard <pb n="14"/>
+                <note type="foliation">— 14 —</note> rappelle qu'il n'y a pas que des blessés mais
+                aussi des malades et pense que la proposition de Fauvel tendant à doubler
+                l'allocation du statut est séduisante mais coûterait assez cher. Il reprend les
+                arguments qui ont précédé à la demande d'allocation 8 qui doit avoir surtout valeur
+                de rectification de barème en ce qui concerne la cécité. Il croit que l'on peut
+                conclure sur les questions débattues à savoir : la parité qui est une justice, la
+                création de l'allocation 8 et l'attribution du statut aux camarades qui en sont
+                privés.</p>
+              <p>Robin fait observer que certains aveugles de la résistance ont le statut et s'élève
+                contre la confusion établie par cette dénomination. Il insiste sur la véritable
+                qualité de résistant de bien des membres de l'U.A.G.</p>
+              <p>A la suite de la discussion, le Président met aux voix la motion suivante :</p>
+              <p>« Le Conseil d'administration invite le Bureau à provoquer toute action au sein du
+                Comité d'Entente et de l'U.F.A.C. pour :</p>
+              <p>« 1° obtenir la parité qu'il tient pour indispensable entre les pensions et les
+                traitements de fonctionnaires ;</p>
+              <p>« 2° poursuivre ses tentatives afin d'établir la classification des grands mutilés
+                par la création de l'allocation 8 ;</p>
+              <p>« 3° faire tout ce qui est en son pouvoir pour que disparaisse l'injustice qui
+                consiste à écarter d'authentiques anciens combattants du bénéfice du statut, alors
+                que celui-ci a été donné à des aveugles qui ne peuvent se prévaloir du droit à
+                réparation. »</p>
+              <p>Cette motion est acceptée à l'unanimité.</p>
+              <p><hi rend="italic">Sécurité sociale.</hi> — Izaac rend compte des démarches qu'il a
+                faites au Travail ainsi qu'au Ministère des Anciens Combattants en vue d'obtenir la
+                prompte réalisation de la sécurité sociale.</p>
+              <p>Il a été demandé que la cotisation ne soit pas supérieure à 1.600 francs par an
+                pour les aveugles et à 400 francs pour les veuves. Les textes ne sont pas encore
+                parus. Il serait nécessaire d'avoir des instructions, l'application devant avoir
+                lieu à partir du 1<hi rend="superscript">er</hi> novembre.</p>
+              <p>Fauvel et Guillam attachent beaucoup d'importance à la demande pour les soins
+                préalables.</p>
+              <p>Roy, Guespereau et Robin s'inquiètent des caisses où on devra s'affilier.</p>
+              <p>Izaac regrette que les victimes civiles ne soient pas comprises dans la loi de
+                sécurité et dit que cette lacune devra être comblée.</p>
+              <p>Le Président fait un compte rendu des relations entre l'Union et l'Office National,
+                notamment pour la rééducation, ainsi que pour le centre de Boulleville qui doit être
+                réparé. Il serait souhaitable que cette maison puisse recevoir ultérieurement des
+                camarades avec leurs femmes qui pourraient y prendre une retraite. Des aménagements
+                seront nécessaires.</p>
+              <p>Après les exposés d'Izaac et d'Amblard, au sujet de reportages à faire dans des
+                journaux allemands, le Conseil recommande la prudence pour ces sortes
+                d'articles.</p>
+              <p>Le Président parle de l'action de l'Union au sein du Comité National <pb n="15"/>
+                <note type="foliation">— 15 —</note> pour la Protection Sociale des Aveugles, ainsi
+                qu'au Comité Central pour les aveugles travailleurs.</p>
+              <p>Amblard fait le point sur notre station de Franceville. Après avoir pu donner
+                satisfaction à quelques camarades, il dit que, l'année prochaine, la quasi totalité
+                des appartements sera mise à la disposition des camarades qui seront avertis par la
+                voie du bulletin. Il propose au Conseil d'établir un règlement en décembre prochain.
+                Après demandes de renseignements de Bois et Favret, il est décidé que l'ancien
+                règlement sera communiqué.</p>
+              <p><hi rend="italic">Caisse de Prévoyance.</hi> — Izaac rappelle que le Conseil a un
+                pouvoir d'étude donné par l'Assemblée Générale, en vue d'une amélioration. Il note
+                que les experts consultés ont trouvé la situation de la caisse saine, ce qui, pour
+                le Bureau, témoigne d'une bonne gestion. Si les 973 adhérents actuels acceptent de
+                verser 2.500 francs par an, on pourrait donner 50.000 francs au moment du décès. La
+                moyenne des versements individuels, plus les intérêts, représente environ 6.500
+                francs par membre adhérent. Les nouveaux devraient donc payer cette somme.</p>
+              <p>Avec Izaac, Fauvel examine les possibilités d'admission de nouveaux camarades,
+                selon qu'ils soient anciens ou jeunes. Il croit qu'un grand nombre de ceux-là ne
+                sont pas au courant et demande qu'une note soit établie.</p>
+              <p>Roy et Muller demandent des précisions sur les tarifs éventuels et les rappels
+                possibles.</p>
+              <p>Fauvel et Nicolaï désirent que des renseignements concis soient apportés, ce à quoi
+                Izaac répond qu'il faudrait (selon les dires de l'expert consulté), que les 973
+                adhérents acceptent de verser 2.500 francs par an, jusqu'à concurrence de 45.000
+                francs.</p>
+              <p>Favret propose que les informations soient données au moment des réunions des
+                sections de province, ce qui est trouvé insuffisant par Laffargue, qui tient surtout
+                à établir la responsabilité propre de la caisse, sans engager pour cela la caisse
+                générale. Puis, avec Robin, il envisage la répercussion possible d'une grande
+                catastrophe.</p>
+              <p>Brusson voudrait que les 973 adhérents soient interrogés afin de savoir s'ils sont
+                disposés à verser 2.500 francs, avant de présenter l'étude à l'Assemblée
+                Générale.</p>
+              <p>Roy fait remarquer qu'en cas de catastrophe les ayants droit disparaîtraient
+                également en grand nombre.</p>
+              <p>Amblard croit qu'il serait utile d'envoyer une circulaire qui consulterait les
+                anciens adhérents sur la possibilité d'augmentation et qui donnerait aux jeunes et
+                anciens les renseignements sur la caisse et les moyens d'y participer.</p>
+              <p>Amblard fait part au Conseil de la modification des impôts et taxes successorales
+                en faveur des mutilés parue dans les récents décrets financiers. Il rappelle les
+                désirs exprimés par l'Union, en ce sens et souligne l'action de notre camarade Duc
+                qui a engagé et suivi l'affaire avec compétence. Le Secrétaire Général résume
+                l'économie qui permet un abattement sur les frais de succession, non seulement par
+                suite de testaments, mais aussi pour les successions ordinaires, ce qui est une
+                grosse amélio- <pb n="16" break="no"/>
+                <note type="foliation">— 16 —</note>ration. Un mutilé peut ainsi économiser jusqu'à
+                100.000 francs de frais. Un article sera publié dans le bulletin.</p>
+              <p>Roy et Fauvel se félicitent de ce résultat, mais ils aimeraient que des
+                dispositions analogues soient prises en faveur de nos veuves, ce à quoi Amblard
+                répond qu'il y a déjà un pas de fait et qu'il serait utile qu'une année de pension
+                soit accordée au décès du camarade à sa veuve.</p>
+              <p><hi rend="italic">Services intérieurs.</hi> — Amblard relate l'examen que la
+                Commission de la Maison a fait sur la situation et fait part des suggestions qui
+                tendent à relever quelque peu le prix des chambres destinées aux apparentés, et
+                aussi le prix du déjeuner.</p>
+              <p>Nicolai fait quelques remarques sur le restaurant. Bois émet quelques opinions et
+                Fauvel, qui a étudié la question, pense que, maintenant qu'il y a un bon chef dont
+                le travail est très satisfaisant, il serait intéressant que les camarades de la
+                région parisienne viennent souvent au restaurant, ce qui augmenterait le chiffre de
+                roulement. Il est persuadé que, de cette façon, on retrouverait les réunions d'avant
+                guerre, malheureusement gâchées par l'occupation. Fauvel donne des conseils
+                précieux.</p>
+              <p>Favret rappelle que la Commission a proposé également une augmentation du prix des
+                chambres des sédentaires, soit 10 francs par jour. Sibiril ayant donné également son
+                avis sur la marche du restaurant, toutes les suggestions seront prises en
+                considération.</p>
+              <p><hi rend="italic">Propagande.</hi> — Amblard dit quelques mots à propos de la vente
+                de charité, puis rend compte du résultat de la campagne du Timbre. Il parle plus en
+                détail de la nouvelle organisation du Calendrier. Un rendement meilleur peut être
+                espéré et un contrôle effectif est ainsi entre nos mains. Certaines observations
+                faites par Robin sont notées. Ce développement entraîne forcément un surcroît
+                d'occupations dans nos services.</p>
+              <p>Pour terminer la question propagande, Amblard parle de la Journée des Cannes
+                Blanches. Deux difficultés : le mauvais temps et la concurrence des Paralysés.
+                L'année prochaine une journée spéciale pour les aveugles nous a été promise. Le
+                Secrétaire général résume les discussions qui ont eu lieu au Comité National pour
+                l'établissement de l'insigne. Après certaines incertitudes, celui qui fut établi
+                tardivement n'a pas donné satisfaction.</p>
+              <p>Satgé et Fauvel font part du résultat de la Journée dans leur département où ils
+                ont pris part personnellement à la collecte, aidés par leur femme.</p>
+              <p>Izaac déplore l'existence de deux comités pour cette Journée et souhaite une
+                meilleure organisation pour l'an prochain.</p>
+              <p>Après une remarque de Favret, Cattaert lui indique que, dans certains départements,
+                comme le sien, des organisations des départements voisins contrecarrent parfois
+                l'action de l'U.A.G.</p>
+              <p>Satgé n'est pas satisfait de la qualité des insignes.</p>
+              <p>Le Président demande que trois délégués soient nommés pour représenter l'Union à
+                l'U.F.A.C.</p>
+              <p>Sont nommés : Izaac, Amblard, Chapas.</p>
+              <pb n="17"/>
+              <note type="foliation">— 17 —</note>
+              <p>Raveleau signale la propagande en vue du recrutement fait par l'Association des
+                Mutilés des Yeux, alors que des accords étaient intervenus entre les associations
+                pour éviter ce genre de sollicitation. Plusieurs camarades appuient Raveleau et un
+                article est demandé dans le bulletin.</p>
+              <p>Fauvel rend compte du Congrès Espérantiste des Aveugles, qui s'est tenu en août
+                dernier. L'Union avait mis la maison à leur disposition, à la satisfaction des
+                congressistes. Fauvel retrace l'atmosphère des travaux et la cordialité témoignée
+                par tous les congressistes.</p>
+              <p>Amblard fait remarquer qu'aucun incident ne s'est produit et qu'il a reçu des
+                remerciements de la part des organisateurs.</p>
+              <p>Isaac félicite Fauvel d'avoir tenu la maison pendant cette période et remercie
+                également Mme Fauvel qui l'a secondé.</p>
+
+              <div type="subsubsection">
+                <head type="subsubsection" rend="align(center)" xml:id="h24">ADMISSION DE NOUVEAUX
+                  MEMBRES</head>
+                <p>
+                  <hi rend="italic">Membres titulaires définitifs</hi>
+                </p>
+                <p>Bernheim Georges, 12, rue Rennequin, Paris (17<hi rend="superscript">e</hi>).
+                  Casile Claude, 2, Plan de Lunel, Avignon (Vaucluse). Metzger Léon, 92, avenue
+                  Aubert, à Vincennes (Seine). Pinson Auguste, Le Berloquet, Genillé (I.-et-L.).
+                  Premesnil (de), 6 rue de la Mairie, Granville (Manche). Thingault Pierre,
+                  Sully-la-Chapelle (Loiret).</p>
+                <p>
+                  <hi rend="italic">Membres titulaires provisoires.</hi>
+                </p>
+                <p>Abdallah Ben Ali, Goulimine, Région d'Agadir. Baron Pierre, 42, rue de la
+                  Brèche-aux-Loups, Paris (12<hi rend="superscript">e</hi>). Conte Marcel, 49, rue
+                  Blanche, Paris. Ezard René, Chemin de Roche-Bonnet, Chamalières (P.-de-D.). Hervé
+                  Yan, rue Lepic, Paris (18<hi rend="superscript">e</hi>). Olié Gabrie, 49, rue
+                  Blanche, Paris. Preseau Jean, 5, rue de Beaumont, Valenciennes. Volat Gilbert, 7,
+                  rue du Bois-Chêne, Bry-sur-Marne.</p>
+                <p>
+                  <hi rend="italic">Membres associés.</hi>
+                </p>
+                <p>Kaleous Albert, 11, rue Principale, à Faréversvillers (Moselle). Lesure Maurice,
+                  3, rue Jean-Thévenin, Epernay (Marne).</p>
+                <p>L'ordre du jour étant épuisé, la séance est levée à 17 h. 45.</p>
+                <pb n="18"/>
+                <note type="foliation">— 18 —</note>
+              </div>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h25">PROCES-VERBAL DE LA SEANCE
+                DU CONSEIL D'ADMINISTRATION DU 1<hi rend="superscript">er</hi> DECEMBRE 1950</head>
+              <p>La séance est ouverte à 9 h. 30, sous la présidence d'Izaac.</p>
+              <p><hi rend="italic">Sont présents</hi> : Amblard, Bertrand, Bloncourt, Bodin, Bois,
+                Brusson, Cabasson, Cattaert, Céré, Chapas, Cornu, Couesnon, Derunder, Fauvel,
+                Favret, Guespereau, Guillam, Izaac, Laffargue, Leveau, Muller, Raveleau, Roy, Satgé,
+                Sibiril.</p>
+              <table cols="2">
+                <head><hi rend="italic">Excusés</hi> :</head>
+                <row role="label">
+                  <cell>MM.</cell>
+                  <cell>Pouvoirs</cell>
+                </row>
+                <row>
+                  <cell>Chalendar</cell>
+                  <cell>au Président.</cell>
+                </row>
+                <row>
+                  <cell>L'Evesque</cell>
+                  <cell/>
+                </row>
+                <row>
+                  <cell>Mathieu</cell>
+                  <cell>à Sibiril.</cell>
+                </row>
+                <row>
+                  <cell>Nicolai</cell>
+                  <cell>à Laffargue.</cell>
+                </row>
+                <row>
+                  <cell>Robin</cell>
+                  <cell>à Amblard.</cell>
+                </row>
+              </table>
+              <p><hi rend="italic">Assistent à la séance</hi> : Casile, Grillet, Guibert, Noireaux,
+                Philippe.</p>
+              <p>Au nom du Conseil, le Président exprime ses vœux de prompt rétablissement à notre
+                trésorier, ainsi qu'à Chalendar, qui sont souffrants.</p>
+              <p><hi rend="italic">Procès-verbal de la séance du 13-10-50.</hi> — Après quelques
+                remarques de Fauvel et Levau, le procès-verbal est adopté à l'unanimité.</p>
+              <p><hi rend="italic">Situation financière d'octobre.</hi> — Bois dit que la Commission
+                des Finances a examiné les comptes et s'est déclarée satisfaite.</p>
+              <p>La situation est adoptée à l'unanimité.</p>
+              <p>Brusson envisage la possibilité de donner des pouvoirs financiers au Bureau, en
+                attendant l'assemblée générale. Amblard pense qu'une reconduction du budget serait
+                suffisante, en demandant toutefois certaines ouvertures de crédit pour l'aménagement
+                de la maison.</p>
+              <p>Au sujet de la situation des sections vis-à-vis du siège, Brusson demande
+                l'application du règlement. Amblard suggère de rappeler aux présidents de sections
+                leur devoir de présenter la situation financière avant la fin de l'année.</p>
+              <p>Raveleau, Satgé, Cattaert, Bois, Laffargue prennent part à la discussion. Ces
+                derniers demandent qu'aux réunions de sections, le délégué du Bureau fasse connaître
+                aux camarades l'attitude du président, au cas où il n'aurait pas rempli
+                ponctuellement sa fonction. Satgé demande la publication des comptes. Le Président
+                pense que l'indication du total, passif et actif de chaque situation est suffisante.
+                Il est entendu qu'une note rappellera aux sections leur devoir de rendre leurs
+                comptes, faute de quoi leurs frais de déplacement à l'assemblée ne pourraient être
+                remboursés. Le secrétaire général souligne les différences d'activité témoignages
+                par certains de nos groupements.</p>
+              <p><hi rend="italic">Date de l'Assemblée générale.</hi> — En tenant compte de la
+                précocité de Pâques, les dates du 21 et du 28 avril sont proposées. Amblard, de la
+                part de Robin, demande que l'Assemblée générale tienne ses assises comme <pb n="19"/>
+                <note type="foliation">— 19 —</note> auparavant, le dimanche matin. Après plusieurs
+                explications, la date de l'Assemblée générale est fixée au 21 avril.</p>
+              <p>Céré, Bois, Satgé estiment que les facilités de transports sont diminuées le
+                dimanche et pour l'organisation d'un déjeuner dans notre grande salle, il est
+                préférable de tenir l'assemblée le samedi.</p>
+              <p><hi rend="italic">Règlement de Franceville.</hi> — Amblard, au nom du Bureau,
+                présente un projet de règlement de Franceville. Il rappelle les conditions dans
+                lesquelles notre centre fonctionnait avant guerre. Le Président met en discussion
+                les premiers articles.</p>
+              <p><hi rend="italic">Article premier.</hi> — Pour les maladies contagieuses, un
+                avertissement sera donné dans le bulletin.</p>
+              <p><hi rend="italic">Art. 2.</hi> — Le Conseil approuve la nomination du gardien.</p>
+              <p><hi rend="italic">Art. 3.</hi> — Le Conseil fixe à 150 fr. par jour le prix de
+                location pour 1951.</p>
+              <p>L'article 4 donne lieu à une étude approfondie, car il faut fixer le nombre et le
+                degré de parenté des personnes admises avec le camarade.</p>
+              <p>A ce propos, Leveau présente un additif au projet et il est pris connaissance d'un
+                avis de Pagenet qui écrit à titre de président de section.</p>
+              <p>Les administrateurs désirent établir un règlement qui leur donne satisfaction, en
+                leur permettant d'amener avec eux, soit leurs enfants, soit leurs petits-enfants,
+                selon le cas, de façon à ce que les jeunes et les anciens puissent profiter de
+                Franceville. De nombreuses interventions ont lieu et, pour l'année en cours, il est
+                décidé qu'au lieu de mettre sur pied des textes rigoureux, la possibilité soit
+                donnée au Bureau de tenir compte des charges des camarades, du degré de parenté des
+                enfants qu'ils amènent ainsi que des âges de scolarité. Tous les administrateurs se
+                sont intéressés à la question et, souhaitant établir une règle assez souple, se sont
+                mis d'accord sur l'article suivant :</p>
+              <p>« <hi rend="italic">Art. 4.</hi> — Les Aveugles de guerre devront adresser leur
+                demande de séjour au secrétaire général de l'Union, le 1<hi rend="superscript"
+                  >er</hi> mars de chaque année au plus tard, en indiquant la période de leur choix,
+                ainsi que le nombre, l'âge et la parenté des enfants qu'ils désirent emmener. Chaque
+                camarade n'aura droit pour lui et sa famille qu'à un seul logement. Pour la
+                répartition des logements, il sera tenu compte du nombre d'enfants et de la période
+                de scolarité. Seront ensuite reçues, les demandes présentées par les camarades
+                accompagnés d'enfants mariés. Dans ce cas, une indemnité journalière supplémentaire
+                leur sera demandée. La durée du séjour sera, en principe, d'un mois. Cette période
+                pourra être renouvelée dans la limite des locaux disponibles.</p>
+              <p>« Les camarades qui ne se conformeraient pas strictement à cet article verraient
+                refuser l'accès de Franceville aux personnes n'ayant pas droit d'y séjourner. »</p>
+              <p>Cette question très importante des impossibilités d'admission étant réglée, le
+                Conseil fixe à 250 fr. par jour le prix de location pour les camarades qui auront
+                des enfants mariés. Fauvel évoque la question des veuves, il est heureux qu'elles
+                puissent avoir droit à Franceville avant la période qui est appelée « saison » (15
+                juin-15 septembre).</p>
+              <p>Les administrateurs insistent pour que le mobilier soit respecté et qu'il ne soit
+                pas mis de matelas par terre, par exemple.</p>
+              <p>Il est convenu que des instructions complémentaires seront données aux <pb n="20"/>
+                <note type="foliation">— 20 —</note> usagers sous forme de recommandations. Le
+                règlement étant adopté, la séance est suspendue à 12 h. 15.</p>
+              <p>A 14 h. 45 la séance est reprise.</p>
+              <p><hi rend="italic">Sont présents</hi> : Amblard, Bertrand, Bodin, Bois, Brusson,
+                Cabasson, Cattaert, Céré, Cornu, Couesnon, Derunder, Fauvel, Favret, Guillam, Izaac,
+                Laffargue, Leveau, Muller, Raveleau, Roy, Satgé, Sibiril.</p>
+              <table>
+                <head><hi rend="italic">Excusés</hi> :</head>
+                <row role="label">
+                  <cell>MM.</cell>
+                  <cell>Pouvoirs</cell>
+                </row>
+                <row>
+                  <cell>Chalendar</cell>
+                  <cell>au Président.</cell>
+                </row>
+                <row>
+                  <cell>Chapas</cell>
+                  <cell>à Sibiril.</cell>
+                </row>
+                <row>
+                  <cell>Guespereau</cell>
+                  <cell/>
+                </row>
+                <row>
+                  <cell>L'Evesque</cell>
+                  <cell/>
+                </row>
+                <row>
+                  <cell>Mathieu</cell>
+                  <cell>à Sibiril.</cell>
+                </row>
+                <row>
+                  <cell>Nicolai</cell>
+                  <cell>à Laffargue.</cell>
+                </row>
+                <row>
+                  <cell>Robin</cell>
+                  <cell>à Amblard.</cell>
+                </row>
+              </table>
+              <p><hi rend="italic">Absent</hi> : Bloncourt.</p>
+              <p><hi rend="italic">Assistent à la séance</hi> : Berthet, Casile, Dunand, Grillet,
+                Guibert, Noireaux, Philippe, Rousseau.</p>
+              <p><hi rend="italic">Caisse Prévoyance.</hi> — Guillam communique au Conseil le
+                résultat d'une enquête qu'il a commencée, tendant à améliorer les allocations
+                données à nos veuves. Il se base sur la Caisse Nationale Décès qui, autour de 1 %
+                pour la prime, donne un règlement de 400.000 francs. L'objection est que l'âge moyen
+                des camarades est de 58 ans, avec une minorité de jeunes. Dans les Caisses
+                ordinaires, l'âge moyen est plus bas et le nombre des adhérents est constant, tandis
+                qu'à l'U.A.G. il diminue. Il faudrait aussi que tous les membres de l'Union
+                participent à la Caisse. Guillam poursuivra cette étude et donnera les
+                renseignements complémentaires quand ils seront en sa possession.</p>
+              <p>Le Président fait remarquer que les camarades devraient montrer un esprit de
+                solidarité car un nombre de 1.300 à 1.400 adhérents seraient nécessaires pour cette
+                opération. Muller trouve que ces sortes d'assurances-groupe présentent des
+                inconvénients, mais Guillam dit que cela présente l'avantage de ne pas comporter de
+                droits de succession. Roy demande que des informations complémentaires soient
+                données par la voie du bulletin quand Guillam les aura obtenues.</p>
+              <p><hi rend="italic">Pensions.</hi> — Au sujet des pensions, Amblard rend compte de la
+                récente entrevue que le Comité d'Entente a eu avec M. Jacquinot. Il fut question
+                d'abord des cartes d'invalidité. Le secrétaire général indique qu'il y aura
+                certainement des crédits inscrits dans la loi de Finances pour une augmentation qui
+                ne nous amènera pas encore à la parité. Ce sera une amélioration qui devrait être
+                parfaite par une action concertée.</p>
+              <p>Des renseignements sont demandés par Brusson et nos administrateurs sur la question
+                des barèmes. Guillam propose de faire confiance au Bureau pour suivre de près la
+                question des pensions.</p>
+              <p><hi rend="italic">Relations extérieures.</hi> — Le Secrétaire général fait
+                connaître la der- <pb n="21" break="no"/>
+                <note type="foliation">— 21 —</note>nière entrevue avec le ministre. Il a été
+                question des cartes de chemin de fer. Nos cartes à double barre bleue sont protégées
+                par la loi. Il était question surtout de cartes à double barre rouge pour la
+                délivrance desquelles des abus ont été commis. Nos camarades hors guerre ou victimes
+                civiles pourraient être aussi menacés, mais c'est là une question de crédits et il
+                est fort probable que la chose s'arrangera.</p>
+              <p>La loi sur la Sécurité sociale n'étant pas encore appliquée, Izaac fait le point.
+                Il a demandé que le règlement d'administration paraisse au plus tôt, des
+                modifications devant être nécessairement apportées ultérieurement. Cornu fait un
+                parallèle avec la loi initiale. Brusson et Guillam demandent qu'on intervienne
+                énergiquement pour l'application de la loi.</p>
+              <p>Les relations de l'Union avec l'U.F.A.C. font l'objet d'un exposé du Président qui
+                constate plus d'union entre les associations composantes.</p>
+              <p>Favret demande quelques précisions sur le rassemblement international des anciens
+                combattants. Izaac indique que les résolutions prises ne peuvent être
+                qu'approuvées.</p>
+              <p>A propos du Comité National pour la Protection Sociale des Aveugles, le Président
+                fait connaître qu'Amblard a été nommé délégué pour la France au Bureau International
+                pour la Protection Sociale des Aveugles.</p>
+              <p>Fauvel s'étonne qu'à propos de la Journée de la Canne Blanche, un Comité présidé
+                par le Général Dufieux a sollicité les Communes de France pour les aveugles, ce qui
+                a prêté à confusion, les municipalités croyant que toutes les associations
+                d'aveugles y étaient intéressées. Le Président interviendra.</p>
+              <p>Izaac donne ensuite son point de vue sur le reclassement de quelques jeunes
+                camarades, la Commission prévue à l'Office National où devait siéger Favret, n'ayant
+                pas encore été convoquée.</p>
+              <p><hi rend="italic">Propagande.</hi> — Le Secrétaire général fait connaître le
+                résultat aproximatif de la vente de charité qui a été très satisfaisant. Il dit que
+                bien des personnes nous ont témoigné leur sympathie en cette occasion.</p>
+              <p>Le Conseil tient à exprimer sa reconnaissance aux dames qui nous ont aidés pour
+                cette manifestation.</p>
+              <p>Amblard parle de la propagande et de ses résultats, il demande aux administrateurs
+                la possibilité de compléter l'aménagement de notre maison — ce qui est admis par le
+                Conseil.</p>
+              <p>Fauvel appuie les propositions du secrétaire général en demandant que la maison
+                soit accueillante.</p>
+              <p>Muller félicite le Bureau pour le résultat de la propagande.</p>
+              <p>Satgé aimerait que l'on pense à l'établissement d'une station de repos sur la Côte
+                d'Azur, dès que cela serait possible.</p>
+              <p><hi rend="italic">Lectures par le disque.</hi> — Les appareils complets d'écoute
+                devenant de plus en plus chers, le Bureau a été obligé d'envisager la fabrication de
+                tourne-disques qui nous coûterait environ 6.000 francs. Pour cette construction, une
+                licence d'importation de moteurs des Etats-Unis doit être demandée. Amblard pense
+                qu'une avance de 700 à 800.000 francs serait nécessaire. Cette somme serait
+                d'ailleurs récupérable. Après une courte discussion, cette avance de fonds a été
+                adoptée, sauf une abstention de Roy.</p>
+              <p>Quelques nouveaux abonnés aux lectures par le disque seraient utiles pour le
+                fonctionnement de notre service qui, à ce moment-là, pourrait être en mesure d'avoir
+                une personne supplémentaire pour aider à l'expédition des disques et des livres
+                Braille.</p>
+              <pb n="22"/>
+              <note type="foliation">— 22 —</note>
+              <p>Gattaert, Céré, Bertrand, Roy interviennent. A ces camarades, Amblard répond que
+                les éditeurs sont disposés à donner l'autorisation d'enregistrer pour des aveugles
+                seulement. Laffargue envisage les possibilités d'obtenir des moteurs d'Amérique et
+                croit que l'Union devrait se contenter de fournir des appareils aux aveugles
+                exclusivement, ce qui est admis par le Conseil.</p>
+              <p>Questions diverses. — Le Président fait part d'une demande de prêt de 100.000 fr.
+                présentée par un camarade. Le Conseil regrette de ne pouvoir accéder à cette
+                demande.</p>
+              <p>Le Conseil a ensuite à entendre plusieurs demandes concernant la Journée des Cannes
+                Blanches en Seine-Inférieure et celle d'un camarade pour la publication d'un livre.
+                Il donne ses directives au Bureau pour toutes ces questions.</p>
+              <p>Admission d'un nouveau membre. — Membre associé : Georges Gallemand, La
+                Ferté-Saint-Samson, par Forges-les-Eaux Seine-Inférieure).</p>
+              <p>La séance est levée à 17 h. 45.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h26">NOTE A L'ATTENTION DES
+                PRESIDENTS DE SECTIONS</head>
+              <p>Il est rappelé aux présidents de sections qu'ils sont tenus de présenter au siège
+                central la situation financière de leur groupement avant la fin de l'année. Le
+                remboursement des frais de déplacement à l'Assemblée générale ne sera opéré qu'aux
+                délégués des sections qui se seront conformés à cette communication.</p>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h27">BIBLIOTHÈQUE</head>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h28">LISTE DES LIVRES
+                NOUVEAUX</head>
+              <list>
+                <head rend="align(center)">ROMANS</head>
+                <item>611 — MAC ORLAN Pierre : Le Quai des Brumes, 3 vol. Ampl.</item>
+                <item>612 — MAUROIS André : Nouveaux discours du Dr O'Grady, 4 vol. Ampl.</item>
+                <item>613 — VAN DER MERSCH : Maria, Fille des Flandres, 6 vol. Abr.</item>
+                <item>614 — DRUON Maurice : La Chute des Corps, 13 vol. Abr.</item>
+              </list>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h29">OUVRAGES EN INTEGRAL
+                RETRANSCRITS EN AMPLIFIE</head>
+              <list>
+                <head rend="align(center)">ROMANS</head>
+                <item>417 — GIRAUDOUX Jean : Bella, 5 vol. Ampl.</item>
+              </list>
+              <pb n="23"/>
+              <note type="foliation">— 23 —</note>
+              <list>
+                <head rend="align(center)">HISTOIRE</head>
+                <item>3203 — BRENTANO Funck : Prisons d'autrefois, 3 vol. Ampl.</item>
+              </list>
+              <p>Nous remercions notre camarade René Roy qui nous a fait parvenir certains ouvrages
+                de mathématiques dont les titres suivent.</p>
+              <p>Ces ouvrages sont à la disposition des camarades qui désireraient les
+                emprunter.</p>
+              <table>
+                <row role="label">
+                  <cell>Auteur</cell>
+                  <cell>Titre</cell>
+                  <cell>Tomes</cell>
+                </row>
+                <row>
+                  <cell>ROUSIER et GLÉRET.</cell>
+                  <cell>Trigonométrie</cell>
+                  <cell>Tomes I et II.</cell>
+                </row>
+                <row>
+                  <cell>DUPORC</cell>
+                  <cell>Géométrie</cell>
+                  <cell>Tomes I, II, III, IV.</cell>
+                </row>
+                <row>
+                  <cell>DECERP</cell>
+                  <cell>Table de logarythmes</cell>
+                  <cell/>
+                </row>
+                <row>
+                  <cell>Professeur HADAMARD</cell>
+                  <cell>Cours d'analyse de l'Ecole Polytechnique</cell>
+                  <cell>Tomes I, II, III, IV.</cell>
+                </row>
+                <row>
+                  <cell>Professeur LECORNU</cell>
+                  <cell>Cours de Mécanique</cell>
+                  <cell>Tomes I, II, III.</cell>
+                </row>
+              </table>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h30">LES LECTURES PAR LE DISQUE</head>
+            <p>N'oubliez pas de remplir et de remettre votre « note d'écoute » dans les ouvrages que
+              vous nous retournez.</p>
+            <p>Vous faciliterez ainsi notre travail de vérification des disques.</p>
+
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h31">TOURNE-DISQUES
+                AMERICAINS</head>
+              <p>Nos démarches en vue d'obtenir une licence d'importation concernant les moteurs et
+                les bras de pick-up « microsillon » sont en bonne voie de réussite.</p>
+              <p>Toutefois, nous demandons aux camarades inscrits de patienter, car les délais de
+                livraison des usines d'outre-Atlantique sont prolongés, par suite des récents
+                événements internationaux.</p>
+              <p>Nous espérons que notre fabrication pourra commencer dès le printemps prochain.</p>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h32">PETITS AVIS</head>
+            <p>A VENDRE. — Maison en pierre, 2 étages. Au 1er : 4 pièces, s. de b., vestibule,
+              terrasse, véranda, eau, électricité, gaz butane, tout-à-l'égout. Même appartement au
+              2e, occupé par des locataires. Grand garage. Jardin de 400 mètres. BEAUJEU (Rhône),
+              chef-lieu de canton, médecins et pharmaciens. Perception, marché chaque mercredi.</p>
+            <p>Pour les conditions de vente, s'adresser à la veuve de notre camarade de DIEGO : 16,
+              rue des Echarmeaux, BEAUJEU.</p>
+            <pb n="24"/>
+            <note type="foliation">— 24 —</note>
+            <p>ACHAT DE MAISON. — Camarade achèterait maison de campagne 3-4 pièces et dépendances,
+              électricité, eau potable, jardin, près bourg, dans un rayon de 300 kilomètres de
+              Paris. Faire offre détaillée à l'U.A.G. (Service Bulletin).</p>
+            <p>RECTIFICATIF. — Le camarade Chimbert, de la Section de Provence fait savoir que la «
+              recommandation » dont il est fait état dans une annonce parue dans le dernier bulletin
+              n'existe que dans l'imagination du « ménage dévoué » qui a fait insérer ladite
+              annonce.</p>
+            <p>GOUVERNANTE 50-60 ans est demandée pour tenir intérieur et basse-cour par le camarade
+              Benoît BUGNET, 3, cité Boileau, DÉCINES (Isère).</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h33">NAISSANCES</head>
+            <p>Nous apprenons avec joie la naissance de l'enfant de notre camarade René Ferraris
+              (39-45) de Nice, son fils Michel, le 14 novembre 1950.</p>
+            <p>Nous apprenons par ailleurs la naissance de :</p>
+            <p>Catherine, petite-fille de notre camarade Marcel Raveleau, de Lège (L.-Inf.), le 11
+              décembre 1950 ;</p>
+            <p>Daniel, petit-fils de notre camarade Henri Champagnon, de Varennes-les-Mâcon
+              (S.-et-Loire), le 25 novembre 1950.</p>
+            <p>A nos camarades, nous adressons nos vives félicitations et nos vœux de prospérité aux
+              bébés.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h34">MARIAGES</head>
+            <p>Nous sommes heureux d'annoncer le mariage des enfants de nos camarades :</p>
+            <p>Mlle Marcelle Granger, avec M. André Dorison, le 23 décembre 1950 ;</p>
+            <p>M. Hervé Hutin, avec Mlle Colette Camplan, le 23 décembre 1950 ;</p>
+            <p>Nous leur envoyons nos félicitations et faisons des vœux pour le bonheur des nouveaux
+              mariés.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h35">DÉCÈS</head>
+            <p>Nous avons à déplorer le décès de nos camarades :</p>
+            <p>Lucien Gamain, du Bois-Plage-en-Ré (Ile de Ré), le 19 novembre 1950 ;</p>
+            <p>Jules Coudrai, du Buisson (Manche), le 28 novembre 1950 ;</p>
+            <p>Félix Michel, des Pennes-Mirabeau (B.-du-R.), le 5 décembre 1950 ;</p>
+            <p>Jean Gouny, de Bruges (Gironde), le 6 décembre 1950 ;</p>
+            <p>Justin Lescalier, de Sorbey (Moselle), le 11 novembre 1950.</p>
+            <p>Nous exprimons aux familles éprouvées notre affectueuse sympathie.</p>
+            <pb n="25"/>
+            <note type="foliation">— 25 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h36">COTISATIONS 200 francs</head>
+            <p>Nous rappelons à nos camarades qu'ils doivent s'acquitter de leur cotisation à
+              l'association, dès le début de l'année.</p>
+            <p>A toutes fins utiles, nous leur donnons notre numéro de compte chèque postal : Paris
+              160-31.</p>
+            <p>Pour les adhérents à la <hi rend="italic">Caisse de Prévoyance</hi> , nous croyons
+              bon d'attirer leur attention sur le fait que les cotisations doivent être réglées au
+              11 novembre de chaque année.</p>
+            <p>Nous invitons donc nos camarades qui n'ont pas encore effectué de versement, de se
+              mettre en règle le plus rapidement possible pour nous éviter des frais en leur
+              signalant leur retard.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h37">COTISATIONS ORDINAIRES (200 fr.)
+              Reçues du 31-11-50 au 22-12-50 inclus</head>
+            <p>Laborie Gabriel, Lelée Emile, Serre Léon, Gouriou Louis, Attart Laurent, Escherich
+              Edouard, Conan Albert, Bourgeois Marcel, Morel Serge, Pernod René, Rondeau
+              J.-Baptiste, Chaniaud Georges, Quittanson Georges, Loucif Hocine, Louyer Henri,
+              Poubane Pierre, Burlot-Barbier Pierre, Ocre Charles, Busquet Pierre, Demaret Jules,
+              Thévenard Gustave, Courtas Emile, Gironnet Odilon, Deguerville Louis, Rougé Emile,
+              Bousquet Joseph, Moya (de) Honoré, Rabay Emile, Bardonnet Marcel, Devienne Jules,
+              Ternois Léon, Cabrillac Henri, Marignier Benoît, Mme Le Bachelet Augustine, Leblond
+              Maurice, Bouton Pierre, Vialatte Emile, Aubert Alfred, Bailly Octave, Fauvel Albert,
+              Johannsen Raymnod, Weiss Alphonse, Boutloup Roger, Brachei André, Cloërec Victor,
+              Kerneis Pierre, Eychenne Etienne, Nicotte Henri, Deguerry Jean (1950-1951), Boezennec
+              Pierre, Demalaine Henri, Drion Georges, Drion Louis, Matinaud Joseph, Lemaire Georges,
+              Jeanniard Georges, Houot Louis, Frazdi Rachild, Colombel Maurice, Veillard Georges,
+              Rieux François, Degoutte Claudius, Paradis Gabriel, Grossemy Georges, Augé Jean,
+              Salmon Victor, Gustin Louis, Guillouche Lucien, Gilles Raoul, Hautin Henri, Millereau
+              Camille, Castrec Jacques, Lacotas Alfred, Meslin Georges, Crouzilhac Clément, Bouix
+              Samuel, Mlle Latouche, Bourles Nicolas, Fouasse Charles, Rohaut Marius, Santini
+              Ferdinand, Cros Jacques, Tourrès Simon, Sauvage François, Veillet Edelbert, Paris
+              Gustave, Canler Jean, Cayrel Joseph, Roy Georges (Chte-Mar.), Peloun Henri, 600,
+              Pardanaud Jules, Mordrelle René, Roque Léonce, Metzger Léon, Emo Emile, Boulfroy
+              Ludovic, Soulié Michel, Douale Léon, Appiano Marius, Petit André, Fruit Joseph, Rio
+              Jean, Wetzel Emile, Dessenne Joseph, Mauriceau Louis, Willay Roland, Demontpion
+              François, Descamp André, Lorriaux Victor, Berton Roger, Gallemand Georges, Messant
+              Paul, Paulin Henri, Guillemin Gaston, Niess Richard, Mlle Flambard Alice, Deprun
+              Marcel, Druelle Edmond, Papin Elie, Delage Gaston, Berton Bruno, Ballay Louis, Amblard
+              Henri, Le cocq André, Turrat René (50 et 51), Azéma Joseph, Noël Henri, Cohen Jacques,
+              Pierre Maurice.</p>
+            <pb n="26"/>
+            <note type="foliation">— 26 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h38">COTISATIONS CAISSE PREVOYANCE
+              Reçues du 31-11-50 au 22-12-50 inclus</head>
+            <p>Lainé Louis 500, Lelée Emile 500, Beneat Yves 400, Serre Léon 500, Roy Jean 400,
+              Masse Jean 400, Corbières Célestin 500, Fourrer François 500, Gouriou Louis 500,
+              Vernet Maurice 500, Seguy Antonin 500, Gillot Ghislain 400, Stephan J.-Louis 500,
+              Almey André 500, Dubessay Louis 500, Chagniaud Georges 400, Quittanson Jean 100,
+              Poubane Pierre 500, Barbier Pierre 500, Thévenard Gustave 500, Courtas Emile 400,
+              Viala Léopold 500, Deguerville Louis 400, Rougé Emile 500, Tauziet Jean 500, Devienne
+              Jules 400, Lançon Horace 500, Cabrillac Henri 500, Thuet Paul 500, Lardans Bustave
+              500, Clairet Alcide 500, Marchan Simon 500, Leblond Maurice 500, Bouton Pierre 500,
+              Aubert Alfred 400, Cattaert Paul 400, Bailly Octave 400, Fauvel Albert 500, Johannsen
+              Raymond 500, Weiss Alphonse 275, Nottin Georges 400, Cloërec Victor 400, Kerneis
+              Pierre 400, Caron eGrmain 400, Demalaine Henri 500, Degoutte Claudius 500, Paradis
+              Gabriel 500, Salmon Victor 500, Quittanson Jean 900, Gilles Raoul 400, Lacomblez André
+              400, Ledain Joseph 500, Lacotas Alfred 500, Bouix Samuel 500, Vivin Albert 325,
+              Louesdon Gabriel 500, Petitdidier Auguste 500, Tourres Simon 500, Sauvage François
+              500, Cayrel Joseph 500, Aumasson Léon 500, Veillet Edelbert 500, Pardanaud Jules 500,
+              Mordrelle René 500, Roque Léonce 275, Dufoure Pierre 400, Appiano Marius 500, Massot
+              Alfred 500, Mauriceau Louis 500, Arnaud François 500, Berton Roger 400, Gautier Joseph
+              500, Deprun Marcel 275, Delage Gaston 400, Ballay Louis 500, Amblard Henri 500, Lecocq
+              André 400, Cohen Jacques 500, Pierre Maurice 500.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h39">COTISATIONS VOLONTAIRES Reçues du
+              31-11-50 au 22-12-50 inclus</head>
+            <p>Lelée Emile 200, Lainé Louis 11, Gouriou Louis 100, Gillot Ghislain 25, Attart
+              Laurent 300, Escherich Edouard 100, Dubessay Louis 100, Louyer Henri 50, Daurios 50,
+              Burlot 50, Ocere Charles 100, Busquet Pierre 300, Vve Magat 200, Agaesse Raymond 70,
+              Bousquet Joseph 100, Lançon Horace 200, Bardonnet Marcel 100, Clairet Alcide 200,
+              André Paul 200, Mlle Le Bachelet Augustine 300, Vialatte Emile 200, Cattaert Paul 200,
+              Nottin Georges 200, Deguerry Jean 600, Vve Guénivet René 15, Boezennec Pierre 800,
+              Pinçon Louis 200, Vve Chatonnier 50, Ziani Ahmed 300, Houot Louis 300, Nicolles
+              François 200, Veillard Georges 100, Degoutte Claudius 100, Auge Jean 100, Grouzilhac
+              Clément 200, Louesdon Gabriel 200, Baretze Laurent 500, Mauriceau Louis 300, Guégan
+              Albert 200, Demontpion François 100, Descamp André 800, Vve Malingre 50, Vve Coudrai
+              300, Guillemin Gaston 100, Niess Richard 300, Mlle Flambard Alice 300, Druelle Edmond
+              100, Sibiril Pierre 200.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h40">COTISATIONS VOLONTAIRES
+              DISCOTHEQUE</head>
+            <p>Cattaert Paul 200, Colombel Maurice 200, Grossemy Georges 200, Rohaut Marius 300,
+              Noël Henri 100.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h41">COTISATIONS VOLONTAIRES
+              BIBLIOTHEQUE</head>
+            <p>Serre Léon 250, Noël Henri 100.</p>
+            <p>Nous remercions bien vivement tous les camarades qui veulent bien nous adresser des
+              cotisations volontaires, faisant preuve ainsi d'un esprit de solidarité.</p>
+            <pb n="27"/>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h42">COMITÉ D'ACTION</head>
+            <table>
+              <row role="label">
+                <cell>Rôle</cell>
+                <cell>MM.</cell>
+              </row>
+              <row>
+                <cell>
+                  <hi rend="italic">Présidents</hi>
+                </cell>
+                <cell>MM. Jérôme et Jean THARAUD, de l'Académie Française.</cell>
+              </row>
+              <row>
+                <cell>
+                  <hi rend="italic">Vice-Président</hi>
+                </cell>
+                <cell>M<hi rend="superscript">e</hi> MASSON.</cell>
+              </row>
+              <row>
+                <cell>
+                  <hi rend="italic">Vice-Présidentes</hi>
+                </cell>
+                <cell>Mme CONTAMIN, Mme DU BOS.</cell>
+              </row>
+              <row>
+                <cell>
+                  <hi rend="italic">Secrétaire</hi>
+                </cell>
+                <cell>M. COLLIER.</cell>
+              </row>
+              <row>
+                <cell>
+                  <hi rend="italic">Vice-Président Honoraire</hi>
+                </cell>
+                <cell>Mlle ARBEL.</cell>
+              </row>
+              <row>
+                <cell>
+                  <hi rend="italic">Trésorier Honoraire</hi>
+                </cell>
+                <cell>M. MAYER.</cell>
+              </row>
+              <row>
+                <cell>
+                  <hi rend="italic">Membres</hi>
+                </cell>
+                <cell>MM. AGASSE, AUTERBE. Mme BAUDOIN. Mlle BOUILLON. M<hi rend="superscript"
+                    >e</hi> BRULLIARD. MM. DE CHAUMONT-QUITRY, CHEPFER, CLAVERIE. Mme COLLIER. Dr
+                  COUTELA. Mme DIAN. M. GUICHARD. Mlle JALAGUIER. Mme LACOURTE. Mlle LEDOUX. Dr
+                  RICORD. Mme ROUX. Mme TALBOT. M. CARRUT, Délégué au Brésil. M. DUBERNARD, Délégué
+                  au Mexique. M. le Président de l'Association des Anciens Combattants Français en
+                  Argentine.</cell>
+              </row>
+            </table>
+            <fw type="footer">Le Gérant : G. L'EVESQUE <hi rend="italic">Imp. Dubois et Bauer. —
+                Paris</hi>
+            </fw>
+          </div>
+
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,698 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bulletin mensuel de l'Union des aveugles de guerre et Journal des soldats blessés aux
+          yeux - MAI-JUIN 1946</title>
+        <author>L'UNION des AVEUGLES DE GUERRE</author>
+        <respStmt>
+          <resp>Numérisation par</resp>
+          <name>L'Atelier de la Villette</name>
+        </respStmt>
+        <respStmt>
+          <resp>Transcription par</resp>
+          <name>AVH</name>
+        </respStmt>
+        <respStmt>
+          <resp>Encodage par</resp>
+          <name>ObTIC</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>Association Valentin Haüy, Sorbonne Université et CNRS</authority>
+      </publicationStmt>
+      <seriesStmt>
+        <title type="main">Bulletin de l'Union des aveugles de guerre et Journal des soldats blessés
+          aux yeux (1919-1957)</title>
+        <title type="genre">Journal</title>
+        <title type="topic">Mutilés de guerre</title>
+        <title type="topic">Législation et Droits</title>
+        <title type="topic">Travail et Emploi</title>
+        <title type="topic">Assistance et Solidarité</title>
+        <title type="topic">Vie associative</title>
+        <title type="topic">Famille et Veuves</title>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <country>France</country>
+            <settlement>Paris</settlement>
+            <institution>Association Valentin Haüy</institution>
+            <repository>Bibliothèque patrimoniale</repository>
+            <collection>Fonds "Aveugles de guerre"</collection>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Cet encodage est réalisé dans le cadre du Projet d'édition numérique, inclusive et
+          critique des collections de la Bibliothèque patrimoniale Valentin Haüy (Association
+          Valentin Haüy, Sorbonne Université, CNRS).</p>
+        <p>Métadonnées combinées: IA (Gemini) + SharePoint (Catalogue)</p>
+      </projectDesc>
+      <editorialDecl>
+        <hyphenation eol="none">
+          <p>Les tirets de fin de ligne n'ont pas été conservés et les mots ont été remis dans une
+            version de lecture</p>
+        </hyphenation>
+        <quotation>
+          <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
+        </quotation>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <textClass>
+        <keywords>
+          <term ref="#blesses-de-guerre">Blessés de guerre</term>
+          <term ref="#pensions-et-allocations">Pensions et Allocations</term>
+          <term ref="#securite-sociale">Sécurité sociale</term>
+          <term ref="#travail">Travail</term>
+          <term ref="#associations-et-groupements">Associations et Groupements</term>
+          <term ref="#secours-et-mutuelles">Secours et Mutuelles</term>
+          <term ref="#veuves-et-orphelins">Veuves et Orphelins</term>
+        </keywords>
+        <classCode scheme="DDC">362.41</classCode>
+      </textClass>
+      <langUsage>
+        <language ident="fr"/>
+      </langUsage>
+      <creation>
+        <date when="1946-05-01">01/05/1946</date>
+        <date when="1946-06-01">01/06/1946</date>
+      </creation>
+      <abstract>
+        <p>Publié en mai-juin 1946, ce numéro présente les évolutions législatives majeures de
+          l'après-guerre, notamment la réforme de la Sécurité sociale, la révision du Code de la
+          famille et le statut professionnel des masseurs aveugles. Face à la hausse galopante du
+          coût de la vie, l'U.A.G. détaille ses démarches pour préserver le pouvoir d'achat des
+          pensions d'invalidité. Le bulletin rend compte des actions victorieuses pour obtenir des
+          allocations exceptionnelles de charbon destinées au chauffage des grands invalides. Enfin,
+          il fait part des activités des comités régionaux et publie le carnet familial de la
+          communauté (mariages, naissances et hommages aux camarades décédés).</p>
+      </abstract>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-14" who="#fchiffol">Ajout de nouvelles métadonnées (abstract, topic,
+        keywords)</change>
+      <change when="2026-11-20" who="#fchiffol">Corrections structurelles et génération de la table
+        des matières</change>
+      <change when="2026-11-19" who="#fchiffol">Conversion du texte en XML-TEI</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="toc">
+        <head>TABLE DES MATIÈRES</head>
+        <list>
+          <item>
+            <ref target="#h2">GENERALISATION DE LA SECURITE SOCIALE</ref>
+          </item>
+          <item>
+            <ref target="#h3">OU EST NOTRE AVENIR ?</ref>
+          </item>
+          <item>
+            <ref target="#h4">LE COMITE D'ENTENTE AU MINISTERE DES PENSIONS</ref>
+          </item>
+          <item>
+            <ref target="#h5">CODE DE LA FAMILLE</ref>
+          </item>
+          <item>
+            <ref target="#h6">CAISSE MALADIE</ref>
+          </item>
+          <item>
+            <ref target="#h7">XXVe ANNIVERSAIRE DE LA FEDERATION NATIONALE BELGE</ref>
+          </item>
+          <item>
+            <ref target="#h8">A NOS CAMARADES MASSEURS</ref>
+          </item>
+          <item>
+            <ref target="#h9">CHARBON</ref>
+          </item>
+          <item>
+            <ref target="#h10">DROITS DE CHANCELLERIE</ref>
+          </item>
+          <item>
+            <ref target="#h11">SOUSCRIPTION EN FAVEUR DES SINISTRES (Suite)</ref>
+          </item>
+          <item>
+            <ref target="#h12">CONCOURS</ref>
+          </item>
+          <item>
+            <ref target="#h13">TRANSPORTS</ref>
+          </item>
+          <item>
+            <ref target="#h14">POUR LES S. P.</ref>
+          </item>
+          <item>
+            <ref target="#h15">TROISIEME LISTE DE NOS JEUNES CAMARADES PROMUS DANS L'ORDRE DE LA
+              LEGION D'HONNEUR</ref>
+          </item>
+          <item>
+            <ref target="#h16">BIBLIOTHEQUE</ref>
+          </item>
+          <item>
+            <ref target="#h17">MARIAGES</ref>
+          </item>
+          <item>
+            <ref target="#h18">NAISSANCES DANS LES FAMILLES DE NOS CAMARADES</ref>
+          </item>
+          <item>
+            <ref target="#h19">DECES</ref>
+          </item>
+        </list>
+      </div>
+      <div type="text">
+        <div type="main">
+          <pb n="1"/>
+          <div type="section">
+            <fw type="header">
+              <hi rend="underline">MAI-JUIN 1946</hi>
+              <lb/>
+              <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
+            </fw>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <fw type="header" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49,
+              RUE BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 —
+              Chèque postal 160-31</fw>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h2">GENERALISATION DE LA SECURITE
+              SOCIALE</head>
+            <p>La loi n° 46.1146 du 22 Mai 1946, parue au « Journal Officiel » du 23/5, comporte des
+              perspectives d'amélioration de la situation matérielle de beaucoup d'aveugles de
+              guerre et des veuves qu'ils peuvent laisser derrière eux. Nous avons dit des «
+              perspectives » car les crédits financiers relatifs à cette loi n'étant pas dégagés et
+              la rédaction d'administration publique qui doit précéder son application s'avérant
+              compliquée, il se passera sans doute un très long temps avant que nous puissions tous
+              en bénéficier.</p>
+            <p>Certes, nous ferons nos efforts auprès des pouvoirs publics pour que la loi
+              s'applique au plus tôt, au moins en ce qui nous concerne, mais l'expérience récente
+              que nous venons de faire au sujet du code de la famille nous incite à penser que nous
+              devons avoir beaucoup de patience.</p>
+            <p>Voici ce que nous pourrons, un jour, attendre de cette loi :</p>
+            <p>I. — Les Aveugles de guerre, peu nombreux il est vrai, qui ont actuellément une
+              activité professionnelle jouissent déjà des lois en vigueur sur les Assurances
+              sociales, à la condition d'acquitter les cotisations prescrites par les règlements.
+              Rien ne sera changé pour cette catégorie. Ceux qui se trouvent dans l'impossibilité
+              absolue d'avoir une activité professionnelle pourront à l'avir profiter d'un seul
+              bénéfice de la loi sur les Assurances sociales à savoir : l'allocation pour maladie.
+              Il est bien certain qu'un grand nombre de nos camarades entrent malheureusement dans
+              cette catégorie, dont le type extréme est le camarade à la fois aveugle et bi-manchot.
+              Nous connaissons des exemples de ces derniers qui maintainnent une activité non
+              rémuérée. Dans ce cas précis nos camarades n'auraient pas de cotisation à payer. Si
+              l'aveugle de guerre est une femme, les indemnités relatives à la maternité seront
+              assimilées à l'allocation maladie. II. — Les conjoints de nos camarades et les enfants
+              à leur charge jouiront des avantages prévus actuellément pour la famille de l'assure
+              social. III. — Les veuves des Aveugles de guerre, si elles sont dans l'impossibilité
+              absolue d'avoir une activité professionnelle, seront exemples de cotisation.</p>
+            <p>Après avoir fait ressortir ces trois points, nous donnons les textes exacts des
+              paragraphes de la loi qui nous intéresse :</p>
+            <p>Article 6 — Sont exonérés de toute cotisation au titre des Assurances sociales : ...
+              les titulaires d'une pension de la loi du 31 Mars 1919, lorsqu'ils sont absolument
+              incapables d'exercer une activité professionnelle quelconque.</p>
+            <pb n="2"/>
+            <note type="foliation">— 2 —</note>
+            <p>Article 9 — Les personnes exonérées de toute cotisation d'assurances sociales par
+              application de l'article 6 de la présente loi, ne peuvent prétendre au titre des
+              Assurances sociales, qu'aux prestations en nature de l'assurance maladie, de
+              l'assurance longue maladie et de l'assurance maternité.</p>
+            <p>Article 10 — Les conjoints n'exerçant aucune activité professionnelle ne peuvent
+              prétendre, en sus des prestations dont ils bénéficient du chef de leur conjoint,
+              qu'aux prestations de l'assurance vieillesse.</p>
+            <p>Nous tiendrons nos camarades au courant de cette intéressante loi, qui, encore une
+              fois, n'est pas sur le point d'entrer en application. Aussi, prions-nous nos camarades
+              de s'abstenir absolument de nous écrire à ce sujet, en attendant des jours
+              meilleurs.</p>
+            <p>H. IZAAC.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h3">OU EST NOTRE AVENIR ?</head>
+            <p>Le 25 Octobre 1945 paraissait à « l'Officiel » une Ordonnance nous accordant un
+              relèvement substantiel de nos allocations qui, à l'époque, satisfaisait nos camarades,
+              leur permettant d'envisager les jours à venir avec plus de tranquillité.</p>
+            <p>Le paiement de cette augmentation, ainsi que celui du rappel qui était dû, ne fut
+              opéré que dans le courant de janvier de cette année, constituant un retard parfois
+              gênant pour certains, mais ce léger préjudice aurait vu ses effets disparaître
+              rapidement si le coût de la vie avait pu se maintenir au taux où il était lors de la
+              parution de l'ordonnance du 25 octobre. Or, voici seulement huit mois que cette
+              amélioration de notre sort a été décidée et nous avons constaté avec effarement les
+              prix des choses les plus indispensables s'élever avec une telle rapidité que les
+              bienfaits du rajustement ont complètement disparu.</p>
+            <p>Il est question maintenant du déblocage des salaires, ce qui devrait entraîner
+              nécessairement une augmentation de nos ressources, mais nous savons très bien que dans
+              cette course, les mesures compensatrices qui nous sont accordées nous parviennent
+              toujours trop tard pour assurer à nos budgets familiaux l'équilibre tant souhaité.</p>
+            <p>Nous sommes malheureusement trop habitués à ces sortes d'opérations pour désirer
+              l'allocation de quelques billets supplémentaires, alors que nous souhaiterions
+              davantage voir s'instaurer une politique qui ramenait à un taux raisonnable les choses
+              indispensables, dont les prix, eux, n'ont pas été bloqués. C'est pourquoi nous sommes
+              amenés à considérer à nouveau la situation des aveugles de guerre et des grands
+              mutilés en général, et que le Comité d'Entente a décidé de tenir un Meeting le 22 juin
+              pour fixer entre nous la position à prendre. C'est dans cet esprit que les dirigeants
+              des Associations de grands mutilés feront tout ce qui est en leur pouvoir pour
+              défendre à nouveau les intérêts de ceux qui, comme nous, ne peuvent faire grève, et
+              sont obligés de réviser constamment, sous peine de danger pour leur foyer, la
+              situation qui leur est faite.</p>
+            <p>H. AMBLARD.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h4">LE COMITE D'ENTENTE AU MINISTERE
+              DES PENSIONS</head>
+            <p>Le Comité d'Entente des Grands Invalides a été reçu par M. Jacquet, Chef de Cabinet
+              de M. Casanova, Ministre des Anciens Combattants.</p>
+            <p>La Délégation était composée de : Amblard, Delporte, Gauriault, Griffoux, Izaac,
+              Nouveau, Saulier, Thibault.</p>
+            <p>Au nom de la délégation, Nouveau a rappelé toutes les demandes présentées par le
+              Comité d'Entente. M. Jacquet a indiqué quel était le travail accompli par ses
+              services. Avec nos camarades, nous avons insisté pour que soit abrogé le délai imparti
+              imposé pour demander le bénéfice du statut. M. Jacquet nous fait connaître qu'il
+              rencontre une opposition de la part du Ministère des Finances, mais qu'il poursuit ses
+              efforts.</p>
+            <p>La délégation a longuement discuté avec le Chef de Cabinet sur l'attribution de la
+              retraite des vieux à nos veuves. M. Jacquet s'en montre très partisan et dit que c'est
+              une chose applicable.</p>
+            <p>Après avoir examiné toutes les questions, notamment : ravitaillement général,
+              abrogation des lois de Vichy, réquisition des appartements, etc..., la délégation
+              remercie M. le Chef de Cabinet de son accueil.</p>
+            <pb n="3"/>
+            <note type="foliation">— 3 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h5">CODE DE LA FAMILLE</head>
+            <p>Nous pensions pouvoir donner en juin des informations précises sur le Code de la
+              Famille qui est applicable depuis le 1.10.45 aux mutilés qui n'exercent aucune
+              profession, comme c'est notre cas, et qui ont des enfants pour lesquels ils touchent
+              la majoration de pension bien maigre que nous connaissons.</p>
+            <p>Nous nous sommes renseignés auprès des services intéressés afin de savoir si les
+              instructions étaient prêtes, mais il nous a été répondu qu'elles étaient encore au
+              Ministère des Finances, d'où, d'ailleurs, elles ne tarderaient pas à sortir pour être
+              enfin publiées.</p>
+            <p>Nous regrettons donc de ne pouvoir donner des explications précises, sachant que nous
+              aurons besoin de documenter nos camarades d'une manière très détaillée sur ces textes
+              qui seront assez compliqués.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h6">CAISSE MALADIE</head>
+            <p>L'Assemblée générale désirant que notre Caisse Maladie aide spécialement les
+              camarades qui supportent des frais élevés pour leurs dépenses médicales, ou
+              pharmaceutiques, a voté une modification du barème des remboursements partiels opérés
+              par notre caisse.</p>
+            <p>Désormais, il ne sera plus tenu compte que des notes dont le total dépasse Frs :
+              4.000. Les dépenses seront remboursées de la façon suivante : <list>
+                <item>de fr. : 4.000 à fr. : 10.000 remboursement de 50 % soit : fr. : 3.000 pour
+                  une dépense de fr. : 10.000.</item>
+                <item>de fr. : 10.000 à fr. : 20.000 remboursement de 35 % soit fr. : 6.500 pour une
+                  dépense de fr. : 20.000.</item>
+              </list></p>
+            <p>Pour obtenir un dédommagement des frais engagés nos camarades, doivent nous envoyer
+              leurs notes acquittées de l'année de médecin et pharmacien.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h7">XXV<hi rend="superscript">e</hi>
+              ANNIVERSAIRE DE LA FEDERATION NATIONALE BELGE</head>
+            <p>Pour fêter le 25<hi rend="superscript">e</hi> anniversaire de la création de leur
+              fédération nationale, les Invalides belges ont eu la délicate pensée de rassembler, en
+              d'émouvantes cérémonies, à Paris, Londres et Bruxelles, les délégations représentant
+              les Combattants belges, anglais et français des deux guerres.</p>
+            <p>Nous ne relaterons pas le détail de ces cérémonies, elles se déroulèrent entourées
+              d'une foule vibrante et empreinte de la plus chaude cordialité.</p>
+            <p>Trois membres de notre Conseil d'Administration ont eu la fierté et l'honneur de
+              représenter l'Union des Aveugles de Guerre à ces diverses manifestations qui ne
+              peuvent que resserrer les liens unissant les anciens Combattants alliés et nous sommes
+              heureux de constater que la fraternité d'armes née sur les champs de bataille est
+              toujours vivace dans leur cœur.</p>
+            <p>R. F.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h8">A NOS CAMARADES MASSEURS</head>
+            <p>Nous relevons dans le « Journal Officiel » du 1<hi rend="superscript">er</hi> mai la
+              loi du 30 avril 1946 relative à l'exercice de la profession de masseur. Cette loi
+              intéresse un certain nombre de nos camarades. Nous jugeons utile d'en publier,
+              ci-dessous, les principaux articles :</p>
+            <p>Article 1<hi rend="superscript">er</hi> — Nul ne peut exercer la profession de
+              masseur s'il n'est Français et muni du diplôme d'Etat de masseur institué par
+              l'article 2 de la présente loi. Lorsqu'ils agissent dans un but thérapeutique les
+              masseurs ne peuvent pratiquer leur art que sur ordonnance médicale.</p>
+            <pb n="4"/>
+            <note type="foliation">— 4 —</note>
+            <p>Article 2 — Il est créé un diplôme d'Etat de masseur qui sera délivré après des
+              études préparatoires et des épreuves dont la durée et le programme seront fixés par
+              décret du ministre de la santé publique. Des modalités particulières seront prévues
+              pour permettre aux candidats aveugles de s'y préparer et de s'y présenter dans des
+              conditions équivalentes à celles des voyants. Ce diplôme sera délivré par équivalence
+              aux titulaires du brevet de capacité d'infirmier masseur, ou d'infirmière masseuse
+              aveugle, établi en application du décret du 27 juin 1922 ou de celui de masseur
+              médical institué par le décret du 9 février 1944, aux masseurs définitivement
+              autorisés à exercer la massotérapie, conformément à l'article 8 de la loi du 15
+              janvier 1943.</p>
+            <p>Article 3 — Seules les personnes munies du diplôme d'Etat de masseur institué par
+              l'article 2 de la présente loi pourront porter les titres de masseur.</p>
+            <p>Article 5 — Les personnes qui exerçaient la profession de masseur sans remplir les
+              conditions fixées ci-dessus devront cesser leur activité dans les deux ans qui
+              suivront la promulgation de la présente loi.</p>
+            <p>Toutefois, celles qui exerçaient le massage médical depuis trois années lors de la
+              publication de la présente loi peuvent être autorisées définitivement à continuer leur
+              activité suivant les modalités fixées par arrêté du ministre de la santé publique.
+              Elles doivent, si elles ne l'ont déjà fait, déposer leur demande à la préfecture de
+              leur résidence dans les trois mois à dater de la publication de la présente loi.
+              Mention des autorisations doit être portée sur un registre spécial déposé à la
+              Préfecture.</p>
+            <p>Article 11 — Les masseurs sont tenus dans le mois qui suit leur entrée en fonctions,
+              de faire enregistrer à la Préfecture leur diplôme, brevet, titre ou certificat. Tout
+              changement de résidence professionnelle hors des limites du département oblige à un
+              nouvel enregistrement.</p>
+            <p>Article 13 — Les masseurs titulaires du diplôme d'Etat, peuvent porter les insignes
+              respectifs conformes aux modèles établis par le Ministre de la Santé publique et dont
+              l'usage leur est exclusivement réservé. Il leur est délivré, en outre, une carte
+              professionnelle dont le modèle est également établi par le ministre de la santé
+              publique.</p>
+            <p>Article 14 — Les masseurs se préparent à l'exercice de la profession de masseur sont
+              tenus au secret professionnel dans les conditions et sous les réserves énoncées à
+              l'article 378 du code pénal.</p>
+            <p>Article 15 — L'exercice illégal de la profession de masseur est puni d'une amende de
+              1.000 à 5.000 francs ; en cas de récidive d'une amende de 5.000 à 10.000 francs et
+              d'un emprisonnement de six jours à six mois ou l'une de ces deux peines seulement.</p>
+            <p>Article 16 — La suspension temporaire ou l'incapacité absolue de l'exercice de la
+              profession de masseur peuvent être prononcées par les cours et les tribunaux
+              accessoirement à toute peine, soit criminelle, soit correctionnelle, à l'exception
+              toutefois, dans ce dernier cas, des peines ne comportant qu'une amende. Les personnes
+              contre lesquelles a été prononcée la suspension temporaire ou l'incapacité absolue
+              tombent sous le coup des peines prévues au premier alinéa de l'article 15 ci-dessus
+              lorsqu'elles continuent à exercer leur profession.</p>
+            <p>Article 18. — Est abrogée la loi du 15 janvier 1943 relative à la profession de
+              masseur médical, ainsi que le décret du 9 février 1944, relatif à la délivrance du
+              brevet de masseur médical.</p>
+            <p>D'autre part, le « Journal Officiel » du 2 juin 1946 publie un arrêté de M. le
+              Ministre de la Santé Publique ainsi conçu :</p>
+            <p>Article 1<hi rend="superscript">er</hi>. — Un examen en vue de l'obtention du diplôme
+              d'Etat de masseur-kinésithérapeute aura lieu dans le courant de l'année 1946 à Paris,
+              Lille, Bordeaux, Lyon, Marseille et Vichy. Pourront se présenter à cet examen les
+              candidats qui remplissaient les conditions nécessaires pour postuler en 1946 le
+              diplôme d'Etat de masseur médical.</p>
+            <p>Article 2. — L'examen qui portera transitoirement sur les matières du programme
+              actuel des écoles agréées de massage médical, comprendra des épreuves écrites, des
+              épreuves pratiques, des épreuves orales.</p>
+            <p>I. — <hi rend="italic">Epreuves écrites comportant deux séances</hi> : Première
+              séance : Quatre questions d'anatomie de moyenne importance, comportant obligatoirement
+              au moins une question de myologie et une question d'arthrologie.</p>
+            <pb n="4"/>
+            <note type="foliation">— 5 —</note>
+            <p>Chaque question est notée de 0 à 5, total des points : 20.</p>
+            <p>Coefficient de l'épreuve : 2. Total : 40.</p>
+            <p>Deuxième séance : Deux questions de physio-pathologie appliquée.</p>
+            <p>Chaque question notée de 0 à 10, coefficient 2. Total : 40.</p>
+            <p>Total général de l'écrit : 80.</p>
+            <p>Durée des épreuves : trois heures pour les masseurs voyants, quatre heures pour les
+              masseurs aveugles tapant à la machine, cinq heures pour les masseurs aveugles écrivant
+              au poinçon.</p>
+            <table>
+              <head>II. — Epreuves pratiques sur un sujet ou un malade comportant :</head>
+              <row role="label">
+                <cell>Epreuve</cell>
+                <cell>Note</cell>
+              </row>
+              <row>
+                <cell>1 épreuve de massage médical</cell>
+                <cell>10 ((20 pour les aveugles).</cell>
+              </row>
+              <row>
+                <cell>1 épreuve de massage chirurgical, comportant mobilisation</cell>
+                <cell>20</cell>
+              </row>
+              <row>
+                <cell>1 épreuve de rééducation fonctionnelle</cell>
+                <cell>20</cell>
+              </row>
+              <row>
+                <cell>1 épreuve de gymnastique médicale (Ces deux dernières épreuves sont supprimées
+                  pour les aveugles)</cell>
+                <cell>20</cell>
+              </row>
+              <row>
+                <cell>Total</cell>
+                <cell>70 (40 pour les aveugles).</cell>
+              </row>
+            </table>
+            <p>Le candidat est noté deux fois pour la même question (un médecin, un
+              kinésithérapeute), la note définitive est la moyenne des deux notes ainsi
+              obtenues.</p>
+            <p>Total général de l'écrit et des épreuves pratiques : 150 (120 pour les aveugles).</p>
+            <p>Seuls les candidats ayant obtenu 97 points (78 pour les aveugles) seront déclarés
+              admissibles).</p>
+            <table>
+              <head>III. — Epreuves orales :</head>
+              <row role="label">
+                <cell>Epreuve</cell>
+                <cell>Note</cell>
+              </row>
+              <row>
+                <cell>Hygiène</cell>
+                <cell>10</cell>
+              </row>
+              <row>
+                <cell>Hydrologie</cell>
+                <cell>10</cell>
+              </row>
+              <row>
+                <cell>Pathologie médicale</cell>
+                <cell>20</cell>
+              </row>
+              <row>
+                <cell>Pathologie chirurgicale</cell>
+                <cell>20</cell>
+              </row>
+              <row>
+                <cell>Massage et rééducation</cell>
+                <cell>20</cell>
+              </row>
+              <row>
+                <cell>Morale professionnelle et déontologie</cell>
+                <cell>10</cell>
+              </row>
+              <row>
+                <cell>Législation de la profession et lois sociales</cell>
+                <cell>10</cell>
+              </row>
+              <row>
+                <cell>Total</cell>
+                <cell>100</cell>
+              </row>
+            </table>
+            <p>Seuls les candidats ayant obtenu pour l'écrit, les épreuves pratiques et l'oral au
+              moins 147 points (128 pour les aveugles) pourront être déclarés admis.</p>
+            <p>Article 3. — Des représentants médecins et kinésithérapeutes du Conseil supérieur de
+              la kinésithérapie assisteront aux épreuves dans toutes les villes où seront organisés
+              les examens.</p>
+            <p>Article 4. — Le Directeur de l'Hygiène publique est chargé de l'exécution du présent
+              arrêté.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h9">CHARBON</head>
+            <p>Nous portons à la connaissance de nos camarades la lettre que nous avons reçue de la
+              Préfecture de la Seine.</p>
+            <note type="foliation">— 5 —</note>
+            <pb n="6"/>
+            <p>Préfecture du Département de la Seine Direction Départementale du Charbon de la
+              Seine</p>
+            <p>47, rue des Francs Bourgeois</p>
+            <p>Paris, le 31 Mai 1946.</p>
+            <p>Monsieur AMBLARD</p>
+            <p>Secrétaire Général de l'Union des Aveugles de Guerre 49, rue Blanche, Paris</p>
+            <p>« Monsieur,</p>
+            <p>« Je vous ai fait connaître le 27 mai, en réponse à votre lettre du 20 mai, que la
+              réglementation en vigueur ne permettait pas d'accorder des attributions de charbon aux
+              mutilés de guerre pensionnés à 100 % lorsqu'ils n'ont pas besoin de soins corporels
+              (pansements, lavages de plaies chroniques, etc...).</p>
+            <p>« Cette réglementation a été récemment modifiée exceptionnellement en faveur des
+              aveugles de guerre.</p>
+            <p>« Je vous en informe sans délai et vous prie de porter à la connaissance de vos
+              ressortissants aveugles de guerre qu'ils pourront recevoir une attribution de 25 kgs
+              de charbon par mois à compter du mois de juin et jusqu'à octobre inclus, sur simple
+              présentation de la carte à double barre bleue, dont ils sont titulaires.</p>
+            <p>« Au cours des mois d'hiver, les aveugles de guerre recevront l'attribution
+              antérieurement fixée à 50 kgs par mois.</p>
+            <p>« Je vais, par un prochain courrier, donner aux Mairies de Paris et des Communes
+              suburbaines les instructions nécessaires.</p>
+            <p>« Veuillez agréer, Monsieur, l'assurance de ma considération distinguée. »</p>
+            <p>Pour le Directeur Départemental du Charbon de la Seine :</p>
+            <p>Le Chef des Services Généraux : Signé, M. LOYER.</p>
+            <p>Nous remercions vivement la Préfecture d'avoir compris la situation spéciale des
+              aveugles de guerre. Nous nous en réjouissons d'autant plus que nous n'avons pas
+              toujours rencontré le même esprit auprès de certains qui devraient réaliser les
+              difficultés que nous rencontrons dans la vie courante. Il ne s'agit pas là, en effet,
+              d'une décision qui pourrait tenir compte avec bienveillance du petit nombre
+              d'intéressés que nous sommes, mais d'une mesure équitable qui admet le manque de
+              mouvement auquel nous sommes condamnés. Le froid, en effet, nous paralyse, même par
+              des températures qui semblent tempérées. La lecture du Braille devient impossible, et
+              c'est pourquoi nous sommes reconnaissants aux Pouvoirs Publics de l'attention qu'ils
+              nous portent. Il est bien entendu que la distribution ne se fait que dans les
+              localités où la carte de charbon est en vigueur.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h10">DROITS DE CHANCELLERIE</head>
+            <p>Dans le « Journal Officiel » du 28 mai 1946 est paru un décret n° 46.1198, relevant
+              les frais de chancellerie qui se trouvent maintenant fixés comme suit :</p>
+            <p>Article 1er. — A partir de la promulgation du présent décret, il sera perçu par la
+              grande chancellerie de la Légion d'Honneur, à titre de droits de chancellerie :</p>
+            <table>
+              <head>1°) En ce qui concerne les brevets de la Légion d'Honneur :</head>
+              <row role="label">
+                <cell>Grade</cell>
+                <cell>Somme</cell>
+              </row>
+              <row>
+                <cell>Par brevet de Chevalier</cell>
+                <cell>300 fr.</cell>
+              </row>
+              <row>
+                <cell>Par brevet d'Officier ...</cell>
+                <cell>600 fr.</cell>
+              </row>
+              <row>
+                <cell>Par brevet de Commandeur ...</cell>
+                <cell>1.000 fr.</cell>
+              </row>
+              <row>
+                <cell>Par brevet de Grand Officier...</cell>
+                <cell>1.500 fr.</cell>
+              </row>
+              <row>
+                <cell>Par brevet de Grand Croix...</cell>
+                <cell>2.000 fr.</cell>
+              </row>
+            </table>
+            <note type="foliation">— 3 —</note>
+            <pb n="4"/>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h11">SOUSCRIPTION EN FAVEUR DES
+              SINISTRES (Suite)</head>
+            <table>
+              <row role="label">
+                <cell>MM.</cell>
+                <cell>Somme</cell>
+              </row>
+              <row>
+                <cell>J. BOUDRA</cell>
+                <cell>160 fr.</cell>
+              </row>
+              <row>
+                <cell>J. BRUSSON</cell>
+                <cell>300 fr.</cell>
+              </row>
+              <row>
+                <cell>Total</cell>
+                <cell>460 fr.</cell>
+              </row>
+            </table>
+            <p>Portant le total de la souscription à 160.103 fr. 20.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h12">CONCOURS</head>
+            <p>Nous recevons de notre camarade Maurice Bocquet la proposition selon laquelle il
+              désire établir un concours entre tous les aveugles, afin de connaitre quelles sont les
+              plus grandes difficultés rencontrées par eux dans leur vie d'aveugle. En voici le
+              texte :</p>
+            <p>DEPUIS QUE VOUS ETES AVEUGLE, QUELLE EST LA SITUATION LA PLUS DIFFICILE EN PRESENCE
+              DE LAQUELLE VOUS VOUS ETES TROUVE, PAR SUITE DE VOTRE CECITE. — DE QUELLE MANIERE VOUS
+              ETES-VOUS TIRE D'AFFAIRE ?</p>
+            <p>Ce concours est doté de deux prix de mille francs qui seront attribués aux deux
+              réponses les plus intéressantes. Ces réponses devront être adressées dans les deux
+              mois qui suivront la parution du Bulletin, au nom de M. Bocquet, Union des Aveugles de
+              Guerre, 49, rue Blanche, Paris (IX°).</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h13">TRANSPORTS</head>
+            <p>Notre camarade Cattaert, Président de notre Section du Morbihan, nous fait savoir
+              qu'il a obtenu du Groupement des Syndicats Routiers du département, que les mutilés
+              porteurs de la carte de chemin de fer à 75 %, voyagent à demi-tarif avec priorité, et
+              pour la carte à double barre bleue, la gratuité pour le guide.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h14">POUR LES S. P.</head>
+            <p>Notre camarade Lardière de Cognac nous signale qu'il a pu obtenir très rapidement un
+              S. P. provisoire en s'adressant à l'Office des Mutilés de son département sur
+              présentation de sa carte grise, de sa carte d'invalidité et du Volet C.</p>
+            <p>Nous nous empressons de donner le renseignement à nos camarades qui désireraient
+              obtenir un S. P. provisoire en attendant le définitif.</p>
+            <p>Nous rappelons à nos camarades que pendant le mois d'Août nos services seront réduits
+              en raison des vacances, et nous leur demandons de s'abstenir d'écrire, sauf pour des
+              questions importantes ou urgentes.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h15">TROISIEME LISTE DE NOS JEUNES
+              CAMARADES PROMUS DANS L'ORDRE DE LA LEGION D'HONNEUR</head>
+            <p>Au grade de Chevalier : DETAIL Marcel.</p>
+            <p>Au grade d'Officier : LE MOAL François.</p>
+            <p>Nous leur adressons nos bien vives félicitations.</p>
+            <note type="foliation">— 7 —</note>
+            <pb n="8"/>
+            <p>Notre camarade Jean Cullet, Châlet « Côte d'Azur » à Rocheville-le-Canet
+              (Alpes-Maritimes), nous fait savoir qu'il recommande tout particulièrement une
+              personne qui désirerait épouser un aveugle de guerre. S'adresser à lui directement
+              pour tous renseignements complémentaires.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h16">BIBLIOTHEQUE</head>
+            <p>Nous ne pouvons ce mois-ci donner une liste de nouveaux livres à mettre à la
+              disposition de nos camarades, quoique nous ayons fait transcrire de récents ouvrages
+              qui les intéresseront certainement.</p>
+            <p>Quelques difficultés de reliure que nous avons rencontrées ont provoqué un retard
+              dans la mise en main de ces ouvrages, mais nous pensons résoudre prochainement cette
+              question et publier à ce moment une liste de nouveautés qui pourront être empruntées à
+              notre bibliothèque.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h17">MARIAGES</head>
+            <p>Les Camarades suivants nous font part des célébrations de mariage de leurs
+              enfants</p>
+            <p>La fille Suzanne du Camarade Pierre SIBIRIL, de Carhaix (Finistère), avec M. Jo
+              OLLIVIER, le 14 Mai 1946.</p>
+            <p>La fille Simone du Camarade TOUDIC, de St-Brieuc (Côtes-du-Nord), avec M. Lucien
+              COLAS, le 24 Avril 1946.</p>
+            <p>La fille Renée du Camarade TOURRES Simon, de Conliège (Jura), avec M. Daniel GITTON,
+              le 23 Mars 1946.</p>
+            <p>La fille Marcelle du Camarade BOUILLARD, de Paris (XIIe) avec M. Pierre JUBERT, le 3
+              Juin 1946.</p>
+            <p>Le fils Paul du Camarade MOUGIN, de Baccarat (M.-et-M.), avec Mlle Gilberte JACQUOT,
+              le 15 Juin 1946.</p>
+            <p>La fille Jeannine du Camarade CULLET Jean, de Rocheville-le-Canet (Alpes-Maritimes),
+              avec M. Albert GIORDANENGO, le 17 Juin 1946.</p>
+            <p>Nous adressons nos vœux de bonheur aux nouveaux mariés.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h18">NAISSANCES DANS LES FAMILLES DE
+              NOS CAMARADES</head>
+            <p>MULLER Louis, de Beaune (Côte-d'Or), sa fille Christiane, le 22 Mai 1946.</p>
+            <p>SOULIE Michel, de Laroche (Corrèze), sa fille Paulette (8e enfant), le 13 Mai
+              1946.</p>
+            <p>MULSANT François, de Caluire (Rhône), son petit-fils William, le 23 Avril 1946.</p>
+            <p>Nous adressons nos félicitations aux heureux parents et nos vœux de prospérité.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h19">DECES</head>
+            <p>GELIN Jules, de Paris, le 3 Mai 1946.</p>
+            <p>BOULET Antoine, de Champagnac (Cantal), le 24 Mars 1946.</p>
+            <p>GRAUX Aimé, d'Auchy-les-Mines (P.-d.-C.), le 16 Mai 1946.</p>
+            <p>La fille Fatma du Camarade HASSEN BEN SALEM KRAIEM, de Téboulba (Tunisie), Mai
+              1946.</p>
+            <p>La Mère du Camarade GALAS Aimé, de Paris, le 19 Mai 1946.</p>
+            <p>Le Père du Camarade Pierre BERTRAND, de Frayssinches (Aveyron), Juin 1946.</p>
+            <p>Nous adressons aux familles éprouvées nos plus vives condoléances.</p>
+            <fw type="footer">Gérant : G. L'EVESQUE</fw>
+            <fw type="footer">Imp. PIETRINI ROUEN 4184</fw>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

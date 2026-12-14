@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -67,7 +67,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -100,6 +105,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2025-12-10" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2025-12-10" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -234,39 +241,37 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Les pensions.</item>
-                    <item>La manifestation des Anciens Combattants Français contre les accords de
-                      Washington.</item>
-                    <item>Le Comité d'Entente chez le Ministre des Pensions.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">Informations</head>
-                  <list>
-                    <item>Réunion de Sections départementales et Groupements régionaux.</item>
-                    <item>Médaille commémorative d'Orient.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Entre nous.</item>
-                    <item>Assemblée Générale du Groupement départemental du Rhône.</item>
-                    <item>Procès-verbal du Groupement régional du Nord.</item>
-                    <item>Procès-verbal de la réunion du Conseil d'Administration du 10
-                      juillet.</item>
-                    <item>Légion d'Honneur.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Les pensions.</item>
+                <item>La manifestation des Anciens Combattants Français contre les accords de
+                  Washington.</item>
+                <item>Le Comité d'Entente chez le Ministre des Pensions.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">Informations</head>
+              <list>
+                <item>Réunion de Sections départementales et Groupements régionaux.</item>
+                <item>Médaille commémorative d'Orient.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Caisse Fraternelle.</item>
+                <item>Entre nous.</item>
+                <item>Assemblée Générale du Groupement départemental du Rhône.</item>
+                <item>Procès-verbal du Groupement régional du Nord.</item>
+                <item>Procès-verbal de la réunion du Conseil d'Administration du 10 juillet.</item>
+                <item>Légion d'Honneur.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -289,9 +294,10 @@
               Lugol, sénateur;</p>
             <p>Mme la maréchale Maunoury; M. le docteur Morax; M. Meyer, conseiller d'Etat; M. Henry
               Paté, député; M. Pierre Rameil, député;</p>
-            <p>M<hi rend="superscript">e</hi> Henri-Robert, de l'Académie Française, ancien bâtonnier de l'Ordre des
-              Avocats; Général Sainte-Claire-Deville; M. Vallery-Radot; M. Constant Verlot, député;
-              M. le professeur Walther, membre de l'Académie de Médecine.</p>
+            <p>M<hi rend="superscript">e</hi> Henri-Robert, de l'Académie Française, ancien
+              bâtonnier de l'Ordre des Avocats; Général Sainte-Claire-Deville; M. Vallery-Radot; M.
+              Constant Verlot, député; M. le professeur Walther, membre de l'Académie de
+              Médecine.</p>
             <pb n="3"/>
           </div>
           <div type="section">
@@ -584,8 +590,8 @@
                 <head type="subsubsection" rend="align(center)" xml:id="h19">aux camarades du groupe
                   de Limoges</head>
                 <p>La réunion du groupe de Limoges (camarades de la Haute-Vienne, Creuse, Vienne,
-                  Charente et Corrèze) se tiendra le dimanche 10 octobre 1926, à 13 h. 30,
-                  salle annexe de la Chambre de Commerce, rue du Général Cérès.</p>
+                  Charente et Corrèze) se tiendra le dimanche 10 octobre 1926, à 13 h. 30, salle
+                  annexe de la Chambre de Commerce, rue du Général Cérès.</p>
                 <p>Les camarades sont priés d'assister nombreux à cette réunion.</p>
               </div>
               <div type="subsubsection">
@@ -713,7 +719,8 @@
                 <p>Notre camarade et Mme Jannin, de Paris, nous font part de la naissance de leur
                   deuxième fils, Guy, né le 11 juillet 1926.</p>
                 <p>Notre camarade et Mme Caralp, de Carcassonne (Aude), nous font part de la
-                  naissance de leur troisième enfant, Madeleine, née le 1<hi rend="superscript">er</hi> juillet 1926.</p>
+                  naissance de leur troisième enfant, Madeleine, née le 1<hi rend="superscript"
+                    >er</hi> juillet 1926.</p>
                 <p>Notre camarade et Mme Bastide, de Pavillons-sous-Bois (Seine), nous font part de
                   la naissance de leur fils Edouard, né le 8 juillet 1926.</p>
                 <p>Notre camarade et Mme Bugnet, de Lyon (Rhône), nous font part de la naissance de
@@ -758,7 +765,8 @@
                   1926, à 69 ans.</p>
                 <p>Du père de notre camarade François Masson, de Lannion (Côtes-du-Nord), décédé le
                   5 juillet 1926, à 72 ans.</p>
-                <p>De la belle-mère de notre camarade Jannin, décédée le 1<hi rend="superscript">er</hi> juillet 1926, à 60 ans.</p>
+                <p>De la belle-mère de notre camarade Jannin, décédée le 1<hi rend="superscript"
+                    >er</hi> juillet 1926, à 60 ans.</p>
                 <p>Nous exprimons aux parents nos plus vives condoléances.</p>
               </div>
             </div>
@@ -837,9 +845,9 @@
                 s'y ajouteront, répartis en vingt primes de 5 francs également.</p>
               <p>Elle fixe ensuite l'assemblée générale au dimanche 3 octobre, à Lille. Le
                 Secrétaire n'ayant reçu aucune objection au principe de l'ouverture de cette
-                dernière à 10 h. 1 / 2, cette heure est adoptée, de façon que tous les
-                camarades puissent être libres de bonne heure. Des convocations individuelles feront
-                part du lieu de la réunion.</p>
+                dernière à 10 h. 1 / 2, cette heure est adoptée, de façon que tous les camarades
+                puissent être libres de bonne heure. Des convocations individuelles feront part du
+                lieu de la réunion.</p>
               <p>Comme il ne sera tenu compte, lors de la discussion générale, que de questions
                 soumises préalablement à la Commission, les camarades <pb n="19"/>
                 <note type="foliation">— 17 —</note> ayant des vœux à formuler ou des questions à
@@ -905,15 +913,18 @@
               <head type="subsection" rend="align(center)" xml:id="h32">LEGION D'HONNEUR</head>
               <p>Par décret du Président de la République, en date du 13 juillet 1926, sont promus
                 dans l'ordre de Chevalier de la Légion d'honneur:</p>
-              <p>Pour prendre rang le 16 août 1920 : Lanuc (Jean), ex-soldat du 401<hi rend="superscript">°</hi> régiment d'infanterie. Pour prendre rang du 16 juillet
+              <p>Pour prendre rang le 16 août 1920 : Lanuc (Jean), ex-soldat du 401<hi
+                  rend="superscript">°</hi> régiment d'infanterie. Pour prendre rang du 16 juillet
                 1925 : Bignon (Victor-Théodore), ex-soldat du 121<hi rend="superscript">°</hi>
                 régiment bataillon de chasseurs.</p>
-              <p>Pour prendre rang du 13 décembre 1925 : Cinquin (Jean), ex-soldat du 204<hi rend="superscript">°</hi> régiment d'infanterie. Pour prendre rang du 14 décembre
+              <p>Pour prendre rang du 13 décembre 1925 : Cinquin (Jean), ex-soldat du 204<hi
+                  rend="superscript">°</hi> régiment d'infanterie. Pour prendre rang du 14 décembre
                 1925 : Terrier (Pierre-Auguste), ex-brigadier du 2<hi rend="superscript">°</hi>
                 régiment de cuirassiers. Par décret du Président de la République en date du 5 août
                 1926, en application de la loi du 26 décembre 1923, sont promus au grade de
                 Commandeur de la Légion d'honneur :</p>
-              <p>Pour prendre rang du 20 mars 1926 : Noireaux (Victor), capitaine au 110<hi rend="superscript">°</hi> régiment d'infanterie, retraite pour blessures de
+              <p>Pour prendre rang du 20 mars 1926 : Noireaux (Victor), capitaine au 110<hi
+                  rend="superscript">°</hi> régiment d'infanterie, retraite pour blessures de
                 guerre.</p>
               <p>Sont promus au grade de Chevalier de la Légion d'honneur : Pour prendre rang du
                   1<hi rend="superscript">er</hi> décembre 1925 : Launay (Raphaël-Eugène-Adolphe),
@@ -954,24 +965,26 @@
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h36">Liste des Donateurs</head>
-            <p>Anonyme N<hi rend="superscript">°</hi>23.043, 50 fr. - Notre camarade
-              Mithouard, 20 fr. - "Protection et bonne santé de toute la famille ", 300 fr. Mme
-              Harlé, à Paris " affectation Maisons de Repos à Franceville ", 200 fr. - M. Roger
-              Bernard, à Paris, 200 fr. - Cercle Haussmann, à Paris, 10.000 fr. - Mmes Toudy et
-              Bernhardt, La Garenne-Colombes, 25 fr. - Mme Luck, à Londres, 500 fr. - Union des
-              Spécialités de parfumene réglementées à Paris 1.000 fr. - M .André Roeser,
-              Crécy-en-Brie (Séine-et-Marne), 1.000 fr. - Anonyme N<hi rend="superscript">°</hi>23.357, 100 fr. - Mlle Bérand, à Paris, 20 fr. - Anonyme N<hi rend="superscript">°</hi>23.398, transmis par M. Peijer et C<hi rend="superscript">°</hi>, La Haye (Hollande), 9.200 fr. - Anonyme N. R.,
-              transmis par Les Annales, 50 fr. M. Keisler, à Paris, 2.500 fr. - M. Guenser, à Metz
-              10 fr. Mlle Coraly Valentie, San Carlos (Brésil), 1.480 fr. 50. - M. Léopold Levy, à
-              Paris, 100 fr. - Ecole de filles Saint-Roch, à Toulon (Var), 25 fr. - Mme Guérin, à
-              Paris, 50 fr. - M. Danthis, l'U. C. I. A., Tourane (Annam), 904 fr. - Mme Zula Crosse,
-              à Paris, 100 fr. - Les élèves du cours complémentaire de l'école de jeunes filles, 23,
-              rue Geoffroy-l'Asnier, à Paris, 22 fr. 50. - Les élèves de l'école de filles du cours
-              Jaurès, à Grenoble, 49 fr. 75. Cie d'Assurances l'Union-Incendie, à Paris, 500 fr. -
-              Mme Condamin Lyotard, à Batna (Algérie), 5 ir. - M. G. Scheideker Muttersholz
-              (Bas-Rhin), 50 fr. - M. le docteur Schalter Muttersholz (Bas-Rhin), 20 fr. - M. Paul
-              Ghusther, à Muttersholz (Bas-Rhin), 5 fr. M. Marcel Scheideker, à Muttersholz
-              (Bas-Rhin), 5 fr. - M. W. Blumenthal, à Paris, 100 francs.</p>
+            <p>Anonyme N<hi rend="superscript">°</hi>23.043, 50 fr. - Notre camarade Mithouard, 20
+              fr. - "Protection et bonne santé de toute la famille ", 300 fr. Mme Harlé, à Paris "
+              affectation Maisons de Repos à Franceville ", 200 fr. - M. Roger Bernard, à Paris, 200
+              fr. - Cercle Haussmann, à Paris, 10.000 fr. - Mmes Toudy et Bernhardt, La
+              Garenne-Colombes, 25 fr. - Mme Luck, à Londres, 500 fr. - Union des Spécialités de
+              parfumene réglementées à Paris 1.000 fr. - M .André Roeser, Crécy-en-Brie
+              (Séine-et-Marne), 1.000 fr. - Anonyme N<hi rend="superscript">°</hi>23.357, 100 fr. -
+              Mlle Bérand, à Paris, 20 fr. - Anonyme N<hi rend="superscript">°</hi>23.398, transmis
+              par M. Peijer et C<hi rend="superscript">°</hi>, La Haye (Hollande), 9.200 fr. -
+              Anonyme N. R., transmis par Les Annales, 50 fr. M. Keisler, à Paris, 2.500 fr. - M.
+              Guenser, à Metz 10 fr. Mlle Coraly Valentie, San Carlos (Brésil), 1.480 fr. 50. - M.
+              Léopold Levy, à Paris, 100 fr. - Ecole de filles Saint-Roch, à Toulon (Var), 25 fr. -
+              Mme Guérin, à Paris, 50 fr. - M. Danthis, l'U. C. I. A., Tourane (Annam), 904 fr. -
+              Mme Zula Crosse, à Paris, 100 fr. - Les élèves du cours complémentaire de l'école de
+              jeunes filles, 23, rue Geoffroy-l'Asnier, à Paris, 22 fr. 50. - Les élèves de l'école
+              de filles du cours Jaurès, à Grenoble, 49 fr. 75. Cie d'Assurances l'Union-Incendie, à
+              Paris, 500 fr. - Mme Condamin Lyotard, à Batna (Algérie), 5 ir. - M. G. Scheideker
+              Muttersholz (Bas-Rhin), 50 fr. - M. le docteur Schalter Muttersholz (Bas-Rhin), 20 fr.
+              - M. Paul Ghusther, à Muttersholz (Bas-Rhin), 5 fr. M. Marcel Scheideker, à
+              Muttersholz (Bas-Rhin), 5 fr. - M. W. Blumenthal, à Paris, 100 francs.</p>
           </div>
         </div>
       </div>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -103,6 +108,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-20" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-20" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -227,50 +234,49 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Octobre.</item>
+                <item>Les Droits des Aveugles.</item>
+              </list>
               <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Octobre.</item>
-                    <item>Les Droits des Aveugles.</item>
-                  </list>
-                <div type="section">
-                  <head type="section" rend="align(center)" xml:id="h3">Informations</head>
-                    <list>
-                      <item>L'application de l'article 146 de la dernière loi de finances.</item>
-                      <item>L'impôt sur le revenu et les pensions mixtes (militaires de
-                        carrière).</item>
-                      <item>Le fonctionnement de notre Caisse Fraternelle.</item>
-                      <item>Légion d'honneur.</item>
-                      <item>La Familiale des Soldats Aveugles.</item>
-                      <item>Les Anciens Combattants et les droits acquis.</item>
-                    </list>
-                  </div>
-                <div type="section">
-                  <head type="section" rend="align(center)" xml:id="h4">Tribune Libre</head>
-                    <list>
-                      <item>Lettre de camarades ayant séjourné à Sainte-Maxime.</item>
-                    </list>
-                  </div>
-                <div type="section">
-                  <head type="section" rend="align(center)" xml:id="h5">Chronique de l'U. A.
-                      G.</head>
-                    <list>
-                      <item>Caisse Fraternelle.</item>
-                      <item>Entre nous.</item>
-                      <item>Procès-verbal de la réunion du Conseil d'Administration du 9 Juillet
-                        1932.</item>
-                      <item>Procès-verbal de la réunion de Commission du Groupement Régional du Nord
-                        du 18 Septembre 1932.</item>
-                      <item>Pour tenir l'Annuaire à jour.</item>
-                      <item>Avis divers.</item>
-                      <item>Liste de donateurs.</item>
-                    </list>
-                  </div>
+                <head type="section" rend="align(center)" xml:id="h3">Informations</head>
+                <list>
+                  <item>L'application de l'article 146 de la dernière loi de finances.</item>
+                  <item>L'impôt sur le revenu et les pensions mixtes (militaires de
+                    carrière).</item>
+                  <item>Le fonctionnement de notre Caisse Fraternelle.</item>
+                  <item>Légion d'honneur.</item>
+                  <item>La Familiale des Soldats Aveugles.</item>
+                  <item>Les Anciens Combattants et les droits acquis.</item>
+                </list>
+              </div>
+              <div type="section">
+                <head type="section" rend="align(center)" xml:id="h4">Tribune Libre</head>
+                <list>
+                  <item>Lettre de camarades ayant séjourné à Sainte-Maxime.</item>
+                </list>
+              </div>
+              <div type="section">
+                <head type="section" rend="align(center)" xml:id="h5">Chronique de l'U. A. G.</head>
+                <list>
+                  <item>Caisse Fraternelle.</item>
+                  <item>Entre nous.</item>
+                  <item>Procès-verbal de la réunion du Conseil d'Administration du 9 Juillet
+                    1932.</item>
+                  <item>Procès-verbal de la réunion de Commission du Groupement Régional du Nord du
+                    18 Septembre 1932.</item>
+                  <item>Pour tenir l'Annuaire à jour.</item>
+                  <item>Avis divers.</item>
+                  <item>Liste de donateurs.</item>
+                </list>
               </div>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -286,7 +292,7 @@
               Colonies; M. Brieux, de l'Académie Française, président honoraire; M. le général
               Balfourier; M. Brisac, préfet; M. J. Riggely Carter; M. Paul de Cassagnac, ancien
               député; M. Maurice Donnay, de l'Académie Françaisc; M. Duco, méccin-inspecteur; M.
-              Fribourg, député; Mise Alice Getty; M. Justin Gobart, ancien ministre; Miss Grace
+              Fribourg, député; Miss Alice Getty; M. Justin Godart, ancien ministre; Miss Grace
               Harper; Miss Winifred Holt; Mme Léopold Kahn; M. Krug; M. Lugol, sénateur; Mme la
               maréchale Maunoury; M. Samuel Milbank; M. le docteur Morax; M. Meyer, conseiller
               d'Etat; M. Henry Paté, député; M. Pierre Rameil, député; Me Henri-Robert, de
@@ -353,7 +359,8 @@
               effectuer une opération qui exigeait de notre part l'apposition d'une signature au bas
               de reçus, contrats, pièces notariées, etc., et bien des fois la présence de deux
               témoins fut exigée pour rendre valable cette signature.</p>
-            <p>Plusieurs de nos camarades se sont élevés contre cette façon de pro- <pb n="5" break="no"/>
+            <p>Plusieurs de nos camarades se sont élevés contre cette façon de pro- <pb n="5"
+                break="no"/>
               <note type="foliation">— 3 —</note> céder et Bois, dans une séance de Conseil
               d'administration, estimait à juste titre qu'il y avait là une diminution de notre
               personnalité. A l'assemblée de la Section Régionale de Limoges, Sigault protestait
@@ -428,8 +435,8 @@
               <head type="subsection" rend="align(center)" xml:id="h12">L'impôt sur le revenu et les
                 pensions mixtes</head>
               <p>Le Journal Officiel du 10 mars 1932 (Débats parlementaires, Chambre, page 1271,
-                question n<hi rend="superscript">°</hi>14.879) donne la réponse du ministre
-                des Finances à un député qui l'interrogeait relativement à l'application de l'impôt
+                question n<hi rend="superscript">°</hi>14.879) donne la réponse du ministre des
+                Finances à un député qui l'interrogeait relativement à l'application de l'impôt
                 cédulaire et de l'impôt global aux pensions mixtes. Cette réponse expose une fois de
                 plus les motifs pour lesquels le ministre des Finances considère que seules les
                 pensions mixtes de l'ar- <pb n="8"/>
@@ -480,7 +487,8 @@
                 espérons qu'une nouvelle liste plus grande nous sera bientôt communiquée.</p>
               <p>Sont promus : Au grade de commandeur : Meyre (Etienne-François), ancien Lieutenant
                 des tirailleurs marocains.</p>
-              <p>Au grade d'Officier : Carudel (Louis-Marie), ancien soldat du 64<hi rend="superscript">°</hi> Régiment d'infanterie. Cattaert
+              <p>Au grade d'Officier : Carudel (Louis-Marie), ancien soldat du 64<hi
+                  rend="superscript">°</hi> Régiment d'infanterie. Cattaert
                 (Paul-Auguste-Jean-Marie), ancien brigadier du 501<hi rend="superscript">°</hi> Rég.
                 d'artillerie d'assaut.</p>
               <p>Derunder (Paul-Pierre-Henri), ancien soldat du 365<hi rend="superscript">°</hi>
@@ -495,7 +503,8 @@
               <p>Rineau (François-Xavier-Marie), ancien soldat du 293<hi rend="superscript">°</hi>
                 Rég. d'infanterie.</p>
               <p>Robin (Victor), ancien soldat du 1<hi rend="superscript">er</hi> Régiment de
-                zouaves. Serot (Pierre-Marie-Méneal), ancien soldat du 64<hi rend="superscript">°</hi> Rég. d'infanterie.</p>
+                zouaves. Serot (Pierre-Marie-Méneal), ancien soldat du 64<hi rend="superscript"
+                  >°</hi> Rég. d'infanterie.</p>
 
               <div type="subsubsection">
                 <head type="subsubsection" rend="align(center)" xml:id="h15">ERRATUM</head>
@@ -619,7 +628,9 @@
                 <p>Nous apprenons le décès : De notre camarade Penaud (Elie-Henri), décédé le 28
                   août 1932, au Gillieux, commune de Saint-Clément des Baleines (Ile de Ré)
                   (Cha-rente-Inférieure).</p>
-                <p>Notre camarade était né le 26 décembre 1877, à Saint-Clément, Soldat au 202<hi rend="superscript">°</hi> régiment d'infanterie, il fut blessé le 1<hi rend="superscript">er</hi> janvier 1917 à Somme-Suippe. Réformé à 100% pour
+                <p>Notre camarade était né le 26 décembre 1877, à Saint-Clément, Soldat au 202<hi
+                    rend="superscript">°</hi> régiment d'infanterie, il fut blessé le 1<hi
+                    rend="superscript">er</hi> janvier 1917 à Somme-Suippe. Réformé à 100% pour
                   cécité avec le bénéfice de l'article 10, il laisse une veuve et trois enfants.</p>
                 <p>De notre camarade Plusquellec (François-Marie), de Lezardrieux (Côtes-du-Nord),
                   décédé le 18 septembre 1932, à l'âge de 56 ans.</p>
@@ -794,20 +805,19 @@
               <p>Audibert (Augustin), 7, rue Auzard, Toulon (Var). Biray (Marcel), 14, rue Daru,
                 Paris. Boo, route d'Hondegham, Hazebroucq (Nord). Briffaut (Julien), 10, rue
                 Grange-Batelière, Paris. Burgard, 6, rue Kléber, Ascq (Nord). Cailleau, 62, avenue
-                Albert-I<hi rend="superscript">er</hi>, Castres (Tarn). Camerle, faub. de
-                Troyes, Bar-sur-Seine (Aube). Charles (Gabriel), Crannes-en-Champagne (Sarthe).
-                Clairet, boul. Hoche, Fontenay-le-Comte (Vendée). Fauvel (Albert), 20, avenue
-                Bellevue, Le Chesnay (Seine-et-Oise). Marchand (Paul), 16, rue du Parc,
-                Bonneuil-sur-Marne (Seine). Messant, Brie de Paille, par Aulnay
-                (Charente-Inférieure). Serot (Pierre), Au Tertre-en-Missillac (Loire-Inférieure).
-                Thèbes, La Chesnée, commune de Chuelles (Loiret). Pinasseau, 125, rue de Verdun,
-                Sevran (Seine-et-Oise). Fondement, 47, rue Paraclet, Amiens (Somme). Lagache, 9, rue
-                des Glycines, Val d'Yvette, Palaiseau (Seine-et-Oise) Delaplace (Désiré), rue de la
-                Concorde, Flers-Breucq (Nord). Lefebvre (Georges), Haye-Pellerine par Subligny
-                (Yonne). Jannot (Joseph), 7, avenue des Ternes, Paris. Ducrot (Charles), 4, rue
-                Angée, Rochefort-sur-Mer (Charente-Inf..). Bidaud, 31, rue Claude-Rivière,
-                Bois-Colombes (Seine). Aubert (Alfred), 19 bis, rue du Pavillon, Houilles
-                (Seine-et-Oise).</p>
+                  Albert-I<hi rend="superscript">er</hi>, Castres (Tarn). Camerle, faub. de Troyes,
+                Bar-sur-Seine (Aube). Charles (Gabriel), Crannes-en-Champagne (Sarthe). Clairet,
+                boul. Hoche, Fontenay-le-Comte (Vendée). Fauvel (Albert), 20, avenue Bellevue, Le
+                Chesnay (Seine-et-Oise). Marchand (Paul), 16, rue du Parc, Bonneuil-sur-Marne
+                (Seine). Messant, Brie de Paille, par Aulnay (Charente-Inférieure). Serot (Pierre),
+                Au Tertre-en-Missillac (Loire-Inférieure). Thèbes, La Chesnée, commune de Chuelles
+                (Loiret). Pinasseau, 125, rue de Verdun, Sevran (Seine-et-Oise). Fondement, 47, rue
+                Paraclet, Amiens (Somme). Lagache, 9, rue des Glycines, Val d'Yvette, Palaiseau
+                (Seine-et-Oise) Delaplace (Désiré), rue de la Concorde, Flers-Breucq (Nord).
+                Lefebvre (Georges), Haye-Pellerine par Subligny (Yonne). Jannot (Joseph), 7, avenue
+                des Ternes, Paris. Ducrot (Charles), 4, rue Angée, Rochefort-sur-Mer
+                (Charente-Inf..). Bidaud, 31, rue Claude-Rivière, Bois-Colombes (Seine). Aubert
+                (Alfred), 19 bis, rue du Pavillon, Houilles (Seine-et-Oise).</p>
               <p>A rayer : Fanni, Goguillon, Grandjean (François), Guillot (Michel), Harrenberger,
                 Lancestremère, Marchal (Léon), Marceteau, Michel (Jean), Penaud, Plusquellec.</p>
               <p>A ajouter : Grattepain (Albert), Chalet Suzanne-Gabrielle, rue de Paris, Cannes.
@@ -874,9 +884,9 @@
             <head type="section" rend="align(center)" xml:id="h33">CONSEIL D'ADMINISTRATION</head>
             <p>Président: Scapini; Vice-Présidents: Favret, Leveau, Lauté. Secrétaire général:
               Amblard. Trésorier: Gaston L'Evesque. Membres: Arnault, Bardoux, Bertrand, Blanqourt,
-              Bois, Cabasson, Céré-Labour- dette, Conan, Courteix, Derunder, Fauvel, Grillet,
-              Guillam, Izaac, Laffargue, Lagarde, Malgat, Muller, Nicolat, Noibraux, Petitjean,
-              Robert (Maurice), Roy (Georges), Satué.</p>
+              Bois, Cabasson, Céré-Labourdette, Conan, Courteix, Derunder, Fauvel, Grillet, Guillam,
+              Izaac, Laffargue, Lagarde, Malgat, Muller, Nicolat, Noibraux, Petitjean, Robert
+              (Maurice), Roy (Georges), Satué.</p>
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h34">COMITÉ D'ACTION</head>

@@ -103,6 +103,8 @@
       </abstract>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-09-11" who="#fchiffol">Ajout de nouvelles métadonnées (abstract, topic,
         keywords)</change>
       <change when="2026-07-08" who="#fchiffol">Corrections structurelles et génération de la table
@@ -282,59 +284,49 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
+            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
             <div type="section">
-              <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <div type="section">
-                  <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
-                  <list>
-                    <item>Questionnaire pour le 5 mai. </item>
-                    <item>Réunions des brossiers, des tricoteurs, des vanniers. </item>
-                    <item>Accordeurs de pianos. </item>
-                    <item>Médaille militaire. </item>
-                    <item>Remboursement à l'Hôtel des Invalides. </item>
-                    <item>Admission dans les Sanatoria. Article 64. </item>
-                    <item>Transports pour réformes avant 1914. </item>
-                    <item>Visite aux hospitalisés. </item>
-                    <item>Exposition de Nancy.</item>
-                  </list>
-                </div>
-              </div>
-              <div type="section">
-                <div type="section">
-                  <head type="section" rend="align(center)" xml:id="h4">Notes et Informations</head>
-                  <list>
-                    <item>Cotisations. </item>
-                    <item>Empreintes digitales. </item>
-                    <item>Légion d'honneur et médaille militaire. </item>
-                    <item>Réciprocité interalliée. </item>
-                    <item>Sur les voies ferrées. </item>
-                    <item>Aux anciens militaires ayant combattu en Belgique. </item>
-                    <item>La révision du taux des pensions et le nouveau mode de paiement. </item>
-                    <item>Optophone. </item>
-                    <item>Lettre des mutilés du Gard. </item>
-                    <item>L'ami des aveugles. </item>
-                    <item>Poésie.</item>
-                  </list>
-                </div>
-              </div>
-              <div type="section">
-                <div type="section">
-                  <head type="section" rend="align(center)" xml:id="h5">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Entre nous. </item>
-                    <item>Procès-verbaux des séances du Conseil d'Administration du 12 et du 20
-                      février. </item>
-                    <item>Achat de montres. </item>
-                    <item>Notes. </item>
-                    <item>Lettres de Camarades. </item>
-                    <item>Liste de Camarades aveugles par département (suite).</item>
-                  </list>
-                </div>
-              </div>
+              <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
+              <list>
+                <item>Questionnaire pour le 5 mai. </item>
+                <item>Réunions des brossiers, des tricoteurs, des vanniers. </item>
+                <item>Accordeurs de pianos. </item>
+                <item>Médaille militaire. </item>
+                <item>Remboursement à l'Hôtel des Invalides. </item>
+                <item>Admission dans les Sanatoria. Article 64. </item>
+                <item>Transports pour réformes avant 1914. </item>
+                <item>Visite aux hospitalisés. </item>
+                <item>Exposition de Nancy.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Notes et Informations</head>
+              <list>
+                <item>Cotisations. </item>
+                <item>Empreintes digitales. </item>
+                <item>Légion d'honneur et médaille militaire. </item>
+                <item>Réciprocité interalliée. </item>
+                <item>Sur les voies ferrées. </item>
+                <item>Aux anciens militaires ayant combattu en Belgique. </item>
+                <item>La révision du taux des pensions et le nouveau mode de paiement. </item>
+                <item>Optophone. </item>
+                <item>Lettre des mutilés du Gard. </item>
+                <item>L'ami des aveugles. </item>
+                <item>Poésie.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h5">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Entre nous. </item>
+                <item>Procès-verbaux des séances du Conseil d'Administration du 12 et du 20 février. </item>
+                <item>Achat de montres. </item>
+                <item>Notes. </item>
+                <item>Lettres de Camarades. </item>
+                <item>Liste de Camarades aveugles par département (suite).</item>
+              </list>
             </div>
           </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> au Siège de l'U. A. G., 38,
@@ -761,9 +753,9 @@
               <p>Une proposition dans ce sens tendant à l'établissement d'un régime de protection
                 interalliée des victimes de la guerre a été déposée par M. About et quelques députés
                 mutilés ; cette proposition comprend la réciprocité de certains avantages, tels que
-                la gratuité des soins médic- aux et pharmaceutiques, l'hospitalisation gratuite en
-                cas de besoin, l'entretien de la prothèse nécessaire aux mutilés, la rééducation et
-                les réductions de tarifs sur les voies ferrées.</p>
+                la gratuité des soins médicaux et pharmaceutiques, l'hospitalisation gratuite en cas
+                de besoin, l'entretien de la prothèse nécessaire aux mutilés, la rééducation et les
+                réductions de tarifs sur les voies ferrées.</p>
               <p>La proposition a pour but d'inviter le gouvernement à traiter la question avec les
                 gouvernements des pays alliés ou associés.</p>
               <p>Le dernier Congrès de Bruxelles a déjà déposé des vœux dans ce sens.</p>
@@ -777,16 +769,16 @@
                 le transport gratuit du guide de l'aveugle sur les voies ferrées ; nous avions
                 l'espoir que le même vote serait acquis au Sénat avant la fin de mars ; mais le
                 budget n'est pas encore voté par cette dernière assemblée et la proposition en
-                question est incor- porée dans le budget.</p>
+                question est incorporée dans le budget.</p>
               <p>Attendons et espérons !</p>
               <p>Nous vous avons informés à diverses reprises des démarches que nous avons faites,
                 depuis très longtemps, auprès de M. Vallon, alors secrétaire général de l'Office
-                National des Mutilés, et auprès des pré- sidents des Comités départementaux
-                (préfets), pour obtenir sur les chemins de fer et tramways départementaux les
-                avantages que nous avons sur les réseaux des grandes compagnies.</p>
+                National des Mutilés, et auprès des présidents des Comités départementaux (préfets),
+                pour obtenir sur les chemins de fer et tramways départementaux les avantages que
+                nous avons sur les réseaux des grandes compagnies.</p>
               <p>Nous apprenons que sur les tramways du Var et du Gard l'aveugle de guerre ne paiera
                 qu'une place pour lui et son guide.</p>
-              <p>A Bordeaux on a appliqué sur les tramways urbains la même me- sure qu'à Paris,
+              <p>A Bordeaux on a appliqué sur les tramways urbains la même mesure qu'à Paris,
                 c'est-à-dire que l'aveugle ne paie pas, mais son guide paie place entière.</p>
               <pb n="12"/>
               <note type="foliation">— 10 —</note>
@@ -872,17 +864,17 @@
                 groupements d'anciens combattants et veuves de <pb n="14"/>
                 <note type="foliation">— 12 —</note> guerre de la région et leur demander de leur
                 faire connaître les noms de leurs adhérents désireux d'être affectés aux services
-                ci-dessus énu- mérés...</p>
+                ci-dessus énumérés...</p>
               <p>Ces dispositions sont formelles et précises, mais on peut passer à côté, soit en ne
                 recherchant pas par l'intermédiaire des Associations, les candidats mutilés, soit en
                 faisant subir à ces derniers, un examen trop sévère, soit encore en les rebutant
                 après l'embauchage par un travail incompatible avec leurs facultés physiques ou par
                 des salaires dérisoires. C'est ce qui se fait.</p>
-              <p>En vérité on préfère, sans conteste possible, du personnel fémin- in, qui, à défaut
+              <p>En vérité on préfère, sans conteste possible, du personnel féminin, qui, à défaut
                 de travail sérieux, peut rendre des services de tous genres. On sent de la mauvaise
                 volonté et une résistance opiniâtre à l'embauchage du mutilé.</p>
-              <p>Dans les formations de la place de Nîmes le personnel se décom- pose ainsi qu'il
-                suit :</p>
+              <p>Dans les formations de la place de Nîmes le personnel se décompose ainsi qu'il suit
+                :</p>
 
               <div type="subsubsection">
                 <head type="subsubsection" rend="align(center)" xml:id="h30">A. — CENTRE DE
@@ -905,8 +897,8 @@
                   navrante qui ne saurait se prolonger plus longtemps.</p>
                 <p>Le personnel engagé en vertu du décret de décembre 1916 à un moment où la
                   main-d'œuvre masculine manquait et où les victimes de la guerre n'étaient point
-                  encore en fort grand nombre. Ne devrait- il pas à l'heure actuelle être licencié
-                  pour permettre l'accès à un per- sonnel nouveau recruté de la façon suivante :</p>
+                  encore en fort grand nombre. Ne devraitil pas à l'heure actuelle être licencié
+                  pour permettre l'accès à un personnel nouveau recruté de la façon suivante :</p>
                 <p>1° Mutilés et réformés de guerre ; 2° Veuves et orphelins ou ascendants ; 3°
                   Anciens combattants.</p>
                 <p>C'est de la plus élémentaire justice.</p>
@@ -1359,7 +1351,7 @@
                 <item>Lallemant (Emile). Banque de France, à Dax (Landes).</item>
                 <item>Boulangér (Camille), Noroy-le-Bourg (Haute-Saône).</item>
                 <item>Candini, Barrière de Betancourt, par Jussey (Haute-Saône).</item>
-                <item>Paillisse (Aimé), Echenoz-la- Méline (Haute-Saône).</item>
+                <item>Paillisse (Aimé), Echenoz-la-Méline (Haute-Saône).</item>
                 <item>Ploy (Francis), Echenozda-Méline (Haute-Saône).</item>
                 <item>Cullet (Jean), Evian-les-Bains (Haute-Savoie).</item>
                 <item>Viviani (Joseph), Chainiaz-les-Fraises (Haute-Savoie).</item>

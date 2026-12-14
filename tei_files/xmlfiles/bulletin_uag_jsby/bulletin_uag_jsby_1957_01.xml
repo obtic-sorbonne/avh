@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -100,6 +105,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-30" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-29" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -209,31 +216,30 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
-                  <list>
-                    <item>Remerciements</item>
-                    <item>Fernand Bertrand</item>
-                    <item>Nos pensions : un point mort, Application du rapport constant en
-                      1957</item>
-                    <item>Comité d'entente</item>
-                    <item>Sécurité sociale et soins gratuits</item>
-                    <item>Assemblée générale 1957</item>
-                    <item>Renouvellement des cartes</item>
-                    <item>Légion d'homeur</item>
-                    <item>Le livre parlé</item>
-                    <item>Apport de nos sections</item>
-                    <item>Naissances</item>
-                    <item>Mariages</item>
-                    <item>Décès</item>
-                    <item>Pour tenir L'Annuaire à jour</item>
-                    <item>Cotisations</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
+              <list>
+                <item>Remerciements</item>
+                <item>Fernand Bertrand</item>
+                <item>Nos pensions : un point mort, Application du rapport constant en 1957</item>
+                <item>Comité d'entente</item>
+                <item>Sécurité sociale et soins gratuits</item>
+                <item>Assemblée générale 1957</item>
+                <item>Renouvellement des cartes</item>
+                <item>Légion d'homeur</item>
+                <item>Le livre parlé</item>
+                <item>Apport de nos sections</item>
+                <item>Naissances</item>
+                <item>Mariages</item>
+                <item>Décès</item>
+                <item>Pour tenir L'Annuaire à jour</item>
+                <item>Cotisations</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -327,7 +333,8 @@
               8,90 % d'augmentation sur le taux en vigueur au 1<hi rend="superscript">er</hi>
               juillet 1956.</p>
             <p>Enfin, au 1<hi rend="superscript">er</hi> novembre 1957, le point sera de 362 , soit
-              15,28 d'augmentation, toujours à calculer sur le taux de pension en vigueur au 1<hi rend="superscript">er</hi> juillet 1956.</p>
+              15,28 d'augmentation, toujours à calculer sur le taux de pension en vigueur au 1<hi
+                rend="superscript">er</hi> juillet 1956.</p>
             <p>Ces chiffres sont à titre indicatif, nous les donnerons d'une façon définitive dès
               que nous aurons reçu les barèmes officiels. Il faut donc attendre, probablement le
               dernier trimestre de l'année 1957 pour que soient publiés les nouveaux tarifs.</p>
@@ -343,15 +350,15 @@
               services des soins gratuits.</p>
             <p>Cette circulaire n <hi rend="superscript">°</hi> 1.185 S.D.F., prise après avis du
               Conseil d'Etat, et en accord avec le Scerétariat d'Etat au Travail et à la Sécurité
-              sociale, a pour objet de compléter la circulaire n<hi rend="superscript">°</hi>
-              16 / 53 SMG du 18 août 1953, en ce qui concerne le régime général de Sécurité sociale.
-              Elle permet de résoudre les difficultés soulevées en certains cas, par la prise en
-              charge des soins donnés à des pensionnés, bénéficiaires à la fois de l'article L. 115
-              du Code des Pensions Militaires d'Invalidité et des Victimes de Guerre et du régime
-              général de Sécurité sociale. Ainsi, un pensionné, à la fois bénéficiaire de la
-              législation des soins gratuits et du régime général de Sécurité sociale, peut être
-              certain de ne pas avoir à prendre à sa charge des soins dont la réalité et la
-              nécessité ne sont pas contestées.</p>
+              sociale, a pour objet de compléter la circulaire n<hi rend="superscript">°</hi> 16 /
+              53 SMG du 18 août 1953, en ce qui concerne le régime général de Sécurité sociale. Elle
+              permet de résoudre les difficultés soulevées en certains cas, par la prise en charge
+              des soins donnés à des pensionnés, bénéficiaires à la fois de l'article L. 115 du Code
+              des Pensions Militaires d'Invalidité et des Victimes de Guerre et du régime général de
+              Sécurité sociale. Ainsi, un pensionné, à la fois bénéficiaire de la législation des
+              soins gratuits et du régime général de Sécurité sociale, peut être certain de ne pas
+              avoir à prendre à sa charge des soins dont la réalité et la nécessité ne sont pas
+              contestées.</p>
             <pb n="7"/>
             <note type="foliation">— 7 —</note>
           </div>
@@ -768,13 +775,13 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h28">LISTE DES MEMBRES DU COMITÉ
               D'ACTION</head>
-            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M* MASSON.
+            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : Me MASSON.
               Vice-Présidentes : Mmes CONTAMIN et DU BOS. Secrétaire : M. COLLIER. Vice-Présidente
               honoraire : Mlle ARBEL. Trésorier honoraire : M. MAYER.</p>
             <p>MEMBRES</p>
-            <p>Mlle BOUILLON, Mme BRISSET, M' BRULLIARD, MM. DE CHAUMONT-QUITRY, CHEPFER, CLAVERIE,
-              Mme COLLIER, D' COUTELA, Mme' DIAN, M. GUICHARD, Mlle JALAGUIER, Mme LACOURTE, Mlle
-              LEDOUX, D' RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD,
+            <p>Mlle BOUILLON, Mme BRISSET, Me BRULLIARD, MM. DE CHAUMONT-QUITRY, CHEPFER, CLAVERIE,
+              Mme COLLIER, Dr COUTELA, Mme' DIAN, M. GUICHARD, Mlle JALAGUIER, Mme LACOURTE, Mlle
+              LEDOUX, Dr RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD,
               délégué au Mexique, le Président de l'Association des Anciens Combattants Français en
               Argentine.</p>
           </div>

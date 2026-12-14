@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -69,7 +69,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -115,6 +120,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-30" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-29" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -229,34 +236,34 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Robert Lassalle.</item>
-                    <item>Nos pensions.</item>
-                    <item>Code de la famille.</item>
-                    <item>Greffe de la cornée.</item>
-                    <item>En Nouvelle-Zélande.</item>
-                    <item>U. F. A. C.</item>
-                    <item>A l'Office National.</item>
-                    <item>Sous la Coupole.</item>
-                    <item>Décorations.</item>
-                    <item>Carte supplémentaire de tabac.</item>
-                    <item>Nos Services administratifs.</item>
-                    <item>Transports.</item>
-                    <item>Bibliothèque et discothèque.</item>
-                    <item>Avis.</item>
-                    <item>Naissances, - Mariages, Décès.</item>
-                    <item>Procès-verbaux des Conseils des 24 et 27 avril 1947 et de l'Assemblée
-                      Générale.</item>
-                    <item>Dans nos Sections.</item>
-                    <item>Cotisations.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Robert Lassalle.</item>
+                <item>Nos pensions.</item>
+                <item>Code de la famille.</item>
+                <item>Greffe de la cornée.</item>
+                <item>En Nouvelle-Zélande.</item>
+                <item>U. F. A. C.</item>
+                <item>A l'Office National.</item>
+                <item>Sous la Coupole.</item>
+                <item>Décorations.</item>
+                <item>Carte supplémentaire de tabac.</item>
+                <item>Nos Services administratifs.</item>
+                <item>Transports.</item>
+                <item>Bibliothèque et discothèque.</item>
+                <item>Avis.</item>
+                <item>Naissances, - Mariages, Décès.</item>
+                <item>Procès-verbaux des Conseils des 24 et 27 avril 1947 et de l'Assemblée
+                  Générale.</item>
+                <item>Dans nos Sections.</item>
+                <item>Cotisations.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -501,7 +508,8 @@
             <p>Nous rappelons que, par suite de la période de vacances, nous recommandons à nos
               camarades de n'écrire pendant le mois d'aout que pour des questions de réelle
               urgence.</p>
-            <p>Nos services de la bibliothèque et de la discothèque seront suspendus du 1<hi rend="superscript">er</hi> au 21 août.</p>
+            <p>Nos services de la bibliothèque et de la discothèque seront suspendus du 1<hi
+                rend="superscript">er</hi> au 21 août.</p>
             <p>Le service des chambres de la Maison fonctionnera comme d'habitude, mais le
               restaurant sera fermé pendant tout le mois d'aout.</p>
             <p>Nous nous excusons auprès des camarades de cette courte interruption, mais les
@@ -574,7 +582,8 @@
             <head type="section" rend="align(center)" xml:id="h18">COTISATIONS VOLONTAIRES POUR
               BIBLIOTHEQUE ET DISCOTHEQUE</head>
             <p>A la suite de notre appel, nous avons reçu les cotisations volontaires suivantes pour
-              le fonctionnement de notre bibliothèque et discothèque. Merci à ces camarades. <pb n="11"/>
+              le fonctionnement de notre bibliothèque et discothèque. Merci à ces camarades. <pb
+                n="11"/>
               <note type="foliation">— 9 —</note>
               <list>
                 <item>SURSIN — 100</item>

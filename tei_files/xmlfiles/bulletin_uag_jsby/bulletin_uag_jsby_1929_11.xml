@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -101,6 +106,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2025-12-19" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2025-12-18" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -267,44 +274,43 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Anniversaire de l'Armistice.</item>
-                    <item>Résolutions votées par la 5<hi rend="superscript">°</hi> Assemblée de la
-                      CIMIAC.</item>
-                    <item>Une Manifestation des Aveugles de Guerre de l'Est.</item>
-                    <item>Le Mariage de notre Président.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">Informations</head>
-                  <list>
-                    <item>Le Cabinet du Ministre des Pensions.</item>
-                    <item>Promenades.</item>
-                    <item>Aux Camarades de passage à Paris.</item>
-                    <item>Ultime recommandation.</item>
-                    <item>Nos Délégations.</item>
-                    <item>Société d'Impression et de Reliure du Livre pour les Aveugles.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Entre nous.</item>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Procès-verbal de la séance du Conseil d'Administration du 5 Octobre
-                      1929.</item>
-                    <item>Comptes rendus de réunions des Groupements départementaux du Finistère, du
-                      Tarn, et du Groupe Régional de Limoges.</item>
-                    <item>Avis divers.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Anniversaire de l'Armistice.</item>
+                <item>Résolutions votées par la 5<hi rend="superscript">°</hi> Assemblée de la
+                  CIMIAC.</item>
+                <item>Une Manifestation des Aveugles de Guerre de l'Est.</item>
+                <item>Le Mariage de notre Président.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">Informations</head>
+              <list>
+                <item>Le Cabinet du Ministre des Pensions.</item>
+                <item>Promenades.</item>
+                <item>Aux Camarades de passage à Paris.</item>
+                <item>Ultime recommandation.</item>
+                <item>Nos Délégations.</item>
+                <item>Société d'Impression et de Reliure du Livre pour les Aveugles.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Entre nous.</item>
+                <item>Caisse Fraternelle.</item>
+                <item>Procès-verbal de la séance du Conseil d'Administration du 5 Octobre
+                  1929.</item>
+                <item>Comptes rendus de réunions des Groupements départementaux du Finistère, du
+                  Tarn, et du Groupe Régional de Limoges.</item>
+                <item>Avis divers.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -327,7 +333,7 @@
               sénateur;</p>
             <p>Mme la maréchale Maunoury; M. le docteur Morax; M. Meyer, conseiller d'Etat; M. Henry
               Paté, député; M. Pierre Rameil, député;</p>
-            <p>M* Henri-Robert, de l'Académie Française, ancien bâtonnier de ."Ordre des Avocats;
+            <p>Me Henri-Robert, de l'Académie Française, ancien bâtonnier de ."Ordre des Avocats;
               Général Sainte-Claire-Deville; M. Vallery-Radot; M. Constant Verlot, député; M. le
               professeur Walther, membre de l'Académie de Médecine.</p>
             <pb n="3"/>
@@ -346,7 +352,8 @@
               Virot. A Favret : Cabasson. A Noireaux : Derunder. A Leveau : Robert Maurice.</p>
             <p>ORDRE du Jour :</p>
             <p>10 Procès-verbal des séances du Conseil d'Administration des 15 juin et 13 juillet
-              1929 ; 2<hi rend="superscript">°</hi> Election d'un Administrateur; 3<hi rend="superscript">°</hi> Situations financières des mois de juin, juillet et août
+              1929 ; 2<hi rend="superscript">°</hi> Election d'un Administrateur; 3<hi
+                rend="superscript">°</hi> Situations financières des mois de juin, juillet et août
               1929; 4<hi rend="superscript">°</hi> Répartition d'un don de 6.000 francs en faveur de
               quatre membres de l'U.A.G.; 5<hi rend="superscript">°</hi> Questions diverses.</p>
             <pb n="4"/>
@@ -377,7 +384,8 @@
             <p>Le procès-verbal est adopté à l'unanimité. Scapini. - Vous êtes appelés maintenant à
               approuver le procès-verbal de notre délibération du 13 juillet concernant la vente de
               l'immeuble qui nous a été légué par M<hi rend="superscript">me</hi> Antola, et sis à
-              Marseille, quartier Vauban. Il avait été stipulé par le testament de M<hi rend="superscript">me</hi> Antola que la maison dont nous avions hérité devait être
+              Marseille, quartier Vauban. Il avait été stipulé par le testament de M<hi
+                rend="superscript">me</hi> Antola que la maison dont nous avions hérité devait être
               vendue, et les revenus servir à constituer une rente annuelle au profit d'une ou de
               deux familles d'aveugles de guerre nécessiteuses.</p>
             <p>Qui demande la parole? Le procès-verbal de la séance du 13 juillet est adopté à
@@ -837,7 +845,7 @@
               sénateur;</p>
             <p>Mme la maréchale Maunoury; M. le docteur Morax; M. Meyer, conseiller d'Etat; M. Henry
               Paté, député; M. Pierre Rameil, député;</p>
-            <p>M* Henri-Robert, de l'Académie Française, ancien bâtonnier de ."Ordre des Avocats;
+            <p>Me Henri-Robert, de l'Académie Française, ancien bâtonnier de ."Ordre des Avocats;
               Général Sainte-Claire-Deville; M. Valdery-Radot; M. Constant Verlot, député; M. le
               professeur Walther, membre de l'Académie de Médecine.</p>
             <pb n="21"/>
@@ -904,7 +912,8 @@
               théâtre des opérations, n'en sont jamais revenus, ceux-là sont morts pour que d'autres
               vivent, et qu'il nous appartient de tout mettre en œuvre pour que soit évité le retour
               d'une guerre dont le bilan serait catastrophique.</p>
-            <p>Et, si nous souhaitons une ère de concorde universelle, ne devrions- <pb n="23" break="no"/>
+            <p>Et, si nous souhaitons une ère de concorde universelle, ne devrions- <pb n="23"
+                break="no"/>
               <note type="foliation">— 21 —</note> nous pas faire effort pour réaliser dans nos
               relations immédiates, avec ceux dont la vie journalière nous rapproche, cette harmonie
               indispensable au développement et au mieux-être des collectivités ? L'occasion nous
@@ -930,8 +939,10 @@
             <note type="foliation">— 22 —</note>
           </div>
           <div type="section">
-            <head type="section" rend="align(center)" xml:id="h11">Résolutions votées par la 5<hi rend="superscript">me</hi> Assemblée de la CIAMAC</head>
-            <p>Parmi les diverses résolutions votées par la CIAMAC au cours de sa 5<hi rend="superscript">e</hi> assemblée et publiées dans son dernier Bulletin, nous en
+            <head type="section" rend="align(center)" xml:id="h11">Résolutions votées par la 5<hi
+                rend="superscript">me</hi> Assemblée de la CIAMAC</head>
+            <p>Parmi les diverses résolutions votées par la CIAMAC au cours de sa 5<hi
+                rend="superscript">e</hi> assemblée et publiées dans son dernier Bulletin, nous en
               extrayons quelques-unes dont nos camarades trouveront le texte ci-après.</p>
             <p>La présidence du Comité international ayant été jusqu'ici exercée par un Autrichien,
               un Français et un Allemand, il apparut juste que la présidence pour l'année 1930 fut
@@ -1123,7 +1134,8 @@
               sacrifices que des hommes peuvent faire, au milieu de cette phalange d'Aveugles de
               guerre, qui nous ont apporté, ce qu'ils ne voient plus, mais défendent bien : les
               trois couleurs nationales. " De grands établissements financiers, des industriels de
-              marque, des philanthropes anonymes et modestes ont apporté leur appui à notre <pb n="30"/>
+              marque, des philanthropes anonymes et modestes ont apporté leur appui à notre <pb
+                n="30"/>
               <note type="foliation">— 28 —</note> réunion d'aujourd'hui. A tous merci du fond du
               cceur. Nos remerciements doublés de nos félicitations iront à M. Boubée,
               administrateur délégué du Magmod, qui avec désintéressement et empressement a su
@@ -1213,7 +1225,8 @@
               PRÉSIDENT</head>
             <p>Le mardi 29 octobre a été célébré, en l'église Saint-François-deSales, à Paris, le
               mariage de Georges Scapini, président de l'U.A.G., avec Mlle Lucie-Marie Decour.</p>
-            <p>La cérémonie civile avait eu lieu la veille à la mairie du 17<hi rend="superscript">°</hi> arrondissement où le maire, M. Mildé, avait, en des termes remarquables,
+            <p>La cérémonie civile avait eu lieu la veille à la mairie du 17<hi rend="superscript"
+                >°</hi> arrondissement où le maire, M. Mildé, avait, en des termes remarquables,
               exprimé ses souhaits aux nouveaux époux.</p>
             <p>Les témoins du marié étaient : le général Gouraud, gouverneur militaire de Paris, et
               M. Jean Desbons, président de la Fédération Nationale des anciens prisonniers de
@@ -1397,7 +1410,8 @@
               d'administration du 15 juin et du 13 juillet 1929. 2<hi rend="superscript">°</hi>
               Election d'un administrateur. 3<hi rend="superscript">°</hi> Situations financières
               des mois de juin, juillet et août 1929. 4<hi rend="superscript">°</hi> Répartition
-              d'un don de 6.000 francs en faveur de quatre membres de l'U. A. G. 5<hi rend="superscript">°</hi> Questions diverses. 1<hi rend="superscript">°</hi> Lecture
+              d'un don de 6.000 francs en faveur de quatre membres de l'U. A. G. 5<hi
+                rend="superscript">°</hi> Questions diverses. 1<hi rend="superscript">°</hi> Lecture
               est donnée du procès-verbal de la séance du 15 juin 1929. Lauté demande qu'il soit
               précisé, dans ce procès-verbal, que les démarches qui pourront être faites en faveur
               des ascendants des grands invalides, ainsi que l'a envisagé le Conseil, n'empêcheront
@@ -1635,8 +1649,12 @@
               Alençon (Orne), qui enverra la notice explicative sur demande.</p>
             <p>Du camarade Lacotas, 5, rue Gerhardt, Montpellier (Hérault) : Hectolitre Hectolitre
               (pièce) (demi-pièce) Vin rouge coteau, 8<hi rend="superscript">°</hi>...............
-              235 francs 255 francs Vin rouge coteau, 1<hi rend="superscript">er</hi> choix, 9<hi rend="superscript">°</hi>  . . .250 - 270 - Vin rouge coteau, supérieur, 10<hi rend="superscript">°</hi>  .275 - 295 - Vin rouge Saint-Georges, 10<hi rend="superscript">°</hi> 5  .295 - 315 - Vin blanc Picpoul, 10<hi rend="superscript">°</hi>  . . . . . . .295 - 315 - Ces prix, à l'hectolitre,
-              franco de port, de logement et de régie, gare destinataire.</p>
+              235 francs 255 francs Vin rouge coteau, 1<hi rend="superscript">er</hi> choix, 9<hi
+                rend="superscript">°</hi> . . .250 - 270 - Vin rouge coteau, supérieur, 10<hi
+                rend="superscript">°</hi> .275 - 295 - Vin rouge Saint-Georges, 10<hi
+                rend="superscript">°</hi> 5 .295 - 315 - Vin blanc Picpoul, 10<hi rend="superscript"
+                >°</hi> . . . . . . .295 - 315 - Ces prix, à l'hectolitre, franco de port, de
+              logement et de régie, gare destinataire.</p>
             <pb n="47"/>
             <note type="foliation">— 45 —</note>
             <p>A vendre: Occasion. Prix, 250 francs: Machine à tricoter, marque Abeilhe. Largeur 34;
@@ -1660,7 +1678,8 @@
               25 octobre au 5 novembre</head>
             <p>Pas d'impôts Pas d'essence Pas de permis de conduire</p>
             <p>Vente au comptant et à crédit</p>
-            <p>Demander notice à votre camarade Lamerand, 47, boulevard Ménilmontant, Paris (XIM<hi rend="superscript">e</hi>)</p>
+            <p>Demander notice à votre camarade Lamerand, 47, boulevard Ménilmontant, Paris (XIM<hi
+                rend="superscript">e</hi>)</p>
             <pb n="48"/>
             <note type="foliation">— 46 —</note>
           </div>
@@ -1717,7 +1736,7 @@
           <p>Mme Bhoquin; M. Chepper; M. Pierre Chérot;</p>
           <p>Mme Chevalier; Mme Contamin; Mlle Jalaguier; Baronne de Grotthuss-Gernandt: Mme Henri;
             Mme Kalt; Mme L'Evesque; Mme Lévy-Weiss; M. Mayer.</p>
-          <p>Mme Meyer; Mme Mus; M. Pascal; D' Scunender; Colonel de Traversat.</p>
+          <p>Mme Meyer; Mme Mus; M. Pascal; Dr Schneider; Colonel de Traversay.</p>
           <pb n="50"/>
           <note type="foliation">— 48 —</note>
         </div>
@@ -1748,7 +1767,13 @@
           <p>Ont donné leurs pouvoirs : Au Président: Antoine, Arnault. Au Secrétaire général :
             Satgé. A Favret : Cabasson, Fauvel. A Noireaux : Derunder. A Laffargue : Lagarde. A
             Leveau: Robert Maurice. A Conan : Lauté. Ordre du Jour : 1<hi rend="superscript">°</hi>
-            Procès-verbal de la séance du Conseil d'Administration du 5 octobre 1929 : 2<hi rend="superscript">°</hi> Situation financière du mois de septembre 1929; 3<hi rend="superscript">°</hi> Rapport de la Commission des Maisons de Repos; 4<hi rend="superscript">°</hi> Rapport de la Commission des Finances; 5<hi rend="superscript">°</hi> Rapport de la Commission de Propagande; 6<hi rend="superscript">°</hi> Projet de délibération au sujet du legs Leblanc; 7<hi rend="superscript">°</hi> Désignation d'un Délégué suppléant au Conseil National de la
+            Procès-verbal de la séance du Conseil d'Administration du 5 octobre 1929 : 2<hi
+              rend="superscript">°</hi> Situation financière du mois de septembre 1929; 3<hi
+              rend="superscript">°</hi> Rapport de la Commission des Maisons de Repos; 4<hi
+              rend="superscript">°</hi> Rapport de la Commission des Finances; 5<hi
+              rend="superscript">°</hi> Rapport de la Commission de Propagande; 6<hi
+              rend="superscript">°</hi> Projet de délibération au sujet du legs Leblanc; 7<hi
+              rend="superscript">°</hi> Désignation d'un Délégué suppléant au Conseil National de la
             Confédération des Anciens Combattants; 8<hi rend="superscript">°</hi> Questions
             diverses.</p>
           <pb n="52"/>
@@ -1890,7 +1915,7 @@
             sujet des Pupilles. En ce qui concerne l'observation de Muller....</p>
           <p>Bloncourt. - Je fais remarquer que le dernier Conseil n'a pas pris une décision
             définitive en ce qui concerne le sort à donner à nos valeurs, à savoir si nous les
-            déposerons en banque sous bordereau ou dans un coffre. C'est- aujourd'hui que le Conseil
+            déposerons en banque sous bordereau ou dans un coffre. C'estaujourd'hui que le Conseil
             doit se prononcer sur ce point. La Commission des Finances en a délibéré. Vous êtes
             saisi de ses conclusions; c'est aujourd'hui que vous prendrez une décision
             définitive.</p>
@@ -1910,7 +1935,7 @@
             qui seront indivisibles. »</p>
           <p>Muller. - Si l'on a fait une erreur, dès lors que je vous signale un danger, et si le
             Conseil estime que cette rédaction est dangereuse, on peut la modifier.</p>
-          <p>IzaAc. - Dans l'éventualité envisagée par Muller, le Conseil pourrait se réunir et
+          <p>Izaac. - Dans l'éventualité envisagée par Muller, le Conseil pourrait se réunir et
             donner des pouvoirs sans condition à MM. de Traversay et Bloch.</p>
           <p>Muller. - Ce n'est pas le Conseil qui leur donnera le mot du coffre. L'Evesque. - Ces
             Messieurs et moi, nous sommes absolument d'accord sur ce point particulier.</p>
@@ -2032,7 +2057,8 @@
           <p>Les prix indiqués sont en diminution de 100 francs par mois et pour chaque appartement
             étant donné que vous envisagez une location d'une année.</p>
           <p>Je peux vous faire les conditions de paiement suivantes : Location payable d'avance, la
-            moitié du prix total le 1<hi rend="superscript">er</hi> janvier et le solde le 1<hi rend="superscript">er</hi> juillet, ou payable en quatre fois, les premiers janvier,
+            moitié du prix total le 1<hi rend="superscript">er</hi> janvier et le solde le 1<hi
+              rend="superscript">er</hi> juillet, ou payable en quatre fois, les premiers janvier,
             avril, juillet, octobre.</p>
           <p>En plus du prix de location, il faut compter les frais de nettoyage, le cautionnement
             pour la consommation d'électricité et frais d'inventaires. Ces renseignements vous
@@ -2042,7 +2068,8 @@
             tôt possible, pour me permettre de répondre à d'autres demandes.</p>
           <pb n="60"/>
           <note type="foliation">— 58 —</note>
-          <p>Veuillez me dire, je vous prie, si l'appartement «Sitia» 1<hi rend="superscript">er</hi> étage vous intéresserait à partir du 1<hi rend="superscript">er</hi> mars
+          <p>Veuillez me dire, je vous prie, si l'appartement «Sitia» 1<hi rend="superscript"
+              >er</hi> étage vous intéresserait à partir du 1<hi rend="superscript">er</hi> mars
             prochain.</p>
           <p>Je pense que ces conditions de locations seront à votre convenance, et dans l'attente
             de vous lire, je vous prie d'agréer, Monsieur le Secrétaire Général, avec mes
@@ -2390,7 +2417,8 @@
             avant tout, d'essayer de réunir cette somme en faisant un appel personnel auprès de gros
             souscripteurs et elle demande au Conseil d'Administration d'inviter le Bureau à faire
             ses efforts dans ce sens dès qu'il aura les éléments décisifs, c'est-à-dire : <pb n="70"/>
-            <note type="foliation">— 68 —</note> 1<hi rend="superscript">°</hi> le terrain, 2<hi rend="superscript">°</hi> un devis précis et définitif, et, par suite, la somme qui
+            <note type="foliation">— 68 —</note> 1<hi rend="superscript">°</hi> le terrain, 2<hi
+              rend="superscript">°</hi> un devis précis et définitif, et, par suite, la somme qui
             nous manquera à ce moment-là. La Commission se réserve d'ailleurs de présenter au
             Conseil d'Administration, lorsque ces conditions seront réalisées, un plan de propagande
             en Amérique du Sud, l'Amérique du Nord paraissant être le domaine déjà très travaillé
@@ -2452,7 +2480,8 @@
             étudier la possibilité d'une solution transactionnelle qui accorderait par exemple tout
             ou partie de l'usufruit du legs, à titre de rente viagère, à la tante de la de
             cujus.</p>
-          <p>Bloncourt. - Vous êtes au courant de l'affaire par la note que je vous ai envoyée : <pb n="72"/>
+          <p>Bloncourt. - Vous êtes au courant de l'affaire par la note que je vous ai envoyée : <pb
+              n="72"/>
             <note type="foliation">— 70 —</note> Dans sa séance du 3 novembre 1928, le Conseil
             d'Administration prenait une délibérations, aux termes de laquelle il acceptait un legs
             fait par Mme Leblanc à l'Union des Aveugles de Guerre, qu'elle instituait légataire

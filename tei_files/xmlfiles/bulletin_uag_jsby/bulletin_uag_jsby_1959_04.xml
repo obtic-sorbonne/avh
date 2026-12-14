@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -101,6 +106,10 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-12-04" who="#fchiffol">Complétion de la page 11 contenant des éléments
+        inconnus</change>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-16" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-16" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -221,30 +230,30 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Célébration du 24e anniversaire du Statut.</item>
-                    <item>A la mémoire d'un Grand Chef.</item>
-                    <item>Comité d'Entente.</item>
-                    <item>Audience Ministérielle.</item>
-                    <item>Sécurité sociale.</item>
-                    <item>Franceville.</item>
-                    <item>Boulleville.</item>
-                    <item>Légion d'Honneur.</item>
-                    <item>Le Livre-Parlé.</item>
-                    <item>Revue Parlée.</item>
-                    <item>Dans nos sections.</item>
-                    <item>Naissances - Mariages - Décès.</item>
-                    <item>Pour tenir l'annuaire à jour.</item>
-                    <item>Cotisations.</item>
-                    <item>Petites annonces.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Célébration du 24e anniversaire du Statut.</item>
+                <item>A la mémoire d'un Grand Chef.</item>
+                <item>Comité d'Entente.</item>
+                <item>Audience Ministérielle.</item>
+                <item>Sécurité sociale.</item>
+                <item>Franceville.</item>
+                <item>Boulleville.</item>
+                <item>Légion d'Honneur.</item>
+                <item>Le Livre-Parlé.</item>
+                <item>Revue Parlée.</item>
+                <item>Dans nos sections.</item>
+                <item>Naissances - Mariages - Décès.</item>
+                <item>Pour tenir l'annuaire à jour.</item>
+                <item>Cotisations.</item>
+                <item>Petites annonces.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -264,7 +273,8 @@
           <fw>38e Annee. - N° 132 AVRIL 1959</fw>
           <fw>BULLETIN MENSUEL DE L'UNION DES AVEUGLES DE GUERRE</fw>
           <div type="section">
-            <head type="section" rend="align(center)" xml:id="h4">CÉLÉBRATION DU 24<hi rend="superscript">eme</hi> ANNIVERSAIRE DU STATUT</head>
+            <head type="section" rend="align(center)" xml:id="h4">CÉLÉBRATION DU 24<hi
+                rend="superscript">eme</hi> ANNIVERSAIRE DU STATUT</head>
             <p>Le 22 mars dernier se trouvaient, dans la grande salle du Palais de la Mutualité,
               deux mille grands mutilés et grands invalides, réunis pour célébrer l'anniversaire de
               la loi du 22 mars 1935 instituant le statut du grand mutilé.</p>
@@ -471,8 +481,8 @@
                 pochette de luxe en couleurs, représentant les Maréchaux Joffre et Foch en tête du
                 défilé de la Victoire, sur les Champs Elysées, devant l'Arc de Triomphe.</p>
               <p>Les 500 exemplaires de cette édition sont exclusivement réservés aux Aveugles de
-                Guerre, à leurs familles et aux amis de l'U.A.G. Prix de revient du disque :
-                600 <hi rend="superscript">fr</hi>.</p>
+                Guerre, à leurs familles et aux amis de l'U.A.G. Prix de revient du disque : 600 <hi
+                  rend="superscript">fr</hi>.</p>
               <p>Nul doute que ce disque du souvenir occupera la première place dans la discothèque
                 personnelle des camarades, en vivant témoignage de la permanence d'une grande
                 Association qui, depuis 40 ans, grâce à l'esprit de fraternité et d'union qui
@@ -529,38 +539,37 @@
               <note type="foliation">— 11 —</note>
               <p>Ce que l'on ignore trop aussi, c'est que l'Union des Aveugles de Guerre a des
                 œuvres sociales multiples. Une des principales est le soutien des veuves de leurs
-                camarades. Ces femmes qui ont dû abandonner un travail, toute situation pour se
-                consacrer à un mari mutilé et qui, après, âgées, malades, se trouvent la plupart du
+                camarades. Ces femmes qui ont dû abandonner tout travail, toute situation pour se
+                consacrer à un mari mutilé et qui, veuves, âgées, malades, se trouvent la plupart du
                 temps sans ressources. Lorsque, une fois par an, sur le plan national, par le
-                calendrier et, sur le plan local, pour la journée des carnes blanches, dans une
+                calendrier et, sur le plan local, pour la journée des cannes blanches, dans une
                 participation infime, les aveugles de guerre font appel à la générosité du public,
-                ce n'est pas pour eux personnellement, mais pour leurs femmes.</p>
+                ce n'est pas pour eux personnellement, mais pour leurs œuvres.</p>
               <p>Monsieur le Général Sève, dans des termes profondément sentis, répondit au
                 Président en lui promettant l'appui de la Mairie de Lyon. Le Vice-Président
                 Guespereau fit un brillant exposé des réalisations de l'U.A.G., chiffres en main, il
-                montra le soutien substantiel porté aux membres de l'Union dans tous les domaines :
-                caisse maladie, prêts pour construction, livre-parlé, etc...</p>
-              <p>Il fut procédé à une réélection partielle du bureau. Buisson et <unclear reason="illegible">let</unclear>, démissionnaires, furent remplacés par Figon et
-                Reboul. L'ensemble du conseil fut élu à l'unanimité, moins une abstention,
-                Aubert.</p>
+                montra le soutien substantiel apporté aux membres de l'Union dans tous les domaines
+                : caisse maladie, prêts pour construction, livre-parlé, etc...</p>
+              <p>Il fut procédé à une réélection partielle du bureau. Buisson et Roillet,
+                démissionnaires, furent remplacés par Figon et Reboul. L'ensemble du conseil fut élu
+                à l'unanimité, moins une abstention, Aubert.</p>
               <p>Après l'assemblée un repas particulièrement soigné qui groupait une cinquantaine de
-                convives, fut servi à la Brasserie de l'Orangerie. Monsieur Georges Jayet, célèbre
+                convives, fut servi à la Brasserie de l'Orangerie où Monsieur Georges Jayet, célèbre
                 basse, vint faire entendre sa voix remarquable dans des airs d'opéra et
                 d'opérettes.</p>
             </div>
             <div type="subsection">
               <head type="subsection" rend="align(center)" xml:id="h17">REGIONALE DU MAINE</head>
-              <p>Les membres de la Régionale se sont réunis en Assemblée Générale. Au Mans, Maison
+              <p>Les membres de la Régionale se sont réunis en Assemblée Générale, au Mans, Maison
                 Sociale, le samedi 14 mars, la réunion était présidée par le Secrétaire Général
                 Couesnon, représentant le Bureau de Paris.</p>
-              <p>Étaient présents : Couron, Bignon, Bouttier, Bœuf, Charles, Coulard, Courtemanche,
-                  <unclear reason="illegible">???</unclear>, Girard, Lavie, Leroux, Marchand,
-                Maubert, Moreau, Münch, <unclear reason="illegible">???</unclear>, Paulin, Pérelle,
-                Prune, Thiberge. Chotard représentait la <unclear reason="illegible">???</unclear>.</p>
+              <p>Étaient présents : Buron, Bignon, Bouttier, Bœuf, Charles, Coulard, Courtemanche,
+                Gilles, Girard, Lavie, Leroux, Marchand, Maubert, Moreau, Münch, Padois, Paulin,
+                Pérelle, Prune, Thiberge. Chotard représentait la Mayenne.</p>
               <p>Excusés : Goulet, Gousset, Leprouts, Loquin, Verrier, Chemin.</p>
               <p>N'ont pas répondu : Grisard, Girault, Moussay, Molinié.</p>
-              <p>L'Oeuvre Sarthoise était représentée par son président M. Vergniole, M. David et M.
-                Langevin.</p>
+              <p>L'Oeuvre Sarthoise était représentée par son président M. Vergniole, Mlle David et
+                M. Langevin.</p>
               <p>Après avoir ouvert la séance à 10 h, 45, le président de la Régionale souhaite la
                 bienvenue aux personnalités présentes et demande <pb n="12" break="no"/>
                 <note type="foliation">— 12 —</note> une minute de silence, à la mémoire du camarade
@@ -753,9 +762,10 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h32">LISTE DES MEMBRES DU COMITÉ
               D'ACTION</head>
-            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M<hi rend="superscript">e</hi> MASSON.
-              Vice-Présidentes : Mmes CONTAMIN et DU BOS. Secrétaire : M. COLLIER. Vice-Présidente
-              honoraire : Mlle ARBEL. Trésorier honoraire : M. MAYER.</p>
+            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M<hi
+                rend="superscript">e</hi> MASSON. Vice-Présidentes : Mmes CONTAMIN et DU BOS.
+              Secrétaire : M. COLLIER. Vice-Présidente honoraire : Mlle ARBEL. Trésorier honoraire :
+              M. MAYER.</p>
             <p>MEMBRES</p>
             <p>Mlle BOUILLON, Mme BRISSET, M<hi rend="superscript">e</hi> BRULLIARD, MM. DE CHAUMONT
               - QUITRY, CHEPFER, Mme COLLIER, D<hi rend="superscript">r</hi> COUTELA, Mme DIAN, M.

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -67,7 +67,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -103,6 +108,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-30" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-29" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -242,33 +249,33 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>L'U.A.G. en deuil.</item>
-                    <item>Les obsèques du Président.</item>
-                    <item>Les témoignages de sympathie.</item>
-                    <item>Mme Izaac remercie.</item>
-                    <item>Le 11 Novembre.</item>
-                    <item>Les affaires en cours.</item>
-                    <item>Notre nouveau ministre.</item>
-                    <item>Les pensions des veuves au 1<hi rend="superscript">er</hi> novembre
-                      1957.</item>
-                    <item>Nouveaux taux de pension de grades.</item>
-                    <item>L'Assemblée générale de la F.M.A.C.</item>
-                    <item>Une distinction.</item>
-                    <item>La Maison. - Son règlement.</item>
-                    <item>Bibliothèque-Discothèque.</item>
-                    <item>Dans nos Sections.</item>
-                    <item>Pour tenir l'Annuaire à jour.</item>
-                    <item>Naissances. - Mariages. - Décès.</item>
-                    <item>Cotisations.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>L'U.A.G. en deuil.</item>
+                <item>Les obsèques du Président.</item>
+                <item>Les témoignages de sympathie.</item>
+                <item>Mme Izaac remercie.</item>
+                <item>Le 11 Novembre.</item>
+                <item>Les affaires en cours.</item>
+                <item>Notre nouveau ministre.</item>
+                <item>Les pensions des veuves au 1<hi rend="superscript">er</hi> novembre
+                  1957.</item>
+                <item>Nouveaux taux de pension de grades.</item>
+                <item>L'Assemblée générale de la F.M.A.C.</item>
+                <item>Une distinction.</item>
+                <item>La Maison. - Son règlement.</item>
+                <item>Bibliothèque-Discothèque.</item>
+                <item>Dans nos Sections.</item>
+                <item>Pour tenir l'Annuaire à jour.</item>
+                <item>Naissances. - Mariages. - Décès.</item>
+                <item>Cotisations.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -330,7 +337,8 @@
               Contamin et les membres du Comité d'Action; le général de Larminat, le colonel
               Lhôpital, M. le préfet Chapron, M. Viguier, directeur de l'Office National des A.C. ;
               M. Audry, directeur de la Liquidation des Pensions; Mlle Bourret ; MM. Arribaut, Lys,
-              Cochet ; Mlle Malgouyres, de l'Office National des A.C. ; M<hi rend="superscript">e</hi> Burthe-Mique, notre notaire ; M<hi rend="superscript">e</hi>
+              Cochet ; Mlle Malgouyres, de l'Office National des A.C. ; M<hi rend="superscript"
+                >e</hi> Burthe-Mique, notre notaire ; M<hi rend="superscript">e</hi>
               Depaux-Dumesnil, notre avoué ; Mme Georges Bidault, M. G.-L. Raverat, M. Ingalls, de
               l'American Foundation for Overseas Blind ; M. de Saint-Quentin, de l'Association
               Valentin-Haüy; les représentants des Associations : MM. Jugon et Derouex, des Gueules
@@ -387,7 +395,8 @@
               quelques mots au Magazine des Anciens Combattants. Nous relevons dans le Journal des
               Combattants du 16 novembre un article très bien fait et dans l'hebdomadaire Ici Paris,
               René Cassin, vice-président du Conseil d'Etat, membre de l'Institut, écrit un long
-              article sur son ami Izaac, insistant sur son esprit d'aménité, de jus- <pb n="6" break="no"/>
+              article sur son ami Izaac, insistant sur son esprit d'aménité, de jus- <pb n="6"
+                break="no"/>
               <note type="foliation">— 6 —</note> tice de paix sociale, exploitant particulièrement
               la valeur morale et l'action qu'Izaac avait menée, sachant grouper autour de lui, rue
               Blanche, les représentants du monde combattant. Il termine en ces termes : «Son
@@ -473,13 +482,15 @@
             <p>Il a participé aux chaînes d'évasion de prisonniers de guerre en fournissant d'une
               manière désintéressée, l'hébergement, les vêtements et les faux papiers nécessaires
               aux évadés.</p>
-            <p>Compté comme agent P.I. du réseau « Arc-en-Ciel », puis à l'armée secrète 3<hi rend="superscript">e</hi> secteur Est, groupe Fossey, numéro matricule F.F.I. 2.854,
+            <p>Compté comme agent P.I. du réseau « Arc-en-Ciel », puis à l'armée secrète 3<hi
+                rend="superscript">e</hi> secteur Est, groupe Fossey, numéro matricule F.F.I. 2.854,
               insigne 43.920 , il a fourni des renseignements demandés par son chef de groupe
               concrruant les activités de l'ennemi dans la localité.</p>
             <p>A la libération, lors du départ des Allemands du château de Vincennes, il a participé
               à la délivrance, et à titre personnel, à la prise en charge des prisonniers de guerre
               coloniaux enfermés au fort de Vincennes.</p>
-            <p>Vice-président de la Délégation municipale de Vincennes du 1<hi rend="superscript">er</hi> septembre 1944 au 10 mai 1945.</p>
+            <p>Vice-président de la Délégation municipale de Vincennes du 1<hi rend="superscript"
+                >er</hi> septembre 1944 au 10 mai 1945.</p>
             <p>Maire de Vincennes depuis octobre 1947. M. Quinson a été élu député de la Seine en
               juin 1951 et a été soussecrétaire d'Etat aux Anciens Combattants et Victimes de Guerre
               dans le Cabinet Bourgès-Maunoury.</p>
@@ -1273,13 +1284,13 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h38">LISTE DES MEMBRES DU COMITÉ
               D'ACTION</head>
-            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M* MASSON.
+            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : Me MASSON.
               Vice-Présidentes : Mmes CONTAMIN et DU BOS. Secrétaire : M. COLLIER. Vice-Présidente
               honoraire : Mlle ARBEL. Trésorier honoraire : M. MAYER.</p>
             <p>MEMBRES</p>
-            <p>Mlle BOUILLON, Mme BRISSET, M' BRULLIARD, MM. DE CHAUMONT-QUITRY, CHEPFER, Mme
-              COLLIER, D' COUTELA, Mme DIAN, M. GUICHARD, Mlle JALAGUIER, Mme LACOUTE, Mlle LEDOUX,
-              D' RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD, délégué au
+            <p>Mlle BOUILLON, Mme BRISSET, Me BRULLIARD, MM. DE CHAUMONT-QUITRY, CHEPFER, Mme
+              COLLIER, Dr COUTELA, Mme DIAN, M. GUICHARD, Mlle JALAGUIER, Mme LACOUTE, Mlle LEDOUX,
+              Dr RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD, délégué au
               Mexique, le Président de l'Association des Anciens Combattants Français en
               Argentine.</p>
           </div>

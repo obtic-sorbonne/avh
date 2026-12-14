@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -100,6 +105,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-28" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-26" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -419,29 +426,28 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
-                  <list>
-                    <item>Jezequel est réélu sénateur.</item>
-                    <item>Nos pensions.</item>
-                    <item>Centre de réadaptation des paraplégiques et grands mutilés de
-                      guerre.</item>
-                    <item>Les journées de l'I.T.A.P. en faveur des aveugles.</item>
-                    <item>Nos camarades artistes.</item>
-                    <item>Maison de repos.</item>
-                    <item>Bibliothèque-Discothèque.</item>
-                    <item>Procès-verbaux des Conseils des 5 et 7 mai 1955.</item>
-                    <item>Procès-verbal de l'Assemblée générale du 5 mai 1955.</item>
-                    <item>Dans nos sections.</item>
-                    <item>Pour tenir l'Annuaire à jour.</item>
-                    <item>Mariages. Décès.</item>
-                    <item>Cotisations.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
+              <list>
+                <item>Jezequel est réélu sénateur.</item>
+                <item>Nos pensions.</item>
+                <item>Centre de réadaptation des paraplégiques et grands mutilés de guerre.</item>
+                <item>Les journées de l'I.T.A.P. en faveur des aveugles.</item>
+                <item>Nos camarades artistes.</item>
+                <item>Maison de repos.</item>
+                <item>Bibliothèque-Discothèque.</item>
+                <item>Procès-verbaux des Conseils des 5 et 7 mai 1955.</item>
+                <item>Procès-verbal de l'Assemblée générale du 5 mai 1955.</item>
+                <item>Dans nos sections.</item>
+                <item>Pour tenir l'Annuaire à jour.</item>
+                <item>Mariages. Décès.</item>
+                <item>Cotisations.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -496,7 +502,8 @@
               représentants de la Fédération générale des Retraités en vue d'une action commune
               destinée à obtenir que les Retraités, les A. C. et les Victimes de guerre ne soient
               pas lésés lors de la remise en ordre des traitements de la fonction publique promise
-              par le Gouvernement dans un délai qui ne doit pas dépasser le 1<hi rend="superscript">er</hi> juillet 1955.</p>
+              par le Gouvernement dans un délai qui ne doit pas dépasser le 1<hi rend="superscript"
+                >er</hi> juillet 1955.</p>
             <p>Une lettre a été adressée à M. le Ministre des A. C. et V. G. demandant que les
               indemnités de résidence soient incorporées au traitement soumis à retenue et que la
               progression des indemnités diverses soit régulière entre les indices 100 et 800 et ne
@@ -881,11 +888,11 @@
               <p>Le Bureau est ensuite réélu à l'unanimité. Coutoux est nommé délégué pour la
                 Loire.</p>
               <p>A l'issue de la séance le Président Jacquet décore Cuny de la Légion d'honneur.</p>
-              <p>La séance est levée à 12 h. 30. Un repas de 80 couverts est servi «Chez
-                le Mami Gaydou». Au dessert M. Testut, Directeur adjoint au Service des pensions,
-                prend la parole pour manifester son admiration pour cette union qu'il constate au
-                sein du groupement. Avec beaucoup de bonté il se met à la disposition de tous pour
-                les besoins de chacun.</p>
+              <p>La séance est levée à 12 h. 30. Un repas de 80 couverts est servi «Chez le Mami
+                Gaydou». Au dessert M. Testut, Directeur adjoint au Service des pensions, prend la
+                parole pour manifester son admiration pour cette union qu'il constate au sein du
+                groupement. Avec beaucoup de bonté il se met à la disposition de tous pour les
+                besoins de chacun.</p>
               <p>Chaleton des «Gueules cassées» remercie le Président de son invitation.</p>
               <p>Au cours du banquet une quête a été faite au profit des jeunes aveugles dont la
                 maison dirigée par le Père Côte, à Lyon, a été sinistrée par un incendie.</p>
@@ -1699,7 +1706,8 @@
                 <p>Freidinger parle du cumul de la retraite des veuves. Il est rappelé que
                   maintenant les veuves âgées peuvent obtenir l'allocation spéciale si elles n'ont
                   pas d'autres ressources.</p>
-                <p>Brusson préférerait qu'on ne parle pas d'années de mariage. Le vou n <hi rend="superscript">°</hi> 1 est adopté à l'unanimité.</p>
+                <p>Brusson préférerait qu'on ne parle pas d'années de mariage. Le vou n <hi
+                    rend="superscript">°</hi> 1 est adopté à l'unanimité.</p>
               </div>
               <div type="subsection">
                 <head type="subsection" rend="align(center)" xml:id="h60">VOEU DE LA SECTION DES
@@ -1712,7 +1720,8 @@
                   souvent indifférents au sort de la veuve.</p>
                 <p>Guillam dit qu'on ne saurait trop rappeler aux camarades de prendre des
                   dispositions testamentaires.</p>
-                <p>Le vou des Alpes-Maritimes adopté est intégré dans le voeu n <hi rend="superscript">°</hi> 1 comme suit : <pb n="40"/>
+                <p>Le vou des Alpes-Maritimes adopté est intégré dans le voeu n <hi
+                    rend="superscript">°</hi> 1 comme suit : <pb n="40"/>
                   <note type="foliation">— 12 —</note> Demande également qu'une année de pension,
                   allocations comprises, soit versée à la veuve du camarade à la suite du décès de
                   ce dernier.</p>
@@ -2504,7 +2513,8 @@
                 Résistance toucherait un double statut alors que des Résistants, blessés dans la
                 Résistance ne touchent qu'une seule fois le statut. Donner aux premiers un double
                 statut serait injuste et même immoral.</p>
-              <p>Chapas, comme Bloncourt, n'est pas d'accord sur ce terme « Aveu- <pb n="60" break="no"/>
+              <p>Chapas, comme Bloncourt, n'est pas d'accord sur ce terme « Aveu- <pb n="60"
+                  break="no"/>
                 <note type="foliation">— 32 —</note> gles de la Résistance », or, si le vœu proposé
                 était voté l'Union reconnaîtrait ainsi ce titre d' "Aveugles de la Résistance ». Il
                 vaut mieux donc demander une distinction et non pas une allocation spéciale.</p>

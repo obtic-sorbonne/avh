@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -65,7 +65,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -101,6 +106,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-02-10" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-02-04" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -297,48 +304,47 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Le Livre sonore.</item>
-                    <item>La Mort de M. Paul Doumer.</item>
-                    <item>Les Anciens Combattants chez le Ministre des Pensions.</item>
-                    <item>Les Anciens Combattants français à Genève.</item>
-                    <item>Dans nos Maisons de Repos.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">Informations</head>
-                  <list>
-                    <item>"La Dette».</item>
-                    <item>Les Amis des Soldats Aveugles.</item>
-                    <item>Nos délégations.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h4">Tribune Libre</head>
-                  <list>
-                    <item>Lettre du camarade Giroir.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h5">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Entre nous.</item>
-                    <item>Cotisations.</item>
-                    <item>Procès-verbal de l'Assemblée Générale du Dimanche 3 Avril 1932.</item>
-                    <item>Procès-verbal de la séance du Conseil d'Administration du 16 Avril
-                      1932.</item>
-                    <item>Avis divers.</item>
-                    <item>Liste des donateurs.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Le Livre sonore.</item>
+                <item>La Mort de M. Paul Doumer.</item>
+                <item>Les Anciens Combattants chez le Ministre des Pensions.</item>
+                <item>Les Anciens Combattants français à Genève.</item>
+                <item>Dans nos Maisons de Repos.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">Informations</head>
+              <list>
+                <item>"La Dette».</item>
+                <item>Les Amis des Soldats Aveugles.</item>
+                <item>Nos délégations.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Tribune Libre</head>
+              <list>
+                <item>Lettre du camarade Giroir.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h5">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Caisse Fraternelle.</item>
+                <item>Entre nous.</item>
+                <item>Cotisations.</item>
+                <item>Procès-verbal de l'Assemblée Générale du Dimanche 3 Avril 1932.</item>
+                <item>Procès-verbal de la séance du Conseil d'Administration du 16 Avril
+                  1932.</item>
+                <item>Avis divers.</item>
+                <item>Liste des donateurs.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -357,10 +363,10 @@
               Fribourg, député; Miss Alice Getty; M. Justin Godart, ancien ministre; Miss Grace
               Harper; Miss Winifred Holt; Mme Léopold Kahn; M. Krug; M. Lugol, sénateur; Mme la
               maréchale Maunoury; M. Samuel Milbank; M. le docteur Morax; M. Meyer, conseiller
-              d'Etat; M. Henry Paté, député; M. Pierre Rameil, député; M<hi rend="superscript">e</hi> Henri-Robert, de
-              l'Académie Française, ancien batonnier de l'Ordre des Avocats; M. le général
-              Sainte-Claire-Deville; M. Vallery-Radot; M. Constant Verlot, député; M. le professeur
-              Walther, membre de l'Académie de Médecine.</p>
+              d'Etat; M. Henry Paté, député; M. Pierre Rameil, député; M<hi rend="superscript"
+                >e</hi> Henri-Robert, de l'Académie Française, ancien batonnier de l'Ordre des
+              Avocats; M. le général Sainte-Claire-Deville; M. Vallery-Radot; M. Constant Verlot,
+              député; M. le professeur Walther, membre de l'Académie de Médecine.</p>
             <pb n="3"/>
           </div>
           <div type="section">
@@ -1047,7 +1053,7 @@
                 <item>Benoit, Villa "Les Erables" (3" logement).</item>
                 <item>Villa "Les Erables" (4" logement).</item>
               </list>
-              
+
               <list>
                 <head>JUILLET</head>
                 <item>Le Gouar, Villa "Neptune".</item>
@@ -1057,23 +1063,27 @@
                 <item>Cluzelau, Villa "Les Erables" (3e logement).</item>
                 <item>Michel (F.), Villa "Les Erables" (4e logement).</item>
               </list>
-              <pb n="14"/><note type="foliation">— 12 —</note>
+              <pb n="14"/>
+              <note type="foliation">— 12 —</note>
               <list>
                 <head>Aout</head>
                 <item>Albespy, Villa " Neptune».</item>
                 <item>Johannsen, Villa "Madie».</item>
                 <item>Faure, Villa "Les Erables" (1<hi rend="superscript">er</hi> logement).</item>
-                <item>Gatillon, Villa "Les Erables" (2<hi rend="superscript">e</hi> logement).</item>
-                <item>Chapouillié, Villa "Les Erables" (3<hi rend="superscript">e</hi> logement).</item>
+                <item>Gatillon, Villa "Les Erables" (2<hi rend="superscript">e</hi>
+                  logement).</item>
+                <item>Chapouillié, Villa "Les Erables" (3<hi rend="superscript">e</hi>
+                  logement).</item>
                 <item>Dardie, Villa "Les Erables" (4 <hi rend="superscript">e</hi> logement).</item>
               </list>
-              
+
               <list>
                 <head>SEPTEMBRE</head>
                 <item>Dolmière, Villa "Neptune».</item>
                 <item>Bergadieu, Villa "Madie».</item>
                 <item>Almey, Villa "Les Erables" (1<hi rend="superscript">er</hi> logement).</item>
-                <item>Sourissaud, Villa "Les Erables" (2<hi rend="superscript">e</hi> logement).</item>
+                <item>Sourissaud, Villa "Les Erables" (2<hi rend="superscript">e</hi>
+                  logement).</item>
                 <item>Malgat, Villa "Les Erables" (3 <hi rend="superscript">e</hi> logement).</item>
                 <item>Collot, Villa "Les Erables" (4 <hi rend="superscript">e</hi> logement).</item>
               </list>
@@ -1083,22 +1093,24 @@
               <list>
                 <head>Du 15 juin au 15 juillet</head>
                 <item>Warnet, chez Mme Blanckaert, 115, rue Pasteur, du 15 au 30 juin.</item>
-                <item>Douale, chez Mme Blanckaert, 115, rue Pasteur, du 1<hi rend="superscript">er</hi> au 15 juillet.</item>
+                <item>Douale, chez Mme Blanckaert, 115, rue Pasteur, du 1<hi rend="superscript"
+                    >er</hi> au 15 juillet.</item>
                 <item>Demalaine, chez M. Rouxel, 28, avenue de la Mer.</item>
                 <item>Chez Mme Waesken, 103, rue des Poilus.</item>
               </list>
-              
+
               <list>
                 <head>du 16 juillet AU 15 aout</head>
                 <item>Thuilliez, chez Mme Blanckaert.</item>
                 <item>Beve, chez M. Rouxel.</item>
                 <item>Couteau, chez Mme Vaesken.</item>
               </list>
-              
+
               <list>
                 <head>du 16 aout au 15 SEPTEMBRE</head>
                 <item>Desmons, chez Mme Blanckaert, du 16 août au 31 août.</item>
-                <item>Théret, chez Mme Blanckaert, du 1<hi rend="superscript">er</hi> au 15 septembre.</item>
+                <item>Théret, chez Mme Blanckaert, du 1<hi rend="superscript">er</hi> au 15
+                  septembre.</item>
                 <item>Delplanque, chez M. Rouxel.</item>
                 <item>Léger (Jules), chez Mme Vaesken.</item>
               </list>
@@ -1107,36 +1119,52 @@
               <head type="subsection" rend="align(center)" xml:id="h23">VALS-LES-BAINS </head>
               <list>
                 <head>Du 15 juin au 8 juillet</head>
-                <item>Michel (F.) et Chabert, Villa "Baume), 1<hi rend="superscript">er</hi> logement (ch. 3 et 4).</item>
-                <item>Barré, Villa "Baume), 2<hi rend="superscript">e</hi> logement (chambres 5 et 6 ).</item>
-                <item>Lafon (Jean), Villa Bel-Air », 1<hi rend="superscript">er</hi> logement (une chambre).</item>
-                <item>Favrier, Villa "Bel-Air », 2<hi rend="superscript">e</hi> logement (deux chambres).</item>
+                <item>Michel (F.) et Chabert, Villa "Baume), 1<hi rend="superscript">er</hi>
+                  logement (ch. 3 et 4).</item>
+                <item>Barré, Villa "Baume), 2<hi rend="superscript">e</hi> logement (chambres 5 et 6
+                  ).</item>
+                <item>Lafon (Jean), Villa Bel-Air », 1<hi rend="superscript">er</hi> logement (une
+                  chambre).</item>
+                <item>Favrier, Villa "Bel-Air », 2<hi rend="superscript">e</hi> logement (deux
+                  chambres).</item>
               </list>
-              
+
               <pb n="15"/>
               <note type="foliation">— 13 —</note>
               <list>
                 <head>DU 9 JUILLET AU 31 JUILLET</head>
-                <item>Benoit (E.), Villa "Baume ", 1<hi rend="superscript">er</hi> logement (chambres 3 et 4).</item>
-                <item>Mulsant, Villa "Baume ", 2<hi rend="superscript">°</hi> logement (chambres 5 et 6).</item>
-                <item>Delmas, Villa "Bel-Air ", 1<hi rend="superscript">er</hi> logement (une chambre).</item>
-                <item>Debooserie, Villa "Bel-Air ", 2<hi rend="superscript">°</hi> logement (deux chambres).</item>
+                <item>Benoit (E.), Villa "Baume ", 1<hi rend="superscript">er</hi> logement
+                  (chambres 3 et 4).</item>
+                <item>Mulsant, Villa "Baume ", 2<hi rend="superscript">°</hi> logement (chambres 5
+                  et 6).</item>
+                <item>Delmas, Villa "Bel-Air ", 1<hi rend="superscript">er</hi> logement (une
+                  chambre).</item>
+                <item>Debooserie, Villa "Bel-Air ", 2<hi rend="superscript">°</hi> logement (deux
+                  chambres).</item>
               </list>
-              
+
               <list>
                 <head>DU 1<hi rend="superscript">er</hi> AOUT AU 23 AOUT</head>
-                <item>Fessard, Villa "Baume ", 1<hi rend="superscript">er</hi> logement (chambres 3 et 4).</item>
-                <item>Chaullier, Villa "Baume ", 2<hi rend="superscript">°</hi> logement (chambres 5 et 6).</item>
-                <item>Pialat, Villa "Bel-Air ", 1<hi rend="superscript">er</hi> logement (une chambre)</item>
-                <item>Letellier, Villa "Bel-Air ", 2<hi rend="superscript">°</hi> étage (deux chambres).</item>
+                <item>Fessard, Villa "Baume ", 1<hi rend="superscript">er</hi> logement (chambres 3
+                  et 4).</item>
+                <item>Chaullier, Villa "Baume ", 2<hi rend="superscript">°</hi> logement (chambres 5
+                  et 6).</item>
+                <item>Pialat, Villa "Bel-Air ", 1<hi rend="superscript">er</hi> logement (une
+                  chambre)</item>
+                <item>Letellier, Villa "Bel-Air ", 2<hi rend="superscript">°</hi> étage (deux
+                  chambres).</item>
               </list>
-              
+
               <list>
                 <head>DU 24 AOUT AU 15 SEPTEMBRE</head>
-                <item>Corraza, Villa "Baume ", 1<hi rend="superscript">er</hi> logement (chambres 3 et 4).</item>
-                <item>Bicheron, Villa "Baume ", 2<hi rend="superscript">°</hi> logement (chambres 5 et 6).</item>
-                <item>Beaubras, Villa "Bel-Air ", 1<hi rend="superscript">er</hi> logement (une chambre).</item>
-                <item>Debatisse, Villa "Bel-Air ", 2<hi rend="superscript">°</hi> logement (deux chambres).</item>
+                <item>Corraza, Villa "Baume ", 1<hi rend="superscript">er</hi> logement (chambres 3
+                  et 4).</item>
+                <item>Bicheron, Villa "Baume ", 2<hi rend="superscript">°</hi> logement (chambres 5
+                  et 6).</item>
+                <item>Beaubras, Villa "Bel-Air ", 1<hi rend="superscript">er</hi> logement (une
+                  chambre).</item>
+                <item>Debatisse, Villa "Bel-Air ", 2<hi rend="superscript">°</hi> logement (deux
+                  chambres).</item>
               </list>
             </div>
             <div type="subsection">
@@ -1148,7 +1176,7 @@
                 <item>Tremège, rue Hoche, rez-de-chaussée.</item>
                 <item>Roger, rue Hoche, 1<hi rend="superscript">er</hi> étage.</item>
               </list>
-              
+
               <list>
                 <head>JUILLET</head>
                 <item>Billoud, Villa " Sitia ", rez-de-chaussée.</item>
@@ -1157,22 +1185,25 @@
                 <item>Roger, Villa, rue Hoche, 1<hi rend="superscript">er</hi> étage.</item>
                 <item>Villa "Le Manestou ", 1<hi rend="superscript">er</hi> logement.</item>
                 <item>Villa "Le Manestou ", 2<hi rend="superscript">°</hi> logement.</item>
-                <item>Petit (Louis), Villa "Le Manestou ", 3<hi rend="superscript">°</hi> logement.</item>
+                <item>Petit (Louis), Villa "Le Manestou ", 3<hi rend="superscript">°</hi>
+                  logement.</item>
                 <item>Villa "Le Manestou ", 4<hi rend="superscript">°</hi> logement.</item>
               </list>
-              
+
               <list>
                 <head>AOUT</head>
                 <item>Caudron, Villa " Sitia ", rez-de-chaussée.</item>
                 <item>Auclair, Villa "Sitia ", 1<hi rend="superscript">er</hi> étage.</item>
                 <item>Gerbelli, Villa "Hoche ", rez-de-chaussée.</item>
                 <item>Paradis, Villa "Hoche ", 1<hi rend="superscript">er</hi> étage.</item>
-                <item>Philippe, Villa "Le Manestou ", 1<hi rend="superscript">er</hi> logement, du 16 au 31 août.</item>
-                <item>Aucaigne, Villa "Le Manestou ", 2<hi rend="superscript">e</hi> logement, du 16 au 31 août.</item>
+                <item>Philippe, Villa "Le Manestou ", 1<hi rend="superscript">er</hi> logement, du
+                  16 au 31 août.</item>
+                <item>Aucaigne, Villa "Le Manestou ", 2<hi rend="superscript">e</hi> logement, du 16
+                  au 31 août.</item>
                 <item>Kromer, Villa "Le Manestou ", 3<hi rend="superscript">e</hi> logement.</item>
                 <item>Kolb, Villa "Le Manestou ", 4<hi rend="superscript">e</hi> logement.</item>
               </list>
-              
+
               <list>
                 <head>SEPTEMBRE</head>
                 <item>Villa " Sitia ", rez-de-chaussée.</item>
@@ -1180,18 +1211,19 @@
                 <item>Serre, Villa "Hoche ", rez-de-chaussée.</item>
                 <item>Boudra, Villa "Hoche ", 1<hi rend="superscript">er</hi> étage.</item>
                 <item>Vial, Villa "Le Manestou ", 1<hi rend="superscript">er</hi> logement.</item>
-                <item>Chatillon, Villa "Le Manestou ", 2<hi rend="superscript">e</hi> logement.</item>
+                <item>Chatillon, Villa "Le Manestou ", 2<hi rend="superscript">e</hi>
+                  logement.</item>
                 <item>Rain, Villa "Le Manestou ", 3<hi rend="superscript">e</hi> logement</item>
                 <item>Rascle, Villa "Le Manestou ", 4<hi rend="superscript">e</hi> logement.</item>
               </list>
-                <p>Nous faisons remarquer à nos camarades que nous avons encore plusieurs
-                  appartements disponibles à Sainte-Maxime, pendant le mois de juillet, et un
-                  appartement à Malo-les-Bains, libre jusqu'au 15 juillet.</p>
-                <p>Les camarades désireux de profiter de ces vacances sont priés de nous écrire
-                  immédiatement.</p>
-                <pb n="17"/>
-                <note type="foliation">— 15 —</note>
-              </div>
+              <p>Nous faisons remarquer à nos camarades que nous avons encore plusieurs appartements
+                disponibles à Sainte-Maxime, pendant le mois de juillet, et un appartement à
+                Malo-les-Bains, libre jusqu'au 15 juillet.</p>
+              <p>Les camarades désireux de profiter de ces vacances sont priés de nous écrire
+                immédiatement.</p>
+              <pb n="17"/>
+              <note type="foliation">— 15 —</note>
+            </div>
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h33">NOTES ET INFORMATIONS</head>
@@ -1302,11 +1334,13 @@
               <div type="subsubsection">
                 <head type="subsubsection" rend="align(center)" xml:id="h43">Décès</head>
                 <p>Nous apprenons le décès de : Notre camarade Fanni (Constant-Joseph), décédé le 21
-                  mai 1932. Né au Kremlin-Bicêtre, le 21 janvier 1897, Fanni était soldat au 315<hi rend="superscript">°</hi> d'infanterie et fut blessé, le 29 octobre 1917, au
+                  mai 1932. Né au Kremlin-Bicêtre, le 21 janvier 1897, Fanni était soldat au 315<hi
+                    rend="superscript">°</hi> d'infanterie et fut blessé, le 29 octobre 1917, au
                   Chemin-desDames. Réformé à 100% pour cécité complète, il était titulaire de la
                   Médaille militaire, chevalier de la Légion d'honneur, et laisse une veuve.</p>
                 <p>Notre camarade Grandjean (François-Victor), d'Alger, décédé le 4 avril 1932. Né
-                  le 7 février 1877, à Rouchant (Haute-Saône), il était soldat au 48<hi rend="superscript">°</hi> d'artillerie et fut blessé en service commandé.
+                  le 7 février 1877, à Rouchant (Haute-Saône), il était soldat au 48<hi
+                    rend="superscript">°</hi> d'artillerie et fut blessé en service commandé.
                   Réformé à 100% pour cécité et 40% pour blessures de la face, il laisse une
                   veuve.</p>
                 <p>De la femme de notre camarade Fillion, de Crépy-en-Valois (Oise), décédée le 7
@@ -1359,10 +1393,12 @@
                 Bulletin de février, n'est pas demandée. Le Président le met aux voix. Il est adopté
                 à l'unanimité, moins six abstentions : Aubert, Béda, Bloncourt, Evrat, Joseph,
                 Rochelet. 2<hi rend="superscript">°</hi> Le rapport financier est mis aux voix. Il
-                est adopté à l'unanimité, moins une voix contre : Rochelet. 3<hi rend="superscript">°</hi> Lecture est donnée du rapport du commissaire aux comptes établi par MM.
+                est adopté à l'unanimité, moins une voix contre : Rochelet. 3<hi rend="superscript"
+                  >°</hi> Lecture est donnée du rapport du commissaire aux comptes établi par MM.
                 Bloch et Mayer.</p>
               <p>Ce rapport, mis aux voix, est adopté à l'unanimité. Le Président remercie les
-                auteurs des différents rapports qui viennent d'être adoptés. 4<hi rend="superscript">°</hi> L'Assemblée générale, après avoir pris connaissance des termes de l'acte
+                auteurs des différents rapports qui viennent d'être adoptés. 4<hi rend="superscript"
+                  >°</hi> L'Assemblée générale, après avoir pris connaissance des termes de l'acte
                 au rapport de M<hi rend="superscript">e</hi> Lefeuvre, notaire à Rennes, du 6
                 novembre 1931, approuve et ratifie en tant que de besoin, la cession d'antériorité
                 consentie dans l'affaire Gilles par le trésorier de l'Union des Aveugles de Guerre,
@@ -1399,7 +1435,8 @@
                   exception sera faite " pour les veuves des Aveugles de Guerre qui devront recevoir
                   une " pension, quelles que soient les causes du décès de leur mari et " quelle que
                   soit la date du mariage, et remercie leur camarade Thé" bault, député, de bien
-                  vouloir prendre la défense de ce vœu. " (Adopté à l'unanimité.) Voeu N<hi rend="superscript">°</hi> 5 .- L'Assemblée générale demande que le Parle" ment
+                  vouloir prendre la défense de ce vœu. " (Adopté à l'unanimité.) Voeu N<hi
+                    rend="superscript">°</hi> 5 .- L'Assemblée générale demande que le Parle" ment
                   assimile les ascendants des Aveugles de Guerre aux ascendants " des tués à
                   l'ennemi. " (Adopté à l'unanimité.) Voeu N<hi rend="superscript">°</hi> 6
                   .-L'Assemblée générale demande que l'article 12 " soit modifié de façon à
@@ -1439,7 +1476,8 @@
                   modification " suivante apportée par le Conseil du 20 février 1932 au règlement "
                   de la caisse maladie : " 1<hi rend="superscript">°</hi> Pour les frais médicaux et
                   pharmaceutiques, remboursem ment sur présentation des notes acquittées à raison de
-                  50% des " dépenses engagées, avec abattement à la base de 500 francs. " 2<hi rend="superscript">°</hi> Pour les frais de clinique et d'opération,
+                  50% des " dépenses engagées, avec abattement à la base de 500 francs. " 2<hi
+                    rend="superscript">°</hi> Pour les frais de clinique et d'opération,
                   remboursement à " raison de 20%, avec abattement à la base de 500 francs. " Il ne
                   pourra être remboursé aux camarades, pendant la même " année, une somme supérieure
                   à 1.500 francs. "Les camarades (ou leur femme) traités dans les hôpitaux de "
@@ -1480,7 +1518,8 @@
                 <p>Il est ajouté au règlement un article 17 ainsi conçu : " En cas de dissolution
                   d'une Section, l'actif de cette Section " reviendra à la Caisse centrale de
                   l'U.A.G. " (Adopté à l'unanimité.) (L'ensemble du règlement, mis aux voix, est
-                  adopté à l'unanimité, moins treize abstentions.) Voeu N<hi rend="superscript">°</hi> 6 .- "L'Assemblée générale demande que des " articles de propagande -
+                  adopté à l'unanimité, moins treize abstentions.) Voeu N<hi rend="superscript"
+                    >°</hi> 6 .- "L'Assemblée générale demande que des " articles de propagande -
                   sans esprit de polémique - soient faits " dans le Journal des Mutilés, en vue de
                   faire connaître exactement " la situation des Aveugles. " (Adopté à
                   l'unanimité.)</p>
@@ -1498,9 +1537,9 @@
                 <p>Vœu N<hi rend="superscript">°</hi> 9. - Les Aveugles de Guerre, réunis en
                   Assemblée " générale, assurent les membres du Bureau et du Conseil
                   d'administration de leur entière confiance et leur adressent leurs remerciements
-                  pour leur incessant labeur, fait avec le plus absolu désintéressement,
-                  maintenant notre beau Groupement dans un esprit d'union " et faisant de leur mieux
-                  pour le rendre prospère. " (Adopté. Abstentions : Céré-Labourdette et les
+                  pour leur incessant labeur, fait avec le plus absolu désintéressement, maintenant
+                  notre beau Groupement dans un esprit d'union " et faisant de leur mieux pour le
+                  rendre prospère. " (Adopté. Abstentions : Céré-Labourdette et les
                   administrateurs.)</p>
               </div>
               <div type="subsubsection">
@@ -1566,13 +1605,15 @@
                   QUESTIONS DIVERSES</head>
                 <p>Voeu N<hi rend="superscript">°</hi> 1. - "L'Assemblée générale demande que les
                   enfants " des Aveugles de Guerre soient admis pupilles de la nation, quelle " que
-                  soit la date de leur naissance. " (Adopté à l'unanimité.) Voeu N<hi rend="superscript">°</hi> 2. - "L'Assemblée générale demande que le Bureau ") de
+                  soit la date de leur naissance. " (Adopté à l'unanimité.) Voeu N<hi
+                    rend="superscript">°</hi> 2. - "L'Assemblée générale demande que le Bureau ") de
                   l'U.A.G. s'efforce de faire obtenir le bénéfice de l'article 64 " pour toutes nos
                   maladies. " (Adopté à l'unanimité.) Voeu N<hi rend="superscript">°</hi> 3. -
                   "L'Assemblée générale, en vue de donner plus " de poids au rapport présenté jadis
                   par le camarade Lallement, et " relatif à l'attribution de la gratuité pour tous
                   les soins nécessaires aux " Aveugles, invite l'U.A.G. à faire approuver ledit
-                  rapport par " l'Académie de Médecine. " (Adopté à l'unanimité.) Voeu N<hi rend="superscript">°</hi> 4. - "L'Assemblée générale émet le vœu que l'ar" ticle
+                  rapport par " l'Académie de Médecine. " (Adopté à l'unanimité.) Voeu N<hi
+                    rend="superscript">°</hi> 4. - "L'Assemblée générale émet le vœu que l'ar" ticle
                   10 ne soit pas retenu aux Aveugles de Guerre hospitalisés à " leurs frais. "
                   (Adopté à l'unanimité.) Voeu N<hi rend="superscript">°</hi> 5. - "L'Assemblée
                   générale demande que les énuclés " munis de prothèse reçoivent, chaque année, deux
@@ -1580,10 +1621,11 @@
                     N<hi rend="superscript">°</hi> 6. - "L'ssemblée générale demande qu'on
                   généralise " l'emploi de la canne blanche dans tous les départements sans
                   distinction d'Aveugle de guerre ou d'Aveugle civil, que l'emploi de " la canne
-                  blanche soit admis dans le code de la route. " (Adopté à l'unanimité.) Voeu
-                  N<hi rend="superscript">°</hi> 7. - "L'Assemblée générale demande qu'on étudie " la
+                  blanche soit admis dans le code de la route. " (Adopté à l'unanimité.) Voeu N<hi
+                    rend="superscript">°</hi> 7. - "L'Assemblée générale demande qu'on étudie " la
                   possibilité pour les Aveugles d'une signalisation particulière inter" mittente
-                  remplaçant la canne blanche. " (Adopté à l'unanimité.) Voeu N<hi rend="superscript">°</hi> 8. - "Les Aveugles de guerre, réunis en Assemblée "
+                  remplaçant la canne blanche. " (Adopté à l'unanimité.) Voeu N<hi
+                    rend="superscript">°</hi> 8. - "Les Aveugles de guerre, réunis en Assemblée "
                   générale, reconnaissants envers M. et Mme Thomas, inventeurs du "
                   photo-électrographe, comme envers l'inventeur de l'ectophone, " comme envers tous
                   ceux qui se préoccupent de l'amélioration du sort " des Aveugles, sont d'avis de
@@ -1630,8 +1672,8 @@
             <div type="subsection">
               <head type="subsection" rend="align(center)" xml:id="h52">Procès-verbal de la séance
                 du Conseil d'Administration du 16 Arril 1932</head>
-              <p>La séance est ouverte à 14 h. 30 sous la présidence d'Izaac, doyen d'âge
-                (en l'absence de Noireaux, pas encore arrivé).</p>
+              <p>La séance est ouverte à 14 h. 30 sous la présidence d'Izaac, doyen d'âge (en
+                l'absence de Noireaux, pas encore arrivé).</p>
               <p>Sont présents : Amblard, Bardoux, Bertrand, Bloncourt, Bois, Conan,
                 Céré-Labourdette, Courteix, Favret, Grillet, Izaac, Lauté, Laffargue, Leveau,
                 L'Evesque, Malgat, Muller, Nicolaï, Noireaux, Roy (G.).</p>
@@ -1648,14 +1690,16 @@
                 Lagarde. A Noireaux : Derunder. Au début de cette nouvelle cession, Izaac tient à
                 exprimer ses sentiments reconnaissants aux voyants qui nous aident: MM. de
                 Traversay, Bloch et L'Evesque, et salue Mlle Arbel qui nous a quittés; il regrette
-                le départ du Conseil d'administration de notre camarade Antoine. 2<hi rend="superscript">°</hi> Lecture est donnée du procès-verbal de la séance du 31
+                le départ du Conseil d'administration de notre camarade Antoine. 2<hi
+                  rend="superscript">°</hi> Lecture est donnée du procès-verbal de la séance du 31
                 mars 1932.</p>
               <p>Au sujet de la modification de l'article 3 du règlement intérieur, Bloncourt
                 déclare avoir voulu simplement s'abstenir.</p>
               <p>Pour la nomination des membres du Bureau, Amblard précise qu'en cas d'ex-œquo, il
                 est entendu que sera d'abord élu l'administrateur le plus ancien en fonctions et
                 ensuite le plus âgé.</p>
-              <p>Le procès-verbal mis aux voix est adopté à l'unanimité. 2<hi rend="superscript">°</hi> Election des membres du Bureau. MM. Bloch, de Traversay et L'Evesque
+              <p>Le procès-verbal mis aux voix est adopté à l'unanimité. 2<hi rend="superscript"
+                  >°</hi> Election des membres du Bureau. MM. Bloch, de Traversay et L'Evesque
                 procèdent au dépouillement des 29 bulletins reçus.</p>
               <p>Suffrages exprimés : 29. Ont obtenu : Amblard 28, Scapini 27, Leveau 24, Favret 21,
                 Lauté 13, Noireaux 9, Bois 5, Laffargue 4, Bertrand 2, Bloncourt 2, Fauvel 2,
@@ -1683,7 +1727,8 @@
               <p>Maisons de Repos : Bois, Courteix, Grillet, Malgat, Roy (G.). Maison des Aveugles :
                 Bois, Courteix, Laffargue, Malgat, Nicolaï, Satgé.</p>
               <p>Pensions : Bardoux, Bloncourt, Grillet, Guillam, Roy (Georges). Propagande :
-                Bertrand, Céré-Labourdette, Laffargue, Muller, Nicolaï, Guillam. 5<hi rend="superscript">°</hi> Affaire Curbières. Curbières convoqué par lettre
+                Bertrand, Céré-Labourdette, Laffargue, Muller, Nicolaï, Guillam. 5<hi
+                  rend="superscript">°</hi> Affaire Curbières. Curbières convoqué par lettre
                 recommandée ne s'étant pas présenté à l'Assemblée générale, a adressé au Conseil une
                 lettre dont il est donné lecture. Le Conseil, estimant que la radiation provisoire
                 dont Curbières a été l'objet, expirait à l'Assemblée générale où celui-ci pouvait
@@ -1745,12 +1790,12 @@
               <p>Phonographes : Choix entre 6 ou 8 marques. Par suite d'une petite diminution dans
                 le prix de fabrication, nous offrons 7 disques au lieu de 6 avec la boîte.</p>
               <p>Participation de l'Aveugle de guerre : 150 francs. Les camarades sont priés de
-                passer au Bureau de la Croix-Rouge Française, 21, rue François-I<hi rend="superscript">er</hi>, où ils versent leur quote-part et où leur sont donnés
+                passer au Bureau de la Croix-Rouge Française, 21, rue François-I<hi
+                  rend="superscript">er</hi>, où ils versent leur quote-part et où leur sont donnés
                 tous les détails qui peuvent les intéresser.</p>
               <p>La S.S.B.M. (Croix-Rouge Française) peut procurer également des boîtes
                 d'alimentation marque Deri, dans le commerce: 680 fr ., au prix de 466 francs.</p>
-              <p>S'adresser directement 21, rue François-I<hi rend="superscript">er</hi>,
-                Paris.</p>
+              <p>S'adresser directement 21, rue François-I<hi rend="superscript">er</hi>, Paris.</p>
               <p>Notre camarade E. Guilbot, 7, rue Théophile-Gautier, Neuilly (Seine), nous demande
                 de porter à la connaissance de ses camarades l'avis suivant : T.S.F. fin de saison
                 1931-1932 :</p>
@@ -1771,7 +1816,8 @@
                 lampes à chauffage indirect. Réglage unique par condensateur double, lecture sur
                 tambour avec éclairage intérieur, très facile à régler par des Aveugles. Montage
                 dans élégant petit meuble sur pieds acajou, verni tampon, accord sur petit cadre
-                intérieur, en ordre de marche, mais sans diffuseur : 1.775 francs. 3<hi rend="superscript">°</hi> Appareil 5 lampes, plus une valve, même montage que le
+                intérieur, en ordre de marche, mais sans diffuseur : 1.775 francs. 3<hi
+                  rend="superscript">°</hi> Appareil 5 lampes, plus une valve, même montage que le
                 précédent, mais établi dans un coquet coffret noyeux ramageux verni tampon, accord
                 sur antenne et terre, livré avec son haut parleur dynamique, monté lui aussi dans un
                 très beau coffret du même bois, le tout en ordre de fonctionnement sur courant 110

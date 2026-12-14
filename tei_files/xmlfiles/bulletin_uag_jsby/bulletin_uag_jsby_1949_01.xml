@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -67,7 +67,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -102,6 +107,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-22" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-21" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -224,34 +231,34 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Le trentième anniversaire.</item>
-                    <item>Meeting du 9 janvier 1949.</item>
-                    <item>La situation des aveugles.</item>
-                    <item>Vœux.</item>
-                    <item>Assemblée générale 1949.</item>
-                    <item>Banque des Yeux.</item>
-                    <item>Train de la Reconnaissance.</item>
-                    <item>Visite de M. Bétoland.</item>
-                    <item>Amitié argentine.</item>
-                    <item>Notre vente de charité.</item>
-                    <item>Renouvellement des cartes de priorité.</item>
-                    <item>Carte du combattant 39‑45.</item>
-                    <item>Cotisations.</item>
-                    <item>Un bal à Versailles.</item>
-                    <item>Souvenirs.</item>
-                    <item>Les lectures par le disque.</item>
-                    <item>Dans nos sections.</item>
-                    <item>Naissances. Mariages. Décès.</item>
-                    <item>Listes des cotisants.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Le trentième anniversaire.</item>
+                <item>Meeting du 9 janvier 1949.</item>
+                <item>La situation des aveugles.</item>
+                <item>Vœux.</item>
+                <item>Assemblée générale 1949.</item>
+                <item>Banque des Yeux.</item>
+                <item>Train de la Reconnaissance.</item>
+                <item>Visite de M. Bétoland.</item>
+                <item>Amitié argentine.</item>
+                <item>Notre vente de charité.</item>
+                <item>Renouvellement des cartes de priorité.</item>
+                <item>Carte du combattant 39‑45.</item>
+                <item>Cotisations.</item>
+                <item>Un bal à Versailles.</item>
+                <item>Souvenirs.</item>
+                <item>Les lectures par le disque.</item>
+                <item>Dans nos sections.</item>
+                <item>Naissances. Mariages. Décès.</item>
+                <item>Listes des cotisants.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -271,7 +278,8 @@
             <head type="section" rend="align(center)" xml:id="h4">LE TRENTIÈME ANNIVERSAIRE</head>
             <p>Au cours d'une vie fertile en bien des points, la trentaine représente une étape qui,
               chez un homme bien organisé, est signe de maturité.</p>
-            <p>C'est le cas de l'Union des Aveugles qui vient de fêter son 30<hi rend="superscript">°</hi> anniversaire dans une atmosphère d'amitié et de sérénité qui a rappelé, en
+            <p>C'est le cas de l'Union des Aveugles qui vient de fêter son 30<hi rend="superscript"
+                >°</hi> anniversaire dans une atmosphère d'amitié et de sérénité qui a rappelé, en
               ces journées des 17, 18 et 19 décembre, ce que notre Association était devenue.</p>
             <p>Le chemin parcouru apparaît déjà long et fécond en résultats, et les étapes de notre
               vie se dessinent maintenant en des contours précis marquant bien les efforts
@@ -330,17 +338,17 @@
               la guerre " 1914 -1918, les jeunes combattants de la nouvelle guerre, "Considérant que
               la retraite du combattant, à laquelle les anciens "combattants demeurent profondément
               attachés, n'est systématiquement " l'objet d'aucune revalorisation, qu'une loi
-              toujours en vigueur de la " III<hi rend="superscript">e</hi> République est
-              ainsi pratiquement abrogée au mépris de tout droit, "Considérant que le rapport
-              constant entre les pensions de guerre et " les traitements des fonctionnaires tel
-              qu'il est organisé par le décret du " 9 novembre 1948 est une duperie, qu'il ne
-              réalise pas la parité dans le " passé avec le coefficient de revalorisation de
-              traitements de fonction" naires et organise au contraire la disparité dans l'avenir,
-              "Que seul, en fait de rapport constant, se trouve respecté en tous " points : celui
-              qui a été créé, dès avant guerre, entre le traitement des " conseillers d'Etat et les
-              indemnités des parlementaires (1.177.000 fr. " par an), "Considérant que de ce fait
-              principal et par suite de la violation de " l'article 19 de la loi du 31 mars 1919 les
-              pensions de veuves demeurent "à des taux dérisoires et qu'il en est ainsi des pensions
+              toujours en vigueur de la " III<hi rend="superscript">e</hi> République est ainsi
+              pratiquement abrogée au mépris de tout droit, "Considérant que le rapport constant
+              entre les pensions de guerre et " les traitements des fonctionnaires tel qu'il est
+              organisé par le décret du " 9 novembre 1948 est une duperie, qu'il ne réalise pas la
+              parité dans le " passé avec le coefficient de revalorisation de traitements de
+              fonction" naires et organise au contraire la disparité dans l'avenir, "Que seul, en
+              fait de rapport constant, se trouve respecté en tous " points : celui qui a été créé,
+              dès avant guerre, entre le traitement des " conseillers d'Etat et les indemnités des
+              parlementaires (1.177.000 fr. " par an), "Considérant que de ce fait principal et par
+              suite de la violation de " l'article 19 de la loi du 31 mars 1919 les pensions de
+              veuves demeurent "à des taux dérisoires et qu'il en est ainsi des pensions
               d'ascendants et " d'orphelins, "Considérant plus spécialement que sont tout
               particulièrement lésés " les invalides d'Afrique Noire et de l'ensemble de l'Union
               Française, à " l'égard desquels est si gravement oubliée la maxime "à blessure égale,
@@ -348,28 +356,28 @@
               Vichy " ne sont pas encore abrogés, que mieux, aucune des propositions de la <pb n="6"/>
               <note type="foliation">— 4 —</note> "Commission des Pensions ne vient en discussion à
               l'Assemblée Nationale, "Nationale, "Que pour tout ce qui concerne les pensions la
-              règle est ainsi : l'impuissance du Parlement devant la mauvaise volonté permanente
-              des " gouvernants, "Considérant que cette situation ne trouve pas son excuse dans la
+              règle est ainsi : l'impuissance du Parlement devant la mauvaise volonté permanente des
+              " gouvernants, "Considérant que cette situation ne trouve pas son excuse dans la
               "situation de nos finances publiques puisque, dans le même temps, les "sommes
               nécessaires sont trouvées plus largement pour d'autres départements ministériels, pour
               les indemnités parlementaires et que, même "à ce jour, n'a pas été mis fin totalement
-              aux gaspillages éhontés dénoncés par la Cour des Comptes et dont jamais ne
-              bénéficient les victimes " de guerre pour lesquelles, dans le même temps, la France
-              est affirmée " si pauvre qu'il n'y a même plus pour elles d'appareils orthopédiques
-              "décents et réparés pour les amputés, "Considérant que si cette politique du silence
-              et du mépris a eu pour "conséquence de diminuer la créance réelle totale des anciens
-              combattants dans le budget quant au pouvoir d'achat des sommes remises, elle "a aussi
-              celle d'humilier et d'irriter profondément l'ensemble des anciens "combattants de ce
-              pays et de vouer à la gêne ou à la misère un grand " nombre de victimes de guerre,
-              qu'elle sape à sa base même la confiance " de tous les anciens combattants dans la
-              valeur des engagements pris à " l'égard des défenseurs du territoire, risquant de
-              mettre ainsi en danger " la notion même de patriotisme, "En conséquence, les anciens
-              combattants décident d'adresser aux "Pouvoirs publics, aux deux Assemblées, à
-              l'opinion publique tout " entière, sa protestation véhémente contre la situation
-              qu'elle vient de "dénoncer, "Ils proclament leur volonté unanime d'unir leurs efforts
-              pour qu'ait "lieu un redressement vers la justice, conforme aux traditions et à
-              l'intérêt profond de la démocratie et de la France éternelle et ce, dans les " mois
-              qui vont suivre, par tous les moyens en leur pouvoir. " H. J.</p>
+              aux gaspillages éhontés dénoncés par la Cour des Comptes et dont jamais ne bénéficient
+              les victimes " de guerre pour lesquelles, dans le même temps, la France est affirmée "
+              si pauvre qu'il n'y a même plus pour elles d'appareils orthopédiques "décents et
+              réparés pour les amputés, "Considérant que si cette politique du silence et du mépris
+              a eu pour "conséquence de diminuer la créance réelle totale des anciens combattants
+              dans le budget quant au pouvoir d'achat des sommes remises, elle "a aussi celle
+              d'humilier et d'irriter profondément l'ensemble des anciens "combattants de ce pays et
+              de vouer à la gêne ou à la misère un grand " nombre de victimes de guerre, qu'elle
+              sape à sa base même la confiance " de tous les anciens combattants dans la valeur des
+              engagements pris à " l'égard des défenseurs du territoire, risquant de mettre ainsi en
+              danger " la notion même de patriotisme, "En conséquence, les anciens combattants
+              décident d'adresser aux "Pouvoirs publics, aux deux Assemblées, à l'opinion publique
+              tout " entière, sa protestation véhémente contre la situation qu'elle vient de
+              "dénoncer, "Ils proclament leur volonté unanime d'unir leurs efforts pour qu'ait "lieu
+              un redressement vers la justice, conforme aux traditions et à l'intérêt profond de la
+              démocratie et de la France éternelle et ce, dans les " mois qui vont suivre, par tous
+              les moyens en leur pouvoir. " H. J.</p>
             <pb n="7"/>
             <note type="foliation">— 5 —</note>
           </div>
@@ -541,7 +549,8 @@
               ig-Août, avec les pièces suivantes : 1<hi rend="superscript">°</hi> Carnet de pension
               d'invalidité ou brevet d'allocation provisoire d'attente, ou brevet de pension
               définitive ; 2<hi rend="superscript">°</hi> Dernier coupon postal de paiement ou de
-              virement à un compte courant chèque postal, ou bancaire ; 3<hi rend="superscript">°</hi> Carte d'alimentation, carte d'électeur ; 4<hi rend="superscript">°</hi> La
+              virement à un compte courant chèque postal, ou bancaire ; 3<hi rend="superscript"
+                >°</hi> Carte d'alimentation, carte d'électeur ; 4<hi rend="superscript">°</hi> La
               carte de 1948, avec une photographie.</p>
           </div>
           <div type="section">
@@ -705,8 +714,8 @@
                 <item>$75 %$ sur tout le réseau de la Compagnie départementale des Autobus de
                   l'Hérault, gratuité pour le guide. Se munir de la carte à double barre
                   bleue.</item>
-                <item>$75 %$ pour le titulaire de la carte d'invalidité et $75 %$ pour son guide
-                  sur la Compagnie des Chemins de Fer départementaux.</item>
+                <item>$75 %$ pour le titulaire de la carte d'invalidité et $75 %$ pour son guide sur
+                  la Compagnie des Chemins de Fer départementaux.</item>
               </list>
               <p>Sur le réseau des Tramways électriques de Montpellier et des Autob̧us
                 départementaux :</p>

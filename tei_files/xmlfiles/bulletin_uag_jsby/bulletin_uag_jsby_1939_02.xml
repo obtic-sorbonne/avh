@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -67,7 +67,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -105,6 +110,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-02-16" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-02-11" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -271,41 +278,40 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
-                  <list>
-                    <item>Rapport moral.</item>
-                    <item>Rapport Financier.</item>
-                    <item>Pour l'extension du statut.</item>
-                    <item>La réception à l'Amériican Légion.</item>
-                    <item>Notre concert du 29 Janvier.</item>
-                    <item>L'Assemblée Générale de 1939.</item>
-                    <item>Nos Maisons de repos.</item>
-                    <item>Commission d'Etude pour les Maisons de repos.</item>
-                    <item>L'appareil à dessiner Leveau.</item>
-                    <item>Bibliothèque Braille.</item>
-                    <item>Le Livre Parle.</item>
-                    <item>Bibliographie : L'Etreinte de l'Ombre.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Entre nous.</item>
-                    <item>Cotisations 1939.</item>
-                    <item>Procès-verbal de la Réunion du Conseil dAdministration du 17 Décembre
-                      1938</item>
-                    <item>Assemblées annuelles de nos Sections.</item>
-                    <item>Avis divers.</item>
-                    <item>Listes de Donateurs.</item>
-                    <item>Questionnaire Maisons de Repos</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
+              <list>
+                <item>Rapport moral.</item>
+                <item>Rapport Financier.</item>
+                <item>Pour l'extension du statut.</item>
+                <item>La réception à l'Amériican Légion.</item>
+                <item>Notre concert du 29 Janvier.</item>
+                <item>L'Assemblée Générale de 1939.</item>
+                <item>Nos Maisons de repos.</item>
+                <item>Commission d'Etude pour les Maisons de repos.</item>
+                <item>L'appareil à dessiner Leveau.</item>
+                <item>Bibliothèque Braille.</item>
+                <item>Le Livre Parle.</item>
+                <item>Bibliographie : L'Etreinte de l'Ombre.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Entre nous.</item>
+                <item>Cotisations 1939.</item>
+                <item>Procès-verbal de la Réunion du Conseil dAdministration du 17 Décembre
+                  1938</item>
+                <item>Assemblées annuelles de nos Sections.</item>
+                <item>Avis divers.</item>
+                <item>Listes de Donateurs.</item>
+                <item>Questionnaire Maisons de Repos</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -812,7 +818,7 @@
                 <item>Caisse ..... 21.36420</item>
                 <item>Crédit Foncier Compte disponible ..... 255.48449</item>
                 <item>Crédit Foncier Compte capitaux. ..... 48.44585</item>
-                <item>Banque Nationale pour le Com- merce et l'Industrie ..... 113.74546</item>
+                <item>Banque Nationale pour le Commerce et l'Industrie ..... 113.74546</item>
                 <item>Compte de report ..... 1.312 .10113</item>
                 <item>Compte de chèques-postaux ..... 20.42339</item>
                 <item>Portefeuille ..... 12.855 .89910</item>
@@ -941,7 +947,8 @@
             <note type="foliation">— 20 —</note>
             <p>Les dates et heures des Commissions seront indiquées ultérieurement.</p>
             <p>Nos camarades désireux de soumettre des vœux à l'Assemblée Générale sont priés de
-              nous les adresser dès réception de ce Bulletin. Les vœux seront reçus jusqu'au 1<hi rend="superscript">er</hi> avril, afin que les rapporteurs puissent les étudier.</p>
+              nous les adresser dès réception de ce Bulletin. Les vœux seront reçus jusqu'au 1<hi
+                rend="superscript">er</hi> avril, afin que les rapporteurs puissent les étudier.</p>
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h17">Candidatures</head>
@@ -1131,15 +1138,15 @@
             <note type="foliation">— 26 —</note>
             <list>
               <item>65 FRANCE (Anatole). - Crainquebille ..... 2 -</item>
-              <item>*66 Le Crime de Sylvestre Bon- nard ..... 7 (sur 8) -</item>
+              <item>*66 Le Crime de Sylvestre Bonnard ..... 7 (sur 8) -</item>
               <item>70 Le Jongleur de Notre-Dame ..... 1 -</item>
-              <item>71 Les Sept Femmes de Barbe- Bleue ..... 1 -</item>
+              <item>71 Les Sept Femmes de Barbe-Bleue ..... 1 -</item>
               <item>*72 L'Orme du Mail ..... 6 -</item>
               <item>73 Le Livre de mon Ami ..... 6 -</item>
               <item>*74 Monsieur Bergeret à Paris ..... 6 -</item>
               <item>*237 Le Lys rouge ..... 10 -</item>
               <item>*238 Thaïs ..... 4 -</item>
-              <item>*352 La Rôtisserie de la Reine Pé- dauque ..... 7 -</item>
+              <item>*352 La Rôtisserie de la Reine Pédauque ..... 7 -</item>
               <item>361 Les Dieux ont soif ..... 8 -</item>
               <item>239 FRAPIE (Léon). - La Maternelle ..... 9 -</item>
               <item>*76 FROMENTIN. - Dominique ..... 7 -</item>
@@ -1303,13 +1310,15 @@
                   Légion d'Honneur et titulaire de la Médaille Militaire.</p>
                 <p>Notre camarade Rispal Jean, de Montferrand (Puy-de-Dôme), décédé le 5 décembre
                   1938, à l'âge de 43 ans.</p>
-                <p>Né le 14 juin 1895 à Liozargues (Puy-de-Dôme), soldat au 122<hi rend="superscript">°</hi> Régiment d'Infanterie, notre camarade fut blessé le 29
+                <p>Né le 14 juin 1895 à Liozargues (Puy-de-Dôme), soldat au 122<hi
+                    rend="superscript">°</hi> Régiment d'Infanterie, notre camarade fut blessé le 29
                   septembre 1915 à Perthes-les-Hurlus. Réformé à 100%, article 10 , pour cécité
                   complète, Officier de la Légion d'Honneur et titulaire de la Médaille Militaire,
                   il laisse une veuve et trois enfants.</p>
                 <p>Notre camarade Vuillemenot, de Besançon (Doubs), décédé le 8 janvier 1939, dans
                   sa 49<hi rend="superscript">e</hi> année.</p>
-                <p>Né le 20 février 1890, à Lavernay (Doubs), caporal au 206<hi rend="superscript">°</hi> Régiment d'Infanterie, notre camarade devint aveugle, le 16 juillet
+                <p>Né le 20 février 1890, à Lavernay (Doubs), caporal au 206<hi rend="superscript"
+                    >°</hi> Régiment d'Infanterie, notre camarade devint aveugle, le 16 juillet
                   1918. Réformé à 100%, article 10 , pour cécité, il était Chevalier de la Légion
                   d'Honneur et titulaire de la Médaille Militaire.</p>
                 <p>Du frère de notre camarade Nottin, de Francheville (Eure), décédé le 30 novembre
@@ -1423,7 +1432,8 @@
                 Olivier, Pagenel, Rousseau, Saillot.</p>
               <p>Excusé : M. Iweins. 1<hi rend="superscript">°</hi> Le procès-verbal du 15 octobre
                 est adopté à l'unanimité. 2<hi rend="superscript">°</hi> Les situations financières
-                de septembre et octobre sont adoptées également à l'unanimité. 3<hi rend="superscript">°</hi> Action en cours. Le Président fait un exposé complet de
+                de septembre et octobre sont adoptées également à l'unanimité. 3<hi
+                  rend="superscript">°</hi> Action en cours. Le Président fait un exposé complet de
                 toutes les démarches effectuées depuis la dernière réunion du Conseil.</p>
               <p>Il donne connaissance des différents procès-verbaux des réunions du Comité
                 d'Entente, relate les audiences que ce Comité a obtenues auprès du Ministre des
@@ -1625,7 +1635,8 @@
               <p>S'adresser directement à M. Petitdidier, 118, rue Marietton, Lyon (Rhône).</p>
               <p>Notre camarade Polette nous fait savoir que la Maison Walmya expédiera son vin
                 d'origine par caisse de 8 bouteilles, au prix de 15 francs, franco domicile.</p>
-              <p>S'adresser au camarade Polette, 42, rue de Dantzig, Paris (15 <hi rend="superscript">°</hi> ).</p>
+              <p>S'adresser au camarade Polette, 42, rue de Dantzig, Paris (15 <hi
+                  rend="superscript">°</hi> ).</p>
               <p>Le camarade Léger présente les nouveaux postes T.S.F. automatiques. Plus de
                 réglage, un bouton à pousser et le poste choisi est là. Essais au magasin, 86, rue
                 Claude-Bernard.</p>
@@ -1704,16 +1715,17 @@
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h46">Comité de Patronage</head>
-            <p><g rend="obele">†</g> M. Brieux, de l'Académie Française, Président honoraire; <g rend="obele">†</g> M. Barthou,
-              ancien Président du Conseil; M. le colonel Fabry, Député, ancien Ministre; <g rend="obele">†</g> M.
-              le général Balfourier ; M. Brisac, Préfet; M. J. Ridgely-Carter; M. Paul de Cassagnac,
-              ancien Député; M. Maurice Donnay, de l'Académie française; M. Duco,
-              Médecin-Inspecteur; M. Fribourg, Député ; Miss Alice Getty; M. Justin Godart, ancien
-              Ministre ; Miss Grace Harper; Miss Winifred Holt; Mme Léopold Kahn; M. Krug ; M.
-              Lugol, ancien Sénateur ; Mme la maréchale Maunoury; M. Samuel Milbank; M. Meyer,
-              Conseiller d'Etat; M. Henry Paté, Député; <g rend="obele">†</g> M<hi rend="superscript">e</hi>
-              Henri-Robert, de l'Académie française, ancien Bâtonnier de l'Ordre des Avocats; M. le
-              général Sainte-Claire-Deville; <g rend="obele">†</g> M. Vallery-Radot.</p>
+            <p><g rend="obele">†</g> M. Brieux, de l'Académie Française, Président honoraire; <g
+                rend="obele">†</g> M. Barthou, ancien Président du Conseil; M. le colonel Fabry,
+              Député, ancien Ministre; <g rend="obele">†</g> M. le général Balfourier ; M. Brisac,
+              Préfet; M. J. Ridgely-Carter; M. Paul de Cassagnac, ancien Député; M. Maurice Donnay,
+              de l'Académie française; M. Duco, Médecin-Inspecteur; M. Fribourg, Député ; Miss Alice
+              Getty; M. Justin Godart, ancien Ministre ; Miss Grace Harper; Miss Winifred Holt; Mme
+              Léopold Kahn; M. Krug ; M. Lugol, ancien Sénateur ; Mme la maréchale Maunoury; M.
+              Samuel Milbank; M. Meyer, Conseiller d'Etat; M. Henry Paté, Député; <g rend="obele"
+                >†</g> M<hi rend="superscript">e</hi> Henri-Robert, de l'Académie française, ancien
+              Bâtonnier de l'Ordre des Avocats; M. le général Sainte-Claire-Deville; <g rend="obele"
+                >†</g> M. Vallery-Radot.</p>
             <pb n="48"/>
           </div>
         </div>

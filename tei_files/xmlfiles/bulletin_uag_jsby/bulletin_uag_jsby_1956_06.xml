@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -67,7 +67,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -106,6 +111,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-28" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-26" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -342,29 +349,29 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
-                  <list>
-                    <item>Nos pensions.</item>
-                    <item>Le collectif.</item>
-                    <item>Nos activités internationales.</item>
-                    <item>Avis aux brossiers de la région parisienne.</item>
-                    <item>Le 40e anniversaire des batailles de la Somme.</item>
-                    <item>Saison des vacances.</item>
-                    <item>A Boulleville.</item>
-                    <item>Bibliothèque.</item>
-                    <item>Dans nos sections.</item>
-                    <item>Procès-verbaux des Conseils des 19 et 21 avril et de l'Assemblée générale
-                      du 21 avril 1956.</item>
-                    <item>Pour tenir l'annuaire à jour.</item>
-                    <item>Naissances. Mariages. Décès.</item>
-                    <item>Cotisations.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
+              <list>
+                <item>Nos pensions.</item>
+                <item>Le collectif.</item>
+                <item>Nos activités internationales.</item>
+                <item>Avis aux brossiers de la région parisienne.</item>
+                <item>Le 40e anniversaire des batailles de la Somme.</item>
+                <item>Saison des vacances.</item>
+                <item>A Boulleville.</item>
+                <item>Bibliothèque.</item>
+                <item>Dans nos sections.</item>
+                <item>Procès-verbaux des Conseils des 19 et 21 avril et de l'Assemblée générale du
+                  21 avril 1956.</item>
+                <item>Pour tenir l'annuaire à jour.</item>
+                <item>Naissances. Mariages. Décès.</item>
+                <item>Cotisations.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -524,7 +531,8 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h10">LE LIVRE PARLE</head>
             <p>Exceptionnellement, pour cause de réorganisation, le service des PRETS et des
-              EXPEDITIONS sera fermé du 1<hi rend="superscript">er</hi> JUILLET au 1<hi rend="superscript">er</hi> AOUT.</p>
+              EXPEDITIONS sera fermé du 1<hi rend="superscript">er</hi> JUILLET au 1<hi
+                rend="superscript">er</hi> AOUT.</p>
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h11">A BOULLEVILLE</head>
@@ -622,8 +630,8 @@
                 d'une colonie de vacances pour enfants, sont émis à l'unanimité.</p>
               <p>Le Comité sortant est réélu à l'unanimité, à savoir : Président: G. Freidinger, de
                 Metz; deux Vice-Présidents: A. Backert, d'Ergersheim et L. Zimmermann, de Mulhouse;
-                Secrétaire: Arthur Muller, de Colmar; Trésorier: Paul  Backert, de
-                Strasbourg; Adjoint : Fr. Ullrich, de Schiltigheim.</p>
+                Secrétaire: Arthur Muller, de Colmar; Trésorier: Paul Backert, de Strasbourg;
+                Adjoint : Fr. Ullrich, de Schiltigheim.</p>
               <p>Aux questions diverses, des discussions animées et étendues s'engagent, concernant
                 l'application pratique des décrets sur la défiguration et la surpension,
                 l'attribution des prothèses en plastique et des cannes blanches, des difficultés
@@ -690,25 +698,28 @@
               l'effet de : «Consentir formellement à ce que les inscriptions prises au profit de
               l'Union des Aveugles de Guerre au Bureau des Hypothèques de Lorient, contre M.
               Alexandre-Louis-Marie Frapsauce, pensionné de guerre et Mme Jeanne-Louise-Marie Le
-              Flohic, son épouse, demeurant ensemble à Lorient, rue du Vieux-Carmel,
-              n<hi rend="superscript">°</hi> 26, savoir : «a) Le 19 décembre 1946, volume 260, n<hi rend="superscript">°</hi>115, pour sûreté de la somme de 20.000 francs, en
+              Flohic, son épouse, demeurant ensemble à Lorient, rue du Vieux-Carmel, n<hi
+                rend="superscript">°</hi> 26, savoir : «a) Le 19 décembre 1946, volume 260, n<hi
+                rend="superscript">°</hi>115, pour sûreté de la somme de 20.000 francs, en
               principal, et de tous intérêts, frais et accessoires, en vertu d'un acte de
-              reconnaissance de dette reçu par M<hi rend="superscript">e</hi> Moysan, notaire
-              à Lorient, le 15 novembre 1946 ; b) Le 27 janvier 1954, volume 330, n <hi rend="superscript">°</hi> 97, pour sûreté de la somme de 240.000 francs en
+              reconnaissance de dette reçu par M<hi rend="superscript">e</hi> Moysan, notaire à
+              Lorient, le 15 novembre 1946 ; b) Le 27 janvier 1954, volume 330, n <hi
+                rend="superscript">°</hi> 97, pour sûreté de la somme de 240.000 francs en
               principal, et de tous intérêts, frais et accessoires, en vertu d'un autre acte de
               reconnaissance de dette reçu par le même notaire, le 16 janvier 1954. «Soient primées
               par une autre inscription prise au profit du Sous-Comptoir des Entrepreneurs, société
               anonyme ayant son siège à Paris, 6, rue Volney, et du Crédit Foncier de France,
               société anonyme, ayant son siège à Paris, 19, rue des Capucines, contre M. et Mme
-              Frapsauce susnommés, au même bureau d'hypothèques, le 29 février 1956, volume 281, n<hi rend="superscript">°</hi>25, pour sûreté d'une somme principale de 1.075
-              .000 francs, formant le montant du crédit en compte courant ouvert par le
-              Sous-Comptoir des Entrepreneurs et le Crédit Foncier de France, au terme d'un acte
-              reçu par M<hi rend="superscript">e</hi> Moysan, notaire susnommé, le 16 février
-              1956, et pour tous intérêts, frais et autres accessoires, sur un immeuble situé à
-              Lorient, 26, rue du Vieux-Carmel; « Acceptant que dans tous ordres et distributions
-              ayant pour objet le prix des immeubles hypothéqués, le Sous-Comptoir et le Crédit
-              Foncier de France, soient colloqués avant l'Union des Aveugles de Guerre, et par
-              préférence, pour le montant total de sa créance ; <pb n="13"/>
+              Frapsauce susnommés, au même bureau d'hypothèques, le 29 février 1956, volume 281,
+                n<hi rend="superscript">°</hi>25, pour sûreté d'une somme principale de 1.075 .000
+              francs, formant le montant du crédit en compte courant ouvert par le Sous-Comptoir des
+              Entrepreneurs et le Crédit Foncier de France, au terme d'un acte reçu par M<hi
+                rend="superscript">e</hi> Moysan, notaire susnommé, le 16 février 1956, et pour tous
+              intérêts, frais et autres accessoires, sur un immeuble situé à Lorient, 26, rue du
+              Vieux-Carmel; « Acceptant que dans tous ordres et distributions ayant pour objet le
+              prix des immeubles hypothéqués, le Sous-Comptoir et le Crédit Foncier de France,
+              soient colloqués avant l'Union des Aveugles de Guerre, et par préférence, pour le
+              montant total de sa créance ; <pb n="13"/>
               <note type="foliation">— 13 —</note> «Déclarer que l'Union des Aveugles de Guerre n'a
               consenti jusqu'à ce jour aucune mainlevée totale ou partielle des inscriptions
               précitées, qu'elle est toujours seule propriétaire et pour la totalité des créances
@@ -731,9 +742,10 @@
             <p>Fauvel fait remarquer qu'il est surtout question de la possibilité de la cuisine,
               équipée pour 100 personnes, alors qu'on doit en recevoir 250 .</p>
             <p>Le Conseil serait désireux, bien entendu, d'inviter plusieurs personnes au banquet de
-              l'Assemblée, mais il faut avant tout réserver de la place aux camarades de province ; aussi, après discussion, il est décidé d'organiser un banquet le 8 mai où le
-              Comité d'Action serait invité. Ce sera plus spécialement une réunion de la région
-              parisienne qui n'a pas de section propre.</p>
+              l'Assemblée, mais il faut avant tout réserver de la place aux camarades de province ;
+              aussi, après discussion, il est décidé d'organiser un banquet le 8 mai où le Comité
+              d'Action serait invité. Ce sera plus spécialement une réunion de la région parisienne
+              qui n'a pas de section propre.</p>
             <p>A propos des pensions, Izaac fait un résumé de la situation, déplorant la maladie du
               Ministre des Pensions et la possibilité du départ de son Directeur de Cabinet M. Le
               Coutaller.</p>
@@ -781,7 +793,8 @@
             <p><hi rend="bold">PRETS.</hi> — Le Conseil ayant demandé au Bureau une étude tendant à
               améliorer le taux des prêts maison, Guillam annonce les chiffres suivants :</p>
             <p>150.000 fr., sur simple reconnaissance de dette ;</p>
-            <p>500.000 fr., jusqu'à 40 ans, pour les camarades ayant au moins deux enfants ; <pb n="15"/>
+            <p>500.000 fr., jusqu'à 40 ans, pour les camarades ayant au moins deux enfants ; <pb
+                n="15"/>
               <note type="foliation">— 15 —</note> 400.000 fr., jusqu'à 40 ans, pour les camarades
               sans enfants ou célibataires ; 300.000 fr., jusqu'à 60 ans ; 250.000 fr., entre 60 et
               70 ans.</p>
@@ -1517,7 +1530,8 @@
                 représenter dans ces Offices.</p>
               <p>Aubert, président de la Section Rhône-Ain-Loire, est remplacé par Figon, qui
                 apporte des nouvelles de la Section.</p>
-              <p>La Commission a ensuite le plaisir de retrouver Philippe, Saône- <pb n="37" break="no"/>
+              <p>La Commission a ensuite le plaisir de retrouver Philippe, Saône- <pb n="37"
+                  break="no"/>
                 <note type="foliation">— 7 —</note> et-Loire, rétabli d'une sérieuse maladie.
                 Celui-ci remercie les camarades des nombreuses marques de sympathie qu'il a reçues
                 et annonce qu'il reprendra son activité en faisant une réunion au mois de juin.</p>
@@ -2541,13 +2555,14 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h64">LISTE DES MEMBRES DU COMITÉ
               D'ACTION</head>
-            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M <hi rend="superscript">°</hi> MASSON. Vice-Présidentes : Mmes CONTAMIN et DU BOS.
+            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M <hi
+                rend="superscript">°</hi> MASSON. Vice-Présidentes : Mmes CONTAMIN et DU BOS.
               Secrétaire : M. COLLIER. Vice-Présidente honoraire : Mlle ARBEL. Trésorier honoraire :
               M. MAYER.</p>
             <p>MEMBRES</p>
-            <p>Mlle BOUILLON, Mme BRISSET, M' BRULLIARD, MM. DE CHAUMONT-QUITRY, CHEPFER, CLAVERIE,
+            <p>Mlle BOUILLON, Mme BRISSET, Me BRULLIARD, MM. DE CHAUMONT-QUITRY, CHEPFER, CLAVERIE,
               Mme COLLIER, D<hi rend="superscript">r</hi> COUTELA, Mme' DIAN, M. GUICHARD, Mlle
-              JALAGUIER, Mme LACOURTE, Mlle LEDOUX, D' RICORD, Mmes ROUX, TALBOT, MM. CARRUT,
+              JALAGUIER, Mme LACOURTE, Mlle LEDOUX, Dr RICORD, Mmes ROUX, TALBOT, MM. CARRUT,
               délégué au Brésil, DUBERNARD, délégué au Mexique, le Président de l'Association des
               Anciens Combattants Français en Argentine.</p>
           </div>

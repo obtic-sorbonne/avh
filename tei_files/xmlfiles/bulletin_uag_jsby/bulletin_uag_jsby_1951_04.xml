@@ -1,0 +1,933 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bulletin mensuel de l'Union des aveugles de guerre et Journal des soldats blessés aux
+          yeux - 31ème année 1951, n°45</title>
+        <author>L'UNION des AVEUGLES DE GUERRE</author>
+        <respStmt>
+          <resp>Numérisation par</resp>
+          <name>L'Atelier de la Villette</name>
+        </respStmt>
+        <respStmt>
+          <resp>Transcription par</resp>
+          <name>AVH</name>
+        </respStmt>
+        <respStmt>
+          <resp>Encodage par</resp>
+          <name>ObTIC</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>Association Valentin Haüy, Sorbonne Université et CNRS</authority>
+      </publicationStmt>
+      <seriesStmt>
+        <title type="main">Bulletin de l'Union des aveugles de guerre et Journal des soldats blessés
+          aux yeux (1919-1957)</title>
+        <title type="genre">Journal</title>
+        <title type="topic">Mutilés de guerre</title>
+        <title type="topic">Législation et Droits</title>
+        <title type="topic">Éducation et Culture</title>
+        <title type="topic">Vie associative</title>
+        <title type="topic">Assistance et Solidarité</title>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <country>France</country>
+            <settlement>Paris</settlement>
+            <institution>Association Valentin Haüy</institution>
+            <repository>Bibliothèque patrimoniale</repository>
+            <collection>Fonds "Aveugles de guerre"</collection>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Cet encodage est réalisé dans le cadre du Projet d'édition numérique, inclusive et
+          critique des collections de la Bibliothèque patrimoniale Valentin Haüy (Association
+          Valentin Haüy, Sorbonne Université, CNRS).</p>
+        <p>Métadonnées combinées: IA (Gemini) + SharePoint (Catalogue)</p>
+      </projectDesc>
+      <editorialDecl>
+        <hyphenation eol="none">
+          <p>Les tirets de fin de ligne n'ont pas été conservés et les mots ont été remis dans une
+            version de lecture</p>
+        </hyphenation>
+        <quotation>
+          <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
+        </quotation>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <textClass>
+        <keywords>
+          <term ref="#blesses-de-guerre">Blessés de guerre</term>
+          <term ref="#pensions-et-allocations">Pensions et Allocations</term>
+          <term ref="#livres-et-braille">Livres et Braille</term>
+          <term ref="#assemblees-et-statuts">Assemblées et Statuts</term>
+          <term ref="#secours-et-mutuelles">Secours et Mutuelles</term>
+          <term ref="#associations-et-groupements">Associations et Groupements</term>
+        </keywords>
+        <classCode scheme="DDC">362.41</classCode>
+      </textClass>
+      <langUsage>
+        <language ident="fr"/>
+      </langUsage>
+      <creation>
+        <date when="1951-04-01">01/04/1951</date>
+      </creation>
+      <abstract>
+        <p>Ce bulletin d'avril 1951 réaffirme l'exigence d'une stricte parité entre l'indice des
+          pensions d'invalidité de guerre et les grilles indiciaires de la fonction publique. Il
+          apporte des clarifications juridiques sur l'exonération des droits de succession
+          applicables aux arrérages de pension non consommés. Le numéro présente l'importation de
+          lecteurs de disques microsillons américains destinés à moderniser le livre sonore. Il
+          traite également des modifications statutaires en vue de l'Assemblée Générale et publie le
+          relevé des souscriptions et démarches administratives d'entraide.</p>
+      </abstract>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-14" who="#fchiffol">Ajout de nouvelles métadonnées (abstract, topic,
+        keywords)</change>
+      <change when="2026-11-20" who="#fchiffol">Corrections structurelles et génération de la table
+        des matières</change>
+      <change when="2026-11-19" who="#fchiffol">Conversion du texte en XML-TEI</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="toc">
+        <head>TABLE DES MATIÈRES</head>
+        <list>
+          <item>
+            <ref target="#h3">NOS PENSIONS</ref>
+          </item>
+          <item>
+            <ref target="#h4">M. DELAHOCHE DIRECTEUR DE L'OFFICE NATIONAL, NOUS QUITTE</ref>
+          </item>
+          <item>
+            <ref target="#h5">INFORMATIONS</ref>
+            <list>
+              <item>
+                <ref target="#h6">ASSEMBLEE GENERALE 1951</ref>
+              </item>
+              <item>
+                <ref target="#h7">LA SECURITE SOCIALE</ref>
+                <list>
+                  <item>
+                    <ref target="#h8">DECRET N° 51-318 DU 28 FEVRIER 1951 portant réglementation
+                      d'administration publique pour l'application de la loi n° 50-879 du 29 juillet
+                      1950 étendant le bénéfice de la Sécurité sociale aux grands invalides de
+                      guerre, aux veuves de guerre, aux veuves des grands invalides de guerre et aux
+                      orphelins de guerre.</ref>
+                  </item>
+                </list>
+              </item>
+              <item>
+                <ref target="#h9">EXONERATION D'IMPOTS DE SUCCESSION DUS SUR LES PENSIONS AU MOMENT
+                  DU DECES</ref>
+                <list>
+                  <item>
+                    <ref target="#h10">Extrait du « Journal Officiel » du 28 Février 1951.</ref>
+                  </item>
+                  <item>
+                    <ref target="#h11">Commentaire publié dans le Bulletin de l'Administration de
+                      l'Enregistrement du 16 mars 1951, sous le n° 5633.</ref>
+                  </item>
+                </list>
+              </item>
+              <item>
+                <ref target="#h12">DISTINCTIONS</ref>
+              </item>
+            </list>
+          </item>
+          <item>
+            <ref target="#h13">« LES LECTURES PAR LE DISQUE »</ref>
+            <list>
+              <item>
+                <ref target="#h14">TOURNE-DISQUES AMERICAINS</ref>
+              </item>
+            </list>
+          </item>
+          <item>
+            <ref target="#h15">DANS NOS SECTIONS</ref>
+            <list>
+              <item>
+                <ref target="#h16">LA CONTRIBUTION DE NOS SECTIONS</ref>
+              </item>
+              <item>
+                <ref target="#h17">SECTION DES ALPES-MARITIMES REUNION ANNUELLE DU 18 MARS
+                  1951</ref>
+              </item>
+              <item>
+                <ref target="#h18">SECTION DEPARTEMENTALE DE L'AVEYRON REUNION DU 30 MARS 1951</ref>
+              </item>
+              <item>
+                <ref target="#h19">SECTION REGIONALE DU MAINE REUNION ANNUELLE DU 10 MARS 1951</ref>
+              </item>
+              <item>
+                <ref target="#h20">SECTION DEPARTEMENTALE DU TARN REUNION ANNUELLE</ref>
+              </item>
+            </list>
+          </item>
+          <item>
+            <ref target="#h21">NAISSANCES</ref>
+          </item>
+          <item>
+            <ref target="#h22">MARIAGES</ref>
+          </item>
+          <item>
+            <ref target="#h23">DECES</ref>
+          </item>
+          <item>
+            <ref target="#h24">PETITS AVIS</ref>
+          </item>
+          <item>
+            <ref target="#h25">COTISATIONS ORDINAIRES Reçues du 6-3-51 au 3-4-51</ref>
+          </item>
+          <item>
+            <ref target="#h26">COTISATIONS VOLONTAIRES Reçues du 6-3-51 au 3-4-51</ref>
+          </item>
+          <item>
+            <ref target="#h27">COTISATIONS CAISSE PREVOYANCE Reçues du 6-3-51 au 3-4-51</ref>
+          </item>
+          <item>
+            <ref target="#h28">COTISATIONS VOLONTAIRES BIBLIOTHEQUE Reçues du 6-3-51 au 3-4-51</ref>
+          </item>
+          <item>
+            <ref target="#h29">COTISATIONS VOLONTAIRES DISCOTHEQUE Reçues du 6-3-51 au 3-4-51</ref>
+          </item>
+        </list>
+      </div>
+      <div type="text">
+        <div type="main">
+          <pb n="1"/>
+          <div type="section">
+            <fw type="header">31e Année. — N° 45</fw>
+            <fw type="header">
+              <hi rend="underline">AVRIL 1951</hi>
+              <lb/>
+              <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
+            </fw>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Nos pensions.</item>
+                <item>M. Delahoche, Directeur de l'Office National, nous quitte.</item>
+                <item>Assemblée générale 1951.</item>
+                <item>La Sécurité sociale.</item>
+                <item>Impôts de successions.</item>
+                <item>Distinctions.</item>
+                <item>Les lectures par le disque.</item>
+                <item>Dans nos sections.</item>
+                <item>Naissances. Mariages. Décès.</item>
+                <item>Petits avis.</item>
+                <item>Cotisations.</item>
+              </list>
+            </div>
+            <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49,
+              RUE BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 —
+              Chèque postal 160-31</fw>
+          </div>
+          <pb n="2"/>
+          <div type="section">
+            <fw type="header">31e Année. — N° 45 AVRIL 1951</fw>
+            <fw type="header">BULLETIN MENSUEL DE L'UNION DES AVEUGLES DE GUERRE</fw>
+            <head type="section" rend="align(center)" xml:id="h3">NOS PENSIONS</head>
+            <p>Le 20 mars dernier, à 17 h. 30, M. Jacquinot reçut le Comité d'Entente.</p>
+            <p>Etaient présents : Amblard, Delporte, Duroueix, Gauriault, Nouveau, Régnier,
+              Robin.</p>
+            <p>La délégation avait pour but essentiel de demander à M. le Ministre d'avancer au mois
+              de juillet la date fixée au 24 décembre 1951, en vue de nous accorder une augmentation
+              de 12 % pour parfaire la parité qui doit exister entre les pensions de mutilés et les
+              traitements des fonctionnaires.</p>
+            <p>Il a été exposé, en effet, que la nécessité se faisait de plus en plus sentir
+              d'obtenir le même niveau de pourcentage entre ces différentes catégories, afin que,
+              éventuellement, le rapport constant puisse être appliqué d'une façon rationnelle. M.
+              Jacquinot n'a pas voulu faire de promesses formelles, mais il a donné des espoirs au
+              Comité d'Entente, en promettant de soumettre nos desiderata au Gouvernement et de les
+              soutenir énergiquement.</p>
+            <p>Il serait, en effet, indispensable que la parité fût acquise au cours de cette année
+              afin que, par la suite, nos pensions puissent suivre d'une façon régulière le sort des
+              traitements des fonctionnaires.</p>
+            <p>La délégation a rapporté de cette entrevue une impression favorable, sachant que M.
+              Jacquinot ferait tout son possible pour nous faire donner satisfaction. Elle a
+              remercié le Ministre de bien vouloir s'occuper activement de cette question
+              indispensable pour tous les grands mutilés.</p>
+            <p>Nous avions en effet conservé une bonne impression de l'en- <pb n="3" break="no"/>
+              <note type="foliation">— 3 —</note> trevue que nous avions eue avec M. Jacquinot le 20
+              mars dernier, et, au cours d'une conversation privée avec lui, il nous confirmait
+              officieusement les bonnes dispositions du Gouvernement.</p>
+            <p>Or, par un communiqué émis à la radio récemment, il a été dit que notre Ministre
+              avait obtenu qu'au 1<hi rend="superscript">er</hi> juillet prochain, 13,25 % nous
+              serait accordé sur nos pensions et 13,25 % également en décembre prochain. Ceci
+              achèverait l'œuvre entreprise par le Comité d'Entente qui tendait à atteindre la
+              fameuse parité dont il a été question si souvent. Nous voulons croire que le
+              Gouvernement ne pourra plus manquer à sa promesse et réparera l'injustice qui existe
+              entre diverses catégories de créanciers de l'Etat, dont nous sommes, paraît-il, les
+              privilégiés. De cette façon, nous pourrons profiter du rapport constant qui a été
+              confirmé par la dernière loi régissant l'augmentation de nos pensions et, de ce fait,
+              être dispensé des démarches et manifestations qui étaient pénibles pour tous. Nous
+              pourrons alors nous consacrer aux autres questions qui nous tiennent à cœur et faire
+              apporter à certains défavorisés la juste réparation à laquelle ils ont droit.</p>
+            <p>H. A.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h4">M. DELAHOCHE DIRECTEUR DE L'OFFICE
+              NATIONAL, NOUS QUITTE</head>
+            <p>La nouvelle du départ de M. Delahoche, Directeur de l'Office National des Combattants
+              et Mutilés, nous avait été annoncée depuis quelque temps.</p>
+            <p>Nous avons appris officiellement qu'il cesse ses fonctions à la date du 31 mars
+              1951.</p>
+            <p>Tous les mutilés, anciens combattants regretteront de voir partir de ce grand
+              organisme un animateur aussi compétent que M. Delahoche, qui s'est toujours montré un
+              de nos amis.</p>
+            <p>Après la libération d'un pays bouleversé, Jacques Delahoche a été nommé Directeur de
+              l'Office National des Anciens Combattants et Victimes de la Guerre et, depuis cette
+              époque, il s'est consacré, avec cette grande compréhension des choses et des hommes, à
+              améliorer le sort des Anciens Combattants et Victimes de la Guerre.</p>
+            <p>En ce qui nous concerne, nous avons toujours trouvé auprès de lui l'accueil le plus
+              amical et l'appui le plus bienveillant qui ne se sont pas manifestés que par des
+              paroles. Les questions de rééducation, notamment, retenaient son attention, et il a
+              donné des ordres pour que nos jeunes camarades puissent recevoir l'aide à laquelle ils
+              ont droit.</p>
+            <p>C'est avec plaisir et aussi avec mélancolie que nous nous sommes <pb n="4"/>
+              <note type="foliation">— 4 —</note> joints aux représentants des associations, qui se
+              sont réunis, le 29 mars, sous la présidence de M. Jacquinot, à l'appel de notre ami
+              Engrand, Président de l'U.F.A.C., en une soirée d'adieu, pour exprimer à M. Delahoche
+              les sentiments de reconnaissance qui lui sont dus.</p>
+            <p>Nous sommes cependant certains qu'il ne nous abandonne pas complètement et, espérant
+              le revoir souvent, nous lui disons nos sentiments d'amicale gratitude.</p>
+            <p>H. A.</p>
+          </div>
+          <div type="section">8 <head type="section" rend="align(center)" xml:id="h5"
+              >INFORMATIONS</head>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h6">ASSEMBLEE GENERALE
+                1951</head>
+              <p>Nos camarades ont certainement tous reçu notre lettre-circulaire donnant toutes
+                informations au sujet de notre prochaine assemblée générale.</p>
+              <p>Nous croyons bon, cependant, de rappeler les horaires : <list>
+                  <item><hi rend="italic">Jeudi 19 avril.</hi> — 9 h. 30 ; Conseil d'Administration.
+                    — 16 h. ; Conférence de M. Pierre Chanlaine. — 18 h. ; Cérémonie de la
+                    Flamme.</item>
+                  <item><hi rend="italic">Vendredi 20 avril.</hi> — Commissions préparatoires, toute
+                    la journée.</item>
+                  <item><hi rend="italic">Samedi 21 avril.</hi> — 9 h. 30 ; Commissions
+                    préparatoires.</item>
+                  <item><hi rend="italic">Samedi 21 avril.</hi> — 14 h. 30 ; Assemblée générale
+                    plénière.</item>
+                  <item><hi rend="italic">Dimanche 22 avril.</hi> — Déjeuner suivi d'une
+                    sauterie.</item>
+                </list></p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h7">LA SECURITE SOCIALE</head>
+              <p>Nous avons enfin le plaisir de faire connaître à nos camarades que le Décret
+                portant règlement d'Administration publique pour l'application de la Loi du 29
+                juillet 1950 accordant le bénéfice de la Sécurité sociale aux grands invalides de
+                guerre, aux veuves de guerre, aux veuves de grands invalides de guerre a été publié
+                le 28 février.</p>
+              <p>Nous en donnons ci-après les articles les plus intéressants en faisant les quelques
+                remarques qui s'imposent.</p>
+              <p>Tout d'abord, nous regrettons que les victimes civiles ne soient pas comprises dans
+                le bénéfice de cette loi, ce qui a déjà fait l'objet de réclamations de notre part
+                et nécessitera des démarches ultérieures.</p>
+              <p>Cependant, nous devons reconnaître que les dispositions qui viennent d'être prises
+                représentent pour nous une amélioration certaine de notre situation, puisqu'elles
+                comprennent le remboursement des frais de longue maladie et de maternité. Il est à
+                noter que les aveugles de guerre auront droit pour eux-mêmes au remboursement
+                intégral, sans l'abattement qui est de rigueur dans les règlements de la Sécurité
+                sociale.</p>
+              <p>La cotisation a été fixée à un taux égal à celui demandé aux pension- <pb n="5"
+                  break="no"/>
+                <note type="foliation">— 5 —</note>nés retraités qui est actuellement de 0,75 %. Il
+                s'applique sur l'ensemble de la pension et allocations, ce qui représenterait une
+                cotisation assez forte, mais il est limité par un plafond fixé par la législation
+                sur la Sécurité sociale qui est en ce moment de 27.000 fr. par mois, soit 324.000
+                fr. par an. La cotisation sera d'environ 2.430 fr. annuellement. Elle sera décomptée
+                sur notre pension, c'est-à-dire retenue sans que nous ayons à apporter de versements
+                à la caisse. (Article 8, ticket modérateur). Nous rappelons encore que nous
+                bénéficions de la Sécurité sociale depuis le 1<hi rend="superscript">er</hi>
+                novembre 1950.</p>
+              <p>D'après les renseignements que nous avons demandés, pour être affiliés à une caisse
+                primaire, il faut d'abord que nos camarades fassent une demande à l'Office
+                Départemental des Anciens Combattants de leur région qui devra leur envoyer une
+                formule à remplir. Ils devront l'adresser à l'Office Départemental qui leur
+                retournera à nouveau avec avis. Munis de cette formule, nos camarades auront à se
+                faire inscrire à une caisse qui leur donnera un numéro d'immatriculation. Certains
+                camarades retraités qui sont déjà assurés, comme les militaires de carrière, devront
+                également demander leur affiliation pour profiter des avantages supplémentaires
+                réservés par les nouvelles dispositions (article 6).</p>
+              <p>Il est certain que toutes ces formalités exigeront un certain délai, mais peu à
+                peu, nous pourrons bénéficier des prestations qui étaient réservées aux autres
+                citoyens, réparant ainsi une lacune importante qui nous était fort
+                préjudiciable.</p>
+              <p>H. A.</p>
+
+              <div type="subsubsection">
+                <head type="subsubsection" rend="align(center)" xml:id="h8">DECRET N° 51-318 DU 28
+                  FEVRIER 1951 portant réglementation d'administration publique pour l'application
+                  de la loi n° 50-879 du 29 juillet 1950 étendant le bénéfice de la Sécurité sociale
+                  aux grands invalides de guerre, aux veuves de guerre, aux veuves des grands
+                  invalides de guerre et aux orphelins de guerre.</head>
+                <p>Article premier. — Sont affiliées aux assurances sociales, en vertu des
+                  dispositions de l'article 2 de la loi du 29 juillet 1950 susvisée, les personnes
+                  énumérées ci-dessous :</p>
+                <p>1° Les invalides titulaires d'une pension du code des pensions militaires
+                  d'invalidité basée sur un taux d'invalidité d'au moins 85 % quelle que soit
+                  l'origine de l'infirmité ;</p>
+                <p>2° Les veuves non remariées titulaires d'une pension du code des pensions
+                  militaires d'invalidité chaque fois que le décès du mari est imputable à un
+                  service accompli au cours d'une guerre ou au cours d'une expédition déclarée
+                  campagne de guerre par l'autorité compétente ;</p>
+                <p>3° Les veuves non remariées titulaires d'une pension du code des pensions
+                  militaires d'invalidité dont le mari était lui-même titulaire d'une pension
+                  militaire basée sur un taux d'invalidité d'au moins 85 % pour des infirmités
+                  imputables à un service accompli au cours d'une guerre ou au cours d'une
+                  expédition déclarée campagne de guerre par l'autorité compétente ;</p>
+                <p>4° Les enfants légitimes, adoptifs, naturels reconnus, ayant droit au bénéfice
+                  des dispositions du code des pensions militaires d'invalidité, <pb n="6"/>
+                  <note type="foliation">— 6 —</note> chaque fois que le décès du père est survenu
+                  dans l'une des conditions prévues aux 2° et 3° ci-dessus.</p>
+                <p>Art. 2. — § 1<hi rend="superscript">er</hi>. — L'affiliation aux assurances
+                  sociales des bénéficiaires de la loi du 29 juillet 1950 intervient soit à la
+                  requête des intéressés, soit d'office par la caisse primaire de sécurité sociale
+                  de la résidence ou pour ses ressortissants par la caisse nationale militaire de
+                  sécurité sociale, soit à la diligence de l'office départemental des anciens
+                  combattants. La demande d'affiliation est établie suivant le modèle fixé par
+                  décision conjointe des ministres du travail et de la sécurité sociale et des
+                  anciens combattants. Cette demande est adressée à l'office départemental des
+                  anciens combattants dans la circonscription duquel se trouve la résidence de
+                  l'intéressé. L'office la renvoie à celui-ci après visa de l'administration
+                  compétente.</p>
+                <p>La caisse primaire de sécurité sociale, ou pour ses ressortissants la caisse
+                  nationale militaire de sécurité sociale, procède à l'immatriculation de
+                  l'intéressé.</p>
+                <p>Art. 3. — Les caisses de sécurité sociale remettent aux intéressés une carte
+                  d'immatriculation. Elles notifient l'immatriculation au comptable supérieur du
+                  Trésor, assignataire de la pension des intéressés. Ledit comptable supérieur
+                  accuse réception à la caisse de cette notification.</p>
+                <p>Art. 4. — Les bénéficiaires de la loi du 29 juillet 1950 énumérés à l'article
+                    1<hi rend="superscript">er</hi> du présent décret qui exercent une activité
+                  professionnelle salariée ou assimilée, sont assujettis au régime de sécurité
+                  sociale dont relève cette activité et n'ont pas à être affiliés au titre de la loi
+                  du 29 juillet 1950.</p>
+                <p>Art. 5. — Dans le cas où une personne visée à l'article 1<hi rend="superscript"
+                    >er</hi> du présent décret a déjà la qualité d'ayant droit d'assuré au sens de
+                  l'article 23 de l'ordonnance du 19 octobre 1945, elle doit être également affiliée
+                  aux assurances sociales, conformément aux dispositions de la loi du 29 juillet
+                  1950. Les prestations en nature des assurances maladie, longue maladie et
+                  maternité lui sont servies à ce titre.</p>
+                <p>Art. 6. — Les personnes visées à l'article 1<hi rend="superscript">er</hi> du
+                  présent décret, titulaires d'une pension ou retraite comportant leur
+                  assujettissement aux assurances sociales sont en outre affiliées aux assurances
+                  sociales conformément à la loi du 29 juillet 1950, avec toutes les obligations qui
+                  résultent de leur double qualité.</p>
+                <p>Les prestations de l'assurance maladie auxquelles peuvent éventuellement
+                  prétendre les intéressés leur sont servies au titre du régime dont ils relèvent en
+                  qualité de pensionnés ou retraités et les prestations des assurances maternité et
+                  longue maladie leur sont allouées au titre de la loi du 29 juillet 1950.</p>
+                <p>Art. 8. — Les personnes visées à l'article 1<hi rend="superscript">er</hi>, 1°,
+                  du présent décret, qui bénéficient des prestations en nature énumérées à l'article
+                  4 de la loi du 29 juillet 1950, sont dispensées, pour elles personnellement, du
+                  pourcentage de participation aux frais médicaux et pharmaceutiques ou autres mis à
+                  la charge des assurés sociaux.</p>
+                <p>Art. 9. — La cotisation prévue à l'article 5 de la loi du 29 juillet 1950 est
+                  assise sur le montant de la pension allouée au titre du code des pensions
+                  militaires d'invalidité et de ses accessoires, à l'exception des prestations
+                  familiales et de l'indemnité de soins prévue à l'article 41 dudit code, dans la
+                  limite du plafond fixé par la législation de la sécurité sociale. Le taux de la
+                  cotisation est provisoirement celui qui est fixé pour les pensionnés retraités et
+                  les veuves de fonctionnaires. Ce taux peut être <pb n="7"/>
+                  <note type="foliation">— 7 —</note> réduit par décret pris sur le rapport du
+                  ministre des anciens combattants, du ministre des finances, du ministre du budget
+                  et du ministre du travail et de la sécurité sociale, notamment pour tenir compte
+                  des doubles affiliations comportant le paiement de cotisations pour la couverture
+                  d'une partie des risques.</p>
+                <p>Art. 10. — La cotisation visée à l'article précédent est due à compter de la date
+                  d'effet de l'immatriculation ; elle est précomptée sur les arrérages des pensions
+                  servies aux intéressés qui sont payés pour le net.</p>
+                <p>Art. 13. — Le bénéficiaire de la loi du 29 juillet 1950 qui perd cette qualité du
+                  fait qu'il exerce une activité professionnelle l'assujettissant à un autre régime
+                  de sécurité sociale doit signaler sa situation à la caisse de sécurité sociale à
+                  laquelle il était affilié en vertu de ladite loi. Cette caisse procède à la
+                  radiation.</p>
+                <p>Art. 17. — La date d'effet de l'immatriculation est celle à laquelle les
+                  bénéficiaires remplissent les conditions prévues à l'article 1<hi
+                    rend="superscript">er</hi> du présent décret, sans que cette date puisse être
+                  antérieure au 1<hi rend="superscript">er</hi> novembre 1950.</p>
+              </div>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h9">EXONERATION D'IMPOTS DE
+                SUCCESSION DUS SUR LES PENSIONS AU MOMENT DU DECES</head>
+              <p>Le « Journal Officiel » du 28 février 1951 publie une réponse du ministre des
+                Finances à une question posée par Mme Marie-Hélène Cardot, sénateur, qui indique
+                que, par mesure de tempérament, les impôts dus sur les arrérages de pension restant
+                à percevoir au moment du décès du pensionné, ne seront pas exigés lorsqu'il s'agit
+                d'un héritier en ligne directe ou d'un conjoint. En d'autres termes, lorsqu'un de
+                nos camarades décédera les reliquats des arrérages de sa pension qui étaient soumis
+                aux droits de succession ne seront pas exigibles lorsqu'il s'agira de sa femme ou en
+                son absence de ses enfants, ou bien encore des parents de l'intéressé.</p>
+              <p>C'est là une mesure que nous attendions depuis longtemps et qui ne grèvera pas
+                injustement la situation de nos veuves qui, au moment du décès de leur mari se
+                trouvent dans l'embarras et ont besoin de toutes leurs ressources pour faire face à
+                leur nouvelle vie qui s'annonce difficile. Nous enregistrons avec gratitude la
+                compréhension des Finances qui a étendu à nos veuves la mesure prise en faveur
+                d'orphelins.</p>
+              <p>Nous donnons ci-après la question de Mme Cardot et la réponse du Ministre, et aussi
+                le commentaire de l'Administration de l'Enregistrement, en priant nos camarades de
+                tenir compte de cette référence qu'ils pourront communiquer — si besoin est — à
+                certaines veuves de nos camarades qui n'auront pas à payer sur la part des pensions
+                restant dues. Il est à noter que cette mesure ne prend effet qu'à partir du 28
+                février 1951.</p>
+
+              <div type="subsubsection">
+                <head type="subsubsection" rend="align(center)" xml:id="h10">Extrait du « Journal
+                  Officiel » du 28 Février 1951. </head>
+                <p>Mme Marie-Hélène Cardot signale à M. le ministre des Finances et des Affaires
+                  économiques que, en cas de décès d'une veuve de guerre, <pb n="8"/>
+                  <note type="foliation">— 8 —</note> les orphelins complets qu'elle laisse se
+                  voient réclamer des droits de succession pour la transmission du carnet de pension
+                  et le paiement des arrérages éventuellement dus à leur mère ; et lui demande s'il
+                  compte prendre des mesures pour faire cesser cette situation injustifiable
+                  (Question orale n° 202 du 8 février 1951).</p>
+                <p><hi rend="italic">Réponse.</hi> — La dévolution aux enfants mineurs des droits de
+                  leurs mères au bénéfice d'une pension allouée en vertu de la législation sur les
+                  pensions des victimes militaires et civiles de la guerre n'est pas soumise à
+                  l'impôt de mutation par décès. D'autre part, il a été décidé, par mesure de
+                  tempérament, que cet impôt ne serait pas exigé sur les arrérages des mêmes
+                  pensions restant dus au décès de leur bénéficiaire lorsque ces arrérages sont
+                  recueillis par les héritiers en ligne directe ascendante ou descendante ou par le
+                  conjoint survivant.</p>
+              </div>
+              <div type="subsubsection">
+                <head type="subsubsection" rend="align(center)" xml:id="h11"> Commentaire publié
+                  dans le Bulletin de l'Administration de l'Enregistrement du 16 mars 1951, sous le
+                  n° 5633. </head>
+                <p>L'article 46 (al. 1<hi rend="superscript">er</hi>) du décret n° 47-2084 du 20
+                  octobre 1947 (J. O. du 24) portant codification des textes législatifs concernant
+                  les pensions militaires d'invalidité et les diverses pensions d'invalidité
+                  soumises à un régime analogue, porte qu'en cas de décès de la mère ou lorsqu'elle
+                  est inhabile à recueillir la pension, les droits qui lui appartiennent ou qui lui
+                  auraient appartenués passent aux enfants mineurs en matière de pension.</p>
+                <p>Les droits ainsi dévolus aux enfants mineurs constituent pour ceux-ci des droits
+                  propres et personnels qui leur sont attribués directement par la loi et qui, par
+                  suite, ne présentent, à aucun titre, le caractère de valeurs patrimoniales.</p>
+                <p>Leur dévolution ne peut, en conséquence, motiver l'exigibilité de l'impôt de
+                  mutation par décès. Le cas échéant, les droits qui auraient pu être indûment
+                  perçus de ce chef devraient être restitués dans les limites de la prescription
+                  biennale prévue par l'article 1984 (al. 1<hi rend="superscript">er</hi>) du Code
+                  général des Impôts.</p>
+                <p>Au contraire, les arrérages des pensions considérées, restant dus lors du décès
+                  du « de cujus », sont incontestablement passibles de l'impôt et n'en sont exonérés
+                  qu'à titre de mesure de tempérament et sous les conditions fixées par la réponse
+                  ministérielle. Cette mesure n'est applicable qu'aux successions non encore
+                  déclarées au 28 février 1951, date de publication de cette réponse au « Journal
+                  Officiel ».</p>
+              </div>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h12">
+              <hi rend="bold">DISTINCTIONS</hi>
+            </head>
+            <p>Nous avons été heureux d'apprendre les nominations et promotions dans l'ordre de la
+              Légion d'Honneur des camarades suivants :</p>
+            <p>Au grade de chevalier : Jean Deslias.</p>
+            <p>Au grade de commandeur : Stéphane Dombey, Emile Mathey.</p>
+            <p>Nous avons appris également avec plaisir que notre camarade Auguste Boé avait été
+              nommé Chevalier du Mérite social.</p>
+            <p>A tous nos plus vives félicitations.</p>
+            <pb n="9"/>
+            <note type="foliation">— 9 —</note>
+          </div>
+
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h13">« LES LECTURES PAR LE DISQUE
+              »</head>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h14">TOURNE-DISQUES
+                AMERICAINS</head>
+              <p>Nous sommes désormais en mesure de communiquer des nouvelles optimistes concernant
+                notre commande aux Etats-Unis des moteurs et des bras de pick-up légers «
+                microsillon ».</p>
+              <p>Malgré un assez long retard, nous avons pu obtenir de l'Office des Changes la
+                licence d'importation pour ce matériel qui nous parviendra dans le courant de mai.
+                Nous pourrons donc commencer les livraisons aux intéressés dès le mois de juin.</p>
+              <p>L'établissement définitif du prix de revient de ces appareils restant subordonné
+                aux conditions d'entrée en douane, nous fournirons ultérieurement des indications
+                précises à ce sujet. Nous espérons toutefois pouvoir maintenir le prix de 6.000 fr.
+                donné précédemment.</p>
+              <p>Nous attirons l'attention de nos auditeurs sur le progrès considérable réalisé par
+                les fabricants américains dans la fabrication du matériel phonographique. Les
+                nouveaux bras de P. U. « microsillon » fournissent une écoute de loin supérieure à
+                celle obtenue jusqu'ici avec les anciens bras. Autres avantages : la légèreté du
+                bras et sa nouvelle conception garantissent les disques souples de toute usure. De
+                plus, il est muni d'un saphir et dispense donc du remplacement des aiguilles, chaque
+                saphir convenant pour un nombre important d'auditions.</p>
+              <p>Nous signalons aux usagers des « Lectures par le disque » le vif intérêt que nous
+                portons à voir généraliser l'emploi sur les appareils d'écoute des bras «
+                microsillon ». L'U.A.G. ferait ainsi une économie appréciable en disques et les
+                camarades auraient à leur disposition des « livres parlés » d'une qualité sans
+                précédent, où la clarté du son ne serait plus altérée par le bruit de fond résultant
+                de l'usure des plaques.</p>
+              <p>Nous avons déjà conçu un prototype de mallette et de tourne-disques avec un
+                échantillon américain, et nous sommes à la disposition des camarades pour toute
+                démonstration dans notre studio chaque après-midi, de 14 h. à 18 h. (sauf le
+                samedi).</p>
+              <pb n="10"/>
+              <note type="foliation">— 10 —</note>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h15">DANS NOS SECTIONS</head>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h16">LA CONTRIBUTION DE NOS
+                SECTIONS</head>
+              <p>Nous complétons la liste des sections qui nous ont apporté une contribution sur le
+                produit de la vente des Cannes Blanches en 1950.</p>
+              <table>
+                <row role="label">
+                  <cell>Région</cell>
+                  <cell>Sommes (Fr.)</cell>
+                </row>
+                <row>
+                  <cell>Meurthe-et-Moselle. Vosges. — Président : Poirson </cell>
+                  <cell>5.000</cell>
+                </row>
+                <row>
+                  <cell>Savoie. — Président : Finet</cell>
+                  <cell>20.000</cell>
+                </row>
+                <row>
+                  <cell>Pas-de-Calais. — Président : Derunder</cell>
+                  <cell>9.371</cell>
+                </row>
+                <row>
+                  <cell>Alger. — Président : Perdrisot</cell>
+                  <cell>8.000</cell>
+                </row>
+                <row>
+                  <cell>Tarn. — Président : Satgé</cell>
+                  <cell>16.000</cell>
+                </row>
+              </table>
+              <p>Nous remercions vivement nos Présidents de sections pour leur activité et leur
+                collaboration.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h17">SECTION DES ALPES-MARITIMES
+                REUNION ANNUELLE DU 18 MARS 1951</head>
+              <p>Notre réunion annuelle s'est tenue à Nice, Salle Bréa, le 18 mars 1951, sous la
+                présidence de notre camarade Hébréard et la présidence d'honneur du camarade
+                Guespereau, délégué de l'U.A.G. La séance est ouverte à 10 heures.</p>
+              <p>Une minute de recueillement est demandée par le président Hébréard à la mémoire des
+                camarades décédés.</p>
+              <p>Sont présents : Baumès, Bertoni, Billoud, Bœuf, Bompuis, Borsani, Brésard, Bruley,
+                Chambert, Cladier, Cloup, Crapez, Delille, Félix, Ferraris, Gauch, Graglia,
+                Hébréard, Isnardy, Jouan, Miquellis, Mondoloni, Munch, Palmaro, Proust, Pons,
+                Raphel, Raybaud, Roche, Rouquette, Roy, Vichet, Châtillon.</p>
+              <p>Excusés : Bon, Draperi Jacques, Draperi Jean, Arlaud, Arnaud, Boin, Coulomb, Fabre,
+                Giroir, Grattepain, Gruner, Lansquenet, Mouisset.</p>
+              <p>Absents : Barbier, Gaëtti, Spinetta.</p>
+              <p>Les rapports moral et financier sont mis aux voix et approuvés à l'unanimité.</p>
+              <p>Le président souhaite la bienvenue à M. Germain, secrétaire général de l'Office des
+                Mutilés, représentant M. le Préfet, et M° Leclercq, adjoint, représentant M. Jean
+                Médecin, député-maire, et leur exprime, au nom de tous les camarades, tous leurs
+                plus vifs remerciements de venir ainsi marquer par leur présence la profonde
+                sympathie qu'ils n'ont cessé de témoigner aux aveugles de guerre.</p>
+              <p>Hébréard adresse un salut cordial au camarade Guespereau et le remercie de son
+                déplacement.</p>
+              <p>Après avoir adressé un salut cordial au camarade Châtillon, nouveau <pb n="11"/>
+                <note type="foliation">— 11 —</note> membre de notre section, il annonce à
+                l'assemblée la présence d'un camarade aveugle de guerre canadien, M. David Ferguson,
+                blessé lors du débarquement en juin 1944 près de Caen. Il se fait l'interprète de
+                tous les camarades français pour lui souhaiter une cordiale bienvenue et le prier de
+                transmettre aux aveugles de guerre canadiens l'affectueuse sympathie et la profonde
+                reconnaissance de leurs frères d'armes français.</p>
+              <p>L'assemblée écoute avec beaucoup d'intérêt l'exposé détaillé et objectif du
+                camarade Guespereau, sur toutes les démarches du bureau en vue du maintien de nos
+                droits et l'aboutissement de nos revendications. Quelques camarades prirent la
+                parole sur des sujets divers parmi lesquels Billoud.</p>
+              <p>Renouvellement du Comité d'administration. Les membres voyants : M. Garine,
+                trésorier et Richéris, commissaire aux comptes sont réélus. Hébréard leur adresse
+                ses félicitations et ses vifs remerciements pour leur concours dévoué. Aucun membre
+                n'ayant fait acte de candidature, le Comité sortant est réélu à l'unanimité moins
+                deux voix : Vichet et Ferraris. Il est ainsi composé : Hébréard, président ;
+                Borsani, vice-président ; Roy, secrétaire ; Rouquette, Gauch, Billoud, Crapez.</p>
+              <p>Hébréard lance un appel à l'union, remercie tous les camarades de la parfaite tenue
+                de l'Assemblée et de la confiance qui lui est témoignée en le portant pour la 21<hi
+                  rend="superscript">e</hi> année consécutive au fauteuil présidentiel. De
+                chaleureuses félicitations lui sont faites pour son vingtième anniversaire à la tête
+                de la section.</p>
+              <p>La séance est levée à 11 h. 45 après l'adoption de divers vœux.</p>
+              <p>Après l'Assemblée, un déjeuner amical eut lieu au Bar-Boulodrome Vignole, à
+                Saint-Maurice, durant lequel une saine gaieté et une franche camaraderie ne
+                cessèrent de régner. Au dessert, plusieurs allocutions furent prononcées. Tout
+                d'abord, par une improvisation pleine d'esprit, le président Hébréard remercia
+                chaleureusement les personnalités présentes. Prirent ensuite la parole : M. Germain,
+                secrétaire général de l'Office Départemental des Mutilés au nom de M. Georges Hutin,
+                Préfet des Alpes-Maritimes, M<hi rend="superscript">e</hi> Leclercq, adjoint,
+                représentant M. Jean Médecin, député-maire ; M. Cavenage, directeur départemental
+                des Anciens combattants ; M. Vergniaud, président des plus grands invalides et M.
+                Bringuier, président honoraire des Amputés. Chacun d'eux apporta aux aveugles de
+                guerre des Alpes-Maritimes en des termes émus leur vive sympathie et leur entier
+                dévouement.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h18">SECTION DEPARTEMENTALE DE
+                L'AVEYRON REUNION DU 30 MARS 1951</head>
+              <p>La séance a eu lieu à l'Hôtel du Clocher, à Rodez, à 11 heures du matin, sous la
+                présidence du camarade Albespy.</p>
+              <p>Assistaient à la réunion : le commandant Izaac, président de l'Union des Aveugles
+                de Guerre et le camarade Satgé, membre du Conseil d'administration.</p>
+              <p>Le mauvais temps gêna beaucoup les camarades qui se trouvèrent néan- <pb n="12"
+                  break="no"/>
+                <note type="foliation">— 12 —</note>moins assez nombreux à l'heure convenue après
+                avoir parcouru certains une centaine de kilomètres.</p>
+              <p><hi rend="italic">Étaient présents</hi> : Alaux, Albespy, Bayol, Biray, Cassan,
+                Charles, Ginestet, Grand, Izard, Laclau, Maurel, Rols, Vernhes.</p>
+              <p><hi rend="italic">Excusés</hi> : Andrieu, Bertrand, Fabre, Garry, Guizard, Mas,
+                Reynès, Routaboul.</p>
+              <p><hi rend="italic">Absents</hi> : Benaud, Deltor, Plénacoste, Remès.</p>
+              <p>Après les souhaits de bienvenue au président Izaac et à Satgé, et après avoir
+                remercié les camarades présents d'être venus malgré la neige, le président dit
+                combien la section a été émue par le deuil récent qui frappe notre camarade Andrieu
+                et sa famille. Qu'il trouve ici l'expression de toute notre sympathie attristée. Son
+                fils, âgé de 30 ans, médecin, trop tôt ravi à l'affection des siens, était bien
+                connu des camarades, car il assistait à nos repas annuels à l'issue de nos
+                réunions.</p>
+              <p>Le travail accompli par le bureau dans l'année fut passé en revue et quelques
+                détails furent donnés sur les rapports de la section avec l'U.F.A.C. (Aveyron), la
+                Protection Sociale des Aveugles, l'obtention à prix réduit du charbon, le résultat
+                de la collecte de la « Canne Blanche », qui nous permit pour la première fois
+                d'apporter notre modeste effort au Groupement National par l'envoi de 20.000 fr.
+                Nous espérons pouvoir faire mieux encore l'année prochaine.</p>
+              <p>Il fut discuté de la Caisse de Prévoyance et des Assurances sociales et le
+                Président fit part de sa crainte de voir diminuée notre pension, de façon trop
+                sensible, au moment de la retenue qui doit s'opérer pour la Sécurité sociale.</p>
+              <p>Il parla aussi du sort des aveugles salariés et artisans ou ayant des professions
+                libérales. Une discussion s'ouvrit sur les assurances-vie par groupement et les
+                renseignements donnés intéressèrent les camarades.</p>
+              <p>Le président Izaac, prenant à son tour la parole, fit ressortir le travail accompli
+                par le bureau de l'Union sur les nombreuses démarches effectuées pour les pensions
+                et nous donna des renseignements clairs et précis sur toutes les questions évoquées
+                plus haut.</p>
+              <p>Le camarade Satgé tint à nous apporter le salut des sections de Toulouse et d'Albi
+                et tous répondirent par des applaudissements aux marques de sympathie des sections
+                voisines.</p>
+              <p>Un déjeuner fut servi à midi à 34 convives et se déroula dans la plus franche
+                gaieté alors qu'au dehors une bourrasque de neige formait un léger tapis blanc bien
+                vite disparu.</p>
+              <p>A l'issue du repas, le Président remercia le commandant Izaac et Satgé ainsi que
+                les membres présents, formant des vœux de prompt rétablissement pour les camarades
+                malades, espérant que les traditionnels absents voudront bien faire un effort pour
+                assister à nos réunions futures.</p>
+              <p>Il leva sa coupe à la prospérité de l'Union, à la santé des présidents Izaac et
+                Satgé, des camarades et de leur famille et forma le vœu que la Section puisse, dans
+                les années à venir, compter sur la présence de tous ses membres. Le commandant Izaac
+                et Satgé, tour à tour, répondirent au toast du Président et l'on se sépara en
+                laissant le même bureau en fonction.</p>
+              <p>Le camarade Albespy fut désigné pour représenter les camarades de la Section à
+                l'Assemblée générale.</p>
+              <pb n="13"/>
+              <note type="foliation">— 13 —</note>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h19">SECTION REGIONALE DU MAINE
+                REUNION ANNUELLE DU 10 MARS 1951</head>
+              <p><hi rend="italic">Étaient présents</hi> : Charles, Bignon, Chotard, Courtemanche,
+                Mar-Chand, Coulard, Thiberge, Paulin, Perrelle, Leroux, Prune, Molinier, Girard,
+                Goulet, Boutier.</p>
+              <p><hi rend="italic">Excusés</hi> : Padois, Châtelain, Maubert, Leproust, Moreau,
+                Verrier, Boudant, Farcy, Lavie.</p>
+              <p><hi rend="italic">N'ont pas répondu à la convocation</hi> : Buron, Monceaux,
+                Loquin.</p>
+              <p>Dès l'ouverture de la séance à 10 h. 30, le Président demande à l'assistance
+                d'observer une minute de silence à la mémoire des camarades de l'U.A.G. décédés en
+                1950. Il adresse des souhaits de bienvenue au camarade Amblard, délégué par le
+                bureau de Paris, ainsi qu'à Mlle Saimson, la dévouée secrétaire de l'U.A.G., qui
+                l'accompagnait. Il remercie Mlle David, vice-présidente de l'Œuvre Sarthoise et
+                expose ensuite les rapports de la section avec l'U.F.A.C., le Comité d'Entente des
+                Grands Invalides, l'Office des Anciens Combattants et le Service Départemental des
+                Pensions. La section décide de se retirer du Comité d'Entente des Anciens
+                Combattants du Mans.</p>
+              <p>Le Président recommande principalement aux camarades du Mans d'assister aux
+                manifestations officielles, en particulier les 8 mai, 14 juillet et 11 novembre puis
+                remercie les camarades de la section qui ont participé à la vente des calendriers.
+                Il indique que 283 calendriers ont été vendus et donne des détails sur
+                l'organisation de la journée des Cannes Blanches. Il remercie également les
+                camarades qui ont fait des dons pour la vente de charité et les invite à préparer
+                leurs lots pour la prochaine.</p>
+              <p>Mlle David, en quelques mots, indique aux camarades la situation du magasin de
+                l'Œuvre Sarthoise. Le compte rendu financier est exposé par la trésorière, Mme
+                Charles ; la caisse de la section dispose, à ce jour, de la somme de 11.752
+                francs.</p>
+              <p>Le camarade Amblard prend la parole et dit les efforts faits par le bureau de
+                l'U.A.G. pour la défense des pensions des camarades et des veuves, donne des détails
+                sur la Sécurité sociale, la propagande de l'U.A.G. à travers la France, calendriers,
+                cannes blanches et timbres, parle de la caisse maladie et de l'aide que celle-ci est
+                susceptible d'apporter aux camarades en attendant l'application de la sécurité
+                sociale. Il expose le principe de la nouvelle assurance qui sera soumis à
+                l'Assemblée générale de Paris. Pour terminer, il répond aux camarades qui ont bien
+                voulu lui poser des questions.</p>
+              <p>Ensuite le Conseil d'administration est reconduit par le vote unanime des camarades
+                présents.</p>
+              <p>Le Président remercie les camarades et leur femme qui ont assisté à la réunion, en
+                particulier les camarades Chotard et Molinier, qui sont venus de la Mayenne, et lève
+                la séance à 12 h. 30.</p>
+              <p>A l'issue du repas amical servi au Petit Vatel, une gerbe de fleurs a été remise au
+                nom de la section à Mlle Saimson pour son dévouement envers tous les camarades.</p>
+              <pb n="14"/>
+              <note type="foliation">— 14 —</note>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h20">SECTION DEPARTEMENTALE DU
+                TARN REUNION ANNUELLE</head>
+              <p>La séance est ouverte à 10 h. 15 par le camarade Satgé, président.</p>
+              <p><hi rend="italic">Sont présents</hi> : les camarades Albouy, Avizou, Bonnet,
+                Boutes, Cancé, Cailleau, Combret, Cros, Danis, Dardié, Enjalbert, Genies, Germa,
+                Massot, Montet, Nicolas, Robert, Saint-Marty, Satgé et Vidal.</p>
+              <p><hi rend="italic">Excusés pour raison de santé</hi> : Carayol, Guibaud, Huc,
+                Sentral et Sévérac.</p>
+              <p>Pour raison de famille : Montalan.</p>
+              <p>Notre camarade, le Président Izaac, représentait le Bureau de Paris ; M. Joly, les
+                Amis des Soldats Aveugles.</p>
+              <p>L'exposé du rapport moral et du rapport financier sont adoptés à l'unanimité.</p>
+              <p>Quelques explications sur la caisse d'aide au décès satisfont les camarades.</p>
+              <p>Le commandant Izaac expose la situation actuelle des pensions et de la sécurité
+                sociale, les démarches à faire pour obtenir les buts escomptés.</p>
+              <p>Les camarades, très satisfaits des explications données, l'en remercient par
+                l'intermédiaire du camarade Satgé et à l'unanimité adressent leurs remerciements et
+                l'expression de leur profonde gratitude au président Izaac et au secrétaire général
+                Amblard, pour les résultats qu'ils ont obtenus dans tous les domaines.</p>
+              <p>Le Bureau est renouvelé à l'unanimité et le camarade Satgé est chargé de
+                représenter la Départementale à l'Assemblée générale.</p>
+              <p>A midi, un repas substantiel et délicat nous est servi à l'Hostellerie du Grand
+                Saint Antoine par notre ami Raymond Rieux, à qui nous adressons toutes nos
+                félicitations.</p>
+              <p>Au dessert, notre Président, après avoir remercié le commandant Izaac, de nous
+                avoir apporté les informations de dernière heure et M. Joly, remet les insignes de
+                l'Ordre de Chevalier de la Légion d'Honneur à notre jeune camarade Danis
+                Gilbert.</p>
+              <p>Le commandant Izaac et M. Joly remercient les camarades de leur cordiale invitation
+                et les assurent de leur entier dévouement.</p>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h21">NAISSANCES</head>
+            <p>Nous apprenons avec joie la naissance des enfants de nos camarades : François Mabon
+              (Indochine), de Malestroit (Morbihan), sa fille Francine le 16 février 1951.</p>
+            <p>Pierre Guillermet (39-45 de Paris, sa fille Colette le 24 mars 1951.</p>
+            <p>Nous apprenons par ailleurs la naissance de : Michèle et Lyne, petites-filles de
+              notre camarade Henri Greard, de Voves (Eure-et-Loir), les 23 février et 16 mars
+              1951.</p>
+            <pb n="15"/>
+            <note type="foliation">— 15 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h22">MARIAGES</head>
+            <p>Nous sommes heureux d'annoncer le mariage de la fille Lucette de notre camarade
+              Thoumelin de Bléneau (Yonne) avec M. Roger Beaudier le 31 mars 1951.</p>
+            <p>Nous envoyons nos félicitations aux parents et faisons des vœux pour le bonheur des
+              nouveaux mariés.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h23">DECES</head>
+            <p>Nous avons à déplorer le décès de notre camarade :</p>
+            <p>Raphaël Evette de Paris, le 26 mars 1951.</p>
+            <p>Ont été atteints dans leurs affections :</p>
+            <p>Notre camarade Paul Jung de Plouescat (Finistère), sa femme le 16 mars 1951.</p>
+            <p>Notre camarade Henri Equerre de Saint-Patrice (Indre-et-Loire), son père le 15
+              février 1951.</p>
+            <p>Notre camarade Paul Abcilhe de Lodève (Hérault), sa mère, mars 1951.</p>
+            <p>Nous exprimons aux familles éprouvées notre affectueuse sympathie.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h24">PETITS AVIS</head>
+            <p>A VENDRE. — VELOCAR Moteur, excellent état. S'adresser au camarade Philippe Moley,
+              rue du Beuvray, Autun (Saône-et-Loire).</p>
+            <p>Fils d'AVEUGLE DE GUERRE décédé, recherche pour quelques mois une chambre meublée à
+              Paris. Faire offres à Mme Vve Daniellou, route de la Gare, Plouigneau (Finistère).</p>
+            <p>Prendrait en Pension aveugle de guerre. Pour plus de renseignements, écrire à Mme R.
+              COUTURIER, Ville Haute, rue Mortemar, Tonnay-Charente (C.-M.).</p>
+            <p>Les Amis des Soldats Aveugles nous prient d'aviser les aveugles de guerre du
+              Puy-de-Dôme que leur nouveau délégué est M. Bernard GENDREL, 25, cours Sablon, à
+              Clermont-Ferrand.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h25">COTISATIONS ORDINAIRES Reçues du
+              6-3-51 au 3-4-51</head>
+            <p>Gœbel Robert, Beucher Alphonse, Désert Gaëtan, Leclercq Pierre, Vvotto Dominique,
+              Lassalle Marcel, Beaugé Jacques (49-50-51), Guillin Ernest, Rubin Joseph, Touzet
+              Joseph, Ferré Pierre, Catoire Marcel, Barnabé Claude, Besnard Pierre, Pons Jean,
+              Rancurel Henri, Mouisset Antoine, Samuel Jean-Marie (1950-51), Kalfous Albert,
+              Chimbert Benoît, Felgeirolles Henri, Mazeaud Georges, Guis Antonin, Fondement Louis,
+              Dumu-pb n="16" break="no"/&gt; <note type="foliation">— 16 —</note>sois Jules,
+              Aumasson Léon, Bouchet Rémy, Bicheron Marius, Fournier Charles (50-51), Doudard
+              Joseph, Delsol Thomas, Mazé Joseph, Brunon Victor, Poulain Emile, Bresard René,
+              Spinetta Claude, Forment Philippe, Guignard Pierre (50-51), Larchevesque Pierre,
+              Hœrtel Henri (48 à 51), Chautard Jean, Chaillou Paul, Rubin Joseph, Guillin Ernest,
+              Fontaine Georges (50-51), Secret Maurice, Louchet Joseph, Laffargue Aristide,
+              Dillinger Eugène (1950-51), Gloagen Pierre, Mme Maurer Madeleine, Bourbon Jean,
+              Georges Aimé, Le Nahuec Jean, Justin Auguste, Crozon François, Teillet Alphonse,
+              Mauduit Pierre, Adam Joseph (400), Roumeas Henri, Delmas Louis, Dubois Aimé (50-51),
+              Bonnetain J.-Marie, Girault Marcel, Aubert Sauveur, Guynnet Joseph, Mercadier
+              Jean-Marie, Mahé Christian, Maubert Alexandre, Mathieu Paul, Soubié Louis, Mallard
+              Victor, Barnabé Claude (St-Géraud, Le Puy), Hervoir Alléric, Carré Charles (700),
+              Boulanger Camille, Albouy Ernest, Pauvert Pierre, Aldrin René.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h26">COTISATIONS VOLONTAIRES Reçues du
+              6-3-51 au 3-4-51</head>
+            <p>Torres Gaspard 200, Vuotto Dominique 100, Lassalle Marcel 200, Barnabé Claude 200,
+              Samuel Jean-Marie 100, Kalfous Albert 300, Bicheron Marius 80, Forment Philippe 300,
+              Miquellis Eugène 2.000, Chautard Jean 100, Gœtsch André 200, Mme Maurer Madeleine 100,
+              Justin Auguste 300, Abeilhe Paul 200, Vve Simion 300, Teillet Alphonse 100, Mauduit
+              Pierre 200, Adam Joseph 100, Vve Vayne Pierre 200, Le Guen Raymond 400, Dubois Aimé
+              100, Guevello Jean 500, Aubert Sauveur 400, Mercadier Jean-Marie 100, Mahé Christian
+              200, Albouy Ernest 50, Pauvert Pierre 100.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h27">COTISATIONS CAISSE PREVOYANCE
+              Reçues du 6-3-51 au 3-4-51</head>
+            <p>Gœbel Robert 500, Nicaud Achille 500, Vvotto Dominique 400, Fournier Charles 500,
+              Touzet Joseph 500, Grienemberger Henri 1.500, Billard Maurice 1.200, Lachaize Gaston
+              1.500, Dumas Joseph 500, Flandias Jean 1.500, Lucas Alphonse 500, Pons Jean 500,
+              Samuel Jean-Marie 1.000, Guis Antonin 1.000, Fondement Louis 400, Ternissien Charles
+              500, Renaux Louis 1.000, Mazé Joseph 500, Isnardy Jean 400, Brunon Victor 500, Le
+              Nahuec Jean 500, Peuchamiel Léon, Bourbon Jean 500, Dupouts Jean-Baptiste 1.500,
+              Crozon François 500, Teillet Alphonse 500, Loquin Eugène 650, Bonnetain J.-Marie 500,
+              Soubié Louis 500, Hervoir Albéric 400, Mariani Jacques 400.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h28">COTISATIONS VOLONTAIRES
+              BIBLIOTHEQUE Reçues du 6-3-51 au 3-4-51</head>
+            <p>Lassalle Marcel 200, Chimbert Benoît 200, Toutain Paul 200, Charlat Marcel 200,
+              Forestier Jean 100, Mosquar Joseph 500.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h29">COTISATIONS VOLONTAIRES
+              DISCOTHEQUE Reçues du 6-3-51 au 3-4-51</head>
+            <p>Lassalle Marcel 200, Dillinger Eugène 100, Coupez Henri 500, Baumès René 500.</p>
+            <fw type="footer">Le Gérant : G. L'EVESQUE Imp. Dubois et Bauer. — Paris</fw>
+          </div>
+
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

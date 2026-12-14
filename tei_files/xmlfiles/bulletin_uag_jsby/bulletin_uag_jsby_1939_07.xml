@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -65,7 +65,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -99,6 +104,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-20" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-20" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -221,51 +228,48 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
+              <list>
+                <item>Avis pour les vacances.</item>
+                <item>Nos pensions.</item>
+                <item>La Carte du Combattant.</item>
+                <item>Les Amis des Soldats Aveugles.</item>
+                <item>Jean Boucher.</item>
+                <item>Le créneau de Maunoury.</item>
+                <item>Le "Memorial Day".</item>
+                <item>"Independance Day".</item>
+                <item>La statue du Maréchal Joffre.</item>
+                <item>Les Anciens Combattants de Shangha?.</item>
+                <item>Le "Livre Parlé".</item>
+                <item>Le Général Rollet Président des "Gueules Cassées".</item>
+                <item>Les livres pour les soldats de la Ligne Maginot.</item>
+                <item>Légion d'Honneur.</item>
+                <item>Bibliothèque Braille.</item>
+              </list>
               <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
-                  <list>
-                    <item>Avis pour les vacances.</item>
-                    <item>Nos pensions.</item>
-                    <item>La Carte du Combattant.</item>
-                    <item>Les Amis des Soldats Aveugles.</item>
-                    <item>Jean Boucher.</item>
-                    <item>Le créneau de Maunoury.</item>
-                    <item>Le "Memorial Day".</item>
-                    <item>"Independance Day".</item>
-                    <item>La statue du Maréchal Joffre.</item>
-                    <item>Les Anciens Combattants de Shangha?.</item>
-                    <item>Le "Livre Parlé".</item>
-                    <item>Le Général Rollet Président des "Gueules Cassées".</item>
-                    <item>Les livres pour les soldats de la Ligne Maginot.</item>
-                    <item>Légion d'Honneur.</item>
-                    <item>Bibliothèque Braille.</item>
-                  </list>
-                <div type="section">
-                  <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A.
-                      G.</head>
-                    <list>
-                      <item>Chronique de l'U.A.G.</item>
-                      <item>Entre nous.</item>
-                      <item>Cotisations 1939.</item>
-                      <item>Procès-verbal de la réunion du Conseil d'Administration du 20 mai
-                        1939.</item>
-                      <item>Avis divers.</item>
-                      <item>Listes de donateurs.</item>
-                    </list>
-                  </div>
+                <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A. G.</head>
+                <list>
+                  <item>Chronique de l'U.A.G.</item>
+                  <item>Entre nous.</item>
+                  <item>Cotisations 1939.</item>
+                  <item>Procès-verbal de la réunion du Conseil d'Administration du 20 mai
+                    1939.</item>
+                  <item>Avis divers.</item>
+                  <item>Listes de donateurs.</item>
+                </list>
               </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h5">AVIS POUR LES
-                    VACANCES</head>
-                  <p>En raison de l'ouverture de la période des vacances, nous demandons à nos
-                    camarades de bien vouloir n'adresser aux Bureau de I'U.A.G., pendant le mois
-                    d'août, que des lettres ou demandes présentant un caractère de réelle
-                    urgence.</p>
-                </div>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h5">AVIS POUR LES VACANCES</head>
+              <p>En raison de l'ouverture de la période des vacances, nous demandons à nos camarades
+                de bien vouloir n'adresser aux Bureau de I'U.A.G., pendant le mois d'août, que des
+                lettres ou demandes présentant un caractère de réelle urgence.</p>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -375,7 +379,8 @@
               détermination qu'il allait prendre et salua son successeur M. le Général Dufieux. Nous
               devons en effet nous rappeler, qu'en prenant la succession de M. Vallery-Radot, M. le
               Général Sainte-Claire-Deville ne cessa un instant d'apporter tout son dévouement à la
-              Société qu'il présidait, et que dans toutes les circonstances où les aveugles de <pb n="6"/>
+              Société qu'il présidait, et que dans toutes les circonstances où les aveugles de <pb
+                n="6"/>
               <note type="foliation">— 4 —</note> guerre firent appel à lui, ils trouvèrent auprès
               de ce grand serviteur du pays l'accueil le plus paternel et le plus affectueux.</p>
             <p>Récemment encore, M. le Général Sainte-Claire-Deville était chez nous, le 26 avril
@@ -536,7 +541,8 @@
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h21">LÉGION D'HONNEUR</head>
-            <p>Par décret du 24 décembre 1938, publié au Journal Officiel du 1<hi rend="superscript">er</hi> janvier dernier, notre camarade Moussay, Marie-Joseph, ancien soldat au
+            <p>Par décret du 24 décembre 1938, publié au Journal Officiel du 1<hi rend="superscript"
+                >er</hi> janvier dernier, notre camarade Moussay, Marie-Joseph, ancien soldat au
                 21<hi rend="superscript">e</hi> R. I., a été promu au grade d'Officier dans l'Ordre
               de la Légion d'Honneur.</p>
           </div>
@@ -600,19 +606,21 @@
                   de la Légion d'Honneur, titulaire de la Médaille Militaire et de la Croix de
                   Guerre, il laisse une fille. Il faisait partie de la Caisse de Prévoyance.</p>
                 <p>Notre camarade Goumy, Adrien, de Lavalandy (Creuse), décédé le 14 juin 1939 à
-                  l'âge de 51 ans. Né le 24 mars 1888 à Aulon, sergent au 338<hi rend="superscript">e</hi> R.I., notre camarade fut blessé le 6 août 1918 au Mont-NotreDame.
+                  l'âge de 51 ans. Né le 24 mars 1888 à Aulon, sergent au 338<hi rend="superscript"
+                    >e</hi> R.I., notre camarade fut blessé le 6 août 1918 au Mont-NotreDame.
                   Réformé à 100% art. 10 pour cécité, il laisse une veuve et un enfant. Il était
                   Chevalier dans l'Ordre de la Légion d'Honneur et titulaire de la Médaille
                   Militaire et de la Croix de Guerre.</p>
                 <p>Notre camarade Agutte, Louis, de Paris, décédé le 20 juin 1939 à l'âge de 62 ans.
-                  Né le 10 juin 1877 à Nanterre (Seine), soldat au 9<hi rend="superscript">e</hi> Génie, notre camarade fut
-                  blessé le 15 décembre 1918 à Pimprey (Oise). Réformé à 200% art. 10 et 12 pour
-                  cécité, amputation du bras droit et blessures multiples, titulaire de la Médaille
-                  Militaire et de la Croix de Guerre, il laisse un fils. Il faisait partie de la
-                  Caisse de Prévoyance.</p>
+                  Né le 10 juin 1877 à Nanterre (Seine), soldat au 9<hi rend="superscript">e</hi>
+                  Génie, notre camarade fut blessé le 15 décembre 1918 à Pimprey (Oise). Réformé à
+                  200% art. 10 et 12 pour cécité, amputation du bras droit et blessures multiples,
+                  titulaire de la Médaille Militaire et de la Croix de Guerre, il laisse un fils. Il
+                  faisait partie de la Caisse de Prévoyance.</p>
                 <p>Notre camarade Marchadour, Jean-Marie, de Keraredo-en-Plouvien (Finistère),
                   décédé le 12 mai 1939, à l'âge de 45 ans. Né le 3 août <pb n="15"/>
-                  <note type="foliation">— 13 —</note> 1894 à Plouvien, soldat au 154<hi rend="superscript">°</hi> R.I., notre camarade fut blessé le 4 juin 1915 en
+                  <note type="foliation">— 13 —</note> 1894 à Plouvien, soldat au 154<hi
+                    rend="superscript">°</hi> R.I., notre camarade fut blessé le 4 juin 1915 en
                   Argonne. Réformé à 100% art. 10 pour cécité, il était Chevalier dans l'Ordre de la
                   Légion d'Honneur et titulaire de la Médaille Militaire.</p>
                 <p>Notre camarade Ragon, Auguste, de Nuisement-aux-Bois, par les Grandes-Côtes
@@ -748,7 +756,8 @@
               <p>Aux camarades désireux de faire construire une maison en Touraine, le camarade
                 Cornet donnera tous renseignements concernant un terrain bien placé, situé à Loches
                 (Indre-et-Loire).</p>
-              <p>S'adresser directement au camarade CORNET, 4, villa Gagliardini, Paris ( 20<hi rend="superscript">°</hi> ), ou à M. Bastin, entrepreneur de maçonnerie à
+              <p>S'adresser directement au camarade CORNET, 4, villa Gagliardini, Paris ( 20<hi
+                  rend="superscript">°</hi> ), ou à M. Bastin, entrepreneur de maçonnerie à
                 Chambourg (I.-et-L.).</p>
               <p>Notre camarade Toutain nous recommande l'agence de M. Poisson, La Prise
                 d'Andainnes, Tessé-la-Madeleine (Orne) et nous communique toute une liste de
@@ -818,16 +827,17 @@
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h35">Comité de Patronage</head>
-            <p><g rend="obele">†</g> M. Brieux, de l'Académie Française, Président honoraire ; <g rend="obele">†</g> M. Barthou,
-              ancien Président du Conseil; M. le colonel Fabry, Député, ancien Ministre ; <g rend="obele">†</g> M.
-              le général Balfourier ; M. J. Ridgely-Carter ; M. Paul de Cassagnac, ancien Député ;
-              M. Maurice Donnay, de l'Académie française; M. Duco, Médecin-Inspecteur; M. Fribourg,
-              Député ; Miss Alice Getty; M. Justin Godart, ancien Ministre ; Miss Grace Harper ;
-              Miss Winifred Holt; Mme Léopold Kahn; M. Krug ; M. Lugol, ancien Sénateur ; Mme la
-              maréchale Maunoury; M. Samuel Milbank ; M. Meyer, Conseiller d'Etat; M. Henry Paté,
-              Député; <g rend="obele">†</g> M<hi rend="superscript">e</hi> Henri-Robert, de l'Académie française,
-              ancien Bâtonnier de l'Ordre des Avocats; M. le général Sainte-Claire-Deville; <g rend="obele">†</g>
-              M. Vallery-Radot.</p>
+            <p><g rend="obele">†</g> M. Brieux, de l'Académie Française, Président honoraire ; <g
+                rend="obele">†</g> M. Barthou, ancien Président du Conseil; M. le colonel Fabry,
+              Député, ancien Ministre ; <g rend="obele">†</g> M. le général Balfourier ; M. J.
+              Ridgely-Carter ; M. Paul de Cassagnac, ancien Député ; M. Maurice Donnay, de
+              l'Académie française; M. Duco, Médecin-Inspecteur; M. Fribourg, Député ; Miss Alice
+              Getty; M. Justin Godart, ancien Ministre ; Miss Grace Harper ; Miss Winifred Holt; Mme
+              Léopold Kahn; M. Krug ; M. Lugol, ancien Sénateur ; Mme la maréchale Maunoury; M.
+              Samuel Milbank ; M. Meyer, Conseiller d'Etat; M. Henry Paté, Député; <g rend="obele"
+                >†</g> M<hi rend="superscript">e</hi> Henri-Robert, de l'Académie française, ancien
+              Bâtonnier de l'Ordre des Avocats; M. le général Sainte-Claire-Deville; <g rend="obele"
+                >†</g> M. Vallery-Radot.</p>
             <pb n="24"/>
           </div>
 

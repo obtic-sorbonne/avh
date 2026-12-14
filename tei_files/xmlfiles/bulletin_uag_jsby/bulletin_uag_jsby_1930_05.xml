@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -99,6 +104,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-28" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-26" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -243,47 +250,46 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>L'Assemblée Générale.</item>
-                    <item>La Loi de Finances de 1930, les Anciens Combattints et les Victimes de la
-                      Guerre.</item>
-                    <item>Pour l'accession des grands invalides à la petite propriété.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">Tribune Libre</head>
-                  <list>
-                    <item>Appel à ceux qui voient.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h4">Informations</head>
-                  <list>
-                    <item>Les Amis des Soldats Aveugles.</item>
-                    <item>La Familiale des Soldats Aveugles.</item>
-                    <item>Nécrologie.</item>
-                    <item>Nos Délégations.</item>
-                    <item>Section Départementale de l'Ariege.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h5">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Entre nous.</item>
-                    <item>Cotisations.</item>
-                    <item>Procès-verbal du Conseil d'Administration du 3 Avril.</item>
-                    <item>Procès-verbal de l'Assemblée Générale du 6 Avril.</item>
-                    <item>Avis divers.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>L'Assemblée Générale.</item>
+                <item>La Loi de Finances de 1930, les Anciens Combattints et les Victimes de la
+                  Guerre.</item>
+                <item>Pour l'accession des grands invalides à la petite propriété.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">Tribune Libre</head>
+              <list>
+                <item>Appel à ceux qui voient.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Informations</head>
+              <list>
+                <item>Les Amis des Soldats Aveugles.</item>
+                <item>La Familiale des Soldats Aveugles.</item>
+                <item>Nécrologie.</item>
+                <item>Nos Délégations.</item>
+                <item>Section Départementale de l'Ariege.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h5">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Caisse Fraternelle.</item>
+                <item>Entre nous.</item>
+                <item>Cotisations.</item>
+                <item>Procès-verbal du Conseil d'Administration du 3 Avril.</item>
+                <item>Procès-verbal de l'Assemblée Générale du 6 Avril.</item>
+                <item>Avis divers.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -303,9 +309,9 @@
               Harper; Miss Winifred Holt; Mme Léopold Kahn; M. Krug; M. Lugol, sénateur; Mme la
               maréchale Maunoury; M. le docteur Morax; M. Meyer, conseiller d'Etat; M. Henry Paté,
               député; M. Pierre Rameil, député; Me Henri-Robert, de l'Académie Pracgaize, ancien
-              bétonnier de l'Ordre des Avocats; Général Sainte-Claire-Deville; M.
-              Vallery-Radot; M. Constant Verlot, député; M. le professeur Walrner, membre de
-              l'Académie de Médecine.</p>
+              bétonnier de l'Ordre des Avocats; Général Sainte-Claire-Deville; M. Vallery-Radot; M.
+              Constant Verlot, député; M. le professeur Walrner, membre de l'Académie de
+              Médecine.</p>
             <pb n="3"/>
           </div>
           <div type="section">
@@ -321,7 +327,8 @@
               envisagé la nécessité de tenir les séances des Commissions dans une salle plus vaste.
               Le vendredi après-midi, la 2<hi rend="superscript">e</hi> Commission tint donc ses
               assises à la Salle des Ingénieurs Civils, ce fut encore insuffisant, et nous fûmes
-              dans l'obligation de nous transporter le lendemain dans une salle de la mairie du 9<hi rend="superscript">°</hi> arrondissement.</p>
+              dans l'obligation de nous transporter le lendemain dans une salle de la mairie du 9<hi
+                rend="superscript">°</hi> arrondissement.</p>
             <p>Le dimanche matin, la réunion de clôture eut lieu comme les années précédentes à la
               Sorbonne et 279 camarades y assistaient. On trouvera, d'autre part, le compte rendu
               ananlytique de ces diverses réunions, rapportant aussi fidèlement que possible les
@@ -511,7 +518,8 @@
                 que pour occuper nos loisirs, comme Cassin vous le disait, nous fabriquions ces
                 volumes de Braille, qui pouvaient servir à ceux d'entre vous qui en avaient
                 besoin.</p>
-              <p>Aujourd'hui, mes amis, je ne veux pas prolonger la série des dis- <pb n="9" break="no"/>
+              <p>Aujourd'hui, mes amis, je ne veux pas prolonger la série des dis- <pb n="9"
+                  break="no"/>
                 <note type="foliation">— 7 —</note> cours, mais je ne peux pas résister au plaisir
                 de vous apprendre une bonne nouvelle.</p>
               <p>Un peu stimulé par le zèle de notre ami Scapini, qui avait fait une belle chose, en
@@ -740,7 +748,8 @@
               1.000 francs. Commandeur de la Légion d'honneur : 2.000 francs. Grand-officier de la
               Légion d'honneur : 4.000 francs. Grand'croix de la Légion d'honneur : 6.000 francs.
               Médaille militaire : 200 francs. Le payement de ces traitements aura lieu en deux
-              termes égaux, le 1<hi rend="superscript">er</hi> juin et le 1<hi rend="superscript">er</hi> décembre de chaque année.</p>
+              termes égaux, le 1<hi rend="superscript">er</hi> juin et le 1<hi rend="superscript"
+                >er</hi> décembre de chaque année.</p>
             <p>Toutes dispositions contraires sont et demeurent abrogées. La Grande Chancellerie a
               fait connaître que les titulaires actuellement en possession de livrets de traitements
               toucheront, avec ces livrets, à l'échéance du 1<hi rend="superscript">er</hi> juin
@@ -808,9 +817,9 @@
               communiquerons dans un prochain Bulletin.</p>
             <p>Relèvement de l'allocation spéciale N<hi rend="superscript">°</hi> 5 bis (article
               196). Article 196. - A compter de la promulgation de la présente loi, le taux de
-              l'allocation spéciale temporaire N<hi rend="superscript">°</hi>5 bis, allouée
-              aux grands invalides bénéficiaires de l'article 10 de la loi du 31 mars 1919, est
-              porté à 15.000 francs.</p>
+              l'allocation spéciale temporaire N<hi rend="superscript">°</hi>5 bis, allouée aux
+              grands invalides bénéficiaires de l'article 10 de la loi du 31 mars 1919, est porté à
+              15.000 francs.</p>
             <p>Lorsqu'en novembre 1929, la Chambre des Députés, sur l'initiative de notre président,
               vota un article aux termes duquel l'allocation spéciale n<hi rend="superscript">°</hi>
               5 bis était portée de 12.500 à 15.000 francs, il était admis que cette majoration
@@ -819,10 +828,12 @@
               budgétaire au 1<hi rend="superscript">er</hi> avril et il nous <pb n="19"/>
               <note type="foliation">— 17 —</note> fallut perdre l'espoir de bénéficier de la
               majoration à compter du 1<hi rend="superscript">er</hi> janvier. Nous étions en droit
-              de penser que son point de départ serait, dès lors, fixé au 1<hi rend="superscript">er</hi> avril, date du début de l'année budgétaire. Le texte de l'article 196 fixe
+              de penser que son point de départ serait, dès lors, fixé au 1<hi rend="superscript"
+                >er</hi> avril, date du début de l'année budgétaire. Le texte de l'article 196 fixe
               ce point de départ à dater de la promulgation de la loi de finances de l'exercice
               1930; la majoration de l'allocation 5 bis ne devient donc effective qu'à partir du 18
-              avril. Elle sera très probablement payée à l'échéance du 1<hi rend="superscript">er</hi> juillet prochain. L'instruction ministérielle qui paraîtra à ce sujet n'a
+              avril. Elle sera très probablement payée à l'échéance du 1<hi rend="superscript"
+                >er</hi> juillet prochain. L'instruction ministérielle qui paraîtra à ce sujet n'a
               pas encore été communiquée.</p>
             <p>Institution d'une retraite du combattant (articles 197 à 202). Article 197. - Il est
               institué, pour tout titulaire de la carte du combattant, à l'âge de 55 ans, une
@@ -978,7 +989,8 @@
               <p>Le dîner est gratuit pour les camarades, leur femme et leurs enfants ou leur
                 guide.</p>
               <p>Le prix du dîner pour les autres personnes est de 15 francs, à envoyer en même
-                temps que l'adhésion à Mme Lucas, trésorière, 37, rue de Château-Landon ( X<hi rend="superscript">e</hi> ).</p>
+                temps que l'adhésion à Mme Lucas, trésorière, 37, rue de Château-Landon ( X<hi
+                  rend="superscript">e</hi> ).</p>
               <pb n="24"/>
               <note type="foliation">— 22 —</note>
             </div>
@@ -1002,7 +1014,8 @@
             <div type="subsection">
               <head type="subsection" rend="align(center)" xml:id="h24">Nos Délégations</head>
               <p>Le dimanche 27 avril, une délégation du Bureau, accompagnée du drapeau de notre
-                Association, a assisté à l'inauguration de la rue des Dardanelles ( 17<hi rend="superscript">°</hi> arr.), à laquelle nous avait invité le Conseil municipal
+                Association, a assisté à l'inauguration de la rue des Dardanelles ( 17<hi
+                  rend="superscript">°</hi> arr.), à laquelle nous avait invité le Conseil municipal
                 de Paris.</p>
             </div>
             <div type="subsection">
@@ -1116,7 +1129,8 @@
                 Olivet, Sabier, Monfort, Drion, Boucher, Baudrand, Julia, Dury, Watt, Tisserand,
                 Guignebert, Monnier, Simon (J.), Revol, Molinié (B.), Juif, Lagarde, Lequenne,
                 Boitel, Vernhes, Jeandin, Deschamps, Kerhuel, Mézières, Bakour, Devienne, Gille
-                (R.), Vialatte, Nicolet, Laurent (J.), Bertau, Dubois (Ch.), <hi rend="superscript">°</hi> Forgues, Maurandy, Hérouard, Maes, Clément (R.), Charles (J.), Curbières,
+                (R.), Vialatte, Nicolet, Laurent (J.), Bertau, Dubois (Ch.), <hi rend="superscript"
+                  >°</hi> Forgues, Maurandy, Hérouard, Maes, Clément (R.), Charles (J.), Curbières,
                 Papineau, Cluze, Beaume, Duplan (F.), Duffès, Foubet, Coignoux, Serieys, Guillam,
                 Coutarel, Morlet, Corbel, Brevet, Berdou, Mille, Cabannot, Blanc, Loistron, Sursin
                 (L.), Zimmermann, Cailleau, Teissier, Pallier, Matinaud, Philippe, Ragon, Moquais,
@@ -1150,14 +1164,17 @@
               <p>1<hi rend="superscript">°</hi> Procès-verbal de la séance du Conseil
                 d'administration du 22 février; 2<hi rend="superscript">°</hi> Situation financière
                 du mois de février; 3<hi rend="superscript">°</hi> Examen d'une demande de
-                réintégration; 4<hi rend="superscript">°</hi> Proposition de radiation; 5<hi rend="superscript">°</hi> Délibération au sujet d'un legs; 6<hi rend="superscript">°</hi> Questions diverses. 1<hi rend="superscript">°</hi> Lecture est donnée du
+                réintégration; 4<hi rend="superscript">°</hi> Proposition de radiation; 5<hi
+                  rend="superscript">°</hi> Délibération au sujet d'un legs; 6<hi rend="superscript"
+                  >°</hi> Questions diverses. 1<hi rend="superscript">°</hi> Lecture est donnée du
                 procès-verbal de la séance du Conseil d'administration du 22 février.</p>
               <p>Le procès-verbal est adopté à l'unanimité. 2<hi rend="superscript">°</hi> Lecture
                 de la situation financière du mois de février 1930. Cette situation financière est
                 adoptée à l'unanimité. 3<hi rend="superscript">°</hi> Le Conseil d'administration
                 prend connaissance de la demande de réintégration du camarade Boudeville, dont la
                 démission en qualité de membre titulaire de l'U. A. G, avait été acceptée par le
-                Conseil au mois de juillet 1928. Le secrétaire général rappelle au Conseil dans <pb n="29"/>
+                Conseil au mois de juillet 1928. Le secrétaire général rappelle au Conseil dans <pb
+                  n="29"/>
                 <note type="foliation">— 27 —</note> quelles conditions ce camarade avait envoyé sa
                 démission, et le Bureau étant favorable à sa réintégration en qualité de membre
                 titulaire, celle-ci est prononcée par le Conseil, à l'unanimité.</p>
@@ -1169,8 +1186,8 @@
                 enquête, avant que cette radiation devienne défnitive, sera faite auprès des
                 autorités locales pour savoir si l'intéressé vit encore.</p>
               <p>5" Lecture est donnée au Conseil d'administration d'une copie du testament de Mlle
-                Adèle Desprez, que nous a transmise M<hi rend="superscript">e</hi> Sabot,
-                notaire à Paris.</p>
+                Adèle Desprez, que nous a transmise M<hi rend="superscript">e</hi> Sabot, notaire à
+                Paris.</p>
               <p>Après avoir pris connaissance des dispositions testamentaires en date du 15 mai
                 1925, de Mlle Adèle Desprez, de son vivant demeurant à Paris, 138, boulèvard
                 Pereire, et décédée le 18 novembre 1928, par lesquelles elle institue pour ses
@@ -1253,7 +1270,8 @@
                 (Paul) 11, Mauger 1, Mengin 3, Mathieu 2, Muller 15, Mulsant 1, Nicolaï 2, Noel 1,
                 Noireaux 25, Pagenel 2, Planquette 4, Petitjean 34, Richou 1, Robert (Maurice) 6,
                 Roy (Georges) 5, Rozan 1, Satgé 11, Séguy 6, Scapini 450, Sibiril 20, Toudouri 4,
-                Versini 11, Virot 4, Webber 1, Wattier 1. Total : 1.281 . 1<hi rend="superscript">°</hi> L'ordre du jour appelle la lecture du rapport moral. Ce rapport ayant paru
+                Versini 11, Virot 4, Webber 1, Wattier 1. Total : 1.281 . 1<hi rend="superscript"
+                  >°</hi> L'ordre du jour appelle la lecture du rapport moral. Ce rapport ayant paru
                 dans le Bulletin du mois de février et tous les camarades en ayant pris
                 connaissance, l'Assemblée estime qu'il n'est pas nécessaire d'en donner lecture.</p>
               <p>Le rapport moral, mis aux voix, est adopté par 267 voix, 10 camarades ayant voté
@@ -1315,12 +1333,14 @@
                 les blessures multiples sont supérieures à 100% et non indemnisées au delà de ce
                 chiffre, demande au Conseil d'administration de faire le nécessaire afin de leur
                 faire obtenir : 1<hi rend="superscript">°</hi> L'indemnisation intégrale
-                représentant le total de l'invalidité qui leur a été accordée. 2<hi rend="superscript">°</hi> Qu'en conséquence, le rappel consécutif, par exemple, au
+                représentant le total de l'invalidité qui leur a été accordée. 2<hi
+                  rend="superscript">°</hi> Qu'en conséquence, le rappel consécutif, par exemple, au
                 décret de 1925 concernant la défiguration, leur soit attribué s'ils sont réformés
                 pour cette cause. " (Adopté : 12 voix contre.) 8<hi rend="superscript">°</hi> vœu :
                 "L'Assemblée générale émet le vœu que le barème d'invalidité pour l'évaluation des
                 blessures des victimes civiles, soit identique à celui des bénéficiaires de la loi
-                du 31 mars 1919, en ce qui concerne les surpensions. " (Adopté à l'unanimité.) 9<hi rend="superscript">°</hi> vœu: "L'Assemblée générale émet le vœu que le Conseil
+                du 31 mars 1919, en ce qui concerne les surpensions. " (Adopté à l'unanimité.) 9<hi
+                  rend="superscript">°</hi> vœu: "L'Assemblée générale émet le vœu que le Conseil
                 d'administration fasse toutes démarches utiles pour que soit rendue aux <pb n="34"/>
                 <note type="foliation">— 32 —</note> Aveugles de Guerre à pension retirée la pension
                 qu'ils avaient quand la guerre, sinon le service, a été cause de leur cécité. "
@@ -1455,7 +1475,8 @@
                 Bureau des Hypothèques de Châlons-sur-Marne, soit primée par une autre inscription
                 prise au profit des "Amis des Soldats Aveugles ", contre M. et Mme Berton, au même
                 Bureau d'Hypothèques, pour sûreté d'un prêt de 10.000 francs, consenti par ladite
-                Euvre à M. et Mme Berton, et pour tous intérêts, frais et autres accessoires. " 6<hi rend="superscript">°</hi> Sur proposition du président, et par acclamations, le
+                Euvre à M. et Mme Berton, et pour tous intérêts, frais et autres accessoires. " 6<hi
+                  rend="superscript">°</hi> Sur proposition du président, et par acclamations, le
                 mandat de MM. Bloch et Mayer, en qualité de commissaire aux comptes, est renouvelé à
                 l'unanimité. 7<hi rend="superscript">°</hi> L'Assemblée est appelée à se prononcer
                 sur l'addition à l'article 7 des statuts d'un paragraphe ainsi conçu: "Le directeur
@@ -1589,7 +1610,7 @@
           <fw>Imprimerie Dubois et Bauer, 34, rue Laffite, Paris 19 Le Gérant: DECOENE.</fw>
           <pb n="43"/>
           <div type="section">
-            <head type="section" rend="align(center)" xml:id="h37">TABLERU D'HONNEUR</head>
+            <head type="section" rend="align(center)" xml:id="h37">TABLEAU D'HONNEUR</head>
             <p>Izaac, président honoraire. Bourguignon, secrétaire général honoraire. Favret,
               secrétaire général honoraire. Coman, secrétaire général honoraire.</p>
           </div>
@@ -1603,12 +1624,12 @@
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h39">COMITE D'RCTION</head>
-            <p>M. François-Marsal, Président d'honneur; M. le Baron de Traversat, Président; Mlle
+            <p>M. François-Marsal, Président d'honneur; M. le Baron de Traversay, Président; Mlle
               Arbel, Vice-Présidente; M. Oscar Bloch, Secrétaire adjoint; M. Auterbe, Actuaire à la
               Compagnie «L'Union »; M. Marcel Bloch; Mme Bhoquin; M. Chepper; M. Pierre Cuérot; Mme
               Chevalier; Mme Contamin; Mlle Jalaguier; Baronne de Grotthuss-Gernand; Mme Henri; Mme
-              Kalt; Mme L'Evesque; Mrie Lévy-Weiss; M. Mayer. Mme Meyer; Mme Mus; M. Pascal; D'
-              Scunetder; Colonel de Traversat</p>
+              Kalt; Mme L'Evesque; Mrie Lévy-Weiss; M. Mayer. Mme Meyer; Mme Mus; M. Pascal; Dr
+              Schneider; Colonel de Traversay</p>
             <pb n="44"/>
           </div>
           <div type="section">
@@ -1629,9 +1650,9 @@
               Weis, Paris, 100 fr. - Anonyme, M. G. P., 1.000 fr. - M. Caumont, Paris, 20 fr. -
               Produit partiel d'un concert donné par M. Thibaud, Colmar, 4.000 fr. - M. Gérald
               Dobède, Nice, 1.000 fr. - Lycée Rollin, Paris, 100 fr. - M. E. Balu, Paris, 100 fr.
-              Mme Couleru, Tours, 50 fr. - M<hi rend="superscript">e</hi> Lejeune, Paris, 400
-              fr. Société Coopérative de Gesnes (Meuse), 500 fr. - Mme Canevet Stubbs, Calais, 200
-              fr. - Mme Verner, Hargicourt (Somme), 25 fr. - Anonyme N <hi rend="superscript">°</hi>
+              Mme Couleru, Tours, 50 fr. - M<hi rend="superscript">e</hi> Lejeune, Paris, 400 fr.
+              Société Coopérative de Gesnes (Meuse), 500 fr. - Mme Canevet Stubbs, Calais, 200 fr. -
+              Mme Verner, Hargicourt (Somme), 25 fr. - Anonyme N <hi rend="superscript">°</hi>
               34.454,100 fr. - Anonyme N <hi rend="superscript">°</hi> 34.455,10 fr. - Les familles
               Bautras-Colombon, de Raphèle-les-Arles, à l'occasion du mariage de leurs enfants, 50
               fr. - Mlle Jeanne Goupil, Papeete (Tahiti), 100 fr. - Mme Eichens, Beaumesnil (Eure),

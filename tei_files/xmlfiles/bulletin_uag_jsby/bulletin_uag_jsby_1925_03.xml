@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -68,7 +68,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -104,6 +109,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2025-12-09" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2025-12-08" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -266,43 +273,42 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Et les pensions de réversion...</item>
-                    <item>Le réajustement des pensions.</item>
-                    <item>Le délai de cinq ans.</item>
-                    <item>Maisons familiales.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">Notes et Informations</head>
-                  <list>
-                    <item>Les jours de paiement des pensions.</item>
-                    <item>"Le Pascal", guide-écriture. Pour les tout petits.</item>
-                    <item>En vacance.</item>
-                    <item>A vendre.</item>
-                    <item>Bibliothèque.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Entre nous.</item>
-                    <item>Procès-verbal de la réunion du Conseil d'administration du 24 janvier
-                      1925.</item>
-                    <item>Départementale de la Seine-Inférieure.</item>
-                    <item>Groupe régional du Nord.</item>
-                    <item>Section des masseurs.</item>
-                    <item>Lettre de camarade.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Et les pensions de réversion...</item>
+                <item>Le réajustement des pensions.</item>
+                <item>Le délai de cinq ans.</item>
+                <item>Maisons familiales.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">Notes et Informations</head>
+              <list>
+                <item>Les jours de paiement des pensions.</item>
+                <item>"Le Pascal", guide-écriture. Pour les tout petits.</item>
+                <item>En vacance.</item>
+                <item>A vendre.</item>
+                <item>Bibliothèque.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Caisse Fraternelle.</item>
+                <item>Entre nous.</item>
+                <item>Procès-verbal de la réunion du Conseil d'administration du 24 janvier
+                  1925.</item>
+                <item>Départementale de la Seine-Inférieure.</item>
+                <item>Groupe régional du Nord.</item>
+                <item>Section des masseurs.</item>
+                <item>Lettre de camarade.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -315,8 +321,8 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h6">COMITÉ DE PATRONAGE</head>
             <p>M. Barthou; M. le colonel Fabry, ancien ministre des Colonies; M. Brieux, de
-              l'Académie Française, président honoraire; M. le général Balfourier; M. Borrel, député,
-              ancien sous-secrétaire d'Etat;</p>
+              l'Académie Française, président honoraire; M. le général Balfourier; M. Borrel,
+              député, ancien sous-secrétaire d'Etat;</p>
             <p>Mme Marthe Brandès; M. Brisac, préfet ; M. J. Ridgely Carter; M. Paul de Cassagnac,
               ancien député; M. Cottin, notaire honoraire ; M. Maurice Donnay, de l'Académie
               Française ; M. Duco, médecin-inspecteur ; M. Fribourg, député ;</p>
@@ -324,7 +330,7 @@
             <p>Miss Grass Harper ; Miss Winifred Holt; Mme Léopold Kahn; Mme Géo Kessler; M. Krug ;
               M. Lugol, sénateur ;</p>
             <p>Mme la maréchale Maunoury ; M. le docteur Morax ; M. Meyer, conseiller d'Etat ; M.
-              Henry Paté, député; M. Pierre Rameil, député ; M・ Henri-Robert, de l'Académie
+              Henry Paté, député; M. Pierre Rameil, député ; Me Henri-Robert, de l'Académie
               Française, ancien bâtonnier de l'Ordre des Avocats; Général Sainte-Claire-Deville ; M.
               Vallery-Radot ; M. Constant Verlot, député; M. le Professeur Walther, membre de
               l'Académie de Médecine.</p>
@@ -411,16 +417,16 @@
               temporaire annuel de 40 fr . "</p>
             <p>Les textes sont tellement touffus qu'on peut les interpréter de deux façons, ou les
               grands mutilés verront leur pension de 2.400 francs augmentée de 80%, ou cette
-              augmentation de 80% s'appliquera sur 3.000 % pour le 100% bénéficiaire de l'article
-              10 , et sur 3.125 à 4.250 francs pour les bénéficiaires à la fois des articles 10 et
-              12 . Ce qui donnerait les augmentations suivantes :</p>
+              augmentation de 80% s'appliquera sur 3.000 % pour le 100% bénéficiaire de l'article 10
+              , et sur 3.125 à 4.250 francs pour les bénéficiaires à la fois des articles 10 et 12 .
+              Ce qui donnerait les augmentations suivantes :</p>
             <p>Pour le 100% 1.920 francs.</p>
-            <p>Pour le 100%, article 10   2.400 francs. Pour les 100%, articles 10 et 12
-              . 2.510 à 3.400 francs. Il en est de même pour nous. Il en est de même pour nos
-              enfants, certaines Associations ont compris que nos enfants verront leur pension
-              portée à 740 francs. L'Union des Aveugles de Guerre pense, au contraire, que les
-              pensions des enfants seront portées à 540 francs. Nous souhaitons nous tromper,
-              l'avenir nous le dira.</p>
+            <p>Pour le 100%, article 10 2.400 francs. Pour les 100%, articles 10 et 12 . 2.510 à
+              3.400 francs. Il en est de même pour nous. Il en est de même pour nos enfants,
+              certaines Associations ont compris que nos enfants verront leur pension portée à 740
+              francs. L'Union des Aveugles de Guerre pense, au contraire, que les pensions des
+              enfants seront portées à 540 francs. Nous souhaitons nous tromper, l'avenir nous le
+              dira.</p>
             <p>Nous ne serons définitivement fixés qu'après le vote du Sénat, mais d'ores et déjà,
               nous pouvons dire qu'un Aveugle de guerre touchera au moins une majoration de 1.920
               francs. Cette augmentation courra à dater du 1<hi rend="superscript">er</hi> janvier
@@ -486,7 +492,8 @@
               : " 1<hi rend="superscript">°</hi> Pour la présentation au titre de la loi du 31 mars
               1919, " des demandes de pensions d'invalidité lorsque les infirmités invo" quées sont
               imputables au service accompli pendant la guerre 1914" 1918 à charge pour les
-              intéressés de faire, par tous moyens, la " preuve de cette imputabilité ; " 2<hi rend="superscript">°</hi> Pour les demandes de revision de pensions d'infirmités
+              intéressés de faire, par tous moyens, la " preuve de cette imputabilité ; " 2<hi
+                rend="superscript">°</hi> Pour les demandes de revision de pensions d'infirmités
               pré" vues par l'article 68 de la même loi lorsque ces infirmités sont " imputables à
               la guerre 1914-1918. "</p>
             <p>Là encore il faut attendre la décision du Sénat, celui-ci ne pourra que voter cette
@@ -606,7 +613,8 @@
               <head type="subsection" rend="align(center)" xml:id="h18">"LE PASCAL"</head>
               <p>Guide-Ecriture pour aveugles.</p>
               <div type="subsubsection">
-                <head type="subsubsection" rend="align(center)" xml:id="h19">Brevet n<hi rend="superscript">°</hi> 105.262.</head>
+                <head type="subsubsection" rend="align(center)" xml:id="h19">Brevet n<hi
+                    rend="superscript">°</hi> 105.262.</head>
                 <p>Cet appareil a pour but de faciliter à l'aveugle l'écriture manuelle et de lui
                   permettre d'écrire lisiblement et sans chevauchement.</p>
                 <p>Après une instruction suffisante et des exercices contrôlés par un voyant,
@@ -631,7 +639,8 @@
                 <note type="foliation">— 10 —</note>
                 <p>2<hi rend="superscript">°</hi> Etaler sur la tablette une feuille de papier
                   (format commercial); la fixer au moyen de la pince-ressort (en pressant sur sa
-                  face latérale) placée dans le renforcement du bord supérieur de la tablette ; 3<hi rend="superscript">°</hi> Rabattre la réglette sur le papier ; celle-ci encadre
+                  face latérale) placée dans le renforcement du bord supérieur de la tablette ; 3<hi
+                    rend="superscript">°</hi> Rabattre la réglette sur le papier ; celle-ci encadre
                   le premier groupe de nervures, dont le profil en longueur doit se trouver dans la
                   partie médiane de la réglette, lorsque cette dernière est bien en place,
                   c'est-à-dire lorsque le nez du ressort est engagé dans le trou d'arrêt.</p>
@@ -662,7 +671,8 @@
                 insérer, dans notre Bulletin, le tract suivant. Nous nous sommes fait un plaisir
                 d'acquiescer à cette demande ne doutant pas que cette œuvre est susceptible de
                 rendre des services.</p>
-              <p>Nous prions nos camarades qui désireraient obtenir des renseigne- <pb n="13" break="no"/>
+              <p>Nous prions nos camarades qui désireraient obtenir des renseigne- <pb n="13"
+                  break="no"/>
                 <note type="foliation">— 11 —</note> ments complémentaires de s'adresser directement
                 au Siège social de l'Euvre, 54, rue Blanche, à Paris, où, nous sommes persuadés, le
                 meilleur accueil leur est réservé. " Les mamans qui travaillent se heurtent à tant
@@ -690,7 +700,8 @@
                 " 3<hi rend="superscript">°</hi> Les mamans qui ont allaité elles-mêmes leur bébé et
                 qui, " l'allaitement terminé, reprennent leur travail, peuvent placer l'en" fant au
                 centre d'élevage de l'Euvre. Cette dernière aide encore les " mères nécessiteuses en
-                payant partiellement, parfois même intégral" lement, les mois de nourrice. " 4<hi rend="superscript">°</hi> " L'Euvre des Berceaux de Saint-Cloud " s'adresse éga"
+                payant partiellement, parfois même intégral" lement, les mois de nourrice. " 4<hi
+                  rend="superscript">°</hi> " L'Euvre des Berceaux de Saint-Cloud " s'adresse éga"
                 lement aux mères plus favorisées qui n'ont que le souci de trouver " une nourrice
                 éclairée. Au siège social de l'Euvre, 54, rue Blanche, " tous les mercredis de 14 à
                 17 h .30 , elles trouveront tous rensei" gnements relatifs aux éleveuses du "Centre
@@ -699,30 +710,32 @@
               <note type="foliation">— 12 —</note>
               <p>« Moyennant un très modeste droit d'inscription ( 20 francs par an " versés au
                 profit des bébés déshérités que l'Euvre protège entiè" rement), une surveillance
-                sera exercée sur leurs chers petits. " S<hi rend="superscript">e</hi> L'affiliation de l'Euvre aux Unions
-                d'Euvres de tous les " arrondissements de Paris et la liaison établie avec l'Abri
-                Maternel. " permèt aux mères, qui, après leurs couches, ont encore besoin de " repos
-                et de soins, de prolonger jusqu'à deux mois leur séjour dans la " maison de l'Abri
-                Maternel. Là encore, l'Euvre des Berceaux de " Saint-Cloud aide pécuniairement les
-                mamans qui ne pourraient pas " acquitter complètement le prix de leur pension. "
-                Voulez-vous adhérer à une Euvre appelée à rendre service, " non seulement aux mères
-                heureuses, mais encore à celles que le sort " n'a pas favorisées ? "Songez qu'étant
-                donné votre nombre, une cotisation individuelle " de 0 fr. 50 par mois au minimum
-                constituerait déjà un fonds appré" ciable et vous ferait participer aux avantages
-                ci-dessus énoncés. Ce " mode d'adhésion existe pour les centres de personnel ou
-                associa" tion. L'adhésion de membre titulaire est de 10 francs et membre " actif 20
-                francs. " Notre but serait atteint si nos efforts communs pouvaient alléger " vos
-                soucis de maman. " Ainsi cette entr'aide, précieuse à tous, vous ferait aimer notre
-                " Euvre, et votre générosité, qui créerait un bonheur tangible serait " plus
-                joyeuse. "L'Euvre s'occupe de placer les enfants, pour le temps des " vacances, en
-                colonies ou dans des familles surveillées par l'Euvre. "Prière de demander
-                l'inscription des enfants avant fin mars. »</p>
+                sera exercée sur leurs chers petits. " S<hi rend="superscript">e</hi> L'affiliation
+                de l'Euvre aux Unions d'Euvres de tous les " arrondissements de Paris et la liaison
+                établie avec l'Abri Maternel. " permèt aux mères, qui, après leurs couches, ont
+                encore besoin de " repos et de soins, de prolonger jusqu'à deux mois leur séjour
+                dans la " maison de l'Abri Maternel. Là encore, l'Euvre des Berceaux de "
+                Saint-Cloud aide pécuniairement les mamans qui ne pourraient pas " acquitter
+                complètement le prix de leur pension. " Voulez-vous adhérer à une Euvre appelée à
+                rendre service, " non seulement aux mères heureuses, mais encore à celles que le
+                sort " n'a pas favorisées ? "Songez qu'étant donné votre nombre, une cotisation
+                individuelle " de 0 fr. 50 par mois au minimum constituerait déjà un fonds appré"
+                ciable et vous ferait participer aux avantages ci-dessus énoncés. Ce " mode
+                d'adhésion existe pour les centres de personnel ou associa" tion. L'adhésion de
+                membre titulaire est de 10 francs et membre " actif 20 francs. " Notre but serait
+                atteint si nos efforts communs pouvaient alléger " vos soucis de maman. " Ainsi
+                cette entr'aide, précieuse à tous, vous ferait aimer notre " Euvre, et votre
+                générosité, qui créerait un bonheur tangible serait " plus joyeuse. "L'Euvre
+                s'occupe de placer les enfants, pour le temps des " vacances, en colonies ou dans
+                des familles surveillées par l'Euvre. "Prière de demander l'inscription des enfants
+                avant fin mars. »</p>
             </div>
             <div type="subsection">
               <head type="subsection" rend="align(center)" xml:id="h22">LES VACANCES</head>
               <p>Mme Veuve Gosnet aurait grand plaisir à recevoir dans sa maison de campagne sise à
                 Melleray (Sarthe), région pittoresque et boisée, un ou deux Aveugles de guerre,
-                moyennant une pension complète de 15 francs par jour, entre le 1<hi rend="superscript">er</hi> juin et le 1<hi rend="superscript">er</hi> octobre.
+                moyennant une pension complète de 15 francs par jour, entre le 1<hi
+                  rend="superscript">er</hi> juin et le 1<hi rend="superscript">er</hi> octobre.
                 Logement, nourriture, promenades, lecture sont assurés par cette dame qui leur
                 servira de guide en même temps.</p>
               <p>Prière d'écrire avant le 15 mai en indiquant l'époque choisie et la durée du
@@ -875,7 +888,8 @@
                 <p>Notre camarade et Mme Guillam, à Paris, nous font part de la naissance de leur
                   fils Claude, né le 13 janvier 1925.</p>
                 <p>Notre camarade et Mme Savigny, à Droué (Loir-et-Cher), nous font part de la
-                  naissance de leur 4<hi rend="superscript">e</hi> enfant, un fils, né le 19 janvier 1925.</p>
+                  naissance de leur 4<hi rend="superscript">e</hi> enfant, un fils, né le 19 janvier
+                  1925.</p>
                 <p>Notre camarade et Mme Barde (Cyprien), à Moulin-de-Menuse (Lot-et-Garonne), nous
                   font part de la naissance de leur fils Serge, né le 13 janvier 1925.</p>
                 <p>Notre camarade et Mme Cade (Emile), à Facture (Gironde), nous font part de la
@@ -915,7 +929,8 @@
                   1925.</p>
                 <p>De notre camarade Cunin (Emile), à Liézey (Vosges), survenu le 14 janvier
                   1925.</p>
-                <p>De notre camarade Lemoine (Maurice), à Orgerus (Seine-et-Oise), survenu le 1<hi rend="superscript">er</hi> février 1925.</p>
+                <p>De notre camarade Lemoine (Maurice), à Orgerus (Seine-et-Oise), survenu le 1<hi
+                    rend="superscript">er</hi> février 1925.</p>
                 <p>De notre camarade Lecanut (Louis), à Paris, survenu le 19 février 1925.</p>
                 <pb n="20"/>
                 <note type="foliation">— 18 —</note>
@@ -956,7 +971,8 @@
                 l'unanimité des membres présents.</p>
               <pb n="21"/>
               <note type="foliation">— 19 —</note>
-              <p>2<hi rend="superscript">°</hi> Situation financière adoptée à l'unanimité. 3<hi rend="superscript">°</hi> Ratification de la nomination du Bureau du Comité
+              <p>2<hi rend="superscript">°</hi> Situation financière adoptée à l'unanimité. 3<hi
+                  rend="superscript">°</hi> Ratification de la nomination du Bureau du Comité
                 d'action. A l'unanimité des membres présents, le Conseil d'administration ratifie
                 les nominations faites par le Comité d'action en vue de la constitution de son
                 Bureau. Sont élus :</p>
@@ -970,7 +986,8 @@
               <p>1) Art. 1<hi rend="superscript">er</hi>. - Le mot "habitable " devra être ajouté
                 après les mots " déjà propriétaire d'une maison ". 2) Art. 7. - Les mots : " ou un
                 entrepreneur patenté, ou une Société de constructions " devront être ajoutés après
-                les mots : "un devis forfaitaire certifié par un architecte ". 5<hi rend="superscript">°</hi> Aménagement des cabines de bains de Franceville. Le
+                les mots : "un devis forfaitaire certifié par un architecte ". 5<hi
+                  rend="superscript">°</hi> Aménagement des cabines de bains de Franceville. Le
                 secrétaire général informe les administrateurs que des camarades ont demandé
                 l'installation de placards dans les cabines de bains, de façon à permettre aux
                 baigneurs d'y déposer des maillots, peignoirs, etc. Il estime, d'accord avec le
@@ -1057,8 +1074,8 @@
                 question en considération et s'efforce d'obtenir satisfaction.</p>
               <p>Le président rappelle à tous les camarades qu'ils doivent adresser <pb n="24"/>
                 <note type="foliation">— 22 —</note> au siège de la section, place de la Pucelle,
-                  n<hi rend="superscript">°</hi>12, au nom de M. le président, la copie de
-                la première page de leur livret de pension et l'indication de leurs charges de
+                  n<hi rend="superscript">°</hi>12, au nom de M. le président, la copie de la
+                première page de leur livret de pension et l'indication de leurs charges de
                 famille.</p>
               <p>Le président d'honneur remercie les camarades présents et les félicite pour leur
                 assiduité, puis le président annonce qu'il a reçu une demande d'adhésion à la
@@ -1094,7 +1111,8 @@
                 est adopté, mais, sur la <pb n="25"/>
                 <note type="foliation">— 23 —</note> demande du président, le Comité ajourne la
                 question jusqu'à la prochaine réunion afin qu'elle soit discutée par tous ses
-                membres. Néanmoins, le Comité se propose d'appliquer sa décision à partir du 1<hi rend="superscript">er</hi> janvier 1925.</p>
+                membres. Néanmoins, le Comité se propose d'appliquer sa décision à partir du 1<hi
+                  rend="superscript">er</hi> janvier 1925.</p>
               <p>Comité de patronage. - Le secrétaire fait donner lecture de la lettre de M.
                 Hydelet, préfet du Nord, par laquelle il accepte la présidence d'honneur du
                 groupement régional en remplacement de M. Morain.</p>
@@ -1312,7 +1330,8 @@
               Garenne-Colombes (Seine), 15 fr. - Les Lecteurs de la Bibliothèque, 12, rue Titon,
               Paris, 48 fr. - M. Fernand Peltzer, ministre de Belgique à Berne (Suisse), 1.000 fr. -
               Mme Lafleur, Paris, 150 fr. - Mme Piot, Paris, 150 fr. - Mme Thomas, Paris, 20 fr. -
-              Anonyme, n <hi rend="superscript">°</hi> 19.143, 50 fr. - Anonyme, n <hi rend="superscript">°</hi> 19.177, 35 fr. - MM. Boucheron et Radius, Paris, 100 fr. -
+              Anonyme, n <hi rend="superscript">°</hi> 19.143, 50 fr. - Anonyme, n <hi
+                rend="superscript">°</hi> 19.177, 35 fr. - MM. Boucheron et Radius, Paris, 100 fr. -
               Anonyme, transmis par MM. Meijer et Cie, à SaintGravenhage (Hollande), 5.910 fr. - Mme
               Wuillameer Canel, Montbéliard, 10 fr. - M. H. Larchevêque, Marseille, 25 fr. - Mme
               Jean Meyer, Béziers (Hérault), 50 fr. - M. Cottin, Paris, 50 fr. - Les Elèves de

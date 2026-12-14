@@ -1,0 +1,1400 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bulletin mensuel de l'Union des aveugles de guerre et Journal des soldats blessés aux
+          yeux - 31ème année 1951, n°51</title>
+        <author>L'UNION des AVEUGLES DE GUERRE</author>
+        <respStmt>
+          <resp>Numérisation par</resp>
+          <name>L'Atelier de la Villette</name>
+        </respStmt>
+        <respStmt>
+          <resp>Transcription par</resp>
+          <name>AVH</name>
+        </respStmt>
+        <respStmt>
+          <resp>Encodage par</resp>
+          <name>ObTIC</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <authority>Association Valentin Haüy, Sorbonne Université et CNRS</authority>
+      </publicationStmt>
+      <seriesStmt>
+        <title type="main">Bulletin de l'Union des aveugles de guerre et Journal des soldats blessés
+          aux yeux (1919-1957)</title>
+        <title type="genre">Journal</title>
+        <title type="topic">Mutilés de guerre</title>
+        <title type="topic">Législation et Droits</title>
+        <title type="topic">Famille et Veuves</title>
+        <title type="topic">Assistance et Solidarité</title>
+        <title type="topic">Vie associative</title>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <country>France</country>
+            <settlement>Paris</settlement>
+            <institution>Association Valentin Haüy</institution>
+            <repository>Bibliothèque patrimoniale</repository>
+            <collection>Fonds "Aveugles de guerre"</collection>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Cet encodage est réalisé dans le cadre du Projet d'édition numérique, inclusive et
+          critique des collections de la Bibliothèque patrimoniale Valentin Haüy (Association
+          Valentin Haüy, Sorbonne Université, CNRS).</p>
+        <p>Métadonnées combinées: IA (Gemini) + SharePoint (Catalogue)</p>
+      </projectDesc>
+      <editorialDecl>
+        <hyphenation eol="none">
+          <p>Les tirets de fin de ligne n'ont pas été conservés et les mots ont été remis dans une
+            version de lecture</p>
+        </hyphenation>
+        <quotation>
+          <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
+        </quotation>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <textClass>
+        <keywords>
+          <term ref="#blesses-de-guerre">Blessés de guerre</term>
+          <term ref="#pensions-et-allocations">Pensions et Allocations</term>
+          <term ref="#veuves-et-orphelins">Veuves et Orphelins</term>
+          <term ref="#secours-et-mutuelles">Secours et Mutuelles</term>
+          <term ref="#maisons-de-repos">Maisons de repos</term>
+          <term ref="#associations-et-groupements">Associations et Groupements</term>
+        </keywords>
+        <classCode scheme="DDC">362.41</classCode>
+      </textClass>
+      <langUsage>
+        <language ident="fr"/>
+      </langUsage>
+      <creation>
+        <date when="1951-11-01">01/11/1951</date>
+      </creation>
+      <abstract>
+        <p>Paru en novembre 1951, ce bulletin fait part des audiences ministérielles concernant la
+          revalorisation du statut des invalides et la protection financière des veuves. Il annonce
+          la souscription d'un contrat collectif d'assurance-groupe décès réservé aux membres de
+          l'U.A.G. Le document dresse un premier bilan d'occupation très positif de la maison de
+          repos de Menton pendant l'automne. Il organise la distribution des allocations de secours
+          exceptionnelles de fin d'année pour les camarades nécessiteux.</p>
+      </abstract>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-14" who="#fchiffol">Ajout de nouvelles métadonnées (abstract, topic,
+        keywords)</change>
+      <change when="2026-11-25" who="#fchiffol">Corrections structurelles et génération de la table
+        des matières</change>
+      <change when="2026-11-25" who="#fchiffol">Conversion du texte en XML-TEI</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="toc">
+        <head>TABLE DES MATIÈRES</head>
+        <list>
+          <item>
+            <ref target="#h3">LES PENSIONS</ref>
+          </item>
+          <item>
+            <ref target="#h4">COMITE D'ENTENTE DES GRANDS INVALIDES</ref>
+          </item>
+          <item>
+            <ref target="#h5">COMITE D'ENTENTE</ref>
+          </item>
+          <item>
+            <ref target="#h6">LA SECURITE SOCIALE</ref>
+          </item>
+          <item>
+            <ref target="#h7">ASSURANCE-GROUPE</ref>
+            <list>
+              <item>
+                <ref target="#h8">ARTICLE PREMIER. — Objet.</ref>
+              </item>
+              <item>
+                <ref target="#h9">ARTICLE 2. — Date d'effet. — Durée. — Renouvellement.</ref>
+              </item>
+              <item>
+                <ref target="#h10">ARTICLE 3. — Admissibilité. — Conditions d'admission.</ref>
+              </item>
+              <item>
+                <ref target="#h11">ARTICLE 4. — Montant de la garantie.</ref>
+              </item>
+              <item>
+                <ref target="#h12">ARTICLE 5. — Risques garantis.</ref>
+              </item>
+              <item>
+                <ref target="#h13">ARTICLE 6. — Tarifs.</ref>
+              </item>
+              <item>
+                <ref target="#h14">ARTICLE 7. — Cessation des garanties. — Départ d'un assuré.</ref>
+              </item>
+              <item>
+                <ref target="#h15">ARTICLE 8. — Pièces à fournir en cas de décès.</ref>
+              </item>
+              <item>
+                <ref target="#h16">ARTICLE 9. — Paiement des sommes assurées.</ref>
+              </item>
+              <item>
+                <ref target="#h17">ARTICLE 10. — Etats à fournir par la Contractante.</ref>
+              </item>
+              <item>
+                <ref target="#h18">ARTICLE 11. — Paiement de la prime. — Suspension. —
+                  Résiliation.</ref>
+              </item>
+              <item>
+                <ref target="#h19">ARTICLE 12. — Erreur d'âge.</ref>
+              </item>
+              <item>
+                <ref target="#h20">ARTICLE 13. — Participation aux bénéfices.</ref>
+              </item>
+            </list>
+          </item>
+          <item>
+            <ref target="#h21">PROCES-VERBAL DE LA SEANCE DU CONSEIL D'ADMINISTRATION du 22 juin
+              1951</ref>
+          </item>
+          <item>
+            <ref target="#h22">DANS NOS SECTIONS</ref>
+            <list>
+              <item>
+                <ref target="#h23">SECTION DU FINISTERE</ref>
+              </item>
+
+              <item>
+                <ref target="#h24">SECTION DE LA SEINE-INFERIEURE NECROLOGIE</ref>
+              </item>
+            </list>
+          </item>
+          <item>
+            <ref target="#h25">LES CANNES BLANCHES</ref>
+          </item>
+          <item>
+            <ref target="#h26">TELEVISION</ref>
+          </item>
+          <item>
+            <ref target="#h27">BIBLIOTHÈQUE</ref>
+            <list>
+              <item>
+                <ref target="#h28">OUVRAGES EN INTEGRAL RETRANSCRITS EN AMPLIFIE</ref>
+              </item>
+            </list>
+          </item>
+          <item>
+            <ref target="#h29">LES LECTURES PAR LE DISQUE</ref>
+            <list>
+              <item>
+                <ref target="#h30">RECOMMANDATION IMPORTANTE</ref>
+              </item>
+            </list>
+          </item>
+          <item>
+            <ref target="#h31">PETITES ANNONCES</ref>
+          </item>
+          <item>
+            <ref target="#h32">LEGION D'HONNEUR</ref>
+          </item>
+          <item>
+            <ref target="#h33">NAISSANCES</ref>
+          </item>
+          <item>
+            <ref target="#h34">MARIAGES</ref>
+          </item>
+          <item>
+            <ref target="#h35">DECES</ref>
+          </item>
+          <item>
+            <ref target="#h36">COTISATIONS 1952</ref>
+          </item>
+          <item>
+            <ref target="#h37">COTISATIONS ORDINAIRES (200 Frs) Reçues du 4-10 au 31-10 inclus</ref>
+          </item>
+          <item>
+            <ref target="#h38">COTISATIONS VOLONTAIRES Reçues du 4-10 au 31-10 inclus</ref>
+          </item>
+          <item>
+            <ref target="#h39">COTISATIONS VOLONTAIRES BIBLIOTHEQUE Reçues du 4-10 au 31-10
+              inclus</ref>
+          </item>
+          <item>
+            <ref target="#h40">COTISATIONS VOLONTAIRES DISCOTHEQUE Reçues du 4-10 au 31-10
+              inclus</ref>
+          </item>
+          <item>
+            <ref target="#h41">COTISATIONS CAISSE PREVOYANCE Reçues du 4-10 au 31-10 inclus</ref>
+          </item>
+        </list>
+      </div>
+      <div type="text">
+        <div type="main">
+          <pb n="1"/>
+          <fw type="header">31e Année. — N° 51</fw>
+          <fw type="header">
+            <hi rend="underline">NOVEMBRE 1951</hi>
+            <lb/>
+            <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
+          </fw>
+          <div type="section">
+            <div type="section">
+              <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
+                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
+                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Les pensions.</item>
+                <item>Comité d'Entente des Grands Invalides.</item>
+                <item>La Sécurité sociale.</item>
+                <item>Assurance-Groupe.</item>
+                <item>Procès-verbal de la séance du Conseil du 22 juin 1951.</item>
+                <item>Dans nos Sections.</item>
+                <item>Cannes blanches.</item>
+                <item>Télévision.</item>
+                <item>Bibliothèque et Discothèque.</item>
+                <item>Légion d'Honneur.</item>
+                <item>Naissances - Mariages - Décès.</item>
+                <item>Cotisations.</item>
+              </list>
+            </div>
+          </div>
+          <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
+            BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
+            postal 160-31</fw>
+          <div type="section">
+            <pb n="2"/>
+            <fw type="header">31<hi rend="superscript">e</hi> Année. — N° 51 NOVEMBRE 1951</fw>
+            <fw type="header">BULLETIN MENSUEL DE L'UNION DES AVEUGLES DE GUERRE</fw>
+            <head type="section" rend="align(center)" xml:id="h3">LES PENSIONS</head>
+            <p>A ce moment de l'année où le Parlement doit prendre les dispositions nécessaires en
+              ce qui concerne les pensions des victimes de la guerre, nous ne pouvons mieux faire
+              que de donner à nos camarades d'une façon objective un aperçu des démarches et de
+              l'action qui fut entreprise pour améliorer notre sort.</p>
+            <p>C'est dans les jours à venir que vont être prises toutes initiatives et nous aimons à
+              croire que les Assemblées seront assez sages pour réserver dans l'effort financier du
+              pays la place à laquelle nous avons droit.</p>
+            <p>Nous exposons donc ci-après, par un court résumé, la situation, persuadés que tous
+              nos camarades y trouveront les renseignements qui leur permettront de comprendre où
+              nous en sommes à ce jour.</p>
+            <p>H. A.</p>
+            <pb n="3"/>
+            <note type="foliation">— 3 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h4">COMITE D'ENTENTE DES GRANDS
+              INVALIDES</head>
+            <p>Le Comité d'Entente des Grands Invalides de guerre s'est réuni le mardi 9 octobre,
+              sous la présidence de Adrien.</p>
+            <p><hi rend="italic">Étaient présents</hi> : Adrien, Amblard, Delporte, Doby, Gauriault,
+              Izaac, Jugon, Nouveau, Régnier, Robin.</p>
+            <p><hi rend="italic">Excusé</hi> : Bauduin.</p>
+            <p>En ouvrant la séance, Adrien félicite ses collègues pour le bon travail accompli
+              avant les vacances ; il espère que la bonne entente et la continuation de la
+              collaboration soutenue des groupements réunis dans le Comité d'Entente permettront une
+              défense efficace des intérêts des grands invalides de guerre et l'obtention de
+              nouveaux succès.</p>
+            <p>Le C.E. présente ses compliments à Pierre Régnier pour le mariage de sa fille et ses
+              vœux de bonheur aux nouveaux époux.</p>
+            <p>Étienne Nouveau rend compte de l'audience accordée par M. Goetz, directeur du budget,
+              à une délégation de l'U.F.A.C., à laquelle s'était joint Gauriault.</p>
+            <p>Si les choses se passent comme l'a indiqué le haut fonctionnaire, c'est-à-dire comme
+              suit : majoration de 13 % au 10 septembre 1951 des taux de pensions tels qu'ils sont
+              fixés depuis le 1<hi rend="superscript">er</hi> juillet dernier et, à partir du 25
+              décembre prochain, application de cette majoration de 13 % aux nouveaux taux fixés à
+              partir de cette date par la loi du 24 mai 1951, nous pourrons nous déclarer satisfaits
+              et nous féliciter de notre victoire qui a consisté à obtenir qu'un rapport constant
+              soit établi entre le traitement de l'huissier de 1^{re} classe et la pension de 100 %.
+              Il reste cependant à surveiller les rajustements futurs pour éviter que les indemnités
+              adjointes au traitement, et dont nous ne bénéficions pas, ne prennent une trop grande
+              importance au détriment de nos intérêts.</p>
+            <p>Régnier s'inquiétant des retards considérables apportés au versement des rappels,
+              demande que le paiement des pensions soit effectué tous les mois au lieu de tous les
+              trimestres. La question sera posée.</p>
+            <p>Nouveau signale au C.E. les propositions de loi présentées par les députés Tourné et
+              Begouin, qui tendent à revaloriser les pensions des invalides de 10 à 80 % par
+              comparaison avec la pension du réformé à 100 % (allocations comprises).</p>
+            <p>Tout en souhaitant vivement, comme il l'a toujours fait, que les mutilés réformés à
+              moins de 85 % reçoivent un pourcentage d'augmentation égal à celui qui est accordé aux
+              grands invalides, le Comité d'Entente fait toutes réserves quant à certaines
+              allocations ou avantages particuliers qui ont été accordés aux grands invalides en
+              raison de l'extrême gravité de leurs infirmités et des inconvénients multiples
+              qu'elles entraînent.</p>
+            <p>Il est par exemple indéniable que la perte d'un œil n'apporte pas 50 % de la gêne
+              qu'éprouve un aveugle et qu'une amputation à la hauteur de la hanche ou de l'épaule
+              est beaucoup plus que dix fois plus gênante qu'une cicatrice pensionnée à 10 %.</p>
+            <p>Le C.E., après un échange de vues au sujet des diverses revendications encore non
+              satisfaites, notamment en ce qui concerne la révision des barèmes, la refonte de la
+              loi sur la Sécurité sociale, l'unification des barèmes pour les victimes civiles, la
+              réduction des tarifs sur les transports de la région parisienne pour les invalides de
+              province, l'application de l'arrêt Aillaud aux amputés de 1914-18, etc., décide : <pb
+                n="4"/>
+              <note type="foliation">— 4 —</note> 1° de demander audience à M. le Ministre des A.C.
+              pour lui rappeler les questions les plus urgentes ;</p>
+            <p>2° de le prier de bien vouloir créer une conférence bimestrielle entre les hauts
+              fonctionnaires de son département et les militants du C. E., afin d'étudier en détails
+              chacune des demandes de cet organisme et d'établir un rapport documenté qui sera
+              ensuite soumis à l'appréciation du ministre.</p>
+            <p>Nouveau fait part au C.E. des intentions de l'U.F.A.C. qui offre, dans un but
+              d'entente avec toutes les organisations d'anciens combattants et de victimes de
+              guerre, de renoncer au monopole que lui a conféré l'ordonnance n° 45-1181 du 14 mai
+              1945, qui la désignait comme seule représentative des combattants et victimes de
+              guerre français.</p>
+            <p>Le C.E. prend acte de cette intention.</p>
+            <p>Le C.E. interviendra auprès des Ministres des A. C. et de celui du Travail et de la
+              Sécurité sociale pour demander qu'en ce qui concerne les maladies non imputables,
+              contractées avant le 1<hi rend="superscript">er</hi> novembre dernier, les
+              prestations-soins de la Sécurité sociale ne soient plus refusées aux grands invalides
+              et aux veuves.</p>
+            <p>Il sera également demandé aux Caisses de Sécurité des professions libérales et des
+              professions artisanales d'envisager l'accord d'avantages équivalents à ceux consentis
+              par la Caisse des Professions industrielles et commerciales aux grands invalides de
+              guerre en ce qui concerne le régime d'allocation-vieillesse des travailleurs non
+              salariés de ces professions (Décret n° 51-751 du 13 juin 1951 modifiant le décret
+              49-545 du 21 avril 1949).</p>
+            <p>Le C.E. demandera également à M. le Ministre du Travail et de la Sécurité sociale
+              qu'il soit prévu une représentation du Comité d'Entente des Grands Invalides au
+              Conseil supérieur de la Sécurité sociale.</p>
+            <p>Lecture est donnée d'un vœu de M. Hude, président de l'U.F.A.C., de Saintes
+              (Charente-Maritime), qui demande que soit fixée à la date de la comparution devant la
+              Commission de réforme et non à celle de l'arrêté de concession de pension, la prise de
+              rang des grades dans la Légion d'Honneur.</p>
+            <p>Le C.E. est informé qu'un camarade se trouvant dans ce cas a intenté une action au
+              Conseil d'Etat pour obtenir la prise de rang de sa décoration à la date de sa
+              Commission de réforme. Il y a lieu d'attendre les résultats de ce pourvoi.</p>
+            <p>Enfin le C.E. demandera à M. le Ministre des A.C. de réclamer l'augmentation de la
+              ristourne payée par le Centre d'appareillage pour l'achat d'une chaussure de
+              complément.</p>
+            <p>La réunion est levée à 18 h. 30.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h5">COMITE D'ENTENTE</head>
+            <p>Le Comité d'Entente s'est réuni le 25 octobre, sous la présidence de Régnier.</p>
+            <p><hi rend="italic">Étaient présents</hi> : Adrien, Delporte, Doby, Duroueix,
+              Gauriault, Nouveau, Régnier, Robin.</p>
+            <p>Adrien demande au C. E. de prendre particulièrement en considération la défense des
+              sourds de guerre dont les taux d'invalidité sont nettement insuffisants.</p>
+            <pb n="5"/>
+            <note type="foliation">— 5 —</note>
+            <p>Le C.E. est d'accord pour proposer avec insistance au Ministre des A.C. la révision
+              des barèmes qui sont anormalement bas, notamment pour les mutilés de l'oreille, les
+              blessés génitaux, certaines blessures de la face, etc.</p>
+            <p>Gauriault donne lecture d'un rapport concernant l'allocation n° 8 qui est demandée
+              pour certains grands invalides atteints de très graves infirmités : aveugles, amputés
+              de deux bras ou de deux cuisses, paraplégiques, etc.</p>
+            <p>Le C.E. examine les diverses questions qui seront présentées aussitôt après la séance
+              à M. le Ministre des A. C. qui reçoit le Comité ce jour même.</p>
+            <p>Le C.E., après avoir examiné les propositions de loi préparées par MM. Tourné et
+              Begouin, propositions qui tendent à répartir par dixièmes la dotation complète des
+              grands invalides aux pensionnés de 10 à 80 %, s'élève contre ces projets qui n'ont pas
+              été suffisamment étudiés. D'une part, ils provoqueraient la révision de toutes les
+              pensions déjà concédées, d'autre part, ils aboutiraient à des anomalies telles que les
+              réformés de 50 à 80 % par exemple, recevraient des pensions beaucoup plus élevées que
+              celles des pensionnés à 85 ou à 90 %.</p>
+            <p>Par contre, le C.E. est unanime à soutenir tout projet tendant à obtenir que les
+              pensionnés de 10 à 80 %, désavantagés par rapport aux grands invalides soient
+              revalorisés sur les mêmes bases que l'a été le mutilé à 100 % par le rapport constant
+              et la parité.</p>
+            <p>Après avoir délibéré sur quelques questions diverses, la séance est levée pour
+              permettre à la délégation du C.E. de se rendre à l'audience de M. le Ministre des
+              A.C.</p>
+            <p>Le Président et le Secrétaire général de l'U.A.G. n'étaient pas présents à la réunion
+              du Comité d'Entente, s'étant rendus à une audience que M. Temple, ministre des A. C.
+              avait réservée à l'Union des Aveugles de Guerre.</p>
+            <p>Izaac et Amblard, accompagnés de notre camarade Jézéquel, furent reçus à 16 heures
+              par le Ministre, auquel ils exposèrent certaines questions concernant la
+              rééducation.</p>
+            <p>Ils renouvelèrent ensuite la demande de l'attribution du statut pour les camarades
+              qui en sont privés, en rappelant les avantages qui furent faits aux bénéficiaires des
+              allocations 1, 2, 3, 4.</p>
+            <p>M. Temple fit part de ses entretiens avec les Finances et en dernier lieu avec le
+              Président du Conseil. Il fut alors indiqué à la délégation que M. Pleven n'avait pu
+              retenir qu'une seule revendication présentée par les Anciens Combattants, celle de
+              l'institution de l'allocation 8. Cette amélioration demandée et attendue depuis
+              longtemps par nous, devra, bien entendu, être décidée lors des prochains débats, mais
+              la nouvelle de l'acceptation par le Gouvernement de ce que nous désirons, a permis aux
+              délégués de l'U.A.G. de remercier vivement le Ministre des Anciens Combattants.</p>
+            <p>À 17 h. 30, M. le Ministre recevait alors tous les délégués du Comité d'Entente.</p>
+            <p><hi rend="italic">Étaient présents :</hi> Amblard, Delporte, Doby, Izaac, Jugon,
+              Gauriault, Nouveau, Régnier, Robin.</p>
+            <pb n="6"/>
+            <note type="foliation">— 6 —</note>
+            <p>La situation des veuves de grands invalides fut évoquée par Nouveau, puis M. Temple
+              renouvela alors au Comité d'Entente les déclarations faites précédemment, indiquant
+              que la création de l'allocation 8 avait été retenue par le Président du Conseil.</p>
+            <p>A propos des barèmes et des vœux émis par le Comité, les délégués demandèrent que
+              soient provoquées au Ministère des réunions où un représentant de chaque association
+              composant le Comité d'Entente siégerait avec les hauts fonctionnaires de ce Ministère,
+              afin que des contacts étroits facilitant les bons rapports entre les services et les
+              associations soient établis.</p>
+            <p>Cette intéressante audience prit fin à 18 h. 30, à l'issue de laquelle les délégués
+              de l'U.A.C. remercièrent le Ministre de sa bienveillance.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h6">LA SECURITE SOCIALE</head>
+            <p>Bien des camarades nous ont posé certaines questions au sujet de l'application de la
+              loi sur la Sécurité sociale des grands invalides.</p>
+            <p>Nous voulons rappeler tout d'abord que nous bénéficions des avantages de la Sécurité
+              sociale à partir du 1<hi rend="superscript">er</hi> novembre 1950, que le pensionné
+              lui-même a droit au remboursement intégral et non à 80 % des frais reconnus, sa femme
+              et ses enfants à charge, bénéficiant du taux de 80 % pour les remboursements.</p>
+            <p>Dans l'application de la loi, il se produit ce fait malheureux que bien des camarades
+              ont présenté des notes pour des affections dont ils souffrent et que les médecins
+              inspecteurs n'ont pas accepté, alléguant que l'affection était antérieure au 1<hi
+                rend="superscript">er</hi> novembre, et de ce fait refusent tous remboursements.</p>
+            <p>Nous avons fait remarquer à M. le Ministre des A.C. combien cet état de chose était
+              défavorable et demandé qu'une meilleure compréhension soit apportée dans le règlement
+              des frais engagés.</p>
+            <p>Nous n'avons pu rester insensibles à la situation de certains d'entre nous qui ont
+              fait une très forte dépense pour des maladies en cours et la Caisse de l'Union a —
+              dans toute la mesure de ses moyens — aidé les camarades qui logiquement devraient être
+              indemnisés par la Sécurité sociale sur laquelle nous comptions tant. Il est
+              indispensable en effet qu'une loi qui doit nous protéger, comme tous les citoyens,
+              soit appliquée dans son esprit et non strictement à la lettre.</p>
+            <p>H. A.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h7">ASSURANCE-GROUPE</head>
+            <p>Il y a bien des années qu'au sein de notre groupement nous avons dénoncé la situation
+              matérielle pénible des veuves de nos camarades, l'équité voudrait que le Gouvernement
+              comprenne combien est justifiée notre demande d'une pension convenable pour elles,
+              malheureusement, jusqu'à présent, nos efforts en ce sens sont demeurés vains. Pour
+              pallier <pb n="7"/>
+              <note type="foliation">— 7 —</note> cette situation, chacun de nous a fait ce qu'il a
+              pu : économies, assurance-vie, etc.</p>
+            <p>En 1938, l'U.A.G. a créé de son côté sa Mutuelle de Prévoyance qui a groupé 1.200
+              camarades et assuré au décès le versement d'une somme de 10.000 francs à la personne
+              désignée par eux. A l'époque, c'était un petit capital représentant plus de 200.000
+              francs de notre actuelle monnaie. Par les dévaluations successives, tout est ramené à
+              près de zéro.</p>
+            <p>Comment remédier à pareille situation ?</p>
+            <p>Votre Conseil d'administration a examiné la possibilité de revaloriser la Mutuelle de
+              Prévoyance mais n'a pu retenir ce projet, notre âge moyen étant évidemment bien
+              supérieur à celui existant lors de la création ; nous aurions été amenés à drainer
+              vers notre Caisse de trop grosses sommes.</p>
+            <p>En passant, nous pouvons vous dire que la situation de notre Mutuelle de Prévoyance
+              est bonne, saine et que, de toutes façons, elle continuera son office pour un
+              capital-décès de 10.000 francs.</p>
+            <p>Dans l'industrie et le commerce se sont créées, depuis quelques années, des «
+              Assurances-Groupes en cas de décès ».</p>
+            <p>C'est une assurance de ce genre que nous vous proposons de souscrire, nous conformant
+              à la décision de votre Conseil d'administration du 20 octobre dernier.</p>
+            <p>Pour l'étude de la question, nous avons obtenu divers concours gracieux auxquels nous
+              tenons à rendre hommage. Il nous a été soumis un projet de contrat avec la Cie
+              d'assurances La Nationale, dont vous trouverez le texte <hi rend="italic"
+                >in-extenso</hi> à la suite de cet exposé. Nous nous proposons de le signer si nous
+              recueillons le nombre minimum d'adhésions nécessaires. Nos camarades désireux de
+              s'assurer voudront bien remplir la page n° 13 du présent Bulletin, la détacher et la
+              retourner avant le 30 novembre à l'U.A.G., service Assurance-Groupe, 49, rue Blanche,
+              Paris (9e). L'envoi de cette adhésion vous engagera d'une façon ferme lors de la
+              signature par nous du contrat.</p>
+            <p><hi rend="italic">Qui peut s'assurer ?</hi> — Tous nos camarades âgés de moins de 75
+              ans et demi au 1er janvier prochain. Après cet âge, toute assurance cesse.</p>
+            <p><hi rend="italic">Quelle somme pourriez-vous assurer ?</hi> — Le capital minimum
+              assuré est de 50.000 francs. Il vous est possible de vous assurer davantage par
+              multiples de cette somme, soit : 100, 150, 200.000, etc. Toutefois, l'U.A.G. étant
+              partie garante au contrat, nous avons prévu les maxima suivants :</p>
+            <p>Pour nos camarades âgés de moins de 44 ans lors du renouvellement annuel : maximum un
+              million.</p>
+            <p>Pour ceux âgés de moins de 66 ans : maximum 500.000 francs.</p>
+            <p>Pour ceux âgés de moins de 69 ans maximum : 400.000 francs.</p>
+            <p>Pour ceux âgés de moins de 72 ans : maximum 300.000 francs.</p>
+            <p>Pour ceux âgés de 72 à 75 ans : maximum 200.000 francs.</p>
+            <p>Après 75 ans, on n'est plus assuré.</p>
+            <p><hi rend="italic">Comment se calcule l'âge pour l'assurance.</hi> — L'âge de l'assuré
+              à la date d'effet de la garantie est déterminé en nombre entier d'années, par défaut,
+              lorsqu'il s'est écoulé moins de six mois depuis le dernier anniversaire de l'assuré,
+              par excès, dans le cas contraire.</p>
+            <pb n="8"/>
+            <note type="foliation">— 8 —</note>
+            <p><hi rend="italic">Exemple.</hi> — Supposons que la date d'effet du contrat soit fixée
+              au 1<hi rend="superscript">er</hi> janvier 1952.</p>
+            <p>Un camarade né le 1<hi rend="superscript">er</hi> novembre 1891, âgé donc de 60 ans
+              et 2 mois au 1<hi rend="superscript">er</hi> janvier 1952, est considéré comme ayant
+              60 ans.</p>
+            <p>Un camarade né le 1<hi rend="superscript">er</hi> mai 1891, ayant donc 60 ans et 8
+              mois au 1<hi rend="superscript">er</hi> janvier 1952, est considéré comme ayant 61
+              ans.</p>
+            <p><hi rend="italic">Risque couvert.</hi> — Le décès, quelle qu'en soit la cause, à
+              l'exception des cas prévus à l'article 5 que vous lirez plus loin.</p>
+            <p><hi rend="italic">Bénéficiaires.</hi> — Les souscripteurs pourront désigner le
+              bénéficiaire de l'assurance à leur entière discrétion ; à défaut de désignation, ce
+              sont les ayants droit légaux qui sont les bénéficiaires. A ce sujet, nous vous
+              signalons que la femme vient au dernier rang des ayants droit légaux.</p>
+            <p><hi rend="italic">Durée.</hi> — L'assurance est temporaire, pour un an, avec faculté
+              pour chaque intéressé de ne pas la renouveler lors de son échéance annuelle. Tout
+              camarade désirant cesser de s'assurer devra en informer l'Union au plus tard le 1<hi
+                rend="superscript">er</hi> novembre de chaque année, la même date sera à respecter
+              pour les camarades désirant augmenter ou réduire le capital assuré.</p>
+            <p><hi rend="italic">Visite médicale.</hi> — Aucune formalité n'est exigée par la Cie
+              d'assurance pour les sommes inférieures à 200.000 francs. Pour celles allant de
+              250.000 à 1 million, vous aurez à faire remplir par un docteur de votre choix et nous
+              retourner avant le 15 décembre, l'imprimé qui vous sera adressé à réception de votre
+              bulletin d'adhésion.</p>
+            <p><hi rend="italic">Coût.</hi> — La prime à payer dépendra de la somme que vous
+              désirerez assurer et chaque année elle augmentera en fonction de votre âge au 1<hi
+                rend="superscript">er</hi> janvier.</p>
+            <p>Au début de chaque semestre, la Cie La Nationale établira votre quittance dont le
+              montant sera la moitié de la prime annuelle, nous vous la transmettrons et vous aurez
+              à adresser directement à la Cie d'assurances un chèque postal en règlement.</p>
+            <p>L'article 8 du contrat énumère les pièces à nous faire parvenir au décès d'un assuré
+              pour obtenir le versement du capital.</p>
+            <p><hi rend="italic">Parts bénéficiaires.</hi> — Un calcul sur lequel nous ne nous
+              étendrons pas permettra, si les comptes de fin d'exercice nous sont favorables,
+              d'obtenir une diminution de la prime prévue pour l'année suivante.</p>
+            <p><hi rend="italic">Attention.</hi> — Il ne s'agit pas d'une assurance de
+              capitalisation, la prime versée est destinée à garantir le risque décès pendant
+              l'année de l'assurance et se trouve perdue si vous survivez ; mais, si le sort veut
+              qu'il en soit autrement, vous comprendrez l'intérêt qu'il y a pour votre femme ou pour
+              la personne désignée, à recevoir un certain capital.</p>
+            <p><hi rend="italic">Exemption de droits successoraux.</hi> — Par décret du 5 octobre
+              1950, l'État a exonéré de droits successoraux en ligne directe les capitaux provenant
+              de telles assurances-groupes souscrites par des salariés. Ce décret, dans sa forme
+              actuelle, ne nous est pas applicable, mais nous entreprendrons auprès de Messieurs les
+              Ministres des Finances et des Anciens Combattants, les démarches nécessaires afin
+              d'essayer d'obtenir la même faveur pour notre groupe.</p>
+            <p>Nous donnons ci-après, à titre d'exemple, le montant de quelques primes annuelles
+              correspondant à certains âges (impôts compris) et pour <pb n="9"/>
+              <note type="foliation">— 9 —</note> un capital de 100.000 francs. Il y aura sans doute
+              à prévoir quelques frais d'encaissement supplémentaires à acquitter.</p>
+            <table cols="4">
+              <row role="label">
+                <cell>Age</cell>
+                <cell>Sommes (Fr.)</cell>
+              </row>
+              <row>
+                <cell>A 30 ans</cell>
+                <cell>584</cell>
+              </row>
+              <row>
+                <cell>35 ans</cell>
+                <cell>677</cell>
+              </row>
+              <row>
+                <cell>40 ans</cell>
+                <cell>817</cell>
+              </row>
+              <row>
+                <cell>45 ans</cell>
+                <cell>1.035</cell>
+              </row>
+              <row>
+                <cell>50 ans</cell>
+                <cell>1.369</cell>
+              </row>
+              <row>
+                <cell>55 ans</cell>
+                <cell>1.883</cell>
+              </row>
+              <row>
+                <cell>60 ans</cell>
+                <cell>2.684</cell>
+              </row>
+              <row>
+                <cell>65 ans</cell>
+                <cell>3.897</cell>
+              </row>
+              <row>
+                <cell>70 ans</cell>
+                <cell>5.756</cell>
+              </row>
+              <row>
+                <cell>75 ans</cell>
+                <cell>8.545</cell>
+              </row>
+            </table>
+            <p>Ci-après les conditions générales du contrat :</p>
+            <p>Entre les Soussignés</p>
+            <p>UNION DES AVEUGLES DE GUERRE</p>
+            <p>dont le siège social est à Paris, 49, rue Blanche</p>
+            <p>Représentée par</p>
+            <p>ci-après dénommée : LA CONTRACTANTE,</p>
+            <p>d'une part,</p>
+            <p>et</p>
+            <p>LA NATIONALE, Compagnie anonyme d'assurance sur la vie, dont le siège social est à
+              Paris, 2, rue Pillet-Will,</p>
+            <p>ci-après dénommée LA NATIONALE-VIE,</p>
+            <p>d'autre part,</p>
+            <p>IL A ETE CONVENU CE QUI SUIT :</p>
+            <p>Le présent contrat est régi par la loi du 13 juillet 1930, relative aux contrats
+              d'assurances.</p>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h8">ARTICLE PREMIER. —
+                Objet.</head>
+              <p>Le présent contrat a pour objet de garantir sur la tête des membres de l'Union des
+                Aveugles de Guerre, le paiement d'un capital en cas de décès.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h9">ARTICLE 2. — Date d'effet. —
+                Durée. — Renouvellement.</head>
+              <p>La date d'effet du présent contrat est fixée au premier janvier mil neuf cent
+                cinquante deux, sous réserve du paiement de la première prime.</p>
+              <p>Le présent contrat est conclu pour une durée d'un an, à compter de la date de prise
+                d'effet, il se renouvellera par la suite, par tacite reconduction, le premier
+                janvier de chaque année, à défaut de dénonciation par lettre recommandée, trois mois
+                au moins avant la date de renouvellement de la prise d'effet.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h10">ARTICLE 3. — Admissibilité.
+                — Conditions d'admission.</head>
+              <p>Sont admissibles dans l'assurance, tous les membres de l'Union des Aveugles de
+                Guerre, à condition qu'ils soient âgés de moins de 75 ans.</p>
+              <p>Si le nombre de têtes assurées est inférieur à 15, un examen médical sera exigé à
+                l'entrée dans l'assurance. Il en sera de même pour les membres de la Contractante
+                qui n'auraient pas donné leur adhésion dans les trois premiers mois qui suivent leur
+                date d'affiliation à la Contractante et pour ceux qui seraient garantis en cas de
+                décès pour un capital supérieur à un million de francs.</p>
+              <p>Un simple questionnaire médical sera exigé des membres de la Contractante qui
+                seraient garantis en cas de décès pour un capital compris entre 200.000 et 1.000.000
+                de francs. Aucune formalité médicale ne sera requise lorsque les capitaux garantis
+                seront inférieurs à 200.000 francs.</p>
+              <pb n="10"/>
+              <note type="foliation">— 10 —</note>
+              <p>Chacun des membres de la Contractante remplissant les conditions d'admissibilité ne
+                pourra bénéficier des garanties du présent contrat : <list>
+                  <item>qu'après avoir donné son consentement par écrit, conformément à l'article 57
+                    de la loi du 13 juillet 1930, au moyen d'un bulletin d'adhésion sur lequel il
+                    désignera également les bénéficiaires en cas de décès ;</item>
+                  <item>et sous réserve qu'il figure sur les états fournis par la Contractante, en
+                    exécution de l'article 10.</item>
+                </list></p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h11">ARTICLE 4. — Montant de la
+                garantie.</head>
+              <p>Le montant du capital à garantir en cas de décès sera librement choisi par les
+                assurés parmi les multiples de 100.000 fr., il ne pourra être inférieur à 100.000
+                fr.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h12">ARTICLE 5. — Risques
+                garantis.</head>
+              <p>La Nationale-Vie garantit tous les risques de mort, quels qu'en soient les
+                circonstances, la cause et le lieu, sous les réserves prévues par la loi du 13
+                juillet 1930, et celles énumérées ci-après :</p>
+              <p>1° Risque d'aviation. — La Nationale-Vie garantit le risque de mort résultant d'un
+                accident d'aviation, à la condition que l'appareil soit muni d'une certificat
+                valable de navigabilité et que le pilote possède un brevet valable.</p>
+              <p>Les vols d'apprentissage, les matches, paris, défis, concours, meetings, records,
+                tentatives de records ou essais préparatoires, essais de réception, ainsi que le vol
+                à voile sont exclus de la garantie du présent contrat ;</p>
+              <p>2° Risque de guerre. — En cas de guerre, la garantie de la présente police n'aura
+                d'effet que dans les conditions qui seront déterminées par la législation à
+                intervenir sur les assurances sur la vie en temps de guerre.</p>
+              <p>La couverture du risque de guerre ne pourra être accordée que dans les mêmes
+                conditions.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h13">ARTICLE 6. — Tarifs.</head>
+              <p>Le taux de prime de l'assurance-décès, appliqué uniformément à tous les assurés est
+                le rapport du total des primes individuelles au total des capitaux garantis. Les
+                primes individuelles sont calculées chaque année au tarif le plus bas autorisé,
+                compte tenu de l'âge atteint par chaque assuré et du capital à garantir sur sa tête
+                ; le tarif d'assurance collective temporaire A.F. 3,50 %, actuellement en vigueur,
+                est annexé au présent contrat.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h14">ARTICLE 7. — Cessation des
+                garanties. — Départ d'un assuré.</head>
+              <p>La garantie décès cesse au plus tard à 75 ans.</p>
+              <p>Dans le cas où l'un des assurés quitterait la Contractante avant l'âge de 75 ans,
+                la garantie décès cessera à la fin du mois au cours duquel a eu lieu le départ de
+                l'assuré et la Nationale-Vie remboursera le prorata de prime versé d'avance et
+                correspondant à la période postérieure à la date de cessation de la garantie.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h15">ARTICLE 8. — Pièces à
+                fournir en cas de décès.</head>
+              <p>En cas de décès d'un assuré, la Contractante devra prévenir la Nationale-Vie par
+                lettre recommandée et fournir : <list>
+                  <item>l'acte de décès mentionnant la date de naissance ;</item>
+                  <item>un certificat médical légalisé, indiquant la cause du décès ;</item>
+                  <item>toutes pièces qui pourraient être exigées par la loi.</item>
+                </list></p>
+              <pb n="11"/>
+              <note type="foliation">— 11 —</note>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h16">ARTICLE 9. — <hi
+                  rend="italic">Paiement des sommes assurées.</hi></head>
+              <p>Les sommes dues au titre des garanties du présent contrat seront versées sur
+                production de toutes pièces justificatives par la <hi rend="italic"
+                  >Nationale-Vie</hi> , aux bénéficiaires désignés et à défaut de ceux-ci aux
+                héritiers de l'assuré. Tout paiement est indivisible à l'égard de la <hi
+                  rend="italic">Nationale-Vie</hi> qui règle sur quittance conjointe des
+                intéressés.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h17">ARTICLE 10. — <hi
+                  rend="italic">Etats à fournir par la Contractante.</hi></head>
+              <p>La <hi rend="italic">Contractante</hi> fournira à la <hi rend="italic"
+                  >Nationale-Vie</hi> :</p>
+              <p>1° <hi rend="italic">A la souscription du contrat puis au fur et à mesure de
+                  l'entrée dans l'assurance, les bulletins d'adhésion des nouveaux assurés
+                ;</hi></p>
+              <p>2° <hi rend="italic">Lors de la signature du contrat et lors du renouvellement, un
+                  état nominatif des membres assurés, indiquant pour chacun d'eux :</hi>
+                <list>
+                  <item>la date de naissance ;</item>
+                  <item>le capital assuré ;</item>
+                </list></p>
+              <p>3° <hi rend="italic">Au cours de la période d'assurance, dans les 15 derniers jours
+                  du trimestre civil :</hi>
+                <list>
+                  <item>a) Les indications prévues au paragraphe 2 ci-dessus concernant les nouveaux
+                    assurés.</item>
+                  <item>b) Un état des assurés cessant d'être compris dans l'assurance, avec
+                    l'indication de la date et du motif de la radiation.</item>
+                </list></p>
+              <p>Les nouvelles adhésions ou les modifications ci-dessus prendront effet du premier
+                jour du mois suivant celui de la nouvelle adhésion ou de la modification.</p>
+              <p>A défaut de la remise des états prévus au présent article dans les délais fixés, le
+                contrat continuera son effet sur les bases déjà existantes.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h18">ARTICLE 11. — <hi
+                  rend="italic">Paiement de la prime. — Suspension. — Résiliation.</hi></head>
+              <p>La prime globale est payable semestriellement et d'avance les premier janvier et
+                juillet de chaque année.</p>
+              <p>Cette prime, à la charge des assurés, sera réglée par l'intermédiaire de la <hi
+                  rend="italic">Contractante</hi> .</p>
+              <p>Les droits de timbre et d'enregistrement, toutes les taxes existant actuellement ou
+                établies postérieurement à la souscription de l'assurance sont à la charge de la <hi
+                  rend="italic">Contractante</hi> .</p>
+              <p>
+                <hi rend="italic">Conformément aux articles 16 et 75 de la loi du 13 juillet 1930, à
+                  défaut de paiement à son échéance de l'une des primes afférentes à la garantie
+                  décès, l'effet de l'assurance sera suspendu 20 jours après la mise en demeure de
+                  payer adressée par la Nationale Vie, par lettre recommandée détachée d'un livre à
+                  souches et remplissant les conditions imposées par la loi.</hi>
+              </p>
+              <p>Dix jours après l'expiration dudit délai, si la prime et les frais de mise en
+                demeure n'ont pas été acquittés, l'assurance sera résiliée par une déclaration
+                contenue dans une seconde lettre recommandée.</p>
+              <p>Il est de convention expresse qu'il sera suffisamment justifié de l'envoi de ces
+                lettres recommandées au moyen du récépissé de la poste et du contenu de ces lettres
+                au moyen du livre à souches.</p>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h19">ARTICLE 12. — <hi
+                  rend="italic">Erreur d'âge.</hi></head>
+              <p>En cas d'erreur sur la date de naissance d'un assuré, l'ajustement sera fait
+                conformément à l'article 81 de la Loi du 13 juillet 1930.</p>
+              <pb n="12"/>
+              <note type="foliation">— 12 —</note>
+            </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h20">ARTICLE 13. — <hi
+                  rend="italic">Participation aux bénéfices.</hi></head>
+              <p>Quels que soient les résultats de l'exercice, la <hi rend="italic">Nationale
+                  Vie</hi> accordera, chaque année, une participation minima égale à 25 % des primes
+                décès nettes, échues dans l'exercice, escomptée à titre irrévocable.</p>
+              <p>La <hi rend="italic">Nationale Vie</hi> établira à la fin de chaque période
+                d'assurance, telle qu'elle est déterminée au dernier alinéa du présent article, un
+                compte de résultats établi conformément aux états annexés au décret du 29 juillet
+                1939.</p>
+              <p>Sur ce compte figureront :</p>
+              <p>1° <hi rend="italic">Au Crédit</hi> :</p>
+              <p>Les primes résultant de l'application du tarif, diminuées de la participation
+                minima garantie, comme il est dit ci-dessus ;</p>
+              <p>2° <hi rend="italic">Au Débit</hi> :</p>
+              <p>a) Le montant des indemnités versées aux assurés et toutes sommes que la <hi
+                  rend="italic">Nationale Vie</hi> aurait pu être amenée à payer à l'occasion du
+                règlement des sinistres ;</p>
+              <p>b) Les frais de gestion fixés forfaitairement à : 12 % des primes encaissées
+                pendant l'année, déduction faite de la participation minima garantie ;</p>
+              <p>c) Eventuellement, le solde débiteur de l'exercice précédent.</p>
+              <p>Lorsque l'ensemble des comptes successifs depuis l'origine du contrat ou depuis
+                l'établissement du dernier compte ayant donné lieu à répartition se soldera par un
+                bénéfice, la <hi rend="italic">Nationale Vie</hi> accordera à la <hi rend="italic"
+                  >Contractante</hi> une part de bénéfice égale à 90 % du solde bénéficiaire.</p>
+              <p>Le compte ne sera établi et la participation accordée que si le nombre des assurés
+                est au moins de 15. Si ce nombre est compris entre 15 et 50, la période pour
+                laquelle les comptes seront établis comprendra un nombre rond d'années tel que le
+                produit du nombre d'assurés par le nombre d'années soit au moins égal à 50. Si le
+                nombre des assurés est égal ou supérieur à 50, le compte sera établi
+                annuellement.</p>
+              <p>Fait à <hi rend="italic">Paris</hi> , en autant d'exemplaires que de parties
+                intéressées, le <hi rend="italic">vingt-neuf juin mil neuf cent cinquante et un</hi>
+                .</p>
+              <p>Pour la <hi rend="italic">Contractante</hi> :</p>
+              <p>Pour la <hi rend="italic">Nationale Vie</hi> :</p>
+              <pb n="13"/>
+              <fw type="header">NATIONALE-VIE <lb/> 14, Boulevard Haussmann <lb/> PARIS (9e)</fw>
+              <p>
+                <title rend="align(center)">BULLETIN D'ADHESION AU RÉGIME DE PRÉVOYANCE DÉCÈS DE L'
+                  UNION DES AVEUGLES DE GUERRE</title>
+              </p>
+              <p>N° ...</p>
+              <p>Je soussigné :</p>
+              <p>Nom ... Prénoms ...</p>
+              <p>Date de naissance ...</p>
+              <p>Adresse ...</p>
+              <list>
+                <item>1° Donne mon adhésion au Régime de Prévoyance Decès instituted par l'Union des
+                  Aveugles de Guerre;</item>
+                <item>2° Autorise l'Union des Aveugles de Guerre à souscrire sur ma tête une
+                  Assurance en cas de décès pour le capital ci-après indiqué (1)<note>(1) Extrait de
+                    la Loi sur le Contrat d'Assurances du 13 juillet 1930; Art. 57. — L'assurance en
+                    cas de décès contractée par un tiers, sur la tête de l'assure, est nulle, si ce
+                    dernier n'a pas donné son consentement par écrit avec indication de la somme
+                    assurée.</note>;</item>
+                <item>3° M'engage sur simple demande à acquitter la prime semestrielle et les frais
+                  dus au titre de ce contrat.</item>
+              </list>
+              <p>Capital assuré ... (montant en toutes lettres)</p>
+              <p>Bénéficiaires en cas de décès (2)<note>(2) A. — Vous avez la faculté soit de
+                  désigner nommément un ou plusieurs bénéficiaires et d'en modifier à chaque instant
+                  les noms et l'ordre de préférence par voie d'avenant, soit d'indiquer dans la
+                  police que les bénéficiaires seront ceux prévus par vos dispositions
+                  testamentaires. B. — Si aucun bénéficiaire n'est désigné, ni dans la police, ni
+                  par dispositions testamentaires valables, le règlement de l'indemnité d'assurance
+                  sera dévolu aux héritiers légaux dans l'ordre prioritaire suivant: a) Les
+                  descendants en ligne directe ou leurs représentants (petits-enfants issus
+                  d'enfants prédécédés); b) Les ascendants et collatéraux privilégiés (frères et
+                  sœurs); c) Les collatéraux ordinaires jusqu'au sixieme degré (cousins); d) En
+                  dernier lieu, et à défaut des héritiers figurant dans une des catégories
+                  ci-dessus, le conjoint survivant.</note>...</p>
+              <p>Je certifie exacts les renseignements donnés ci-dessus.</p>
+              <p>Fait à ..., le ...</p>
+              <p>Signature :</p>
+              <pb n="14"/>
+              <pb n="15"/>
+              <note type="foliation">— 15 —</note>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h21">PROCES-VERBAL DE LA SEANCE DU
+              CONSEIL D'ADMINISTRATION du 22 juin 1951</head>
+            <p>La séance est ouverte à 9 h. 45, sous la présidence d'Izaac.</p>
+            <p>Sont présents : Amblard, Bertrand, Bodin, Bois, Cattaert, Céré, Chalendar, Cornu,
+              Couesnon, Derunder, Fauvel, Favret, Guibert, Guillam, Laffargue, Izaac, Leveau,
+              L'Evesque, Muller, Raveleau, Satge, Sibiril.</p>
+            <p>Excusés :</p>
+            <p>Brusson, pouvoirs au Président.</p>
+            <p>Cabasson, pouvoirs à Favret.</p>
+            <p>Chapas, pouvoirs à Cornu.</p>
+            <p>Guespereau, pouvoirs à Amblard.</p>
+            <p>Robin, pouvoirs à Amblard.</p>
+            <p>Roy.</p>
+            <p>Assistent à la séance : Grillet, Panterne.</p>
+            <p>En ouvrant la séance, Izaac adresse ses vœux de bonne santé aux femmes de nos
+              camarades : Brusson, Cattaert, Cornu, Favret.</p>
+            <p>Le procès-verbal de l'Assemblée générale est adopté à l'unanimité.</p>
+            <p>Les procès-verbaux des Conseils des 19 et 21 avril et du 9 mai sont adoptés à
+              l'unanimité.</p>
+            <p>Le trésorier demande au Conseil de voter les délibérations suivantes :</p>
+            <p>« Le Conseil d'administration, après avoir pris connaissance des dispositions
+              testamentaires de M. Bernard Prosper, domicilié en son vivant à Nice, 14, rue Gounod,
+              décide à l'unanimité de revendiquer cette libéralité, bien que les héritiers tentent
+              de se la faire attribuer.</p>
+            <p>« Le Conseil d'administration charge son trésorier, M. Gaston L'Evesque de prendre
+              toutes dispositions utiles pour la réalisation de cette libéralité dans le cadre des
+              lois et règlements en vigueur et en général de faire tout le nécessaire. »</p>
+            <p>« Le Conseil d'administration, après avoir pris connaissance des dispositions
+              concernant la révision du portefeuille, ainsi que des circulaires du Crédit Foncier
+              décide, à l'unanimité, la vente de 50 obligations de la Ville de Tokio 500 fr. 5 %
+              1912 et charge son trésorier, M. Gaston L'Evesque de la réaliser et d'en porter le
+              produit au compte spécial 1019 (disponible) que l'U.A.G. possède au Crédit Foncier de
+              France. »</p>
+            <p>Les deux délibérations sont adoptées.</p>
+            <p>Situations financières d'avril et mai. — Il est donné lecture du rapport établi par
+              Bois, président de la Commission des Finances. Des demandes d'explications sont
+              formulées par Céré, Chalendar, Cornu, auxquelles Amblard répond et donne des
+              renseignements sur la présentation des comptes et les rentrées d'argent.</p>
+            <p>Les situations financières d'avril et mai sont adoptées.</p>
+            <p>Situation extérieure. — Le Président rappelle le résultat obtenu pour les pensions ;
+              les chiffres officiels n'étant pas encore parvenus, seront publiés quand nous les
+              possèderons.</p>
+            <pb n="16"/>
+            <note type="foliation">— 16 —</note>
+            <p>Leveau proteste contre la lenteur des paiements ainsi que sur les diminutions
+              apportées sur certains grades.</p>
+            <p>Izaac estime en effet injuste la diminution des suppléments accordés aux aspirants et
+              sergents-majors de 1914.</p>
+            <p>Il parle du banquet du Comité d'Entente qui aura lieu le 1<hi rend="superscript"
+                >er</hi> juillet à la Mutualité. Si nous sommes satisfaits, il faut néanmoins
+              veiller à nos intérêts pour maintenir la parité et demander l'allocation 8. Des
+              démarches ont déjà été entreprises dans ce sens auprès de l'U.F.A.C. où il a été aussi
+              question des non-statutaires. Un texte rectificatif est lu et une discussion s'engage
+              entre Izaac, Amblard et Fauvel, afin d'établir un texte qui puisse donner satisfaction
+              à tous nos camarades. A cette discussion se sont joints : Cattaert, Raveleau et
+              Cornu.</p>
+            <p>Izac fait part au Conseil des résultats et travaux des Commissions de l'U.F.A.C. à
+              propos de la paix. Le Conseil de l'U.A.G. demande à son Président d'exprimer à
+              l'U.F.A.C. le désir de paix des Aveugles de guerre.</p>
+            <p>Il est donné des informations au Conseil à propos des relations avec l'Office
+              national et le Comité national pour la Protection sociale des Aveugles. Des réunions
+              se tiennent fréquemment en ce moment pour l'organisation de la Canne Blanche, qui
+              présente toujours certaines difficultés. Il est dit que le prix des insignes sera de 2
+              francs pour les métalliques et de 0 fr. 70 en carton.</p>
+            <p>Les présidents des sections seront appelés à faire connaître leurs besoins en
+              insignes pour qu'ils soient servis dès que nous les aurons.</p>
+            <p>Fauvel, Chalendar, Derunder, Bodin souhaitent les avoir le plus tôt possible. La
+              manière de répartir les bénéfices est ensuite discutée, en cas de la création de
+              Comités régionaux.</p>
+            <p><hi rend="italic">Services intérieurs.</hi> — Amblard rappelle la décision prise par
+              l'Assemblée générale autorisant le Conseil à acquérir une maison à Menton. Le Bureau a
+              désigné Satgé pour se rendre sur place, a reçu un rapport de ce dernier et la lecture
+              en est donnée. Il ressort qu'on pourra aménager trois appartements de deux pièces et
+              une cuisine et trois appartements d'une pièce et une cuisine, plus un bureau et une
+              resserre.</p>
+            <p>Bois et Cornu demandent des renseignements sur la nature de la construction. La
+              construction est similaire à celle de la rue Blanche.</p>
+            <p>Certains administrateurs envisagent la possibilité d'installer un moyen de
+              chauffage.</p>
+            <p>Le Conseil remercie Satgé et à l'unanimité donne l'ordre au Bureau de procéder à
+              l'acquisition de la maison.</p>
+            <p><hi rend="italic">Franceville.</hi> — Amblard fait un exposé sur l'état où se trouve
+              notre station. Actuellement, les travaux permettent de mettre tous les appartements —
+              sauf un — à la disposition de nos camarades. Vu le nombre des demandes, le Bureau n'a
+              pu donner satisfaction à tout le monde pour la saison.</p>
+            <p>Muller suggère d'établir une cantine. La question est réservée.</p>
+            <p><hi rend="italic">Boulleville.</hi> — Le Bureau a désigné également Satgé pour se
+              rendre à Boulleville où les travaux de réfection sont presque achevés. Un rapport est
+              adressé à l'Office pour procéder à l'ameublement des locaux. Les pour-<pb n="17"
+                break="no"/>
+              <note type="foliation">— 17 —</note>parlers reprendront avec l'Office afin que l'Union
+              puisse profiter le plus longtemps possible de cette station.</p>
+            <p>Amblard fait un court exposé sur la marche de la maison qui est satisfaisante.
+              Sibiril l'aide dans cette tâche. Il est discuté de l'opportunité de laisser la maison
+              à la disposition des camarades pendant le mois d'août.</p>
+            <p>Fauvel et Favret donnent leur avis et il est décidé que pendant la première quinzaine
+              d'août — seules les chambres seront à la disposition des camarades et à partir du 16,
+              le restaurant fonctionnera également.</p>
+            <p>La séance est suspendue à 12 h. 10.</p>
+            <p>La séance est reprise à 14 h. 45, sous la présidence de Guillam, le Président étant
+              retenu à l'extérieur.</p>
+            <p><hi rend="italic">Sont présents</hi> : Amblard, Bertrand, Bodin, Bois, Cattaert,
+              Céré, Chalendar, Cornu, Couesnon, Derunder, Fauvel, Favret, Guibert, Guillam,
+              Laffargue, Izaac, Leveau, Muller, Raveleau, Satgé, Sibiril.</p>
+            <p><hi rend="italic">Excusés</hi> :</p>
+            <p>Brusson, pouvoirs à Izaac.</p>
+            <p>Cabasson, pouvoirs à Favret.</p>
+            <p>Chapas, pouvoirs à Cornu.</p>
+            <p>Guespereau, pouvoirs à Amblard.</p>
+            <p>L'Evesque.</p>
+            <p>Robin, pouvoirs à Amblard.</p>
+            <p>Roy G.</p>
+            <p><hi rend="italic">Assistent à la séance</hi> : Dunand, Grillet.</p>
+            <p>A la reprise, Amblard fait part du désir de quelques camarades de voir certaines
+              séances du Conseil tenues le samedi au lieu du vendredi. Quelques provinciaux
+              objectent que le samedi les gênerait pour leur retour dans leur région le dimanche, où
+              ils ont parfois des obligations.</p>
+            <p>Il est discuté aussi du menu du vendredi et le Bureau propose d'alterner les séances
+              une fois le vendredi, une fois le samedi. Quinze camarades se prononcent pour le
+              samedi.</p>
+            <p><hi rend="italic">Sections.</hi> — Amblard met le Conseil au courant du projet de
+              création d'une section au Maroc.</p>
+            <p>Des difficultés ont surgi pour une section indépendante, les règlements exigeant que
+              toutes les sections soient groupées en une Fédération. Les administrateurs souhaitent
+              que nos camarades du Maroc s'entendent et se groupent. Couesnon suggère que notre
+              Président entreprenne un voyage en Algérie et au Maroc pour visiter nos camarades et
+              les aider à s'organiser. Fauvel est de cet avis. Guillam conclut qu'il serait utile
+              qu'un délégué de l'Union se rende en Afrique du Nord.</p>
+            <p>Il est ensuite reconnu utile par le Conseil de réunir les présidents de sections à la
+              fin de l'année. A ce propos, Satgé et Chalendar pensent qu'il est regrettable de payer
+              des déplacements à quelques présidents qui font preuve de peu d'activité.</p>
+            <p>Il est ensuite évoqué la répercussion de la propagande générale de l'Union sur les
+              recettes possibles de certaines sections. Favret désirerait qu'il soit tenu compte de
+              la situation de la région parisienne, Leveau et Céré montrent que c'est assez délicat.
+              La Bureau tentera de compenser les quelques gênes que cause la propagande générale à
+              quelques sections. Il <pb n="18"/>
+              <note type="foliation">— 18 —</note> est rappelé que les sections n'ont pas uniquement
+              un rôle financier. Le Conseil, interrogé sur la manière de concevoir les recettes des
+              sections, approuve la méthode actuelle. Leveau s'abstient.</p>
+            <p>Guillam communique les renseignements qu'il a reçus au sujet d'une
+              assurance-groupe.</p>
+            <p>Sur une remarque de Guibert au sujet du paiement du prix des repas, Amblard indique
+              que l'on ne paie plus au garçon, mais au gérant.</p>
+            <p>Il est procédé à une nouvelle admission :</p>
+            <p><hi rend="italic">Membre titulaire définitif.</hi> — Joseph Roques, Maison de
+              Retraite de Mézières, à Port-Sainte-Foy (Dordogne).</p>
+            <p>Il est rappelé ensuite que l'appareil à desiner de Leveau, devrait être répandu
+              davantage.</p>
+            <p>La séance est levée à 17 h. 15.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h22">DANS NOS SECTIONS</head>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h23">SECTION DU FINISTERE</head>
+              <p>La section a tenu son assemblée annuelle le 28 juin, à la Maison du Combattant, à
+                Brest.</p>
+              <p><hi rend="italic">Étaient présents</hi> (44) : Bellec, Bernier, Bescond Pierre,
+                Bescond Laurent, Bodenes, Beneat, Bourles, Cailleau, Coat, Doare, Espiard, Fauvel,
+                Grignon, Guennou, Guiziou, Kerneis, Kerrien, Labat, Le Borgne Laurent, Le Cocq, Le
+                Gall, Le Han, Le Lann, Le Mene, Le Roux Goulven, Pirlot, Queffurust, Quere, Riou,
+                Salaun, Stephan Albert, Stephan Nicolas, Thepault, Vigouroux, Mmes Vves Barbier,
+                Cariou, Prigent, Kerhuel, Bouguen, Gohiec, Denil, Quinquis, Auffret, de Saint-Brieuc
+                et Kaigre, trésorier.</p>
+              <p><hi rend="italic">Excusés</hi> (22) : Calvez, Durand, Ferec, Ferezou, Fiche,
+                Gouriou, Guillou, Hénaff, Jung, Kerengall, Larher, Le Borgne J.-M., Moullec,
+                Nicolas, Mme Patin, Péron, Sibiril, Scornet, Stephan Jean-Louis ; Mmes Vves Nicolas,
+                Le Pochat, Castel.</p>
+              <p><hi rend="italic">Absents</hi> (15) : Argouach, Castrec, Cornec, Couchouron,
+                Garrec, Guilerm, Jambin, Lannuzel, Le Bis, Le Roux Jean, Masson, Rolland, Gleau,
+                Mmes Vves Daniellou, Lavole.</p>
+              <p>La séance est ouverte sous la présidence de Le Cocq, président d'honneur de la
+                section, qui souhaite la bienvenue aux camarades et les félicite d'être venus aussi
+                nombreux, malgré les difficultés de communications.</p>
+              <p>Fauvel, président de la section, regrette l'absence de Amblard et Sibiril que des
+                raisons de santé ont empêché d'assister à la réunion et transmet à ces camarades les
+                meilleurs vœux de l'assemblée ; il expose les différents résultats de l'action de
+                l'U.A.G., particulièrement en ce qui concerne le relèvement des pensions et
+                l'amélioration des différents centres de repos mis à la disposition des camarades.
+                Les affectueuses condoléances de l'U.A.G. sont transmises aux camarades frappés dans
+                leurs affections. Faisant état des résultats de la Foire de Quimper, Fauvel remercie
+                les camarades qui lui ont apporté leur aide à cette occasion et souligne l'intérêt
+                pour la section, de telles manifestations.</p>
+              <p>Kaigre indique la situation financière de la section qui, sans être brillante,
+                permet néanmoins de témoigner son affectueuse sympathie aux veuves et orphelins de
+                ces camarades.</p>
+              <pb n="19"/>
+              <note type="foliation">— 19 —</note>
+              <p>Une motion est votée remerciant la Presse régionale de l'appui qu'elle donne à
+                notre groupement, particulièrement <hi rend="italic">Le Télégramme</hi> , qui a
+                inséré plusieurs articles faisant connaître la vie des Aveugles de guerre et de l'U.
+                A. G.</p>
+              <p>Le Bureau sortant est réélu. Quelques renseignements sont donnés aux camarades qui
+                posent des questions.</p>
+              <p>Un déjeuner en commun rassembla ensuite la centaine de personnes présentes et se
+                termina, comme se doit, par des chansons en français et en breton où vieux et jeunes
+                (camarades et enfants de camarades) se firent remarquer.</p>
+              <p>L'inévitable speech du Président fut accueilli avec beaucoup de sympathie par toute
+                la grande famille qui se trouvait ainsi rassemblée et un ban d'honneur fut battu
+                pour le Président Isaac et le secrétaire général Amblard.</p>
+            </div>
+
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h24">SECTION DE LA
+                SEINE-INFERIEURE NECROLOGIE</head>
+              <p>La section de la Seine-Inférieure de l' <hi rend="italic">Union des Aveugles de
+                  Guerre</hi> est en deuil.</p>
+              <p>Elle vient de perdre un de ses plus fidèles et fervents collaborateurs, en la
+                personne de son dévoué camarade M. Marcel Bavent, délégué voyant, lequel, après
+                vingt-trois années d'efforts persévérants pour le bien de la section, s'est éteint
+                le 30 juillet dernier.</p>
+              <p>Devant la tombe de notre si regretté camarade et ami, et en présence d'une
+                nombreuse assistance, M. Augot, président de la section, a tenu à souligner les très
+                grandes qualités de cœur et d'esprit du défunt, dont le dévouement inlassable pour
+                défendre la cause de nos amis aveugles et des veuves, a sans cesse caractérisé
+                l'activité. Il fut pendant ses vingt-trois ans d'appartenance à la section, un guide
+                clairvoyant pour nos camarades, et sa disparition laisse un grand vide dans nos
+                rangs.</p>
+              <p>Titulaire de la Croix de guerre et de la Médaille militaire, venues récompenser sa
+                brillante conduite pendant la guerre 1914-1918, sa mort se fait cruellement sentir
+                également au sein du Conseil d'administration de la 7<hi rend="superscript">e</hi>
+                section des Médaillés militaires, où, en qualité d'administrateur, il tenait une
+                grande place, ainsi que dans les œuvres scolaires de Rouen.</p>
+              <p>Dans cette douloureuse circonstance, la section de la Seine-Inférieure de l' <hi
+                  rend="italic">Union des Aveugles de Guerre</hi> adresse à Mme Marcel Bavent, à ses
+                enfants et sa famille, ses plus respectueuses et sincères condoléances pour le deuil
+                cruel qui les frappe, par la disparition de celui dont le dévouement fut si
+                justement apprécié par le Gouvernement de la République Française qui lui avait
+                décerné le titre d'Officier de l'Instruction publique et de Chevalier du Mérite
+                social.</p>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h25">LES CANNES BLANCHES</head>
+            <p>La Journée nationale des Cannes Blanches a eu lieu le 14 octobre dernier. Nous
+              n'avons pas encore de renseignements définitifs sur les résultats qu'ont pu obtenir
+              certains de nos camarades, présidents de sections.</p>
+            <p>Dans la région parisienne, Mme du Bos et Mlle Ledoux se sont employées à organiser
+              une collecte et nous les remercions vivement de la peine qu'elles se sont donné.</p>
+            <pb n="20"/>
+            <note type="foliation">— 20 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h26">TELEVISION</head>
+            <p>A propos de la télévision, notre camarade André Charpentier, de Paris, nous fait part
+              de ses réflexions, que nous publions bien volontiers.</p>
+            <p>« Mon cher Secrétaire général,</p>
+            <p>« Vous avez bien fait d'attirer l'attention, dans le dernier Bulletin de l'U.A.G.,
+              sur le problème de la télévision tel qu'il se pose pour nous et pour des milliers de
+              gens faibles des yeux, impotents allongés et même simplement pour tous ceux très
+              nombreux, aux moyens limités, et qui ne pourront jamais s'offrir un appareil de ce
+              genre. La question s'était souvent posée à mes réflexions, elle est aujourd'hui
+              urgente et nous devons essayer d'y trouver une réponse satisfaisante pour nous.</p>
+            <p>« D'après moi, deux solutions peuvent être envisagées et proposées :</p>
+            <p>« Première solution : sur les trois chaînes en fonction, l'une pourrait nous être
+              consacrée en grande partie. Ces émissions seraient d'ailleurs susceptibles
+              d'intéresser également les auditeurs de la télévision. Les variétés le théâtre, les
+              concerts, se prêteraient fort bien, je crois, à cette sorte d'émission mixte. La
+              réalisation serait facile. Deuxième solution : consacrer deux minutes seulement de
+              présentation aux émissions spécifiquement télévisionnées. Cette présentation ne
+              nuirait pas aux auditeurs voyants et nous permettrait de suivre toutes les
+              émissions.</p>
+            <p>« Voici mes suggestions. Il y en a probablement de meilleures. Que chacun
+              réfléchisse, cela valait bien la peine d'attacher le grelot.</p>
+            <p>« N'empêche que pour nous, comme vous l'avez justement pressenti, la télévision est
+              le mieux ennemi du bien.</p>
+            <p>« Croyez en mes sentiments affectueux. »</p>
+            <p>André CHARPENTIER.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h27">BIBLIOTHÈQUE</head>
+            <list>
+              <head rend="align(center)">ROMANS</head>
+              <item>624 — Allen Hervey, <hi rend="italic">Antony Adverse</hi> (roman d'aventures)
+                (don du Livre de l'Aveugle), 37 vol. Abr.</item>
+              <item>625 — Duhamel Georges, <hi rend="italic">Le Voyage de Patrice Périot</hi> (don
+                du Livre de l'Aveugle), 7 vol. Ampl.</item>
+              <item>626 — Vialar Paul, <hi rend="italic">J'avais un Camarade</hi> , 6 vol.
+                Ampl.</item>
+            </list>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h28">OUVRAGES EN INTEGRAL
+                RETRANSCRITS EN AMPLIFIE</head>
+              <list>
+                <head rend="align(center)">ROMANS</head>
+                <item>184 — Hirsch Charles, <hi rend="italic">La Chèvre aux pieds d'or</hi> , 4 vol.
+                  Ampl.</item>
+                <item>251 — Jorgensen J., <hi rend="italic">Pèlerinages Franciscains</hi> , 7 vol.
+                  Ampl.</item>
+              </list>
+              <list>
+                <head rend="align(center)">GUERRE</head>
+                <item>2.301. — Benjamin René, <hi rend="italic">Gaspard</hi> , 7 vol. Ampl.</item>
+              </list>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h29">LES LECTURES PAR LE DISQUE</head>
+            <p>Le grand succès des appareils d'écoute « microsillon » auprès des camarades nous a
+              apporté un contingent important d'auditeurs nouveaux. Nous nous en réjouirions sans
+              arrière-pensée si ce supplément d'inscriptions ne devait causer de nouvelles
+              difficultés à notre service de prêt qui arrivait avec peine auparavant à satisfaire
+              toutes les demandes.</p>
+            <pb n="21"/>
+            <note type="foliation">— 21 —</note>
+            <p>Nous devons donc aujourd'hui adresser un pressant appel à la bonne volonté et à
+              l'esprit de camaraderie des usagers pour nous aider à faire fonctionner notre
+              discothèque circulante le mieux possible.</p>
+            <p>En conséquence, nous leur faisons les recommandations suivantes : ne conservez les
+              ouvrages prêtés en aucun cas plus d'un mois. Nous tiendrons compte dorénavant, dans
+              les futurs envois aux auditeurs retardataires, du laps de temps en excédent pour nous
+              retourner les livres prêtés. Plus que jamais, notre discothèque s'avère trop pauvre en
+              disques et ces retards nous gênent considérablement pour répondre dans un délai
+              raisonnable aux demandes qui nous sont faites.</p>
+            <p>N'oubliez pas de remettre la fiche « Notes d'Ecoute » jointe à chaque ouvrage et d'y
+              consigner vos observations ou vos suggestions.</p>
+            <p>En ce qui concerne les ouvrages réservés aux appareils « microsillon », nous
+              mentionnons désormais sur cette fiche l'aiguille à employer, car pour certains disques
+              ayant déjà été écoutés avec les anciens bras de pick-up plus lourds, la grosse
+              aiguille (la manette dans la position 78 T) permet d'éliminer le bruit de fond qui se
+              manifesterait avec trop d'intensité en utilisant la petite aiguille (la manette dans
+              la position 33-45 T).</p>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h30">RECOMMANDATION
+                IMPORTANTE</head>
+              <p>Les ouvrages réservés aux appareils « microsillon » ne doivent jamais être écoutés
+                sur les anciens appareils, sous peine d'être rendus inutilisables sur le nouveau
+                matériel. Ceci s'adresse plus particulièrement aux auditeurs qui prêteraient leur
+                envoi à des camarades équipés encore avec les anciens appareils.</p>
+            </div>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h31">PETITES ANNONCES</head>
+            <p>A VENDRE. — <hi rend="italic">Machine à tricoter</hi> , 50 cm., jauge 36, marque
+              Dubied, état neuf. Ecrire à <hi rend="italic">Camuset, Chargey-les-Gray</hi>
+              (Haute-Saône).</p>
+            <p><hi rend="italic">Veuve Trouillard, Pavillon des Hots, Saint-Mars-la-Brière</hi>
+              (Sarthe), prendrait Aveugle de guerre en pension. Ecrire directement.</p>
+            <p>Offres du Camarade A. Lacotas, Azerat (Dordogne), 1-11-1951. — Vins fins A.C. de
+              l'Union Vinicole de Saint-Emilion. Prix au litre nu, droits et taxes compris, futaille
+              consignée en sus au cours. Expédition en barrique de 225 litres ou demie, port dû.
+              Paiement contre remboursement.</p>
+            <p><hi rend="italic">Vins rouges</hi> 1950. — Bordeaux 10°, le litre 71 fr. ; 11°, le
+              litre 77 fr. Bordeaux supérieur 12°, Barsac, Saint-Emilion ou Médoc 11°, le litre, 87
+              fr.</p>
+            <p><hi rend="italic">Vins blancs</hi> 1950. — Bordeaux doux 10° + 2°, le litre 83 fr. ;
+              Graves de Vayres 12°, sec, le litre 89 fr. Observation : pour être remboursés, les
+              fûts vides devront être réexpédiés en bon état, franco, sous 60 jours et passé ce
+              délai ils ne seront plus repris.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h32">LEGION D'HONNEUR</head>
+            <p>Nous sommes heureux d'apprendre les nominations et promotions dans l'Ordre de la
+              Légion d'Honneur :</p>
+            <p>
+              <hi rend="italic">Au grade de Chevalier : Kellouche Mohamed, Muller Louis.</hi>
+            </p>
+            <p>
+              <hi rend="italic">Au grade d'Officier : Brachet André, Combret Ernest, Roulaboul
+                Marie.</hi>
+            </p>
+            <p>
+              <hi rend="italic">A la dignité de Grand Officier : Serre Léon.</hi>
+            </p>
+            <p>Nous félicitons vivement nos camarades.</p>
+            <pb n="22"/>
+            <note type="foliation">— 22 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h33">NAISSANCES</head>
+            <p>
+              <hi rend="italic">Nous apprenons la naissance de :</hi>
+            </p>
+            <p>Armelle, fille de notre camarade Eugène Prévost, de Izieux (Loire), le 6 octobre
+              1951.</p>
+            <p>Philippe, petit-fils de notre camarade Félix Fraysse, de Paris, le 30 septembre
+              1951.</p>
+            <p>Eric, petit-fils de notre camarade Gaston Hadot, de Vertus (Marne), le 30 septembre
+              1951.</p>
+            <p>Catherine, petite-fille de notre camarade Paul Webber, d'Hazebrouck.</p>
+            <p>A nos camarades, nous adressons nos plus vives félicitations et nos vœux de
+              prospérité aux bébés.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h34">MARIAGES</head>
+            <p>
+              <hi rend="italic">Nous sommes heureux d'annoncer le mariage de nos camarades :</hi>
+            </p>
+            <p>Joseph Bozec, de Paris (Indochine), avec Mme Christiane Fleury, le 27 octobre
+              1951.</p>
+            <p>Egalement le mariage des enfants de nos camarades :</p>
+            <p>Christiane Brassac, de Saint-Médard-de-Gurcon (Dordogne), avec le lieutenant Jacques
+              Chemin, le 20 octobre 1951.</p>
+            <p>Nous envoyons nos félicitations aux parents et faisons des vœux pour le bonheur des
+              nouveaux mariés.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h35">DECES</head>
+            <p>
+              <hi rend="italic">Nous avons à déplorer le décès de nos camarades :</hi>
+            </p>
+            <p>Marcel Deruyck (39-40), de Lens (Pas-de-Calais), le 24 octobre 1951.</p>
+            <p>Jean Maurice, de Nantes (Loire-Inférieure), le 18 octobre 1951.</p>
+            <p>Ont été atteints dans leurs affections, nos camarades :</p>
+            <p>Maurice Salmon, de Bois-Colombes (Seine), sa mère, le 28 sept. 1951.</p>
+            <p>Georges Petitjean, de Casablanca (Maroc), sa mère, le 25 octobre 1951.</p>
+            <p>Antoine Arnaud, de Cannes (Alpes-Marit.), sa femme, le 6 octobre 1951.</p>
+            <p>Nous exprimons aux familles éprouvées, notre affectueuse sympathie.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h36">COTISATIONS 1952</head>
+            <p>Nous prions instamment tous nos camarades de bien vouloir s'acquitter le plus
+              rapidement possible du paiement de leur COTISATION POUR L'ANNEE 1952. Cette cotisation
+              demeure fixée à 200 francs.</p>
+            <p>Il en est de même pour la Caisse de Prévoyance.</p>
+            <p>Pour les camarades inscrits à cette Caisse, nous rappelons les taux annuels, selon
+              les âges :</p>
+            <p>275 francs jusqu'à l'âge de 45 ans.</p>
+            <p>325 francs de 45 à 50 ans.</p>
+            <p>400 francs de 50 à 55 ans.</p>
+            <p>500 francs à partir de 55 ans.</p>
+            <p>Prière de donner le détail du versement au dos du mandat, ce qui simplifie beaucoup
+              la tâche de nos bureaux. Les noms des camarades qui auront payé leurs cotisations
+              seront mentionnés au Bulletin, ce qui tiendra lieu d'accusé de réception.</p>
+            <pb n="23"/>
+            <note type="foliation">— 23 —</note>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h37">COTISATIONS ORDINAIRES (200 Frs)
+              Reçues du 4-10 au 31-10 inclus</head>
+            <p>Andrieu Emile, Arnaud Antoine, Arnoux Fernand, Arzagot J.-Baptiste, Attard Laurent,
+              Aubry Eugène, Bailly Octave, Berthet Marcel, Biblocque Paul, Bois Paul, Boudault
+              Pierre, Bourguignon Octave, Bramard Léon, Branger Henri, Braun Martin, Briant Auguste,
+              Brusson Joseph, Cadot Gaston, Caron Ovide, Chabbert Henri, Champey Louis, Chanson
+              Gabriel, Charles Gabriel, Charpentier André, Chotard Valentin, Cluzeleau François,
+              Courtas Emile, Courtemanche Louis, Crouzilhac Clément, Curé Paul, Debeaurain Emile,
+              Delforge Antoine, Desgrippes Louis, Donzelet Charles, Duffort Louis, Dufflot Léon,
+              Dunan Alphonse, Duplan J.-Baptiste, Duplan Ferdinand, Eiselé Jean, Escoffier Lucien,
+              Falaise Paul, Féret Marcel, Finet Louis, Forgues Jean, Fournier Claude, Frauenfelder
+              Ernest, Freixes Sauveur, Gailly Prosper, Gauthier Raoul, Gérard Maurice, Grillet
+              Louis, Guibert Yvon, Guillam Edmond, Hauser André, Herb Marcel, Houard Fernand,
+              Houpert Paul, Julié Lucien, Khidas Mohamed, Kromer Louis, Laborie Gabriel, Laignel
+              Henri, Lainé René, Lamerand Marcel, Lardière Roger, Lathière François, Laught Jean,
+              Launa Eugène, Lauro Thomas, Le Beuvant Emile, Lebrun J.-Baptiste, Lemarchand André,
+              Lerousseau Lucien, Le Treust Pierre, Levasseur Louis, Loiseau Fabien, Massé Georges,
+              Masson François, Matta Joseph, Millet Aimé, Moreau Adolphe, Muller Arthur, Nast René,
+              Nicolai Jean, Nicolai Pierre, Nicolle Joseph, Noël Eugène, Notelet Raymond, Ocre
+              Charles, Pairaud Pierre, Pallier Joseph, Peil Nicolas, Pillon Pierre, Prévost Gustave,
+              Prudhomme Alfred, Raynal Pierre, Raynaud Victor, Remia Léon, Rey Jean, Rohart Gustave,
+              Roybin Benoît, Strnad Joseph, Tanis Joseph, Tarte Georges, Vidal Albert, Viguier
+              Henri, Vin Pierre, Violet Alexandre.</p>
+            <p>Rachat de cotisation. — Pasco Alfred : 2.000 francs.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h38">COTISATIONS VOLONTAIRES Reçues du
+              4-10 au 31-10 inclus</head>
+            <p>Anonyme 15.000, Aldeguer Joseph 300, Attard Laurent, 800, Biblocque Paul 50, Bozec
+              Joseph 80, Braun Martin 100, Cabasson Maurice 200, Camusset Olivier 200, Chotard
+              Valentin 100, Curé Paul 100, Donadieu Marius 400, Dubos Gaston 50, Dufflot Léon 100,
+              Escoffier Lucien 100, Falaise Paul 100, Finet Louis 25, Gauthier Raoul 300, Hauser
+              André 100, Le Beuvant Emile 100, Margault Marcel 500, Ocre Charles 200, Prévost
+              Gustave 100, Remia Léon 50, Rey Jean 300, Sampité Henri 300, Strnad Joseph 100.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h39">COTISATIONS VOLONTAIRES
+              BIBLIOTHEQUE Reçues du 4-10 au 31-10 inclus</head>
+            <p>Arnoux Fernand 200, Busquet Pierre 500, Citron Pierre 250, Lardière Roger 150, Raynal
+              Pierre 100, Raynaud Victor 100.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h40">COTISATIONS VOLONTAIRES
+              DISCOTHEQUE Reçues du 4-10 au 31-10 inclus</head>
+            <p>Baumes René 600, Bourguignon Octave 200, Cabasson Maurice 300, Capitaine Eugène 500,
+              Champey Louis 200, Chimbert Benoît 500, Citron <pb n="24"/>
+              <note type="foliation">— 24 —</note> Pierre 250, Courtemanche Louis 200, Crouzilhac
+              Clément, 500, Godefroy Albert 200, Lardière Roger 150, Notelet Raymond 500.</p>
+            <p>Nous remercions bien vivement tous nos camarades qui veulent bien nous adresser des
+              cotisations volontaires, faisant preuve ainsi d'un esprit de solidarité.</p>
+          </div>
+          <div type="section">
+            <head type="section" rend="align(center)" xml:id="h41">COTISATIONS CAISSE PREVOYANCE
+              Reçues du 4-10 au 31-10 inclus</head>
+            <p>Abeilhe Paul 500, Agnus Alfred 500, Allemand Célestin 500, Antoine Louis 500, Arnaud
+              Antoine 500, Arnoux Fernand 500, Arzagot J.-Baptiste 500, Aubry Eugène 400, Bailly
+              Octave 400, Baumes René 500, Berthet Marcel 500, Bodin Pierre 275, Bois Paul 500,
+              Boudault Pierre 500, Boulesteix Pierre 500, Bramard Léon 500, Branger Henri 500, Braun
+              Martin 400, Briant Auguste 500, Brusson Joseph 500, Burgard Hippolyte 500, Bussonnais
+              Louis 500, Cabasson Maurice, Cadot Gaston 500, Campet André 500, Camusset Olivier 500,
+              Caron Ovide 500, Chabbert Henri 500, Champey Louis 500, Chanson Gabriel 500, Chaplain
+              André 400, Charlat Marcel 500, Charles Gabriel 325, Chotard Valentin 275, Citron
+              Pierre 500, Cluzeleau François 500, Cochon François 500, Courtas Emile 400,
+              Courtemanche Louis 500, Crouzilhac Clément 500, Curé Paul 400, Dardie Gabriel 500,
+              Darnaud-Guilhem Jean 500, Debeaurain Emile 500, Delforge Antoine 500, Depeige Urbain
+              500, Derunder Paul 400, Desbancs Marcel 500, Desgrippes Louis 500, Donadieu Marius
+              500, Donzelot Charles 500, Duflot Léon 500, Dunan Alphonse 500, Duplan J.-Baptiste
+              500, Duplan Ferdinand 500, Eiselé Jean 500, Falaise Paul 500, Faure Jean 500, Feret
+              Marcel 500, Finet Louis 400, Forgues Jean 500, Fouet Jean 500, Fournier Claude 500,
+              Freixes Sauveur 500, Gailly Prosper 500, Gauthier Raoul 500, Gérard Maurice 275,
+              Girardeau Maximin 500, Godefroy Albert 500, Goussé François 500, Grillet Louis 500,
+              Guespereau Henri 325, Guibert Yvan 500, Guillam Edmond 500, Guizard Louis 500, Hauser
+              André 400, Herb Marcel 275, Houard Fernand 500, Houfert Paul 500, Izaac Henri 500,
+              Julié Lucien 500, Joseph Edouard 500, Kallembrun Paul 500, Khidas Mohamed 500, Kromer
+              Louis 500, Kuster François 400, Lafay Antoine 500, Laignel Henri 500, Lamerand Marcel
+              400, Lardière Roger 500, Laught Jean 500, Launay Eugène 500, Le Beuvant Emile 500,
+              Lebrun J.-Baptiste 500, Lecocq André 500, Léger Anthony 500, Lemarchand André 500,
+              Letreust Pierre 500, Levasseur Louis 500, Maguet François 500, Margault Marcel 500,
+              Martin Adrien 500, Massé Georges 500, Masson François 500, Mézières Henri 500, Millet
+              Aimé 500, Moreau Adolphe 400, Moulin Emile 500, Nast René 500, Nicolaï Jean 500,
+              Nicolaï Pierre 500, Notelet Raymond 500, Ogé Eugène 500, Pairaud René 500, Pallier
+              Joseph 400, Peil Nicolas 325, Peyskens Raymond 275, Philippe Louis 500, Pillon Pierre
+              500, Planquette Paul 500, Prévost Gustave 400, Prudhomme Alfred 500, Raynal Pierre
+              500, Raynaud Victor 500, Remia Léon 500, Remond Louis 500, Robin Gilbert 500, Hohart
+              Gustave 400, Satgé Charles 500, Sibiril Pierre 500, Simonet Auguste 500, Strnad Joseph
+              500, Tafforin René 400, Tanis Joseph 500, Vidal Albert 500, Viguier Henri 500, Vin
+              Pierre 500, Violet Alexandre 500, Webber Paul 500.</p>
+            <fw type="footer">Le Gérant : G. L'EVESQUE</fw>
+            <fw type="footer">Imp. Dubois et Bauer. — Paris</fw>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

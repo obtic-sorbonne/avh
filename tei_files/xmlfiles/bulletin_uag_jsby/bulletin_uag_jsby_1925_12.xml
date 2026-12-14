@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -67,7 +67,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -101,6 +106,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2025-12-10" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2025-12-10" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -295,8 +302,8 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h7">COMITÉ DE PATRONAGE</head>
             <p>M. Barthou; M. le colonel Fabry, ancien ministre des Colonies; M. Brieux, de
-              l'Académie Française, président honoraire; M. le général Balfourier; M. Borrel, député,
-              ancien sous-secrétaire d'Etat:</p>
+              l'Académie Française, président honoraire; M. le général Balfourier; M. Borrel,
+              député, ancien sous-secrétaire d'Etat:</p>
             <p>Mme Marthe Brandès; M. Brisac, préfet ; M. J. Ridgely Carter; M. Paul de Cassagnac,
               ancien député; M. Cottin, notaire honoraire ;</p>
             <p>M. Maurice Donnay, de l'Académie Française ; M. Duco, médecin-inspecteur ; M.
@@ -306,7 +313,7 @@
               M. Lugol, sénateur ;</p>
             <p>Mme la maréchale Maunoury ; M. le docteur Morax ; M. Meyer, conseiller d'Etat ; M.
               Henry Paté, député; M. Pierre Rameil, député ;</p>
-            <p>M* Henri-Robert, de l'Académie Française, ancien bâtonnier de l'Ordre des Avocats;
+            <p>Me Henri-Robert, de l'Académie Française, ancien bâtonnier de l'Ordre des Avocats;
               Général Sainte-Claire-Deville ; M. Vallery-Radot ; M. Consant Verlot, député; M. le
               Professeur Walther, membre de l'Académie de Médecine</p>
             <pb n="3"/>
@@ -472,7 +479,8 @@
               que la carte de priorité actuellement détenue seulement par ceux de la région
               parisienne.</p>
             <p>L'Assemblée générale décide à l'unanimité que l'U. A. G. entreprenne des démarches
-              tendant à obtenir une réduction sur les voyages en chemins de fer en faveur : 1<hi rend="superscript">°</hi> des orphelins de guerre; 2<hi rend="superscript">°</hi>
+              tendant à obtenir une réduction sur les voyages en chemins de fer en faveur : 1<hi
+                rend="superscript">°</hi> des orphelins de guerre; 2<hi rend="superscript">°</hi>
               des enfants des grands mutilés bénéficiaires de l'article 10.</p>
             <p>A l'unanimité, les Aveugles de guerre, réunis en Assembléé géné- <pb n="8" break="no"/>
               <note type="foliation">— 6 —</note> rale, constatant qu'un certain nombre d'Aveugles
@@ -608,7 +616,8 @@
               fraternelle d'apprécier.</p>
             <p>A l'unanimité, l'Assemblée générale demande que dans les nou- <pb n="12" break="no"/>
               <note type="foliation">— 10 —</note> veaux projets d'imposition extraordinaire les
-              mutilés 100%, article 10 , soient automatiquement exonérés. 5<hi rend="superscript">°</hi> Budget 1925-1926 : A l'unanimité, l'Assemblée générale vote le budget
+              mutilés 100%, article 10 , soient automatiquement exonérés. 5<hi rend="superscript"
+                >°</hi> Budget 1925-1926 : A l'unanimité, l'Assemblée générale vote le budget
               suivant pour l'exercice 1925-1926 :</p>
             <div type="subsection">
               <head type="subsection" rend="align(center)" xml:id="h9">RECETTES</head>
@@ -639,7 +648,7 @@
                 afférentes à ces prêts ..... 2.000 Prêts d'honneur ..... 21.000 Groupements
                 régionaux (convocation et déplacement des délégués) ..... 800 Souscriptions diverses
                 ..... 1.500 Total des dépenses ..... 291.900 6<hi rend="superscript">°</hi>
-                Elections : Lecture du nombre de voix obtenues par les candidats adminis- trateurs :
+                Elections : Lecture du nombre de voix obtenues par les candidats administrateurs :
                 Membres inscrits ..... 2.154 Votants ..... 1.574 Bulletins blancs ou nuls ..... 38
                 Suffrages exprimés ..... 1.536 Ont obtenu : Gaston L'Evesque ..... 1.437 Izaac .....
                 1.419 Favret ..... 1.409 Lallement ..... 1.379 Goubin ..... 1.310 Antoine .....
@@ -647,12 +656,12 @@
                 828 <pb n="14"/>
                 <note type="foliation">— 12 —</note> Dubois ..... 649 Martin Paul ..... 507 Malingre
                 ..... 425 Cardot ..... 424</p>
-              <p>Les camarades Gaston L'Evesque, Izaac, Favret, Lallement, Gou- bin, Antoine,
-                Malgat, Dufourc, Cabasson, Bloncourt ayant obtenu le plus de voix sont élus
+              <p>Les camarades Gaston L'Evesque, Izaac, Favret, Lallement, Goubin, Antoine, Malgat,
+                Dufourc, Cabasson, Bloncourt ayant obtenu le plus de voix sont élus
                 administrateurs.</p>
-              <p>L'élection de Virot fait au cours de l'année par le Conseil d'ad- ministration a
-                été ratifiée par 1.293 voix.</p>
-              <p>A l'unanimité, MM. Bloch Oscar et Mayer sont élus commis- taires aux comptes.</p>
+              <p>L'élection de Virot fait au cours de l'année par le Conseil d'administration a été
+                ratifiée par 1.293 voix.</p>
+              <p>A l'unanimité, MM. Bloch Oscar et Mayer sont élus commistaires aux comptes.</p>
               <p>Lagarde. - Après la lecture du rapport moral, vous avez entendu un camarade
                 siégeant à l'extrême gauche faire des éloges de notre secrétaire général. Hier, vous
                 avez acclamé Favret. J'ai entendu avec regret, et d'autres camarades également,
@@ -662,9 +671,9 @@
                 acclamation enthousiaste nous demandions à Favret de rester.</p>
               <p>L'Assemblée générale a répondu à cet appel par une ovation unanime.</p>
               <p>Lecture de la motion Toutain. Favret. - Hier, vous avez voté à l'unanimité, moins
-                trois voix, sur la motion Toutain. Croyez-vous aujourd'hui que nous devions lais-
-                ter dans cette motion le blâme public ? Ce blâme public que vous vou- lez infliger à
-                M. Boidin, il me semble qu'il lui a été donné par mes 1.409 suffrages et les 432
+                trois voix, sur la motion Toutain. Croyez-vous aujourd'hui que nous devions laister
+                dans cette motion le blâme public ? Ce blâme public que vous voulez infliger à M.
+                Boidin, il me semble qu'il lui a été donné par mes 1.409 suffrages et les 432
                 pouvoirs qui m'ont été adressés par les membres de l'U. A. G.</p>
               <p>Bloncourt remercie les 828 camarades qui ont voté pour lui et insiste auprès de
                 Toutain pour qu'il modifie sa motion dans le sens indiqué par Favret.</p>
@@ -730,22 +739,19 @@
                 <cell>
                   <p>Que tous les enfants des grands mutilés bénéficient des avantages accordés aux
                     pupilles de la Nation (G. R. Nord 13.9.1925).</p>
-                  <p>Que le Bureau fasse, de plus pressantes démarches auprès du <!-- <pb n="17"/>
-         <note type="foliation">— 15 —</note> --> Sénat pour l'adoption comme
-                    pupilles de la Nation de tous les enfants nés ou à naître des Aveugles de guerre
-                    (S. D. Hte Garonne 11.10.1925).</p>
+                  <p>Que le Bureau fasse, de plus pressantes démarches auprès du Sénat pour
+                    l'adoption comme pupilles de la Nation de tous les enfants nés ou à naître des
+                    Aveugles de guerre (S. D. Hte Garonne 11.10.1925).</p>
                 </cell>
                 <cell>
                   <p>Les Aveugles de guerre réunis en Assemblée générale émus du retard apporté par
                     le Sénat pour l'adoption de la loi votée par la Chambre des Députés le 28.6.23
                     en faveur des pupilles de la Nation, émus également de la diminution de crédits
-                    votée sur <!-- <pb n="17"/>
-         <note type="foliation">— 15 —</note> --> les fonds réservés aux
-                    pupilles de la Nation délèguent le C. A. auprès du Sénat, d'une part, pour qu'il
-                    demande le vote de ladite loi, dans un court délai, et auprès de la Commission
-                    des Finances de la Chambre, d'autre part, pour qu'il demande le relèvement des
-                    crédits de l'Office National des Pupilles de la Nation. (Unanimité des membres
-                    présents.)</p>
+                    votée sur les fonds réservés aux pupilles de la Nation délèguent le C. A. auprès
+                    du Sénat, d'une part, pour qu'il demande le vote de ladite loi, dans un court
+                    délai, et auprès de la Commission des Finances de la Chambre, d'autre part, pour
+                    qu'il demande le relèvement des crédits de l'Office National des Pupilles de la
+                    Nation. (Unanimité des membres présents.)</p>
                 </cell>
               </row>
             </table>
@@ -787,11 +793,12 @@
                     double barre bleue réservée aux grands invalides tienne lieu'de carte de
                     priorité dans les transports en commun de la région parisienne aux Aveugles de
                     guerre de province de passage à Paris, leur donnant les mêmes avantages que la
-                    carte de priorité actuellement détenue seulement <!-- <pb n="18"/>
-         <note type="foliation">— 16 —</note> --> par ceux de la région
+                    carte de priorité actuellement détenue seulement par ceux de la région
                     parisienne. (Unanimité des membres présents.)</p>
                   <p>L'Assemblée générale décide que l'U. A. G. entreprenne des démarches tendant à
-                    obtenir une réduction sur les voyages en chemin de fer en faveur : 1<hi rend="superscript">°</hi> Des orphelins de guerre; 2<hi rend="superscript">°</hi> Des enfants des grands mutilés bénéficiaires de l'article 10.
+                    obtenir une réduction sur les voyages en chemin de fer en faveur : 1<hi
+                      rend="superscript">°</hi> Des orphelins de guerre; 2<hi rend="superscript"
+                      >°</hi> Des enfants des grands mutilés bénéficiaires de l'article 10.
                     (Unanimité des membres présents.)</p>
                 </cell>
               </row>
@@ -873,9 +880,8 @@
                     tous les autres cas, il sera alloué, comme par le passé, une somme de 300 francs
                     à la personne qu'ils auront désignée dans leur fiche de Caisse mutuelle,
                     latitude est laissée au Bureau et à la Caisse fratemelle pour attribuer les
-                    1.200 francs à la personne dési-<!-- <pb n="20" break="no"/>
-         <note type="foliation">— 18 —</note>-->gnée par un camarade, si
-                    celle-ci peut être considérée comme s'étant spécialement dévouée pour lui ?</p>
+                    1.200 francs à la personne dési-gnée par un camarade, si celle-ci peut être
+                    considérée comme s'étant spécialement dévouée pour lui ?</p>
                   <p>Une somme de 100 francs sera ajoutée à cette allocation par enfant âgé de moins
                     de 16 ans, le jour du décès de leur père. (Unanimité des membres présents.)</p>
                   <p>L'Assemblée générale demande instamment à la Caisse Fratemelle de n'accorder
@@ -920,14 +926,12 @@
                 <cell>
                   <p>L'Assemblée générale décide que le Bureau, en complet accord avec la Commission
                     de Caisse Fraternelle, consente aux membres titulaires de l'U. A. G. des prêts
-                    d'honneur s'élevant au maximum à 500 francs et remboursables par
-                    <!--<pb n="21"/>
-         <note type="foliation">— 19 —</note>--> trimestre dans le délai d'un
-                    an, étant entendu qu'en principe un deuxième prêt ne pourra être consenti tant
-                    que le premier n'aura pas été acquitté et qu'aucun secours ne sera accordé tant
-                    que l'emprunteur n'aura pas effectué son remboursement. En outre, et par
-                    dérogation à l'article 3 des statuts, les demandes de prêt d'honneur formulées
-                    par les victimes civiles de la guerre atteintes de cécité et membres
+                    d'honneur s'élevant au maximum à 500 francs et remboursables par trimestre dans
+                    le délai d'un an, étant entendu qu'en principe un deuxième prêt ne pourra être
+                    consenti tant que le premier n'aura pas été acquitté et qu'aucun secours ne sera
+                    accordé tant que l'emprunteur n'aura pas effectué son remboursement. En outre,
+                    et par dérogation à l'article 3 des statuts, les demandes de prêt d'honneur
+                    formulées par les victimes civiles de la guerre atteintes de cécité et membres
                     souscripteurs de l'Union, seront examinées avec bienveillance par le Conseil
                     d'administration.</p>
                   <p>Le Conseil d'administration est autorisé, si les remboursements ne se font pas
@@ -994,7 +998,8 @@
                   <p>Que le taux des cotisations soit relevé. (G. R. Limoges 11.10. 1925.)</p>
                 </cell>
                 <cell>
-                  <p>L'Assemblée générale décide que les cotisations non payées avant le 1<hi rend="superscript">er</hi> juillet soient encaissées par la Poste, que les
+                  <p>L'Assemblée générale décide que les cotisations non payées avant le 1<hi
+                      rend="superscript">er</hi> juillet soient encaissées par la Poste, que les
                     frais de cet encaissement soient supportés par les intéressés, que l'article 4
                     des Statuts soit appliqué automatiquement aux Aveugles de Guerre qui
                     refuseraient de payer ce remboursement sans excuse valable.</p>
@@ -1009,7 +1014,8 @@
               </row>
               <row>
                 <cell>
-                  <p>Que l'U. A. G. déplace la Bibliothèque Braille, installée au 2<hi rend="superscript">°</hi> étage de notre maison, afin que cet emplacement
+                  <p>Que l'U. A. G. déplace la Bibliothèque Braille, installée au 2<hi
+                      rend="superscript">°</hi> étage de notre maison, afin que cet emplacement
                     serve à l'établissement de chambres supplémentaires pour le plus grand profit
                     des Aveugles de Guerre de passage à Paris. (S. D. Haute-Garonne.
                     11.10.1925.)</p>
@@ -1122,14 +1128,12 @@
                   <p>L'Assemblée générale rappelle aux Sections Départementales et Groupes Régionaux
                     qu'ils ont été constitués :</p>
                   <p>1* Pour resserrer les liens du camaraderie ; 2<hi rend="superscript">°</hi>
-                    Pour propager auprès des <!--
-        <pb n="26"/>
-        <note type="foliation">— 24 —</note>--> députés et sénateurs les vœux
-                    émis en Assemblée générale ;</p>
+                    Pour propager auprès des députés et sénateurs les vœux émis en Assemblée
+                    générale ;</p>
                   <p>3° Pour faire des démarches auprès des pouvoirs locaux ;</p>
                   <p>4° Pour chercher à écouler les produits manufacturés par les camarades.</p>
                   <p>L'Assemblée générale rappelle également que les Sections Départementales et
-                    Groupes Régionaux ne doivent pas faire de propa- gande en leur faveur auprès du
+                    Groupes Régionaux ne doivent pas faire de propagande en leur faveur auprès du
                     public.</p>
                 </cell>
               </row>
@@ -1144,10 +1148,10 @@
               <row>
                 <cell/>
                 <cell>
-                  <p>L'Assemblée générale décide que, dorénavant, les frais de dé- placement et
+                  <p>L'Assemblée générale décide que, dorénavant, les frais de déplacement et
                     indemnités ne seront remboursés et accordées qu'aux administrateurs et délégués
-                    de province qui auront assisté à toutes les commissions précédant l'As- semblée
-                    générale et à l'Assem- blée générale.</p>
+                    de province qui auront assisté à toutes les commissions précédant l'Assemblée
+                    générale et à l'Assemblée générale.</p>
                   <p>L'Assemblée générale rend obligatoire la présence de tous les administrateurs
                     aux commissions précédant l'A. G. et à l'A. G.</p>
                 </cell>
@@ -1161,25 +1165,23 @@
               </row>
               <row>
                 <cell>
-                  <p>Que l'acquisition et l'installa- tion de postes récepteurs de T. S. F. soient
-                    facilitées de toutes ma- nières aux membres de l'U.A.G. Que l'U. A. G. elle-même
+                  <p>Que l'acquisition et l'installation de postes récepteurs de T. S. F. soient
+                    facilitées de toutes manières aux membres de l'U.A.G. Que l'U. A. G. elle-même
                     examine la possibilité d'installer un poste émetteur à l'usage de toute
-                    conférence, causerie ou con-<!--<pb n="27"/>
-         <note type="foliation">— 25 —</note>-->certs spécialement destinés à
-                    ses membres sur les sujets qui peuvent plus spécialement les intéresser.</p>
+                    conférence, causerie ou con-certs spécialement destinés à ses membres sur les
+                    sujets qui peuvent plus spécialement les intéresser.</p>
                   <p>Qu'en attendant cette réalisation, elle s'entende avec les grandes entreprises
                     d'émission pour que des communications de ce genre soient données de temps en
                     temps par ces entreprises (S. D. Ariège. 21.6.25.) </p>
                 </cell>
                 <cell>
                   <p>L'Assemblée générale décide que le Conseil d'administration doit être
-                    représenté par une délé- gation composée d'au moins qua- tre membres à toutes
-                    manifesta- tions extérieures auxquelles il a décidé de s'associer. (Unanimité.)
-                    Que le bulletin de vote pour <!--<pb n="27"/>
-         <note type="foliation">— 25 —</note>-->l'élection annuelle du tiers des
-                    membres du C. A. portent les indications suivantes : le nombre de présences des
-                    administrateurs de Paris et la correspondance et le nombre de présences des
-                    administrateurs de province.</p>
+                    représenté par une délégation composée d'au moins quatre membres à toutes
+                    manifestations extérieures auxquelles il a décidé de s'associer. (Unanimité.)
+                    Que le bulletin de vote pour l'élection annuelle du tiers des membres du C. A.
+                    portent les indications suivantes : le nombre de présences des administrateurs
+                    de Paris et la correspondance et le nombre de présences des administrateurs de
+                    province.</p>
                 </cell>
               </row>
             </table>
@@ -1206,23 +1208,21 @@
               <row>
                 <cell>
                   <p>Le Groupe Régional de Bordeaux met en garde l'U. A. G. contre tout ce qui
-                    pourrait porter <!--<pb n="28" break="no"/>
-         <note type="foliation">— 26 —</note>--> atteinte aux droits des anciens
-                    combattants. Il se prononce nettement contre le projet de loi renforçant
-                    l'article 67 estimant le ministre suffisamment armé pour supprimer les pensions
-                    abusives. (G. R. Bordeaux, 5.10.1925.)</p>
+                    pourrait porter atteinte aux droits des anciens combattants. Il se prononce
+                    nettement contre le projet de loi renforçant l'article 67 estimant le ministre
+                    suffisamment armé pour supprimer les pensions abusives. (G. R. Bordeaux,
+                    5.10.1925.)</p>
                   <p>Que l'U. A. G. soit contre toute atteinte portée à la loi du 31.3.1919 en se
                     déclarant l'adversaire de la revision des pensions. (S. D. Haute-Garonne.
                     11.10.1925.)</p>
                 </cell>
                 <cell>
                   <p>L'Assemblée générale décide d'approuver le principe de la modification de
-                    l'article 67 en ce qui concerne les pensions qui
-                    pour-<!--<pb n="28" break="no"/>
-         <note type="foliation">— 26 —</note>-->raient avoir été abusivement
-                    concédées, mais s'oppose formellement à la rédaction du projet de loi tel qu'il
-                    est actuellement conçu, parce qu'il institue un régime d'arbitraire qu'en aucun
-                    cas les mutilés ne peuvent accepter. Contre : Estienne.</p>
+                    l'article 67 en ce qui concerne les pensions qui pour-raient avoir été
+                    abusivement concédées, mais s'oppose formellement à la rédaction du projet de
+                    loi tel qu'il est actuellement conçu, parce qu'il institue un régime
+                    d'arbitraire qu'en aucun cas les mutilés ne peuvent accepter. Contre :
+                    Estienne.</p>
                 </cell>
               </row>
             </table>
@@ -1241,20 +1241,20 @@
                 </cell>
                 <cell>
                   <p>L'Assemblée générale émue de l'attitude prise par le Gouvernement au sujet des
-                    pensions des veuves de guerre remar:ées, considérant : 1<hi rend="superscript">°</hi> que l'Etat ne devrait pas revenir sur une décision qu'il a prise en
+                    pensions des veuves de guerre remar:ées, considérant : 1<hi rend="superscript"
+                      >°</hi> que l'Etat ne devrait pas revenir sur une décision qu'il a prise en
                     mars 1919 ; 2<hi rend="superscript">°</hi> que si l'Etat désire faire des
                     économies ou se procurer des ressources nouvelles, il ne devrait pas en faire
-                    supporter les charges par une catégorie de victimes de la guerre ; 3<hi rend="superscript">°</hi> qu'il est certain que les pensions accordées aux
+                    supporter les charges par une catégorie de victimes de la guerre ; 3<hi
+                      rend="superscript">°</hi> qu'il est certain que les pensions accordées aux
                     veuves l'étaient bien à des femmes dont le mari était mort au service de la
                     Patrie, que la pension leur a été accordée au titre de réparation forfaitaire et
                     pour la vie ; 4<hi rend="superscript">°</hi> qu'il serait immoral que la veuve
                     de guerre vivant en concubinage continuât de toucher la pension alors que les
                     veuves remariées ne la toucheraient plus, qu'en outre, la morale aussi bien que
-                    le droit interdisent for-<!--<pb n="29" break="no"/>
-         <note type="foliation">— 27 —</note>--> mellement de toucher à une
-                    indemnité forfaitaire qui est le prix du sang, émet le vœu que la pension des
-                    veuves de guerre remariées soit maintenue. Contre : Nicolaï. Abstention :
-                    Laffargue.</p>
+                    le droit interdisent for- mellement de toucher à une indemnité forfaitaire qui
+                    est le prix du sang, émet le vœu que la pension des veuves de guerre remariées
+                    soit maintenue. Contre : Nicolaï. Abstention : Laffargue.</p>
                 </cell>
               </row>
             </table>
@@ -1602,7 +1602,8 @@
                 </row>
 
                 <row>
-                  <cell>rose, nouveau, 9<hi rend="superscript">°</hi>5 à 10<hi rend="superscript">°</hi></cell>
+                  <cell>rose, nouveau, 9<hi rend="superscript">°</hi>5 à 10<hi rend="superscript"
+                      >°</hi></cell>
                   <cell>380</cell>
                   <cell>205</cell>
                 </row>
@@ -1649,7 +1650,8 @@
                 Trône (Phare). La Fontaine : Fables complètes. La Fontaine : Le Meunier, son Fils et
                 l'Ane. Larrouy : Coup de roulis (Phare). Une réunion de professeurs : Géographie :
                 La France. - Poèmes à dire (Phare). Adresser les demandes au Secrétariat de la
-                Société : 2, boulevard Lannes, Baraque 27, Paris ( .16<hi rend="superscript">°</hi>).</p>
+                Société : 2, boulevard Lannes, Baraque 27, Paris ( .16<hi rend="superscript"
+                >°</hi>).</p>
               <pb n="39"/>
               <note type="foliation">— 37 —</note>
             </div>
@@ -1717,7 +1719,8 @@
                   1925, à Limoges.</p>
                 <p>De la mère de notre camarade Doiteau (Joseph), décédée à l'âge de 68 ans, à
                   Villaines-la-Juhel (Mayenne).</p>
-                <p>De la mère de notre camarade Fillion, décédée le 25 octobre, dans sa 70<hi rend="superscript">°</hi> annéc.</p>
+                <p>De la mère de notre camarade Fillion, décédée le 25 octobre, dans sa 70<hi
+                    rend="superscript">°</hi> annéc.</p>
                 <p>Du père de notre camarade Curbières, décédé à l'âge de 63 ans. De la femme de
                   notre camarade Laurent, de Puteaux (Seine), décédée le 22 novembre 1925, dans sa
                     45<hi rend="superscript">°</hi> année.</p>
@@ -1779,7 +1782,8 @@
               <p>Deux motions sont déposées, l'une par Favret, ainsi conçue : "Le Conseil
                 d'administration ému de l'attitude prise par le Gouv vernement au sujet des pensions
                 des veuves de guerre remar:ées consi" dérant : 1<hi rend="superscript">°</hi> que
-                l'Etat ne devrait pas revenir sur une décision qu'il " a prise en mars 1919; 2<hi rend="superscript">°</hi> que si l'Etat désire faire des économies " ou se
+                l'Etat ne devrait pas revenir sur une décision qu'il " a prise en mars 1919; 2<hi
+                  rend="superscript">°</hi> que si l'Etat désire faire des économies " ou se
                 procurer des ressources nouvelles, il ne devrait pas en faire " supporter les
                 charges par une catégorie de victimes de la guerre, " émet le vœu que la pension des
                 veuves de guerre remariées soit " maintenue. "</p>
@@ -1799,7 +1803,8 @@
               <note type="foliation">— 41 —</note>
               <p>1 abstention : Gaston L'Evesque. La motion "Favret " sera soumise au prochain
                 Conseil et il est entendu que si nous n'avons pas à prendre position avant le 15
-                novembre, nous réservons cette question pour l'Assemblée générale. 5<hi rend="superscript">°</hi> Révision des pensions (modification article 67 de la loi
+                novembre, nous réservons cette question pour l'Assemblée générale. 5<hi
+                  rend="superscript">°</hi> Révision des pensions (modification article 67 de la loi
                 du 31 mars 1919).</p>
               <p>Lecture des avis formulés par les délégués des groupes régionaux et sections
                 départementales et des lettres des administrateurs de province : Antoine, Cabasson,
@@ -1815,7 +1820,8 @@
               <p>Cette motion mise aux voix est adoptée à l'unanimité des membres présents.</p>
               <p>Le Secrétaire général. - Il faudra, dans une prochaine séance, se mettre d'accord
                 sur un texte définitif. 6<hi rend="superscript">°</hi> Nomination de deux candidats
-                au Tribunal départemental des pensions. Sont désignés : Scapini, Favret. 7<hi rend="superscript">°</hi> Questions diverses. Conan est désigné rapporteur de la
+                au Tribunal départemental des pensions. Sont désignés : Scapini, Favret. 7<hi
+                  rend="superscript">°</hi> Questions diverses. Conan est désigné rapporteur de la
                 deuxième Commission en remplacement de Gudefin. Au programme de cette deuxième
                 Commission est ajoutée la question des décorations.</p>
               <p>Lecture des comptes rendus des réunions des départementales du Finistère et du Tarn
@@ -1861,7 +1867,8 @@
                 Lagarde, Lallement, Leloup, Robert (Maurice), Toudouri.</p>
               <p>A l'unanimité des membres présents, le Conseil décide de nom- <pb n="45" break="no"/>
                 <note type="foliation">— 43 —</note> mer une Commission qui examinera cette
-                question. Sont nommés Nicolaï, Dufourc, Laffargue, Goubin. 5<hi rend="superscript">°</hi> Adhésion de l'U. A. G. à la Fédération interalliée des anciens
+                question. Sont nommés Nicolaï, Dufourc, Laffargue, Goubin. 5<hi rend="superscript"
+                  >°</hi> Adhésion de l'U. A. G. à la Fédération interalliée des anciens
                 combattants. Lecture des lettres des administrateurs de province Antoine, Cabasson,
                 Derunder, Lagarde, Lallement, Leloup, Robert (Maurice), Toudouri.</p>
               <p>Après les explications fournies par le Président et une discussion à laquelle
@@ -1879,7 +1886,8 @@
                 situation financière de l'U. A. G., décide de " renoncer, du moins provisoirement, à
                 l'ouverture de nouveaux cré" dits pour la location de maisons de repos autres que
                 Franceville. "</p>
-              <p>Cette motion est adoptée à l'unanimité des membres présents. 7<hi rend="superscript">°</hi> Questions diverses. Le Trésorier donne lecture de la
+              <p>Cette motion est adoptée à l'unanimité des membres présents. 7<hi
+                  rend="superscript">°</hi> Questions diverses. Le Trésorier donne lecture de la
                 liste des camarades qui ont refusé cette année de payer leur cotisation sans motif :
                 Guérin (Alfred), Pestoury, Hutin (Lucien), Oecre, Semat, Renaud (Jean), Person,
                 Pradel.</p>
@@ -2019,7 +2027,8 @@
               <p>Le 4 juin dernier, cette imminent oculiste, par une délicate opération qu'il
                 pratiqua sur mon œil droit avec une dextérité remarquable et un désintéressement
                 au-dessus de tout éloge, a remporté un brillant succès.</p>
-              <p>J'avais à cette époque une acuité visuelle inférieure à 1 / 20<hi rend="superscript">°</hi> et maintenant, avec l'aide de verre correcteur, j'ai une
+              <p>J'avais à cette époque une acuité visuelle inférieure à 1 / 20<hi
+                  rend="superscript">°</hi> et maintenant, avec l'aide de verre correcteur, j'ai une
                 acuité visuelle de 2 / 10<hi rend="superscript">es</hi>.</p>
               <p>J'attire l'attention de mes camarades sur ce nouveau et brillant succès.</p>
               <p>Veuillez recevoir, Monsieur le Président et chers camarades, mes salutations
@@ -2053,11 +2062,13 @@
               <head type="subsection" rend="align(center)" xml:id="h37">LEGION D'HONNEUR</head>
               <p>Par décret en date du 2 juillet 1925, a été nommé au grade de chevalier dans
                 l'Ordre national de la Légion d'honneur :</p>
-              <p>Pour prendre rang du 11 août 1924 : CACHET (Joseph), du 158<hi rend="superscript">°</hi> régiment d'infanterie. Par décret en date du 28 août 1925, ont été nommés
+              <p>Pour prendre rang du 11 août 1924 : CACHET (Joseph), du 158<hi rend="superscript"
+                  >°</hi> régiment d'infanterie. Par décret en date du 28 août 1925, ont été nommés
                 au grade de chevalier dans l'Ordre national de la Légion d'honneur :</p>
               <p>Pour prendre rang du 16 août 1920 : Bertrand (Pierre-Eugène-Marius), ex-soldat du
                   24<hi rend="superscript">°</hi> régiment de chasseurs alpins. Pour prendre rang du
-                28 juin 1921 : Rondeau (Jean-Baptiste-Louis), ex-soldat du 103<hi rend="superscript">°</hi> régiment d'infanterie. Pour prendre rang du 10 février 1925 : JULlien
+                28 juin 1921 : Rondeau (Jean-Baptiste-Louis), ex-soldat du 103<hi rend="superscript"
+                  >°</hi> régiment d'infanterie. Pour prendre rang du 10 février 1925 : JULlien
                 (Léonce-Marius), ex-soldat au 26<hi rend="superscript">°</hi> régiment d'infanterie.
                 Notre camarade Maurice Lecourt, 80, rue Bellanger, à Yvetot (Seine-Inférieure), nous
                 informe qu'il a reçu par l'intermédiaire de la Fédération Nationale des Anciens
@@ -2083,7 +2094,7 @@
             <p>Mme Broguin. M. Chepper. M. Pierre Chêrot.</p>
             <p>Mme Chevalier. Mme Contamin. M. Durrante, Inspecteur des Ecoles de Rééducation</p>
             <p>Mile Jalaguier. Mme Henri. Mme Kalt. Mme L'Evesque. Mme Lévy-Weiss. M. Mayer.</p>
-            <p>Mme Meyer. Mme Mus. M. Pascal. M. Joseph Roux. M. Sollar. D' Schneider.</p>
+            <p>Mme Meyer. Mme Mus. M. Pascal. M. Joseph Roux. M. Sollar. Dr Schneider.</p>
             <pb n="52"/>
             <note type="foliation">— 50 —</note>
           </div>

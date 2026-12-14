@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -67,7 +67,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -103,6 +108,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-22" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-21" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -224,30 +231,30 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Les pensions.</item>
-                    <item>Légion d'honneur.</item>
-                    <item>Sécurité sociale. Double cotisation.</item>
-                    <item>Notre calendrier.</item>
-                    <item>Essence pour voiture de grands invalides.</item>
-                    <item>Visite des anciens combattants américains aux diverses formations
-                      françaises.</item>
-                    <item>Les aveugles dans l'enseignement.</item>
-                    <item>Mise en garde.</item>
-                    <item>Assurance groupe. Caisse de prévoyance.</item>
-                    <item>Bibliothèque. Discothèque.</item>
-                    <item>Dans nos sections.</item>
-                    <item>Pour tenir l'annuaire à jour.</item>
-                    <item>Naissances. Mariages. Décès.</item>
-                    <item>Cotisations.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Les pensions.</item>
+                <item>Légion d'honneur.</item>
+                <item>Sécurité sociale. Double cotisation.</item>
+                <item>Notre calendrier.</item>
+                <item>Essence pour voiture de grands invalides.</item>
+                <item>Visite des anciens combattants américains aux diverses formations
+                  françaises.</item>
+                <item>Les aveugles dans l'enseignement.</item>
+                <item>Mise en garde.</item>
+                <item>Assurance groupe. Caisse de prévoyance.</item>
+                <item>Bibliothèque. Discothèque.</item>
+                <item>Dans nos sections.</item>
+                <item>Pour tenir l'annuaire à jour.</item>
+                <item>Naissances. Mariages. Décès.</item>
+                <item>Cotisations.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -305,23 +312,26 @@
             <p>Le Ministère des Anciens Combattants nous communique la note suivante : "M. André
               Dulin, ministre des Anciens Combattants et Victimes " de la Guerre, a la satisfaction
               d'attirer l'attention des bénéficiaires " sur la publication du Journal Officiel du 6
-              septembre 1957 du décret " n<hi rend="superscript">°</hi>57-995 du 2 septembre
-              1957, portant constatation des nouveaux " indices devant être appliqués aux pensions
-              et accessoires de pensions des bénéficiaires du Code des Pensions militaires
-              d'Invalidité " et des Victimes de la Guerre. "Pris en application du principe du
-              rapport constant entre les " traitements des fonctionnaires et les pensions militaires
-              d'invalidité, " ce décret fixe à 380 francs la valeur du point d'indice de pension "
-              militaire d'invalidité et d'accessoire de pension, à compter du " 1<hi rend="superscript">er</hi> janvier 1958. "</p>
+              septembre 1957 du décret " n<hi rend="superscript">°</hi>57-995 du 2 septembre 1957,
+              portant constatation des nouveaux " indices devant être appliqués aux pensions et
+              accessoires de pensions des bénéficiaires du Code des Pensions militaires d'Invalidité
+              " et des Victimes de la Guerre. "Pris en application du principe du rapport constant
+              entre les " traitements des fonctionnaires et les pensions militaires d'invalidité, "
+              ce décret fixe à 380 francs la valeur du point d'indice de pension " militaire
+              d'invalidité et d'accessoire de pension, à compter du " 1<hi rend="superscript"
+                >er</hi> janvier 1958. "</p>
             <p>Nous avons donc confirmation de la valeur du point au 1<hi rend="superscript">er</hi>
               janvier 1958. Comme nous l'avons déjà annoncé, il sera de 380 francs. On sait que le
-              point est actuellement à 342 francs et sera porté à 362 le 1<hi rend="superscript">er</hi> novembre prochain.</p>
+              point est actuellement à 342 francs et sera porté à 362 le 1<hi rend="superscript"
+                >er</hi> novembre prochain.</p>
             <p>Nous n'avons pas encore publié les barèmes relatifs à cette mise en ordre, car nous
               n'avons pas reçu les tarifs officiels du Ministère des Finances. Nous n'avons donc pas
               donné les taux au 1<hi rend="superscript">er</hi> novembre prochain et nous ne donnons
               pas davantage ceux qui seront en vigueur au 1<hi rend="superscript">er</hi> janvier
               1958, car il est d'usage à l'Union de ne communiquer les nouveaux taux que lorsque
               nous avons reçu les tarifs officiels. Ceci ne saurait tarder mais, de toute façon,
-              nous avons l'assurance que le point sera à 380 francs au 1<hi rend="superscript">er</hi> janvier 1958.</p>
+              nous avons l'assurance que le point sera à 380 francs au 1<hi rend="superscript"
+                >er</hi> janvier 1958.</p>
             <p>Le Ministère des Anciens Combattants nous communique la note <pb n="5"/>
               <note type="foliation">— 5 —</note> suivante concernant le trop perçu qui est parfois
               effectué sur notre pension.</p>
@@ -357,9 +367,9 @@
             <p>Quoique le texte ne soit pas extrêmement précis, il s'agit bien de cette catégorie
               qui nous est particulièrement chère et nous sommes heureux de soumettre à nos
               camarades le texte suivant : "Le Journal Officiel du 4 août 1957 (page 7716) a publié
-              la loi " n<hi rend="superscript">°</hi>57-879 du 2 août 1957, modifiant la loi
-              du 2 janvier 1932 et " accordant une promotion supplémentaire dans la Légion d'honneur
-              " à certains grands mutilés de guerre (1914-1918, 1939-1945, etc.). Il " s'agit, en
+              la loi " n<hi rend="superscript">°</hi>57-879 du 2 août 1957, modifiant la loi du 2
+              janvier 1932 et " accordant une promotion supplémentaire dans la Légion d'honneur " à
+              certains grands mutilés de guerre (1914-1918, 1939-1945, etc.). Il " s'agit, en
               l'occurrence, des grands mutilés, titulaires pour blessures "qualifiées "blessures de
               guerre ", d'une invalidité définitive de " 100%, bénéficiaires des articles L 16 et L
               18 du Code des Pensions " militaires et des Victimes de la Guerre, qui obtiennent, par
@@ -402,18 +412,18 @@
             <p>Depuis lors, aucune nouvelle ne nous étant parvenue pour l'application des décrets du
               9 mars, le Comité d'Entente a envoyé la note suivante aux organismes intéressés.</p>
             <p>Souhaitons que ce rappel sera entendu et que nous aurons sous peu des précisions à
-              donner à nos camarades qui paient la double cotisation. "Des décrets n<hi rend="superscript">°</hi>57-289 et n<hi rend="superscript">°</hi>
-              57-290 du 9 mars 1957 ont, d'une " part, supprimé la double cotisation exigée des
-              grands invalides, " veuves ou orphelins, déjà assujettis à une autre caisse de
-              Sécurité " sociale et, d'autre part, réduit à 0,75 % le montant de la cotisation "
-              due sur la partie du plafond de l'assujettissement concernant la " pension de guerre.
-              "Depuis la date de publication de ces décrets aucune instruction " n'a été adressée
-              aux organismes de la Sécurité sociale qui conti" nuent en conséquence à percevoir
-              entièrement la double cotisation " et n'acceptent pas encore les demandes de
-              remboursement prévues " par les décrets précités, lorsque les retenues ont été faites
-              sur un " montant total supérieur à 528.000 francs. "Le Comité d'Entente demande qu'une
-              intervention soit faite " pour hâter l'envoi des instructions d'application des
-              décrets du " 9 mars 1957. "</p>
+              donner à nos camarades qui paient la double cotisation. "Des décrets n<hi
+                rend="superscript">°</hi>57-289 et n<hi rend="superscript">°</hi> 57-290 du 9 mars
+              1957 ont, d'une " part, supprimé la double cotisation exigée des grands invalides, "
+              veuves ou orphelins, déjà assujettis à une autre caisse de Sécurité " sociale et,
+              d'autre part, réduit à 0,75 % le montant de la cotisation " due sur la partie du
+              plafond de l'assujettissement concernant la " pension de guerre. "Depuis la date de
+              publication de ces décrets aucune instruction " n'a été adressée aux organismes de la
+              Sécurité sociale qui conti" nuent en conséquence à percevoir entièrement la double
+              cotisation " et n'acceptent pas encore les demandes de remboursement prévues " par les
+              décrets précités, lorsque les retenues ont été faites sur un " montant total supérieur
+              à 528.000 francs. "Le Comité d'Entente demande qu'une intervention soit faite " pour
+              hâter l'envoi des instructions d'application des décrets du " 9 mars 1957. "</p>
             <pb n="8"/>
             <note type="foliation">— 8 —</note>
           </div>
@@ -455,8 +465,8 @@
               détaxation sur le prix « de l'essence en faveur des grands invalides, titulaires d'une
               pension « militaire d'invalidité, qui utilisent des véhicules à moteurs pour « leurs
               déplacements et à qui, de ce fait, l'exonération de la taxe sur « les automobiles a
-              été accordée, dans les conditions prévues à l'arti« cle 2-6<hi rend="superscript">°</hi> du décret n<hi rend="superscript">°</hi>56-875 du 3 septembre 1956.
-              »</p>
+              été accordée, dans les conditions prévues à l'arti« cle 2-6<hi rend="superscript"
+                >°</hi> du décret n<hi rend="superscript">°</hi>56-875 du 3 septembre 1956. »</p>
             <p>On voit donc que le Ministère a fait une démarche et nous serions enchantés qu'elle
               soit couronnée de succès, cependant, nous aimerions bien que ces améliorations,
               intéressantes bien sûr, mais que nous considérons d'ordre secondaire, ne fassent pas
@@ -543,7 +553,8 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h13">ASSURANCE-GROUPE</head>
             <p>Nos camarades adhérents à l'assurance-groupe décès désireux de RESILIER ou de REDUIRE
-              la garantie de leur assurance, pour 1958, doivent nous en faire part AVANT LE 1<hi rend="superscript">er</hi> DECEMBRE PROCHAIN, DERNIER DELAI.</p>
+              la garantie de leur assurance, pour 1958, doivent nous en faire part AVANT LE 1<hi
+                rend="superscript">er</hi> DECEMBRE PROCHAIN, DERNIER DELAI.</p>
             <p>APRES CETTE DATE, LA GARANTIE SERA AUTOMATIQUEMENT RENOUVELEE.</p>
             <p>Aucune augmentation de capital ne peut être souscrite. Aucune adhésion nouvelle n'est
               possible.</p>
@@ -747,7 +758,7 @@
               <p>Les présidents des sections voisines avaient tenu à manifester leur sympathie en
                 assistant aux assises de la jeune Section de Picardie. M. Noclerc, secrétaire
                 général de l'Office départemental des Anciens Combattants et Victimes de la Guerre,
-                et M' Jean Mahiu étaient également présents à cette réunion.</p>
+                et Me Jean Mahiu étaient également présents à cette réunion.</p>
               <p>Excusés : Chéllé, Deguerville, Flandre, Lemoine, Neveux. N'ont pas répondu à la
                 convocation : Beauval, Carré, Delattre, Dubos, Dupont, Feutre, Foubet, Grispoire,
                 Jouy, Montgermont, Parvillers, Pisson, Secret, Demarthe.</p>
@@ -772,7 +783,7 @@
               <p>La parole est ensuite donnée à Guespereau qui fait un brillant <pb n="19"/>
                 <note type="foliation">— 19 —</note> exposé des activités et de l'action sociale de
                 l'U.A.G. Il est très applaudi.</p>
-              <p>M' Mahiu, président départemental de l'U.F.A.C., fait alors une courte allocution
+              <p>Me Mahiu, président départemental de l'U.F.A.C., fait alors une courte allocution
                 sur le rôle de l'U.F.A.C. pour la défense des droits des anciens combattants M.
                 Noclerc entretient l'auditoire de l'activité de l'Office départemental. Tous deux se
                 félicitent de la collaboration que leur apporte le président de la Section de
@@ -925,7 +936,8 @@
               consigné de 110 litres environ ou à la bouteille emballée en caisse par 25 ; verres et
               emballages perdus.</p>
             <p>Côtes du Ventoux rosé, vieux, 12<hi rend="superscript">°</hi> environ, le litre, 118
-              fr. 50 ; la bouteille logée, 190 francs. Côtes du Rhône rouge, vieux, 13<hi rend="superscript">°</hi> environ, le litre, 158 fr. 50 ; la bouteille logée, 225
+              fr. 50 ; la bouteille logée, 190 francs. Côtes du Rhône rouge, vieux, 13<hi
+                rend="superscript">°</hi> environ, le litre, 158 fr. 50 ; la bouteille logée, 225
               francs. Côtes du Rhône Gigondas rouge, vieux, 14<hi rend="superscript">°</hi> environ,
               le litre, 177 fr. ; la bouteille logée, 245 francs. Ces prix fin août 1957.</p>
           </div>

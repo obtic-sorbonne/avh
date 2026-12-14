@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -106,6 +111,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-22" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-21" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -208,27 +215,27 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Nos pensions.</item>
-                    <item>Nos maisons de repos.</item>
-                    <item>Cartes de priorité.</item>
-                    <item>Carte du Combattant.</item>
-                    <item>Légion d'Honneur.</item>
-                    <item>Assurance Groupe.</item>
-                    <item>Projet de Téléchub à l'U.A.G.</item>
-                    <item>Lectures par le disque.</item>
-                    <item>Naissances.</item>
-                    <item>Décès.</item>
-                    <item>Pour tenir l'annuaire à jour.</item>
-                    <item>Cotisations.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Nos pensions.</item>
+                <item>Nos maisons de repos.</item>
+                <item>Cartes de priorité.</item>
+                <item>Carte du Combattant.</item>
+                <item>Légion d'Honneur.</item>
+                <item>Assurance Groupe.</item>
+                <item>Projet de Téléchub à l'U.A.G.</item>
+                <item>Lectures par le disque.</item>
+                <item>Naissances.</item>
+                <item>Décès.</item>
+                <item>Pour tenir l'annuaire à jour.</item>
+                <item>Cotisations.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -259,7 +266,9 @@
               inférieur les chiffres obtenus, mais dans l'ensemble, les nouvelles pensions qui nous
               seront versées correspondent bien aux décisions prises par application de la loi du 31
               décembre 1953.</p>
-            <p>Nous avons donc adressé un tableau des pensions valables à partir du 1<hi rend="superscript">er</hi> mai 1954 et un autre à partir du 1<hi rend="superscript">er</hi> juillet, de la même année. Nos camarades qui l'ont reçu peuvent donc se
+            <p>Nous avons donc adressé un tableau des pensions valables à partir du 1<hi
+                rend="superscript">er</hi> mai 1954 et un autre à partir du 1<hi rend="superscript"
+                >er</hi> juillet, de la même année. Nos camarades qui l'ont reçu peuvent donc se
               rendre compte de ce qu'ils auront à toucher désormais.</p>
             <p>Nous faisons savoir à tous qu'il nous est malheureusement impossible de calculer les
               rappels - comme quelques-uns nous le demandent - ce serait un travail énorme et,
@@ -282,23 +291,23 @@
               Direction des pensions comprend différemment l'application des nouvelles dispositions
               et nous donnons ci-dessous copie de la lettre que M. le Directeur des Anciens
               Combattants nous a adressée à ce sujet.</p>
-            <p>Direction des Pensions et des Services médicaux, 37, rue de Bellechasse, Paris
-                (7<hi rend="superscript">°</hi>).</p>
+            <p>Direction des Pensions et des Services médicaux, 37, rue de Bellechasse, Paris (7<hi
+                rend="superscript">°</hi>).</p>
             <p>Paris, le 5 janvier 1955. « Monsieur le Secrétaire Général, «Par lettre du 23
               décembre 1954, vous avez bien voulu me deman« der des précisions sur un passage de la
-              circulaire n<hi rend="superscript">°</hi> 0361 C.S. du « 27 octobre 1954, relative aux modalités
-              d'application du décret du « 20 juillet 1954 portant modification du guide-barème des
-              invalidités. « Il s'agit du passage concernant la défiguration résultant de la «cécité
-              avec énucléation ou atrophie du globe oculaire. « Vous pensez que dans le cas de
-              cécité avec double énucléation « par exemple, le pourcentage d'invalidité afférent à
-              la défiguration « et le degré de l'invalidité globale peuvent être déterminés de la «
-              manière suivante : «Cécité 100% « Défiguration : « Pour énucléation de l'œil, droit
-              10+5.1,5 degré «Pour énucléation de l'œil gauche, 10+102 - «Soit au total 100 %+4
-              degrés «J'ai l'honneur de vous faire connaître que les infirmités siégeant « sur la
-              face entraînent souvent, en plus d'une réduction de la capa« cité physique de celui
-              qui en est porteur, c'est-à-dire une invalidité «proprement dite, un préjudice
-              esthétique générateur de nombreux « inconvénients qui, pour être indemnisé au titre du
-              Code des Pen- <pb n="5" break="no"/>
+              circulaire n<hi rend="superscript">°</hi> 0361 C.S. du « 27 octobre 1954, relative aux
+              modalités d'application du décret du « 20 juillet 1954 portant modification du
+              guide-barème des invalidités. « Il s'agit du passage concernant la défiguration
+              résultant de la «cécité avec énucléation ou atrophie du globe oculaire. « Vous pensez
+              que dans le cas de cécité avec double énucléation « par exemple, le pourcentage
+              d'invalidité afférent à la défiguration « et le degré de l'invalidité globale peuvent
+              être déterminés de la « manière suivante : «Cécité 100% « Défiguration : « Pour
+              énucléation de l'œil, droit 10+5.1,5 degré «Pour énucléation de l'œil gauche, 10+102 -
+              «Soit au total 100 %+4 degrés «J'ai l'honneur de vous faire connaître que les
+              infirmités siégeant « sur la face entraînent souvent, en plus d'une réduction de la
+              capa« cité physique de celui qui en est porteur, c'est-à-dire une invalidité
+              «proprement dite, un préjudice esthétique générateur de nombreux « inconvénients qui,
+              pour être indemnisé au titre du Code des Pen- <pb n="5" break="no"/>
               <note type="foliation">— 5 —</note> « sions militaires d'invalidité a dû être traduit
               également en degré « d'invalidité et considéré comme une infirmité distincte. « Mais
               cette infirmité, constituée par la «défiguration» est tou« jours une infirmité unique.
@@ -322,18 +331,18 @@
               autres infirmités distinctes doit être évaluée d'emblée et, pour « cela, il convient
               de se reporter à la documentation iconographique « annexée au décret de 1925, compte
               tenu des observations et du « tableau correctif insérés à la page 3 de la circulaire
-                n<hi rend="superscript">°</hi>0361 C.S. du « 27 octobre 1954. «Le décret n
-                <hi rend="superscript">°</hi> 54-755 du 20 juillet 1954, en fixant à 10% l'inva«
-              lidité résultant de l'infirmité défigurante constituée par une énucléa« tion ou une
-              atrophie de globe oculaire n'a fait qu'imposer un mini« mum d'invalidité en pareil
-              cas, il n'a pas modifié la manière dont « la défiguration devait être évaluée. Ce sont
-              les règles anciennes qui « continuent donc à s'appliquer en ce domaine, corrigées pour
-              tenir « compte uniquement de ce que les pourcentages précédemment appli« qués selon
-              les divers stades de défiguration doivent désormais être « plus élevés. «La
-              défiguration chez les aveugles ayant subi une double énucléa« tion doit donc être
-              appréciée selon ces dernières règles. « Il est évident que l'invalidité en résultant
-              sera toujours supé« rieure à 10%, minimum prévu pour une énucléation. Elle sera «
-              communément de 20%, mais pourra aussi, éventuellement, atteindre <pb n="6"/>
+                n<hi rend="superscript">°</hi>0361 C.S. du « 27 octobre 1954. «Le décret n <hi
+                rend="superscript">°</hi> 54-755 du 20 juillet 1954, en fixant à 10% l'inva« lidité
+              résultant de l'infirmité défigurante constituée par une énucléa« tion ou une atrophie
+              de globe oculaire n'a fait qu'imposer un mini« mum d'invalidité en pareil cas, il n'a
+              pas modifié la manière dont « la défiguration devait être évaluée. Ce sont les règles
+              anciennes qui « continuent donc à s'appliquer en ce domaine, corrigées pour tenir «
+              compte uniquement de ce que les pourcentages précédemment appli« qués selon les divers
+              stades de défiguration doivent désormais être « plus élevés. «La défiguration chez les
+              aveugles ayant subi une double énucléa« tion doit donc être appréciée selon ces
+              dernières règles. « Il est évident que l'invalidité en résultant sera toujours supé«
+              rieure à 10%, minimum prévu pour une énucléation. Elle sera « communément de 20%, mais
+              pourra aussi, éventuellement, atteindre <pb n="6"/>
               <note type="foliation">— 6 —</note> « un degré supérieur lorsque la dégradation du
               visage provoquée par « la double énucléation en raison de certaines de ses
               particularités « (cicatrices, etc.) est susceptible d'entraîner le classement de
@@ -398,7 +407,8 @@
               Préfecture de Police pour faire renouveler leur carte de priorité valable sur les
               voitures de la Régie autonome des Transports parisiens.</p>
             <p>Ils doivent se munir de : 1<hi rend="superscript">°</hi> Carnet de pension
-              d'invalidité ou titre provisoire d'attente, ou titre définitif ; 2<hi rend="superscript">°</hi> Dernier coupon postal de paiement ou virement à un compte
+              d'invalidité ou titre provisoire d'attente, ou titre définitif ; 2<hi
+                rend="superscript">°</hi> Dernier coupon postal de paiement ou virement à un compte
               chèque postal ; 3<hi rend="superscript">°</hi> Carte d'électeur ou feuille
               d'imposition de l'année en cours ; 4<hi rend="superscript">°</hi> L'ancienne carte et
               une photographie. A dater du 21 mars, les cartes de priorité du modèle 1955-1956
@@ -562,7 +572,8 @@
             <head type="section" rend="align(center)" xml:id="h20">PETITES ANNONCES</head>
             <p>A VENDRE : Tandem neuf entièrement équipé. S'adresser G. Volat, 7, rue du
               Bois-de-Chênes, Bry-sur-Marne (Seine).</p>
-            <p>OPTIQUE MEDICALE. L. Rosmino et Cie, 37, boulevard de Clichy, Paris ( 9<hi rend="superscript">°</hi> ), consent une remise de 10% à tous les aveugles de
+            <p>OPTIQUE MEDICALE. L. Rosmino et Cie, 37, boulevard de Clichy, Paris ( 9<hi
+                rend="superscript">°</hi> ), consent une remise de 10% à tous les aveugles de
               guerre, sur présentation de leur carte U.A.G. Métro : Pigalle ou Blanche.</p>
             <p>Si vous buvez un apéritif : Buvez un Rives Saltes. Le vin de Rives Saltes est en
               effet le meilleur et le moins cher de tous les apéritifs.</p>
@@ -891,13 +902,13 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h27">LISTE DES MEMBRES DU COMITÉ
               D'ACTION</head>
-            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M* MASSON.
+            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : Me MASSON.
               Vice-Présidentes : Mmes CONTAMIN et DU BOS. Secrétaire : M. COLLIER. Vice-Présidente
               honoraire : Mlle ARBEL. Trésorier honoraire : M. MAYER.</p>
             <p>MEMBRES</p>
-            <p>Mlle BOUILLON, M* BRULLIARD, MM. DE CHAUMONTQUITRY, CHEPFER, CLAVERIE, Mme COLLIER,
-              D' COUTELA, Mme DIAN, Mlle FRON, M. GUICHARD, Mlle JALAGUIER, Mme LACOURTE, Mlle
-              LEDOUX, D' RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD,
+            <p>Mlle BOUILLON, Me BRULLIARD, MM. DE CHAUMONTQUITRY, CHEPFER, CLAVERIE, Mme COLLIER,
+              Dr COUTELA, Mme DIAN, Mlle FRON, M. GUICHARD, Mlle JALAGUIER, Mme LACOURTE, Mlle
+              LEDOUX, Dr RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD,
               délégué au Mexique, le Président de l'Association des Anciens Combattants Français en
               Argentine.</p>
           </div>

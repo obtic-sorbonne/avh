@@ -1,4 +1,5 @@
-<?xml version='1.0' encoding='UTF-8'?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
       <titleStmt>
@@ -66,7 +67,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -104,6 +110,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-20" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-20" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -234,36 +242,36 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
+              <list>
+                <item>Nos Pensions : leur rajustement.</item>
+                <item>Notre Assemblée Générale.</item>
+                <item>Vingtième Anniversaire.</item>
+                <item>Transport du Braille et des disques.</item>
+                <item>Tribune du Livre Parle.</item>
+                <item>Attention aux démarcheurs.</item>
+                <item>"La Flamme".</item>
+                <item>La Familiale des Soldats Aveugles.</item>
+                <item>T.S.F. (Sté de Secours aux Blessés Militaires).</item>
+              </list>
               <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
-                  <list>
-                    <item>Nos Pensions : leur rajustement.</item>
-                    <item>Notre Assemblée Générale.</item>
-                    <item>Vingtième Anniversaire.</item>
-                    <item>Transport du Braille et des disques.</item>
-                    <item>Tribune du Livre Parle.</item>
-                    <item>Attention aux démarcheurs.</item>
-                    <item>"La Flamme".</item>
-                    <item>La Familiale des Soldats Aveugles.</item>
-                    <item>T.S.F. (Sté de Secours aux Blessés Militaires).</item>
-                  </list>
-                <div type="section">
-                  <head type="section" rend="align(center)" xml:id="h4">Caisse Fraternelle</head>
-                    <list>
-                      <item>Entre nous.</item>
-                      <item>Cotisation 1939.</item>
-                      <item>Procès-verbal de la réunion du Conseil d'Administration du 27 Janvier
-                        1939.</item>
-                      <item>Assemblées Annuelles de nos Sections.</item>
-                      <item>Avis divers.</item>
-                      <item>Listes de donateurs.</item>
-                    </list>
-                  </div>
+                <head type="section" rend="align(center)" xml:id="h4">Caisse Fraternelle</head>
+                <list>
+                  <item>Entre nous.</item>
+                  <item>Cotisation 1939.</item>
+                  <item>Procès-verbal de la réunion du Conseil d'Administration du 27 Janvier
+                    1939.</item>
+                  <item>Assemblées Annuelles de nos Sections.</item>
+                  <item>Avis divers.</item>
+                  <item>Listes de donateurs.</item>
+                </list>
               </div>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -534,21 +542,23 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h16">T. S. F.</head>
             <p>La Société de Secours aux Blessés Militaires (Croix-Rouge Française), 21, rue
-              François-I<hi rend="superscript">er</hi>, Paris, nous communique la note
-              suivante qu'elle nous demande de porter à la connaissance de nos camarades : "L'Guvre
-              des Aveugles de la Société de Secours aux Blessés Militaires ", 21, rue François-I <hi rend="superscript">er</hi>, Paris, est heureuse de faire savoir aux Aveugles
-              de Guerre qu'elle peut mettre à leur disposition des postes de T.S.F. pour l'achat
+                François-I<hi rend="superscript">er</hi>, Paris, nous communique la note suivante
+              qu'elle nous demande de porter à la connaissance de nos camarades : "L'Guvre des
+              Aveugles de la Société de Secours aux Blessés Militaires ", 21, rue François-I <hi
+                rend="superscript">er</hi>, Paris, est heureuse de faire savoir aux Aveugles de
+              Guerre qu'elle peut mettre à leur disposition des postes de T.S.F. pour l'achat
               desquels elle accorde aux Aveugles qui n'en ont pas encore bénéficié, une
               participation de 200 francs. Notre Guvre prend, en outre, à sa charge les frais de
               port et d'emballage : 1<hi rend="superscript">°</hi> Modèle clavier 5 lampes,
               comportant 10 touches semblables à celles d'une machine à écrire, qui donnent 10
               stations et, sur le côté, un tambour en noms de stations ou repéré en Braille, qui
               assure par rotation la prise de toutes les stations européennes : petites ondes,
-              grandes ondes, ondes courtes, au prix net de 975 francs. 2<hi rend="superscript">°</hi> Modèle 528, 5 lampes métalliques, toutes ondes, au prix net de 925 francs.
+              grandes ondes, ondes courtes, au prix net de 975 francs. 2<hi rend="superscript"
+                >°</hi> Modèle 528, 5 lampes métalliques, toutes ondes, au prix net de 925 francs.
                 3<hi rend="superscript">°</hi> Modèle 690, 6 lampes métalliques, toutes ondes, au
               prix net de 1.250 francs.</p>
-            <p>S'adresser directement 21, rue François-I<hi rend="superscript">er</hi>, Paris
-              ( 8<hi rend="superscript">°</hi> ).</p>
+            <p>S'adresser directement 21, rue François-I<hi rend="superscript">er</hi>, Paris ( 8<hi
+                rend="superscript">°</hi> ).</p>
             <pb n="12"/>
             <note type="foliation">— 10 —</note>
           </div>
@@ -578,7 +588,8 @@
                   100%, art. 10, pour cécité complète, il laisse une veuve et quatre enfants.</p>
                 <p>Notre camarade Levié Marcel, de Parigny-les-Vaux (Nièvre), décédé le 11 janvier
                   1939, à l'âge de 44 ans.</p>
-                <p>Né le 31 août 1895, à Balleroy (Calvados), lieutenant au 110<hi rend="superscript">°</hi> Régiment d'Infanterie, notre camarade fut blessé le 28
+                <p>Né le 31 août 1895, à Balleroy (Calvados), lieutenant au 110<hi
+                    rend="superscript">°</hi> Régiment d'Infanterie, notre camarade fut blessé le 28
                   février 1916 à Douaumont. Réformé à 200%, art. 10 et 12 , pour cécité et blessures
                   multiples, il était Grand Officier de la Légion d'Honneur et laisse une veuve et
                   trois enfants.</p>
@@ -693,7 +704,8 @@
                 27 décembre 1937, est adopté à l'unanimité. 2<hi rend="superscript">°</hi> Situation
                 financière de novembre : Quelques explications sont demandées par Noireaux et Evrat
                 sur les dépenses de la Maison et la situation est adoptée à l'unanimité.</p>
-              <p>Situation financière de décembre : Adoptée à l'unanimité. 3<hi rend="superscript">°</hi> Projet de rapport moral : Fauvel rappelant les évènements de septembre
+              <p>Situation financière de décembre : Adoptée à l'unanimité. 3<hi rend="superscript"
+                  >°</hi> Projet de rapport moral : Fauvel rappelant les évènements de septembre
                 tient à souligner que le Bureau a fait le nécessaire pour la sécurité des camarades.
                 A ce propos Laffargue demande qu'on s'occupe du paiement des pensions des grands
                 mutilés en cas d'évènements.</p>
@@ -731,7 +743,8 @@
                 Amblard.</p>
               <p>Commission d'Action Sociale et Prévoyance, rapporteur : Izaac. Commission de la
                 Propagande, rapporteur : Guillam. Commission du Budget, rapporteur : Favret.
-                Commission des Questions diverses, rapporteur : Guillam. 7<hi rend="superscript">°</hi> Questions diverses : Le Conseil vote l'attribution d'un prêt maison de
+                Commission des Questions diverses, rapporteur : Guillam. 7<hi rend="superscript"
+                  >°</hi> Questions diverses : Le Conseil vote l'attribution d'un prêt maison de
                 7.000 francs au camarade B., victime civile.</p>
               <p>L'ordre du jour étant épuisé, la séance est levée à 17 h .45 .</p>
               <pb n="18"/>
@@ -878,15 +891,17 @@
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h36">Comité de Patronage</head>
-            <p><g rend="obele">†</g> M. Brieux, de l'Académie Française, Président honoraire; <g rend="obele">†</g> M. Barthou,
-              ancien Président du Conseil; M. le colonel Fabry, Député, ancien Ministre; <g rend="obele">†</g> M.
-              le général Balfourier ; M. Brisac, Préfet; M. J. Ridgely-Carter; M. Paul de Cassagnac,
-              ancien Député ; M. Maurice Donnay, de l'Académie française; M. Duco,
-              Médecin-Inspecteur; M. Fribourg, Député ; Miss Alice Getty; M. Justin Godart, ancien
-              Ministre ; Miss Grace Harper; Miss Winifred Holt; Mme Léopold Kahn; M. Krug ; M.
-              Lugol, ancien Sénateur ; Mme la maréchale Maunoury; M. Samuel Milbank ; M. Meyer,
-              Conseiller d'Etat; M. Henry Paté, Député; <g rend="obele">†</g> M<hi rend="superscript">e</hi> Henri-Robert, de l'Académie française, ancien Bâtonnier de l'Ordre des
-              Avocats; M. le général Sainte-Claire-Deville; <g rend="obele">†</g> M. Vallery-Radot.</p>
+            <p><g rend="obele">†</g> M. Brieux, de l'Académie Française, Président honoraire; <g
+                rend="obele">†</g> M. Barthou, ancien Président du Conseil; M. le colonel Fabry,
+              Député, ancien Ministre; <g rend="obele">†</g> M. le général Balfourier ; M. Brisac,
+              Préfet; M. J. Ridgely-Carter; M. Paul de Cassagnac, ancien Député ; M. Maurice Donnay,
+              de l'Académie française; M. Duco, Médecin-Inspecteur; M. Fribourg, Député ; Miss Alice
+              Getty; M. Justin Godart, ancien Ministre ; Miss Grace Harper; Miss Winifred Holt; Mme
+              Léopold Kahn; M. Krug ; M. Lugol, ancien Sénateur ; Mme la maréchale Maunoury; M.
+              Samuel Milbank ; M. Meyer, Conseiller d'Etat; M. Henry Paté, Député; <g rend="obele"
+                >†</g> M<hi rend="superscript">e</hi> Henri-Robert, de l'Académie française, ancien
+              Bâtonnier de l'Ordre des Avocats; M. le général Sainte-Claire-Deville; <g rend="obele"
+                >†</g> M. Vallery-Radot.</p>
             <pb n="24"/>
             <note type="foliation">— 22 —</note>
             <p>Gérant - DECOENE - Imp. Maurice DAUER, 57, rue des Vingariers, Paris x</p>

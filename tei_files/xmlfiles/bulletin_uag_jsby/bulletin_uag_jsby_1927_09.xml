@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -101,6 +106,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2025-12-11" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2025-12-11" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -219,42 +226,40 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Le Congrès International des Anciens Combattants.</item>
-                    <item>Pour notre Caisse d'entraide.</item>
-                    <item>Assemblée Générale de 1927.</item>
-                    <item>Un vote de la Chambre en faveur des veuves.</item>
-                    <item>L'Office National des Combattants.</item>
-                    <item>Au sujet des Pensions.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">Informations</head>
-                  <list>
-                    <item>Aux camarades de la région parisienne.</item>
-                    <item>Avis.</item>
-                    <item>A vendre.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Entre nous.</item>
-                    <item>Procès-verbal de la séance du Conseil d'Administration du 26 juin
-                      1927.</item>
-                    <item>Compte rendu de la réunion du Groupement régional de Bordeaux du 26 juin
-                      1927. Cotisations.</item>
-                    <item>Légion d'honneur.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Le Congrès International des Anciens Combattants.</item>
+                <item>Pour notre Caisse d'entraide.</item>
+                <item>Assemblée Générale de 1927.</item>
+                <item>Un vote de la Chambre en faveur des veuves.</item>
+                <item>L'Office National des Combattants.</item>
+                <item>Au sujet des Pensions.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">Informations</head>
+              <list>
+                <item>Aux camarades de la région parisienne.</item>
+                <item>Avis.</item>
+                <item>A vendre.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Caisse Fraternelle.</item>
+                <item>Entre nous.</item>
+                <item>Procès-verbal de la séance du Conseil d'Administration du 26 juin 1927.</item>
+                <item>Compte rendu de la réunion du Groupement régional de Bordeaux du 26 juin 1927.
+                  Cotisations.</item>
+                <item>Légion d'honneur.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -277,9 +282,10 @@
               Lugol, sénateur;</p>
             <p>Mme la maréchale Maunoury; M. le docteur Morax; M. Meyer, conseiller d'Etat; M. Henry
               Paté, député; M. Pierre Ramill, député;</p>
-            <p>M<hi rend="superscript">e</hi> Henri-Robert, de l'Académie Française, ancien bâtonnier de l'Ordre ues
-              Avocats; Général Sainte-Claire-Deville; M. Vallery-Radot; M. Constant Verlot, député;
-              M. le professeur Walther, membre de l'Académie de Médecine.</p>
+            <p>M<hi rend="superscript">e</hi> Henri-Robert, de l'Académie Française, ancien
+              bâtonnier de l'Ordre ues Avocats; Général Sainte-Claire-Deville; M. Vallery-Radot; M.
+              Constant Verlot, député; M. le professeur Walther, membre de l'Académie de
+              Médecine.</p>
             <pb n="3"/>
           </div>
           <div type="section">
@@ -490,7 +496,8 @@
             <p>Article premier. - Le paragraphe 2 de l'article 14 de la loi du 31 mars 1919 est
               remplacé par les dispositions suivantes :</p>
             <p>Dans les trois cas, il y a droit à pension : 1<hi rend="superscript">°</hi> Lorsque
-              le mariage est antérieur à la blessure ou à l'origine de la maladie ; 2<hi rend="superscript">°</hi> Si cette condition n'est pas remplie, lorsqu'il s'est
+              le mariage est antérieur à la blessure ou à l'origine de la maladie ; 2<hi
+                rend="superscript">°</hi> Si cette condition n'est pas remplie, lorsqu'il s'est
               produit postérieurement au mariage une aggravation de la blessure ou de la
               maladie.</p>
             <p>Art. 2. - La disposition suivante est intercalée entre l'avantdemier et le dernier
@@ -534,7 +541,8 @@
               avantages lorsque ceux-ci sont déjà mis à leur disposition par l'Office National des
               Mutilés. "Aux termes de l'article 2 de ce décret, sont considérés comme combattants,
               pour l'application de l'article 101 de la loi du 19 décembre 1926 : " a) Pour les
-              opérations effectuées entre le 2 août 1914 et le 11 novembre 1918 : " 1<hi rend="superscript">°</hi> Les militaires des armées de terre et de mer qui ont
+              opérations effectuées entre le 2 août 1914 et le 11 novembre 1918 : " 1<hi
+                rend="superscript">°</hi> Les militaires des armées de terre et de mer qui ont
               appartenu, pendant trois mois consécutifs ou non, aux unités énumérées aux tableaux
               annexés au décret;</p>
             <p>2" Sous réserve d'avoir appartenu aux unités énumérées aux tableaux annexés, mais
@@ -597,8 +605,9 @@
             <p>Les ayants droit adresseront directement ou par l'intermédiaire de l'association
               d'anciens combattants à laquelle ils sont affiliés, la demande qui précède à
               l'autorité désignée au paragraphe suivant :</p>
-            <p>... 2<hi rend="superscript">°</hi> Anciens militaires dégagés de toutes obligations militaires. a)
-              Officiers rayés des cadres et militaires des classes 1897 et antérieures :</p>
+            <p>... 2<hi rend="superscript">°</hi> Anciens militaires dégagés de toutes obligations
+              militaires. a) Officiers rayés des cadres et militaires des classes 1897 et
+              antérieures :</p>
             <p>Adresser la demande au Ministère de la Guerre (services du personnel et du matériel
               de l'administration centrale, archives administratives) ;</p>
             <pb n="13"/>
@@ -818,7 +827,8 @@
                   décédée le 5 août 1927, à l'âge de trente-huit ans.</p>
                 <p>De la grand'mère de notre camarade Arnould (Emile), du Perreux, décédée le 28
                   juin 1927, à Lunéville.</p>
-                <p>Du père de notre camarade Anthene (Claude), de Vichy, décédé le 1<hi rend="superscript">er</hi> mai 1927, à l'âge de soixante-douze ans.</p>
+                <p>Du père de notre camarade Anthene (Claude), de Vichy, décédé le 1<hi
+                    rend="superscript">er</hi> mai 1927, à l'âge de soixante-douze ans.</p>
                 <p>De la mère de notre camarade Louis Chavet, de Colombes, décédée le 8 août 1927, à
                   l'âge de soixante-dix-sept ans.</p>
               </div>
@@ -1058,7 +1068,8 @@
               Grande Loge Nationale, Paris, 1.000 fr. - Mme Arthur Luck, Londres, 510 fr. - M.
               Roman, Charols (Drôme), 20 fr. Les Elèves et le personnel de l'Ecole du Jardin de
               Ville à Grenoble, 25 fr. - Mmes Toudy et Bernhart, La Garenne-Colombes (Seine), 20 fr.
-              - Cie d'Assurances "L'Union ", Paris, 500 fr. - Anonyme n <hi rend="superscript">°</hi> 26036, 100 fr. - Comité des Fêtes de Lucon (Vendée), 500 fr. - Ecole Normale
+              - Cie d'Assurances "L'Union ", Paris, 500 fr. - Anonyme n <hi rend="superscript"
+                >°</hi> 26036, 100 fr. - Comité des Fêtes de Lucon (Vendée), 500 fr. - Ecole Normale
               d'Instituteurs à Charleville, 52 fr. 25. Ecole des Filles, Cours Jaurès, Grenoble
               (Isère), 50 fr. - Mlle Mazet, Grenoble, 30 fr. - Mlle Coralie Valentie, San Carlos
               (Brésil), 136 fr. 28. - Anonyme n <hi rend="superscript">°</hi> 26068, 100 fr. -

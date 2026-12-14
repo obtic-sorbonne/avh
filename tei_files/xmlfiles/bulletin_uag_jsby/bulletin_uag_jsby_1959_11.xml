@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -67,7 +67,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -105,6 +110,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-22" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-21" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -247,28 +254,28 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Le 11 Novembre.</item>
-                    <item>Sécurité sociale.</item>
-                    <item>Carte du Combattant.</item>
-                    <item>Comité d'Entente.</item>
-                    <item>Plaques automobiles — Vignette gratis.</item>
-                    <item>Distinction.</item>
-                    <item>Légion d'honneur.</item>
-                    <item>Procès-verbal de la séance du 20 juin 1959.</item>
-                    <item>Dans nos Sections.</item>
-                    <item>Pour tenir l'annuaire à jour.</item>
-                    <item>Mariages. Naissances. Décès.</item>
-                    <item>Cotisations.</item>
-                    <item>Caisse prévoyance.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Le 11 Novembre.</item>
+                <item>Sécurité sociale.</item>
+                <item>Carte du Combattant.</item>
+                <item>Comité d'Entente.</item>
+                <item>Plaques automobiles — Vignette gratis.</item>
+                <item>Distinction.</item>
+                <item>Légion d'honneur.</item>
+                <item>Procès-verbal de la séance du 20 juin 1959.</item>
+                <item>Dans nos Sections.</item>
+                <item>Pour tenir l'annuaire à jour.</item>
+                <item>Mariages. Naissances. Décès.</item>
+                <item>Cotisations.</item>
+                <item>Caisse prévoyance.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -576,7 +583,7 @@
             <div type="subsection">
               <head type="subsection" rend="align(center)" xml:id="h20">SECTION D'INDRE-ET-LOIRE
                 RÉUNION ANNUELLE DU 26 SEPTEMBRE 1959</head>
-              <p>L'assemblée générale de la Section interdépartementale d'Indre-et- Loire,
+              <p>L'assemblée générale de la Section interdépartementale d'Indre-et-Loire,
                 Loir-et-Cher et Vienne, s'est tenue le 26 septembre dernier à l'Hôtel de Ville.</p>
               <p>A cette occasion, on fêta le 10<hi rend="superscript">°</hi> anniversaire de la
                 fondation de la Section.</p>
@@ -608,17 +615,18 @@
                 conjoint. Il dit combien aussi la Section de Tours a de la chance d'avoir un
                 Président tel que Panterne pour agir dans l'intérêt de tous.</p>
               <p>De nombreuses personnalités se joignirent aux assistants pour la manifestation qui
-                allait suivre : le docteur Vernon, adjoint, M. Tuffet, conseiller municipal, M<hi rend="superscript">e</hi> Siecklucki, président de l'U.F.A.C.
-                d'Indre-et-Loire, M. Mallet, président de la Section des Plus Grands Invalides, M.
-                Leclerc, président des Poilus de Touraine, M. Arrouis, président des Anciens du 32,
-                etc...</p>
+                allait suivre : le docteur Vernon, adjoint, M. Tuffet, conseiller municipal, M<hi
+                  rend="superscript">e</hi> Siecklucki, président de l'U.F.A.C. d'Indre-et-Loire, M.
+                Mallet, président de la Section des Plus Grands Invalides, M. Leclerc, président des
+                Poilus de Touraine, M. Arrouis, président des Anciens du 32, etc...</p>
               <p>Le président Amblard remit alors, dans le recueillement, le drapeau de la Section
                 au Vice-Président Villette.</p>
               <p>En récompense d'une longue activité au service de ses camarades, Amblard remit au
                 Président Panterne, la cravate de Commandeur du Mérite Combattant.</p>
-              <p>Un apéritif d'honneur fut servi aux assistants. M<hi rend="superscript">e</hi> Sieckluki, Vice-Président de l'U.F.A.C., résuma bien l'impression
-                qui se dégagea de cette réunion : «Vous avez sacrifié pour la patrie ce qu'il y a de
-                plus précieux : La Lumière. »</p>
+              <p>Un apéritif d'honneur fut servi aux assistants. M<hi rend="superscript">e</hi>
+                Sieckluki, Vice-Président de l'U.F.A.C., résuma bien l'impression qui se dégagea de
+                cette réunion : «Vous avez sacrifié pour la patrie ce qu'il y a de plus précieux :
+                La Lumière. »</p>
               <p>Ensuite tous les camarades allèrent déposer une gerbe au monument aux Morts avant
                 de se rendre en cortège à l'Hôtel Duviella, où un banquet les réunissait
                 fraternellement.</p>
@@ -1060,13 +1068,14 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h37">LISTE DES MEMBRES DU COMITÉ
               D'ACTION</head>
-            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M<hi rend="superscript">e</hi> MASSON.
-              Vice-Présidentes : Mmes CONTAMIN et DU BOS. Secrétaire : M. COLLIER. Vice-Présidente
-              honoraire : Mlle ARBEL. Trésorier honoraire : M. MAYER.</p>
+            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M<hi
+                rend="superscript">e</hi> MASSON. Vice-Présidentes : Mmes CONTAMIN et DU BOS.
+              Secrétaire : M. COLLIER. Vice-Présidente honoraire : Mlle ARBEL. Trésorier honoraire :
+              M. MAYER.</p>
             <p>MEMBRES</p>
             <p>Mlle BOUILLON, Mme BRISSET, M e BRULLIARD, MM. DE CHAUMONT-QUITRY, CHEPFER, Mme
               COLLIER, Dr COUTELA, Mme DIAN, M. GUICHARD, Mlle JALAGUIER, Mme LACOURTE, Mlle LEDOUX,
-              D' RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD, délégué au
+              Dr RICORD, Mmes ROUX, TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD, délégué au
               Mexique, le Président de l'Association des Anciens Combattants Français en
               Argentine.</p>
           </div>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -103,6 +108,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-02-10" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-02-04" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -287,53 +294,51 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Le 6<hi rend="superscript">e</hi> Congres de la C.I.A.M.A.C. Quelques
-                      résolutions du Congrès. La Retraite du Combattant.</item>
-                    <item>Pour l'accession des grands invalides à la petite propriété.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">Tribune Libre</head>
-                  <list>
-                    <item>Le 9<hi rend="superscript">°</hi> Congrès des Espérantistes
-                      Aveugles.</item>
-                    <item>Saison d'hiver à Ste-Maxime.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h4">Informations</head>
-                  <list>
-                    <item>Des tickets de métro réservés aux mutilés de guerre.</item>
-                    <item>La Croix du Combattant.</item>
-                    <item>Modifications au guide-barème des invalidités en ce qui concerne
-                      l'ophtalmologie.</item>
-                    <item>Les associations de la F.I.D.A.C. "Vers la Lumière».</item>
-                    <item>Nos délégations.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h5">Correspondance</head>
-              </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h6">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Entre nous.</item>
-                    <item>Une médaille bien placée.</item>
-                    <item>Cotisations.</item>
-                    <item>Groupe de Limoges.</item>
-                    <item>Compte rendu de la Section du Finistère du 3 Juillet 1930.</item>
-                    <item>Avis divers.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Le 6<hi rend="superscript">e</hi> Congres de la C.I.A.M.A.C. Quelques
+                  résolutions du Congrès. La Retraite du Combattant.</item>
+                <item>Pour l'accession des grands invalides à la petite propriété.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">Tribune Libre</head>
+              <list>
+                <item>Le 9<hi rend="superscript">°</hi> Congrès des Espérantistes Aveugles.</item>
+                <item>Saison d'hiver à Ste-Maxime.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Informations</head>
+              <list>
+                <item>Des tickets de métro réservés aux mutilés de guerre.</item>
+                <item>La Croix du Combattant.</item>
+                <item>Modifications au guide-barème des invalidités en ce qui concerne
+                  l'ophtalmologie.</item>
+                <item>Les associations de la F.I.D.A.C. "Vers la Lumière».</item>
+                <item>Nos délégations.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h5">Correspondance</head>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h6">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Caisse Fraternelle.</item>
+                <item>Entre nous.</item>
+                <item>Une médaille bien placée.</item>
+                <item>Cotisations.</item>
+                <item>Groupe de Limoges.</item>
+                <item>Compte rendu de la Section du Finistère du 3 Juillet 1930.</item>
+                <item>Avis divers.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -352,10 +357,10 @@
               Fribourg, député; Miss Alice Getty; M. Justin Godart, ancien ministre; Miss Grace
               Harper; Miss Winifred Holt; Mme Léopold Kahn; M. Krug; M. Lugol, sénateur; Mme la
               maréchale Maunoury; M. le docteur Morax; M. Meyer, conseiller d'Etat; M. Henry Paté,
-              député; M. Pierre Rameil, député; M<hi rend="superscript">e</hi> Henri-Robert, de l'Académie Française, ancien
-              bâtonnier de l'Ordre des Avocats; M. le général Sainte-Claire-Deville, M.
-              Vallery-Radot; M. Constant Verlot, député; M. le professeur Walther, membre de
-              l'Académie de Médecine.</p>
+              député; M. Pierre Rameil, député; M<hi rend="superscript">e</hi> Henri-Robert, de
+              l'Académie Française, ancien bâtonnier de l'Ordre des Avocats; M. le général
+              Sainte-Claire-Deville, M. Vallery-Radot; M. Constant Verlot, député; M. le professeur
+              Walther, membre de l'Académie de Médecine.</p>
             <pb n="3"/>
           </div>
           <div type="section">
@@ -421,8 +426,8 @@
                 <item>l'adhésion des Nations de plus en plus nombreuses à la compétence obligatoire
                   de la Cour Permanente de Justice Internationale,</item>
                 <item>la conscience croissante que prennent les peuples d'Europe de la nécessité
-                  d'un lien fédéral. 2<hi rend="superscript">°</hi>. Mais, constatant avec regret que ces progrès sont
-                  contrariés par des obstacles et notamment :</item>
+                  d'un lien fédéral. 2<hi rend="superscript">°</hi>. Mais, constatant avec regret
+                  que ces progrès sont contrariés par des obstacles et notamment :</item>
                 <item>une certaine recrudescence des sentiments belliqueux conjugués avec les
                   attaques contre les démocraties,</item>
                 <pb n="5"/>
@@ -430,16 +435,16 @@
                 <item>des grandes résistances à l'acceptation de l'arbitrage obligatoire nécessaire
                   pour l'exécution du Pacte mettant la guerre " hors la loi $n$,</item>
                 <item>la reprise de la course aux armements, en dépit de la crise économique
-                  mondiale. 3<hi rend="superscript">°</hi> Proclame que les peuples responsables de leurs destinées et
-                  les gouvernements ont le devoir : a) de mettre un terme à toutes les excitations
-                  qui compromettent le désarmement moral ; b) d'arrêter immédiatement la course aux
-                  armements pour préparer un désarmement général effectif en liaison avec des
-                  accords d'arbitrage et de sécurité; c) de doter la S.D.N. d'un pouvoir réel
-                  d'exécution appelé à se substituer graduellement, dans l'intérêt général, aux
-                  armements rivaux des différents Etats; d) d'établir entre les Etats de l'Europe
-                  une collaboration méthodique permettant d'étudier et de résoudre les difficultés
-                  politiques et économiques qui leur sont communes et d'accélérer le rapprochement
-                  intellectuel et moral des peuples européens.</item>
+                  mondiale. 3<hi rend="superscript">°</hi> Proclame que les peuples responsables de
+                  leurs destinées et les gouvernements ont le devoir : a) de mettre un terme à
+                  toutes les excitations qui compromettent le désarmement moral ; b) d'arrêter
+                  immédiatement la course aux armements pour préparer un désarmement général
+                  effectif en liaison avec des accords d'arbitrage et de sécurité; c) de doter la
+                  S.D.N. d'un pouvoir réel d'exécution appelé à se substituer graduellement, dans
+                  l'intérêt général, aux armements rivaux des différents Etats; d) d'établir entre
+                  les Etats de l'Europe une collaboration méthodique permettant d'étudier et de
+                  résoudre les difficultés politiques et économiques qui leur sont communes et
+                  d'accélérer le rapprochement intellectuel et moral des peuples européens.</item>
               </list>
             </div>
             <div type="subsection">
@@ -518,7 +523,8 @@
               <div type="subsubsection">
                 <head type="subsubsection" rend="align(center)" xml:id="h15">A) Indemnisation en
                   espèces</head>
-                <p>L'indemnisation en espèces doit comporter l'attribution : 1<hi rend="superscript">°</hi> D'une rente correspondant au maximum dû au cas d'incapacité complète;
+                <p>L'indemnisation en espèces doit comporter l'attribution : 1<hi rend="superscript"
+                    >°</hi> D'une rente correspondant au maximum dû au cas d'incapacité complète;
                     2<hi rend="superscript">°</hi> D'une indemnité pour soins constants qui permette
                   de garantir à la tierce personne assurant son assistance, un niveau de vie
                   identique à celui de l'aveugle; 3<hi rend="superscript">°</hi> D'une indemnité
@@ -550,7 +556,8 @@
                   l'Etat et des collectivités publiques, de garantir à l'activité professionnelle
                   des aveugles des débouchés suffisants : 1<hi rend="superscript">°</hi> En
                   réservant aux intéressés la priorité lors de l'attribution des licences pour la
-                  vente des produits fabriqués en régie ou par les monopoles (tabacs, etc...); 2<hi rend="superscript">°</hi> En organisant rationnellement la protection des
+                  vente des produits fabriqués en régie ou par les monopoles (tabacs, etc...); 2<hi
+                    rend="superscript">°</hi> En organisant rationnellement la protection des
                   aveugles sur le marché du travail par la recherche tant de nouvelles possibilités
                   d'emploi que de débouchés pour les produits fabriqués.</p>
               </div>
@@ -559,13 +566,16 @@
                   complémentaires</head>
                 <p>Les conséquences physiques et psychiques de la cécité créant à l'aveugle des
                   besoins particuliers, il paraît indispensable d'étendre largement les mesures
-                  complémentaires destinées à y remédier partiellement : 1<hi rend="superscript">°</hi> Par le développement de toutes les possibilités de distraction offertes
+                  complémentaires destinées à y remédier partiellement : 1<hi rend="superscript"
+                    >°</hi> Par le développement de toutes les possibilités de distraction offertes
                   aux aveugles; 2<hi rend="superscript">°</hi> Par la création de maisons de repos
                   et la généralisation des facultés offertes aux aveugles d'accéder à la propriété
-                  au moyen de subventions ou de prêts à longue échéance sans intérêts; 3<hi rend="superscript">°</hi> En mettant à la disposition des aveugles un
+                  au moyen de subventions ou de prêts à longue échéance sans intérêts; 3<hi
+                    rend="superscript">°</hi> En mettant à la disposition des aveugles un
                   chien-guide convenablement dressé et équipé; 4<hi rend="superscript">°</hi> En
                   accordant aux aveugles des réductions de tarifs et la gratuité pour la personne
-                  les accompagnant dans tous les moyens de transport publics; 5<hi rend="superscript">°</hi> En garantissant aux aveugles et aux membres de leur
+                  les accompagnant dans tous les moyens de transport publics; 5<hi
+                    rend="superscript">°</hi> En garantissant aux aveugles et aux membres de leur
                   famille vivant sous le même toit, la gratuité des soins médicaux pour toutes les
                   affections dont ils peuvent être atteints.</p>
                 <pb n="9"/>
@@ -692,7 +702,8 @@
               <p>Le décret du 7 août 1930 ne s'appliquant pas aux citoyens français qui n'ont pas
                 servi dans l'armée française, les demandes présentées par les catégories ci-après ne
                 sont pas recevables jusqu'à publication du règlement d'administration publique prévu
-                par l'article 201 de la loi de finances du 16 avril 1930 : 1<hi rend="superscript">°</hi> Etrangers naturalisés français, ayant servi dans les armées alliées et
+                par l'article 201 de la loi de finances du 16 avril 1930 : 1<hi rend="superscript"
+                  >°</hi> Etrangers naturalisés français, ayant servi dans les armées alliées et
                 titulaires de la carte du combattant dans les conditions prévues au paragraphe 4 de
                 la deuxième feuille de renseignements portant application du décret du 28 juin 1927.
                 (B. O. P. P., p. 1847.) 2<hi rend="superscript">°</hi> Alsaciens et Lorrains ayant
@@ -717,7 +728,8 @@
               <p>Je demeurais alors à </p>
               <p>A le 19.</p>
               <p>Le demandeur, (Signature.)</p>
-              <p>Le président du Comité départemental d... certifie quela carte du combattant n<hi rend="superscript">°</hi>.... a été délivrée à la date indiquée au postulant
+              <p>Le président du Comité départemental d... certifie quela carte du combattant n<hi
+                  rend="superscript">°</hi>.... a été délivrée à la date indiquée au postulant
                 susdésigné A... , le ... 19..</p>
               <p>Le président du Comité départemental, Signature (timbre ou cachet).</p>
             </div>
@@ -733,7 +745,8 @@
               1928, dite Loi Loucheur, ont été communiquées aux Comités Départementaux de Mutilés et
               Réformés, en date du 6 août 1930.</p>
             <p>Nous rappelons que les bénéficiaires de la loi du 8 juin 1930 doivent remplir les
-              conditions suivantes: 1<hi rend="superscript">°</hi> Etre pensionnés de guerre; 2<hi rend="superscript">°</hi> N'avoir pas été admis à l'assurance en raison de
+              conditions suivantes: 1<hi rend="superscript">°</hi> Etre pensionnés de guerre; 2<hi
+                rend="superscript">°</hi> N'avoir pas été admis à l'assurance en raison de
               l'infirmité ayant ouvert le droit à pension.</p>
             <p>Le fonds de garantie, dont le montant est limité, ne joue que pour les demandeurs
               remplissant les conditions ci-dessus qui n'ont pas déjà réalisé leurs projets, soit en
@@ -835,7 +848,8 @@
                   somme sur laquelle porte 1'opération, la durée et les conditions de libération;
                   et, s'il s'agit d'un prêt hypothécaire, le taux auquel if est •consenti. Elle doit
                   faire connaître en outre, si la prime doit être incorporée.</item>
-                <item>c) Certificat administratif prévu à l'article 45 (3<hi rend="superscript">°</hi>) de la loi du 5 décembre 1922.</item>
+                <item>c) Certificat administratif prévu à l'article 45 (3<hi rend="superscript"
+                    >°</hi>) de la loi du 5 décembre 1922.</item>
                 <item>d) S'il s'agit de l'acquisition ou de la construction d'une maison
                   individuelle, certificat de salubrité prévu à l'article 3 de là loi du 5 décembre
                   1922 ou certificat provisoire de salubrité délivré dans Jes conditions de
@@ -848,7 +862,8 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h24">TRIBUNE LIBRE</head>
             <div type="subsection">
-              <head type="subsection" rend="align(center)" xml:id="h25">Le 9<hi rend="superscript">e</hi> Congrès des Espérantistes Aveugles</head>
+              <head type="subsection" rend="align(center)" xml:id="h25">Le 9<hi rend="superscript"
+                  >e</hi> Congrès des Espérantistes Aveugles</head>
               <p>Depuis le premier Congrès Universel de l'Espéranto à Boulogne-surMer, en 1905, qui
                 fut une éclatante démonstration de la parfaite convenance pour tous les besoins de
                 coopération internationale, du merveilleux moyen d'intercompréhension, créé il y a
@@ -934,7 +949,8 @@
                 décision de notre dernière Assemblée générale, qu'ils pourront séjourner pendant
                 l'hiver à Sainte-Maxime (Var) où nous avons effectué la location de deux
                 appartements.</p>
-              <p>Les camarades désireux de se rendre à Sainte-Maxime, du 1<hi rend="superscript">er</hi> au 30 novembre, devront adresser leurs demandes à nos Bureaux, 25, rue
+              <p>Les camarades désireux de se rendre à Sainte-Maxime, du 1<hi rend="superscript"
+                  >er</hi> au 30 novembre, devront adresser leurs demandes à nos Bureaux, 25, rue
                 Ballu, avant le 10 octobre.</p>
               <pb n="20"/>
               <note type="foliation">— 18 —</note>
@@ -1320,7 +1336,8 @@
                 dérer la réalité d'une majorité qu'après consultation de tous les " camarades par
                 voie de referendum lorsqu'il s'agit de questions "importantes. "</p>
               <p>Le referendum serait adressé à tous les camarades, après qu'ils auraient été mis au
-                courant des différents avis par la voie de notre Bulletin. 2<hi rend="superscript">°</hi> Les camarades du Finistère demande au Conseil de l'Union, que les
+                courant des différents avis par la voie de notre Bulletin. 2<hi rend="superscript"
+                  >°</hi> Les camarades du Finistère demande au Conseil de l'Union, que les
                 Assemblées générales de l'U. A. G. se tiennent tantôt dans une région, tantôt dans
                 une autre. 3<hi rend="superscript">°</hi> Les camarades ayant été surpris, l'année
                 dernière, de voir leurs vœux concernant l'Assemblée générale de leur Départementale

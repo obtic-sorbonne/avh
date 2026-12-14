@@ -103,6 +103,8 @@
       </abstract>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-09-11" who="#fchiffol">Ajout de nouvelles métadonnées (abstract, topic,
         keywords)</change>
       <change when="2026-07-08" who="#fchiffol">Corrections structurelles et génération de la table
@@ -261,53 +263,44 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
             <div type="section">
-              <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <div type="section">
-                  <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>La nouvelle pension. </item>
-                    <item>Décès de M. Thomas, membre du Comité de Patronage. </item>
-                    <item>Elections au Conseil d'administration. </item>
-                    <item>Emplois militaires pour les masseurs. </item>
-                    <item>Instruction concernant l'emploi à titre civil des masseurs aveugles dans
-                      les hôpitaux militaires. </item>
-                    <item>La pension des aliénés. </item>
-                    <item>Majoration pour enfants contestée.</item>
-                  </list>
-                </div>
-              </div>
-              <div type="section">
-                <div type="section">
-                  <head type="section" rend="align(center)" xml:id="h3">Notes et Informations</head>
-                  <list>
-                    <item>Soins médicaux gratuits en Charente. </item>
-                    <item>Triage du blé. </item>
-                    <item>Transport en chemin de fer des militaires en activité. </item>
-                    <item>Audience du Directeur du service de santé. </item>
-                    <item>Un beau don. </item>
-                    <item>Recommandations pour la correspondance en Braille. </item>
-                    <item>Le Sélénium.</item>
-                  </list>
-                </div>
-              </div>
-              <div type="section">
-                <div type="section">
-                  <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Procès-verbal de la séance du Conseil d'administration du 12 juin 1920. </item>
-                    <item>Entre nous : Examens. </item>
-                    <item>Offres de marchandises. </item>
-                    <item>Note au sujet des demandes d'insertions. </item>
-                    <item>Lettres de camarades. </item>
-                    <item>Listes d'aveugles par départements (Suite).</item>
-                  </list>
-                </div>
-              </div>
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>La nouvelle pension. </item>
+                <item>Décès de M. Thomas, membre du Comité de Patronage. </item>
+                <item>Elections au Conseil d'administration. </item>
+                <item>Emplois militaires pour les masseurs. </item>
+                <item>Instruction concernant l'emploi à titre civil des masseurs aveugles dans les
+                  hôpitaux militaires. </item>
+                <item>La pension des aliénés. </item>
+                <item>Majoration pour enfants contestée.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">Notes et Informations</head>
+              <list>
+                <item>Soins médicaux gratuits en Charente. </item>
+                <item>Triage du blé. </item>
+                <item>Transport en chemin de fer des militaires en activité. </item>
+                <item>Audience du Directeur du service de santé. </item>
+                <item>Un beau don. </item>
+                <item>Recommandations pour la correspondance en Braille. </item>
+                <item>Le Sélénium.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Procès-verbal de la séance du Conseil d'administration du 12 juin 1920. </item>
+                <item>Entre nous : Examens. </item>
+                <item>Offres de marchandises. </item>
+                <item>Note au sujet des demandes d'insertions. </item>
+                <item>Lettres de camarades. </item>
+                <item>Listes d'aveugles par départements (Suite).</item>
+              </list>
             </div>
           </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> au Siège de l'U. A. G., 38,
@@ -386,8 +379,9 @@
               enfant.</p>
             <p>Ainsi un soldat aveugle, père de 9 enfants, que nous connaissons avait une pension de
               5.700 francs.</p>
-            <p>Il aura 5.700 + 1.000 = 6.700 auxquels s'ajoutent 200 \times 9 = 1.800, soit en tout
-              8.500 francs.</p>
+            <p>Il aura <formula notation="TeX">5.700 + 1.000 = 6.700</formula> auxquels s'ajoutent
+                <formula notation="TeX">200 \times 9 = 1.800</formula>, soit en tout 8.500
+              francs.</p>
             <p>Quels que soient les blessures multiples ou le grade, si la Pension était inférieure
               à 5.000 francs, la nouvelle ne sera que de 6.000 francs majorée bien entendu de 200
               francs par enfant s'il y a lieu.</p>

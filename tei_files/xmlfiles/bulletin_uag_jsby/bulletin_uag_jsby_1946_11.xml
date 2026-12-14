@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -65,7 +65,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -100,6 +105,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-15" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-15" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -150,27 +157,28 @@
               Chèque postal 160-31</fw>
             <div type="section">
               <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                <list type="ordered">
-                  <item>NOTRE MAISON.</item>
-                  <item>DELAI D'APPEL DEVANT LES TRIBUNAUX.</item>
-                  <item>LE MEILLEUR EMPLOI DE L'ARGENT EN FRANGE APPAUVRIE.</item>
-                  <item>REPARATION DES DOMMAGES DE GUERRE.</item>
-                  <item>INDEMNITE POUR PERTE D'AUTOMOBILES PAR FAITS DE GUERRE.</item>
-                  <item>NOMINATION DANS L'ORDRE DE LA LEGION D'HONNEUR.</item>
-                  <item>LOCATION DES PLACES A LA S. N. C. F.</item>
-                  <item>REUNION DE LA SECTION DE LA SAVOIE, 12 Septembre 1946.</item>
-                  <item>COTISATIONS.</item>
-                  <item>AVIS DIVERS.</item>
-                  <item>ENTRE NOUS.</item>
-                </list>
-              </div>
+              <list type="ordered">
+                <item>NOTRE MAISON.</item>
+                <item>DELAI D'APPEL DEVANT LES TRIBUNAUX.</item>
+                <item>LE MEILLEUR EMPLOI DE L'ARGENT EN FRANGE APPAUVRIE.</item>
+                <item>REPARATION DES DOMMAGES DE GUERRE.</item>
+                <item>INDEMNITE POUR PERTE D'AUTOMOBILES PAR FAITS DE GUERRE.</item>
+                <item>NOMINATION DANS L'ORDRE DE LA LEGION D'HONNEUR.</item>
+                <item>LOCATION DES PLACES A LA S. N. C. F.</item>
+                <item>REUNION DE LA SECTION DE LA SAVOIE, 12 Septembre 1946.</item>
+                <item>COTISATIONS.</item>
+                <item>AVIS DIVERS.</item>
+                <item>ENTRE NOUS.</item>
+              </list>
+            </div>
           </div>
           <pb n="2"/>
           <note type="foliation">— 2 —</note>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h3">NOTRE MAISON</head>
             <p>Selon les directives de la dernière Assemblée Générale, le Conseil d'Administration a
-              décidé de ne plus recevoir 49, rue Blanche, à partir du 1<hi rend="superscript">er</hi> Janvier 1947, de nouveaux blessés de la guerre 1939-46 pour faire leur
+              décidé de ne plus recevoir 49, rue Blanche, à partir du 1<hi rend="superscript"
+                >er</hi> Janvier 1947, de nouveaux blessés de la guerre 1939-46 pour faire leur
               rééducation.</p>
             <p>La maison va probablement pouvoir être utilisée, comme par le passé, d'une part pour
               des camarades isolés sédentaires, d'autre part pour des camarades de passage
@@ -281,14 +289,16 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h8">NAISSANCES DANS LES FAMILLES DE
               NOS CAMARADES</head>
-            <p>SOQUET Michel (1939-45), de Lyon (Rhône), sa fille Michèle-Elisabeth, le 1<hi rend="superscript">er</hi> Octobre 1946. DUCOS Louis, de Chis (Htes-Pyrénées), son
+            <p>SOQUET Michel (1939-45), de Lyon (Rhône), sa fille Michèle-Elisabeth, le 1<hi
+                rend="superscript">er</hi> Octobre 1946. DUCOS Louis, de Chis (Htes-Pyrénées), son
               petit-ills Gilbert, le 23 Juin 1946. Nous adressons nos félicitations aux heureux
               parents.</p>
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h9">MARIAGES</head>
             <p>Les Camarades suivants nous font part des célébrations de mariage de : Notre Camarade
-              Gabriel PARADIS, de Brive (Corrèze), avec Mlle Desbieys, le 1<hi rend="superscript">er</hi> Octobre 1946. La illle Antoinette du Camarade Pierre DUPUY, de Ruffigny
+              Gabriel PARADIS, de Brive (Corrèze), avec Mlle Desbieys, le 1<hi rend="superscript"
+                >er</hi> Octobre 1946. La illle Antoinette du Camarade Pierre DUPUY, de Ruffigny
               (Vienne), avec M. Roger Sallé, le 24 Octobre 1946.</p>
             <p>Le fils Joseph du Camarade Louis DUCOS, de Chis (Hautes-Pyrénées), avec Mlle Lucienne
               Ciriaque, le 9 Novembre 1946.</p>

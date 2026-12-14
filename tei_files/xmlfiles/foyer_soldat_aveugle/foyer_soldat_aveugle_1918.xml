@@ -93,6 +93,8 @@
       </abstract>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-09-11" who="#fchiffol">Ajout de nouvelles métadonnées (abstract, topic,
         keywords)</change>
       <change when="2026-06-24" who="#fchiffol">Corrections structurelles et génération de la table
@@ -1162,86 +1164,84 @@
           </div>
           <fw>"POUR LE FOYER DU SOLDAT AVEUGLE" 64, Rue du Rocher – PARIS</fw>
           <div type="section">
-            <div type="section">
-              <head type="section" rend="align(center)" xml:id="h26">TABLEAU COMPARATIF</head>
-              <table>
-                <head rend="align(center)">DÉPENSES</head>
-                <row role="label">
-                  <cell>Nombre des Bénéficiaires</cell>
-                  <cell>Sommes versées en dons et en allocations</cell>
-                  <cell>Dépenses pour Frais Généraux</cell>
-                  <cell>Dépenses pour Frais Généraux</cell>
-                </row>
-                <row>
-                  <cell>De Juillet à Décembre 1915 et l'exercice 1916 (17 mois) … 335</cell>
-                  <cell>48 662 75</cell>
-                  <cell>11.818 85</cell>
-                  <cell>Propagande et Publicité</cell>
-                </row>
-                <row>
-                  <cell>Exercice 1917 … 737</cell>
-                  <cell>120 197 "</cell>
-                  <cell>8.273 07</cell>
-                  <cell>3.590 40</cell>
-                </row>
-                <row>
-                  <cell>Exercice 1918 … 1.030</cell>
-                  <cell>180 469 50</cell>
-                  <cell>12.690 40</cell>
-                  <cell>7.283 50</cell>
-                </row>
-              </table>
-              <table>
-                <head rend="align(center)">RECETTES</head>
-                <row role="label">
-                  <cell>Nombre de Fondateurs</cell>
-                  <cell>Souscriptions annuelles</cell>
-                  <cell>Nombre de Donateurs</cell>
-                  <cell>Total des Dons et Comptes Cartes postales Conférences, Journaux</cell>
-                  <cell>Comptes Intérêts</cell>
-                  <cell>Legs</cell>
-                </row>
-                <row>
-                  <cell>De juil. à déc. 1915 et l'exerc. 1916 … 265</cell>
-                  <cell>57 285 50</cell>
-                  <cell>640</cell>
-                  <cell>437.794 53</cell>
-                  <cell>8.934 75</cell>
-                  <cell/>
-                </row>
-                <row>
-                  <cell>Exercice 1917 … 330</cell>
-                  <cell>64 693 50 + 13.577 50 remis en 1916 pour 1917</cell>
-                  <cell>917</cell>
-                  <cell>580.120 62</cell>
-                  <cell>34 790 86</cell>
-                  <cell/>
-                </row>
-                <row>
-                  <cell>Exercice 1918 .. 362</cell>
-                  <cell>66 898 50</cell>
-                  <cell>1 409</cell>
-                  <cell>609 962 44</cell>
-                  <cell>65.158 24</cell>
-                  <cell>36.300</cell>
-                </row>
-              </table>
-              <table>
-                <head rend="align(center)">DISPONIBLES</head>
-                <row>
-                  <cell>Fin 1916</cell>
-                  <cell>455.710 68</cell>
-                </row>
-                <row>
-                  <cell>Fin 1917</cell>
-                  <cell>993.254 89</cell>
-                </row>
-                <row>
-                  <cell>Fin 1918</cell>
-                  <cell>1.559.401 32</cell>
-                </row>
-              </table>
-            </div>
+            <head type="section" rend="align(center)" xml:id="h26">TABLEAU COMPARATIF</head>
+            <table>
+              <head rend="align(center)">DÉPENSES</head>
+              <row role="label">
+                <cell>Nombre des Bénéficiaires</cell>
+                <cell>Sommes versées en dons et en allocations</cell>
+                <cell>Dépenses pour Frais Généraux</cell>
+                <cell>Dépenses pour Frais Généraux</cell>
+              </row>
+              <row>
+                <cell>De Juillet à Décembre 1915 et l'exercice 1916 (17 mois) … 335</cell>
+                <cell>48 662 75</cell>
+                <cell>11.818 85</cell>
+                <cell>Propagande et Publicité</cell>
+              </row>
+              <row>
+                <cell>Exercice 1917 … 737</cell>
+                <cell>120 197 "</cell>
+                <cell>8.273 07</cell>
+                <cell>3.590 40</cell>
+              </row>
+              <row>
+                <cell>Exercice 1918 … 1.030</cell>
+                <cell>180 469 50</cell>
+                <cell>12.690 40</cell>
+                <cell>7.283 50</cell>
+              </row>
+            </table>
+            <table>
+              <head rend="align(center)">RECETTES</head>
+              <row role="label">
+                <cell>Nombre de Fondateurs</cell>
+                <cell>Souscriptions annuelles</cell>
+                <cell>Nombre de Donateurs</cell>
+                <cell>Total des Dons et Comptes Cartes postales Conférences, Journaux</cell>
+                <cell>Comptes Intérêts</cell>
+                <cell>Legs</cell>
+              </row>
+              <row>
+                <cell>De juil. à déc. 1915 et l'exerc. 1916 … 265</cell>
+                <cell>57 285 50</cell>
+                <cell>640</cell>
+                <cell>437.794 53</cell>
+                <cell>8.934 75</cell>
+                <cell/>
+              </row>
+              <row>
+                <cell>Exercice 1917 … 330</cell>
+                <cell>64 693 50 + 13.577 50 remis en 1916 pour 1917</cell>
+                <cell>917</cell>
+                <cell>580.120 62</cell>
+                <cell>34 790 86</cell>
+                <cell/>
+              </row>
+              <row>
+                <cell>Exercice 1918 .. 362</cell>
+                <cell>66 898 50</cell>
+                <cell>1 409</cell>
+                <cell>609 962 44</cell>
+                <cell>65.158 24</cell>
+                <cell>36.300</cell>
+              </row>
+            </table>
+            <table>
+              <head rend="align(center)">DISPONIBLES</head>
+              <row>
+                <cell>Fin 1916</cell>
+                <cell>455.710 68</cell>
+              </row>
+              <row>
+                <cell>Fin 1917</cell>
+                <cell>993.254 89</cell>
+              </row>
+              <row>
+                <cell>Fin 1918</cell>
+                <cell>1.559.401 32</cell>
+              </row>
+            </table>
           </div>
           <pb n="33"/>
           <div type="section">
@@ -3499,7 +3499,7 @@
                   <cell>1</cell>
                 </row>
                 <row>
-                  <cell>Lectrice de la « Li- berté »</cell>
+                  <cell>Lectrice de la « Liberté »</cell>
                   <cell>10</cell>
                 </row>
                 <row>
@@ -3559,7 +3559,7 @@
                   <cell>3</cell>
                 </row>
                 <row>
-                  <cell>Un des milliers de lecteurs de la « Li- berté »</cell>
+                  <cell>Un des milliers de lecteurs de la « Liberté »</cell>
                   <cell>5</cell>
                 </row>
                 <row>
@@ -3567,7 +3567,7 @@
                   <cell>3</cell>
                 </row>
                 <row>
-                  <cell>Un groupe ano- nyme, 2 versements</cell>
+                  <cell>Un groupe anonyme, 2 versements</cell>
                   <cell>11</cell>
                 </row>
                 <row>
@@ -7295,7 +7295,7 @@
                   <cell>Sommes versées</cell>
                 </row>
                 <row>
-                  <cell>M*** (M<hi rend="superscript">me</hi> B.)</cell>
+                  <cell>Me** (M<hi rend="superscript">me</hi> B.)</cell>
                   <cell>5</cell>
                 </row>
                 <row>

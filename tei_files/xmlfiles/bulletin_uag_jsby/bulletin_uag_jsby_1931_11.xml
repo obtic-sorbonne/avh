@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -97,6 +102,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-20" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-20" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -206,43 +213,42 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>A propos de la "Maison des Aveugles de Guerre".</item>
+                <item>Les chiens-guides.</item>
+                <item>Transport des chiens-guides.</item>
+                <item>Motion pour la Paix à la Confédération Nationale des Anciens
+                  Combattants.</item>
+              </list>
               <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>A propos de la "Maison des Aveugles de Guerre".</item>
-                    <item>Les chiens-guides.</item>
-                    <item>Transport des chiens-guides.</item>
-                    <item>Motion pour la Paix à la Confédération Nationale des Anciens
-                      Combattants.</item>
-                  </list>
-                <div type="section">
-                  <head type="section" rend="align(center)" xml:id="h3">Informations</head>
-                    <list>
-                      <item>Un ami fidèle.</item>
-                      <item>Aux joueurs de cartes.</item>
-                      <item>Changement de notre numéro de téléphone.</item>
-                      <item>Nos délégations.</item>
-                    </list>
-                  </div>
-                <div type="section">
-                  <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A.
-                      G.</head>
-                    <list>
-                      <item>Caisse Fraternelle.</item>
-                      <item>Entre nous.</item>
-                      <item>Procès-verbal de la réunion du Comité d'Administration de la Section
-                        Départementale des Alpes-Maritimes du 30 Septembre 1931.</item>
-                      <item>Procès-verbal de la réunion du Comité de la Section Départementale du
-                        Tarn, le 11 Octobre 1931.</item>
-                      <item>Avis divers.</item>
-                      <item>Liste des donateurs.</item>
-                    </list>
-                  </div>
+                <head type="section" rend="align(center)" xml:id="h3">Informations</head>
+                <list>
+                  <item>Un ami fidèle.</item>
+                  <item>Aux joueurs de cartes.</item>
+                  <item>Changement de notre numéro de téléphone.</item>
+                  <item>Nos délégations.</item>
+                </list>
+              </div>
+              <div type="section">
+                <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A. G.</head>
+                <list>
+                  <item>Caisse Fraternelle.</item>
+                  <item>Entre nous.</item>
+                  <item>Procès-verbal de la réunion du Comité d'Administration de la Section
+                    Départementale des Alpes-Maritimes du 30 Septembre 1931.</item>
+                  <item>Procès-verbal de la réunion du Comité de la Section Départementale du Tarn,
+                    le 11 Octobre 1931.</item>
+                  <item>Avis divers.</item>
+                  <item>Liste des donateurs.</item>
+                </list>
               </div>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -454,9 +460,11 @@
               disposés à donner satisfaction à votre demande. Ils vont soumettre, incessamment, des
               propositions dans ce sens à l'administration supérieure en vue d'apporter la
               modification utile au chapitre II de l'annexe commune aux taris généraux de grande
-              vitesse et aux tarifs spéciaux V, n<hi rend="superscript">°</hi>1, V. n<hi rend="superscript">°</hi>101 (titre I) et V. n<hi rend="superscript">°</hi>2 / 102 qui spécifie que le guide de l'invalide à 100% bénéficiant de
-              la gratuité de transport est une personne. "Dès que ces propositions seront
-              homologuées, je ne manquerai pas de vous en informer.</p>
+              vitesse et aux tarifs spéciaux V, n<hi rend="superscript">°</hi>1, V. n<hi
+                rend="superscript">°</hi>101 (titre I) et V. n<hi rend="superscript">°</hi>2 / 102
+              qui spécifie que le guide de l'invalide à 100% bénéficiant de la gratuité de transport
+              est une personne. "Dès que ces propositions seront homologuées, je ne manquerai pas de
+              vous en informer.</p>
             <pb n="9"/>
             <note type="foliation">— 7 —</note>
             <p>"Veuillez agréer, monsieur le Secrétaire général, l'assurance de ma considération la
@@ -775,8 +783,8 @@
                 traitent surtout par relations de parenté et d'amitié.</p>
               <p>Le gain à réaliser est appréciable et les camarades trouveront dans cette
                 occupation un attrait réel.</p>
-              <p>A vendre: manches à balais <formula notation="TeX">1 m. 30 \times 25 cm.</formula> , hêtre, sapin
-                ou bouleau. Le cent : 80 francs.</p>
+              <p>A vendre: manches à balais <formula notation="TeX">1 m. 30 \times 25 cm.</formula>
+                , hêtre, sapin ou bouleau. Le cent : 80 francs.</p>
               <p>S'adresser au camarade Marchand, Le Beril-sur-Merize (Sarthe).</p>
               <pb n="19"/>
             </div>

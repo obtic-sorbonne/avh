@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -104,6 +109,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2025-12-19" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2025-12-18" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -226,40 +233,39 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>On rentre.</item>
-                    <item>"L'oeil qui voit".</item>
-                    <item>A propos d'électricité.</item>
-                    <item>Pour supprimer ce crime : la guerre.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">Informations</head>
-                  <list>
-                    <item>Questions écrites posées par des Parlementaires au sujet de la loi du 13
-                      Juillet 1928 sur les habitations à bon marché et réponses du Ministre.</item>
-                    <item>Au sujet des cartes d'invalidité aux réformés d'avantguerre.</item>
-                    <item>Bulletin bibliographique.</item>
-                    <item>Aux camarades brossiers.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Entre nous.</item>
-                    <item>Cotisations.</item>
-                    <item>Groupe de Limoges.</item>
-                    <item>Avis.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>On rentre.</item>
+                <item>"L'oeil qui voit".</item>
+                <item>A propos d'électricité.</item>
+                <item>Pour supprimer ce crime : la guerre.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">Informations</head>
+              <list>
+                <item>Questions écrites posées par des Parlementaires au sujet de la loi du 13
+                  Juillet 1928 sur les habitations à bon marché et réponses du Ministre.</item>
+                <item>Au sujet des cartes d'invalidité aux réformés d'avantguerre.</item>
+                <item>Bulletin bibliographique.</item>
+                <item>Aux camarades brossiers.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Caisse Fraternelle.</item>
+                <item>Entre nous.</item>
+                <item>Cotisations.</item>
+                <item>Groupe de Limoges.</item>
+                <item>Avis.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -498,7 +504,8 @@
             <p>Cette œuvre crée un vaste courant d'opinion universel en faveur de la Société des
               Nations pour aider celle-ci à confier aux éminents juges de la Cour permanente de
               justice internationale ou à une Commission officielle de grands Juristes l'élaboration
-              immédiate d'un Droit des Nations et d'une constitution mondiale aux Organes : 1<hi rend="superscript">°</hi> Législatif, 2<hi rend="superscript">°</hi> Judiciaire,
+              immédiate d'un Droit des Nations et d'une constitution mondiale aux Organes : 1<hi
+                rend="superscript">°</hi> Législatif, 2<hi rend="superscript">°</hi> Judiciaire,
                 3<hi rend="superscript">°</hi> Exécutif avec une police mondiale, des Commissions de
               contrôle et de surveillance, un Ministère de la Police internationale, etc... définis
               en détails dans un volume de 300 pages.</p>
@@ -538,7 +545,8 @@
               <p>M. Appourchaux demande à M. le Ministre du Travail : 1<hi rend="superscript">°</hi>
                 si les mutilés et pères de familles nombreuses, qui ont contracté un prêt et
                 construit sous le régime de la loi du 5 décembre 1922, ne peuvent bénéficier des
-                mêmes avantages que leur aurait accordés la loi du 17 juillet 1928; 2<hi rend="superscript">°</hi> si, dans la négative, on n'envisage pas la possibilité
+                mêmes avantages que leur aurait accordés la loi du 17 juillet 1928; 2<hi
+                  rend="superscript">°</hi> si, dans la négative, on n'envisage pas la possibilité
                 de remédier, tout au moins partiellement, à ce régime de défaveur, la plupart de ces
                 mutilés et pères de familles nombreuses ayant, en effet, fait de gros sacrifices
                 pour acheter du terrain et commencer à construire. (Question du 17 juillet
@@ -547,28 +555,37 @@
                 négative. Toutefois, l'Administration vient d'ouvrir une enquête en vue de
                 déterminer le montant des crédits qui seraient éventuellement nécessaires pour
                 l'application rétroactive de la loi du 13 juillet 1928 aux catégories visées par
-                l'honorable député. M. Dumat demande à M. le Ministre du Travail : 1<hi rend="superscript">°</hi> si, pour une construction envisagée en Seine-et-Marne,
-                sous le bénéfice de la loi Loucheur, il y a une limite d'étendue de terrain; 2<hi rend="superscript">°</hi> dans ce cas, quelle est l'étendue maximum tolérée ; 3<hi rend="superscript">°</hi> quelle est la valeur limite de la construction; 4<hi rend="superscript">°</hi> si, dans le prix limite, on peut comprendre les
+                l'honorable député. M. Dumat demande à M. le Ministre du Travail : 1<hi
+                  rend="superscript">°</hi> si, pour une construction envisagée en Seine-et-Marne,
+                sous le bénéfice de la loi Loucheur, il y a une limite d'étendue de terrain; 2<hi
+                  rend="superscript">°</hi> dans ce cas, quelle est l'étendue maximum tolérée ; 3<hi
+                  rend="superscript">°</hi> quelle est la valeur limite de la construction; 4<hi
+                  rend="superscript">°</hi> si, dans le prix limite, on peut comprendre les
                 canalisations intérieures d'eau, gaz, électricité ; 5<hi rend="superscript">°</hi>
                 si, dans le cas d'une part un entrepreneur autre qu'une société, les plans doivent
                 être obligatoirement établis par un architecte; 6<hi rend="superscript">°</hi> dans
-                le cas où un architecte est obligatoire, qui établit le dossier; 7<hi rend="superscript">°</hi> si la constitution d'un dossier a un caractère
+                le cas où un architecte est obligatoire, qui établit le dossier; 7<hi
+                  rend="superscript">°</hi> si la constitution d'un dossier a un caractère
                 obligatoire de construction; 8<hi rend="superscript">°</hi> combien de temps il faut
                 compter pour l'acceptation du dossier et la mise en route de la construc-</p>
               <pb n="13"/>
               <note type="foliation">— 11 —</note>
               <p>tion; 9<hi rend="superscript">°</hi> si la durée des payements est variable ou
                 d'une durée ferme de vingt ans ; 11<hi rend="superscript">°</hi> si une maladie
-                d'enfant est un cas de priorité pour activer l'examen du dossier; 12<hi rend="superscript">°</hi> si la construction bâtie a un caractère définitif ou si,
+                d'enfant est un cas de priorité pour activer l'examen du dossier; 12<hi
+                  rend="superscript">°</hi> si la construction bâtie a un caractère définitif ou si,
                 par la suite, elle peut subir des modifications; 13<hi rend="superscript">°</hi>
-                dans ce cas, par qui doivent être effectués les travaux; 14<hi rend="superscript">°</hi> si le délai de payements étant expiré, les héritiers successifs sont
+                dans ce cas, par qui doivent être effectués les travaux; 14<hi rend="superscript"
+                  >°</hi> si le délai de payements étant expiré, les héritiers successifs sont
                 libérés entièrement vis-à-vis de l'Etat; 15<hi rend="superscript">°</hi> si l'on est
                 exempté d'impôt de toute nature pendant quinze ans; sur la construction, sur le
                 terrain, sur les deux; 16<hi rend="superscript">°</hi> ce que, dans le cas de
                 changements de situation, il advient vis-à-vis de l'Etat; l'emprunteur peut-il
-                vendre. Dans ce cas, quelles sont les restrictions qui grèvent la vente; 17<hi rend="superscript">°</hi> s'il peut, en toute liberté, sous-louer tout ou partie.
+                vendre. Dans ce cas, quelles sont les restrictions qui grèvent la vente; 17<hi
+                  rend="superscript">°</hi> s'il peut, en toute liberté, sous-louer tout ou partie.
                 (Question du 25 juillet 1929).</p>
-              <p>Réponse. -1<hi rend="superscript">°</hi>, 2<hi rend="superscript">°</hi>, 3<hi rend="superscript">°</hi>, 4<hi rend="superscript">°</hi>. Le prix de revient
+              <p>Réponse. -1<hi rend="superscript">°</hi>, 2<hi rend="superscript">°</hi>, 3<hi
+                  rend="superscript">°</hi>, 4<hi rend="superscript">°</hi>. Le prix de revient
                 maximum d'une maison à bon marché se calcule suivant la composition du logement,
                 d'après les dispositions de l'article 2 de la loi du 5 décembre 1922 modifié par
                 l'article 321 de la loi du 13 juillet 1925 et l'article 122 de la loi du 30 décembre
@@ -589,7 +606,9 @@
                 la responsabilité desquelles elle doit s'effectuer. Ces dossiers sont constitués par
                 les indications données par ses organismes. L'acceptation des demandes formées par
                 les particuliers intervient dans un délai essentiellement variable et sur lequel,
-                seul, l'organisme saisi peut renseigner exactement les intéressés. 9<hi rend="superscript">°</hi>, 11<hi rend="superscript">°</hi>, 14<hi rend="superscript">°</hi>. La durée du remboursement des prêts hypothécaires est
+                seul, l'organisme saisi peut renseigner exactement les intéressés. 9<hi
+                  rend="superscript">°</hi>, 11<hi rend="superscript">°</hi>, 14<hi
+                  rend="superscript">°</hi>. La durée du remboursement des prêts hypothécaires est
                 déterminée au gré des emprunteurs <pb n="14"/>
                 <note type="foliation">— 12 —</note> mais ne peut dépasser 25 annuités ni reporter
                 aucun payement après l'âge de 65 ans. Si le décès de l'emprunteur survient avant sa
@@ -600,13 +619,15 @@
                 c'est à l'organisme prêteur exclusivement qu'il appartient de rechercher si les
                 infirmités ou maladies de leurs enfants imposent aux intéressés une charge
                 supplémentaire et d'en tenir compte, le cas échéant, pour fixer l'ordre d'admission
-                des demandes de même catégorie. 12<hi rend="superscript">°</hi>, 13<hi rend="superscript">°</hi>. Des facilités de crédit peuvent, en principe, être
+                des demandes de même catégorie. 12<hi rend="superscript">°</hi>, 13<hi
+                  rend="superscript">°</hi>. Des facilités de crédit peuvent, en principe, être
                 accordées ultérieurement pour des travaux de réparation ou d'agrandissement, sous
                 réserve que la valeur de la maison ainsi réparée ou agrandie, n'excède pas les
                 maxima légaux. 15<hi rend="superscript">°</hi>. L'exonération, pendant 15 ans, de la
                 contribution foncière et des taxes spéciales perçues au profit des départements et
                 des communes, exonération dont l'article 17 de la loi du 13 juillet 1928 étend le
-                bénéfice à toutes les habitations à bon marché qui seront achevées avant le 1<hi rend="superscript">er</hi> janvier 1935, s'applique exclusivement aux
+                bénéfice à toutes les habitations à bon marché qui seront achevées avant le 1<hi
+                  rend="superscript">er</hi> janvier 1935, s'applique exclusivement aux
                 constructions. 16<hi rend="superscript">°</hi>, 17<hi rend="superscript">°</hi>.
                 L'occupant d'une maison individuelle construite à l'aide d'un prêt à taux réduit
                 peut, s'il n'a pas obtenu de subvention pour la construction de cette maison, la
@@ -621,7 +642,8 @@
               <p>M. Georges Pernot demande à M. le Ministre du Travail, quelles sont les conditions
                 requises pour obtenir le prêt à un taux réduit prévu par l'article 2 de la loi du 13
                 juillet 1928, relatif au programme de construction d'habitations à bon marché et de
-                logements, et la subvention prévue par l'article 11 de la même loi : 1<hi rend="superscript">°</hi> Pour acheter une maison déjà existante et destinée au
+                logements, et la subvention prévue par l'article 11 de la même loi : 1<hi
+                  rend="superscript">°</hi> Pour acheter une maison déjà existante et destinée au
                 logement d'une famille ouvrière; 2<hi rend="superscript">°</hi> Pour réparer ou
                 agrandir une maison appartenant à une famille ouvrière ? (Question du 20 juin 1929.)
                   <pb n="15"/>
@@ -657,7 +679,8 @@
                 Les sections des Finances et des Travaux publics du Conseil d'Etat consultées,
                 d'autre part, ont confirmé cette thèse. Il n'était pas possible, à la suite de
                 l'avis de la haute Assemblée, de mettre à la charge des réseaux la dépense qui
-                résulterait de l'attribution de réductions de tarifs aux réformés n<hi rend="superscript">°</hi>1 d'avant <pb n="16"/>
+                résulterait de l'attribution de réductions de tarifs aux réformés n<hi
+                  rend="superscript">°</hi>1 d'avant <pb n="16"/>
                 <note type="foliation">— 14 —</note> guerre. Cette dépense retomberait, dès lors,
                 sur le Trésor public. La question devenant, dans ces conditions, d'ordre
                 essentiellement budgétaire, l'administration des travaux publics a demandé au
@@ -1069,7 +1092,8 @@
                 mariage Wuillème-Mariot, Sungly (Ardennes), 60 fr. - Mme CondaminLyotard, Ouegoa
                 (Nouvelle-Calédonie), 20 fr. - Mme Canevet, Stubbs, Calais, 200 fr. - Ecole des
                 filles Saint-Roch, Toulon (Var), 25 fr. - Mlle Lyon, Paris, 50 fr. - Mme Tremblot,
-                Paris, 100 fr. - Amicales des anciens combattants des 7<hi rend="superscript">°</hi>, 37<hi rend="superscript">°</hi> et 57<hi rend="superscript">°</hi>
+                Paris, 100 fr. - Amicales des anciens combattants des 7<hi rend="superscript"
+                >°</hi>, 37<hi rend="superscript">°</hi> et 57<hi rend="superscript">°</hi>
                 régiments d'Infanterie Coloniale, Bordeaux, 50 fr. - 8<hi rend="superscript">°</hi>
                 régiment de Tirailleurs sénégalais, Toulon, 316 fr. 60. - Ecole de filles, cours
                 Jean-Jaurès, Grenoble, 50 fr. - Anonyme n <hi rend="superscript">°</hi> 31.730, 200

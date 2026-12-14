@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -67,7 +67,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -103,6 +108,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-20" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-20" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -232,40 +239,39 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Avis pour les vacances.</item>
+                <item>Gaston Doumergue.</item>
+                <item>Memorial Day.</item>
+                <item>A propos de l'extension du Statut.</item>
+                <item>Nécrologie.</item>
+                <item>Notre Discothèque.</item>
+                <item>Cartes géographiques en relief.</item>
+                <item>Nos Délégations.</item>
+                <item>Bibliothèque.</item>
+                <item>La Maison de Repos Rêvée.</item>
+              </list>
               <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Avis pour les vacances.</item>
-                    <item>Gaston Doumergue.</item>
-                    <item>Memorial Day.</item>
-                    <item>A propos de l'extension du Statut.</item>
-                    <item>Nécrologie.</item>
-                    <item>Notre Discothèque.</item>
-                    <item>Cartes géographiques en relief.</item>
-                    <item>Nos Délégations.</item>
-                    <item>Bibliothèque.</item>
-                    <item>La Maison de Repos Rêvée.</item>
-                  </list>
-                <div type="section">
-                  <head type="section" rend="align(center)" xml:id="h3">Chronique de l'U. A.
-                      G.</head>
-                    <list>
-                      <item>Caisse Fraternelle.</item>
-                      <item>Entre Nous.</item>
-                      <item>Légion d'Honneur.</item>
-                      <item>Cotisations.</item>
-                      <item>Procès-verbaux des réunions du Conseil d'administration des 22 et 29 mai
-                        1937.</item>
-                      <item>Situation financière de la Régionale de Bordeaux.</item>
-                      <item>Avis divers.</item>
-                      <item>Liste des donateurs.</item>
-                    </list>
-                  </div>
+                <head type="section" rend="align(center)" xml:id="h3">Chronique de l'U. A. G.</head>
+                <list>
+                  <item>Caisse Fraternelle.</item>
+                  <item>Entre Nous.</item>
+                  <item>Légion d'Honneur.</item>
+                  <item>Cotisations.</item>
+                  <item>Procès-verbaux des réunions du Conseil d'administration des 22 et 29 mai
+                    1937.</item>
+                  <item>Situation financière de la Régionale de Bordeaux.</item>
+                  <item>Avis divers.</item>
+                  <item>Liste des donateurs.</item>
+                </list>
               </div>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -277,16 +283,17 @@
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h5">Comité de Patronage</head>
-            <p><g rend="obele">†</g> M. Brieux, de l'Académie Française, Président honoraire; <g rend="obele">†</g> M. Barthou,
-              ancien Président du Conseil; M. le colonel Fabry, Député, ancien Ministre; <g rend="obele">†</g> M.
-              le général Balfourier; M. Brisac, Préfet; M. J. Ridgely-Carter; M. Paul de Cassagnac,
-              ancien Député; M. Maurice Donnay, de l'Acadé. mie française; M. Duco,
-              Médecin-Inspecteur; M. Fribourg, Député; Miss Alice Getty; M. Justin Godart, ancien
-              Ministre; Miss Grace Harper; Miss Winifred Holt; Mme Léopold Kahn; M. Krug; M. Lugol,
-              ancien Sénateur; Mme la maréchale Maunoury; M. Samuel Milbank; M. Meyer, Conseiller
-              d'Etat; M. Henry Paté, Député; <g rend="obele">†</g> M<hi rend="superscript">e</hi>
-              Henri-Robert, de l'Académie française, ancien Batonnier de l'Ordre des Avocats; M. le
-              général Sainte-Claire-Deville; <g rend="obele">†</g> M. Vallery-Radot;</p>
+            <p><g rend="obele">†</g> M. Brieux, de l'Académie Française, Président honoraire; <g
+                rend="obele">†</g> M. Barthou, ancien Président du Conseil; M. le colonel Fabry,
+              Député, ancien Ministre; <g rend="obele">†</g> M. le général Balfourier; M. Brisac,
+              Préfet; M. J. Ridgely-Carter; M. Paul de Cassagnac, ancien Député; M. Maurice Donnay,
+              de l'Acadé. mie française; M. Duco, Médecin-Inspecteur; M. Fribourg, Député; Miss
+              Alice Getty; M. Justin Godart, ancien Ministre; Miss Grace Harper; Miss Winifred Holt;
+              Mme Léopold Kahn; M. Krug; M. Lugol, ancien Sénateur; Mme la maréchale Maunoury; M.
+              Samuel Milbank; M. Meyer, Conseiller d'Etat; M. Henry Paté, Député; <g rend="obele"
+                >†</g> M<hi rend="superscript">e</hi> Henri-Robert, de l'Académie française, ancien
+              Batonnier de l'Ordre des Avocats; M. le général Sainte-Claire-Deville; <g rend="obele"
+                >†</g> M. Vallery-Radot;</p>
             <pb n="3"/>
           </div>
           <fw>BULLETIN MENSUEL DE L'UNION DES AVEUGLES DE GUERRE - N° 7 - JUILLET 1937</fw>
@@ -476,18 +483,18 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h12">LISTE DES OUVRAGES ENREGISTRÉS
               JUSQU'A CE JOUR</head>
-              <list>
-                <item>Colonel Durand, par Jean Marlet.</item>
-                <item>Or du Cristobal, par At'Serstévens.</item>
-                <item>Au large de l'Eden, par Roger Vercel.</item>
-                <item>Roman de la Momie, par Théophile Gautier.</item>
-                <item>Abbaye d'Evolayne, par Paule Régnier.</item>
-                <item>Route des Indes, par Paul Morand.</item>
-                <item>Chien Jaune, par Georges Siménon.</item>
-                <item>Les Sept Sacrements, par Maurice Larrouy.</item>
-                <item>Vie de Jésus, par François Mauriac.</item>
-                <item>Les Croix de bois, par Roland Dorgelès.</item>
-              </list>
+            <list>
+              <item>Colonel Durand, par Jean Marlet.</item>
+              <item>Or du Cristobal, par At'Serstévens.</item>
+              <item>Au large de l'Eden, par Roger Vercel.</item>
+              <item>Roman de la Momie, par Théophile Gautier.</item>
+              <item>Abbaye d'Evolayne, par Paule Régnier.</item>
+              <item>Route des Indes, par Paul Morand.</item>
+              <item>Chien Jaune, par Georges Siménon.</item>
+              <item>Les Sept Sacrements, par Maurice Larrouy.</item>
+              <item>Vie de Jésus, par François Mauriac.</item>
+              <item>Les Croix de bois, par Roland Dorgelès.</item>
+            </list>
             <p>Nous sommes heureux de faire connaître à nos camarades que l'American Braille Press
               vient de faire paraitre une nouvelle revue mensuelle intitulée : Et la lumière
               fut.</p>
@@ -514,8 +521,10 @@
             <p>Un ami des Aveugles qui désire conserver l'anonymat a imaginé un procédé permettant
               de confectionner des cartes géographiques en relief à leur usage.</p>
             <p>Ayant bien voulu nous exposer les principes fondamentaux de son procédé, nous pensons
-              rendre service à ceux que la question intéresserait en les indiquant ci-dessous : 1<hi rend="superscript">°</hi> Confectionner une caisse de deux centimètres et demi de
-              profondeur, à fond rigide, ayant les dimensions de la carte ; 2<hi rend="superscript">°</hi> Couler dans cette caisse une plaque de plâtre à modeler de deux centimètres
+              rendre service à ceux que la question intéresserait en les indiquant ci-dessous : 1<hi
+                rend="superscript">°</hi> Confectionner une caisse de deux centimètres et demi de
+              profondeur, à fond rigide, ayant les dimensions de la carte ; 2<hi rend="superscript"
+                >°</hi> Couler dans cette caisse une plaque de plâtre à modeler de deux centimètres
               et demi d'épaisseur; 3<hi rend="superscript">°</hi> Quand le plâtre a fait prise et
               que sa surface est suffisamment sèche, y tracer les détails à représenter par décalque
               de la minute, au moyen d'un papier bleu gras ; 4<hi rend="superscript">°</hi> Faire
@@ -614,7 +623,8 @@
                 <head type="subsubsection" rend="align(center)" xml:id="h22">Décès</head>
                 <p>Nous apprenons le décès de : Notre camarade Guerrier Jean, de Montluel (Ain),
                   décédé le 3 juin 1937 , à l'âge de 48 ans.</p>
-                <p>Né le 8 mai 1889 à Saint-Georges-de-Reneins (Rhône), sous- lieutenant au 158<hi rend="superscript">°</hi> Régiment d'Infanterie, Guerrier fut blessé à Souchez
+                <p>Né le 8 mai 1889 à Saint-Georges-de-Reneins (Rhône), sous-lieutenant au 158<hi
+                    rend="superscript">°</hi> Régiment d'Infanterie, Guerrier fut blessé à Souchez
                   par balle. Réformé 100%, article 10 , pour cécité, commandeur de la Légion
                   d'honneur, il laisse une veuve et trois enfants.</p>
                 <p>Notre camarade Laville Albert, de Vesdun (Cher), décédé le 19 mai 1937 à l'âge de
@@ -624,7 +634,8 @@
                   article 10 , pour cécité.</p>
                 <p>Notre camarade Riquart, César, de Savigny-sur-Orge (Seine-etOise), décédé le 8
                   juin 1937 dans sa 48<hi rend="superscript">°</hi> année.</p>
-                <p>Né le 26 août 1889 à Liévin (Pas-de-Calais), soldat au 401<hi rend="superscript">°</hi> Régiment d'Infanterie, Riquart fut blessé le 30 avril 1917 au Chemin des
+                <p>Né le 26 août 1889 à Liévin (Pas-de-Calais), soldat au 401<hi rend="superscript"
+                    >°</hi> Régiment d'Infanterie, Riquart fut blessé le 30 avril 1917 au Chemin des
                   Dames par éclat d'obus. Réformé à 100%, article 10 , pour cécité, il laisse une
                   veuve et deux enfants.</p>
                 <p>Du père de notre camarade Miremont, de Urt (Basses-Pyrénées), décédé le 18 mai
@@ -651,15 +662,17 @@
               <p>Au grade d'officier dans la Légion d'honneur : Balby (Jean-Joachim), ancien caporal
                 du 11<hi rend="superscript">e</hi> régiment d'infanterie. Berrod
                 (François-Benjamin-Alexandre), ancien soldat du 237<hi rend="superscript">e</hi>
-                régiment d'infanterie. Alvergne (Jules-Henri-Ernest), ancien soldat du 63<hi rend="superscript">e</hi> bataillon de chasseurs alpins. Brun (Joseph-Martial),
+                régiment d'infanterie. Alvergne (Jules-Henri-Ernest), ancien soldat du 63<hi
+                  rend="superscript">e</hi> bataillon de chasseurs alpins. Brun (Joseph-Martial),
                 ancien sergent du 405<hi rend="superscript">°</hi> rég. d'infanterie. Georges
-                (Aimé-Eugène), ancien soldat du 78<hi rend="superscript">e</hi> rég. d'infanterie. Hilaire (Gustave-Léon),
-                ancien soldat du 261<hi rend="superscript">e</hi> rég. d'infanterie. Lefervie
-                (Georges-René-Marcel), ancien sergent du 1<hi rend="superscript">er</hi> régiment
-                d'infanterie coloniale. Lorriaux (Victor), ancien soldat du 29<hi rend="superscript">°</hi> régiment d'artillerie de campagne. Moudelaud (Pierre), ancien soldat du
-                  126<hi rend="superscript">°</hi> régiment d'infanterie. Pierot
-                (Léon-Pierre-Marie), ancien soldat du 354<hi rend="superscript">°</hi> rég.
-                d'infanterie.</p>
+                (Aimé-Eugène), ancien soldat du 78<hi rend="superscript">e</hi> rég. d'infanterie.
+                Hilaire (Gustave-Léon), ancien soldat du 261<hi rend="superscript">e</hi> rég.
+                d'infanterie. Lefervie (Georges-René-Marcel), ancien sergent du 1<hi
+                  rend="superscript">er</hi> régiment d'infanterie coloniale. Lorriaux (Victor),
+                ancien soldat du 29<hi rend="superscript">°</hi> régiment d'artillerie de campagne.
+                Moudelaud (Pierre), ancien soldat du 126<hi rend="superscript">°</hi> régiment
+                d'infanterie. Pierot (Léon-Pierre-Marie), ancien soldat du 354<hi rend="superscript"
+                  >°</hi> rég. d'infanterie.</p>
             </div>
             <div type="subsection">
               <head type="subsection" rend="align(center)" xml:id="h24">COTISATIONS
@@ -727,7 +740,8 @@
                 accomplie pendant l'exercice écoulé. Il se réjouit que la bonne tradition ait été
                 suivie, et constatant la bonne entente qui règne dans notre Association, assure tous
                 les membres de l'U.A.G. du dévouement du Conseil. 1<hi rend="superscript">°</hi>
-                Procès-verbal de la réunion du 24 avril 1937. Adopté à l'unanimité. 2<hi rend="superscript">°</hi> Procès-verbal de l'Assemblée plénière du 9 mai 1937.
+                Procès-verbal de la réunion du 24 avril 1937. Adopté à l'unanimité. 2<hi
+                  rend="superscript">°</hi> Procès-verbal de l'Assemblée plénière du 9 mai 1937.
                 Adopté à l'unanimité. 3<hi rend="superscript">°</hi> Election du Bureau. Noireaux
                 fait procéder au dépouillement du scrutin pour l'élection du Bureau.</p>
               <pb n="16"/>

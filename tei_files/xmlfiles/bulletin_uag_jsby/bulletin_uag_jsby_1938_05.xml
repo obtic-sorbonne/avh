@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -65,7 +65,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -101,6 +106,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-02-16" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-02-11" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -243,43 +250,41 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Le Colonel PICOT.</item>
-                    <item>Notre Assemblée Générale.</item>
-                    <item>Le Statut.</item>
-                    <item>Le Livre Parlé.</item>
-                    <item>Dans notre Maison.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Entre nous.</item>
-                    <item>Cotisations 1938.</item>
-                    <item>Procèsverbal de la réunion du Conseil d'Administration du 18 mars
-                      1938.</item>
-                    <item>Procès-verbaux des réunions des Assemblées annuelles : de la
-                      Départementale des Alpes-Maritimes, le 27 mars</item>
-                    <item>de la Régionale de Lyon, le 27 mars</item>
-                    <item>de la Seine-Intérieure, le 27 mars</item>
-                    <item>de la Régionale de Limoges, le 3 avril</item>
-                    <item>de la Départementale du Lot-et-Garonne, le 3 avril</item>
-                    <item>de la Départementale du Maine-et-Loire, le 3 avril</item>
-                    <item>de la Départementale du Tarn, le 3 avril</item>
-                    <item>de la Départementale des Alpes-Maritimes, le 23 avril 1938.</item>
-                    <item>Section du Finistère.</item>
-                    <item>Avis divers.</item>
-                    <item>Listes de donateurs.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Le Colonel PICOT.</item>
+                <item>Notre Assemblée Générale.</item>
+                <item>Le Statut.</item>
+                <item>Le Livre Parlé.</item>
+                <item>Dans notre Maison.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Caisse Fraternelle.</item>
+                <item>Entre nous.</item>
+                <item>Cotisations 1938.</item>
+                <item>Procèsverbal de la réunion du Conseil d'Administration du 18 mars 1938.</item>
+                <item>Procès-verbaux des réunions des Assemblées annuelles : de la Départementale
+                  des Alpes-Maritimes, le 27 mars</item>
+                <item>de la Régionale de Lyon, le 27 mars</item>
+                <item>de la Seine-Intérieure, le 27 mars</item>
+                <item>de la Régionale de Limoges, le 3 avril</item>
+                <item>de la Départementale du Lot-et-Garonne, le 3 avril</item>
+                <item>de la Départementale du Maine-et-Loire, le 3 avril</item>
+                <item>de la Départementale du Tarn, le 3 avril</item>
+                <item>de la Départementale des Alpes-Maritimes, le 23 avril 1938.</item>
+                <item>Section du Finistère.</item>
+                <item>Avis divers.</item>
+                <item>Listes de donateurs.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -291,16 +296,17 @@
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h5">Comité de Patronage</head>
-            <p><g rend="obele">†</g> M. Brieux, de l'Académie Française, Président honoraire ; <g rend="obele">†</g> M. Barthou,
-              ancien Président du Conseil; M. le colonel Fabry, Député, ancien Ministre ; <g rend="obele">†</g> M.
-              le général Balfourier ; M. Brisac, Préfet; M. J. Ridgely-Carter ; M. Paul de
-              Cassagnac, ancien Député ; M. Maurice Donnay, de l'Académie française; M. Duco,
-              Médecin-Inspecteur; M. Fribourg, Député ; Miss Alice Getty; M. Justin Godart, ancien
-              Ministre ; Miss Grace Harper; Miss Winifred Holt; Mme Léopold Kahn; M. Krug ; M.
-              Lugol, ancien Sénateur ; Mme la maréchale Maunoury; M. Samuel Milbank; M. Meyer,
-              Conseiller d'Etat; M. Henry Paté, Député ; <g rend="obele">†</g> M<hi rend="superscript">e</hi>
-              Henri-Robert, de l'Académie française, ancien Bâtonnier de l'Ordre des Avocats; M. le
-              général Sainte-Claire-Deville ; <g rend="obele">†</g> M. Vallery-Radot.</p>
+            <p><g rend="obele">†</g> M. Brieux, de l'Académie Française, Président honoraire ; <g
+                rend="obele">†</g> M. Barthou, ancien Président du Conseil; M. le colonel Fabry,
+              Député, ancien Ministre ; <g rend="obele">†</g> M. le général Balfourier ; M. Brisac,
+              Préfet; M. J. Ridgely-Carter ; M. Paul de Cassagnac, ancien Député ; M. Maurice
+              Donnay, de l'Académie française; M. Duco, Médecin-Inspecteur; M. Fribourg, Député ;
+              Miss Alice Getty; M. Justin Godart, ancien Ministre ; Miss Grace Harper; Miss Winifred
+              Holt; Mme Léopold Kahn; M. Krug ; M. Lugol, ancien Sénateur ; Mme la maréchale
+              Maunoury; M. Samuel Milbank; M. Meyer, Conseiller d'Etat; M. Henry Paté, Député ; <g
+                rend="obele">†</g> M<hi rend="superscript">e</hi> Henri-Robert, de l'Académie
+              française, ancien Bâtonnier de l'Ordre des Avocats; M. le général
+              Sainte-Claire-Deville ; <g rend="obele">†</g> M. Vallery-Radot.</p>
             <pb n="3"/>
           </div>
           <fw>20e ANNEE - N° 5 MAI 1938</fw>
@@ -372,16 +378,16 @@
                 convives, sous la présidence du Docteur Torchausse, Vice-Président du Conseil
                 municipal de Paris.</p>
             </div>
-          <div type="subsection">
-            <head type="subsection" rend="align(center)" xml:id="h9">LE STATUT</head>
-            <p>Les représentants des Associations de Grands Invalides ont été reçus par M.
-              Champetier de Ribes, Ministre des Pensions, le mercredi 4 mai.</p>
-            <p>Le sujet le plus important qui fut évoqué fut le statut, que M. Champetier de Ribes
-              promit d'appuyer dès à présent auprès du Sénat, afin qu'il puisse être voté le plus
-              rapidement possible.</p>
-            <pb n="6"/>
-            <note type="foliation">— 4 —</note>
-          </div>
+            <div type="subsection">
+              <head type="subsection" rend="align(center)" xml:id="h9">LE STATUT</head>
+              <p>Les représentants des Associations de Grands Invalides ont été reçus par M.
+                Champetier de Ribes, Ministre des Pensions, le mercredi 4 mai.</p>
+              <p>Le sujet le plus important qui fut évoqué fut le statut, que M. Champetier de Ribes
+                promit d'appuyer dès à présent auprès du Sénat, afin qu'il puisse être voté le plus
+                rapidement possible.</p>
+              <pb n="6"/>
+              <note type="foliation">— 4 —</note>
+            </div>
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h10">LE LIVRE PARLÉ</head>
@@ -514,7 +520,8 @@
                 <head type="subsubsection" rend="align(center)" xml:id="h17">Décès</head>
                 <p>Nous apprenons le décès de : Notre camarade Maes Antonin, de Bergues (Nord),
                   décédé le 19 septembre 1938, à l'âge de 56 ans.</p>
-                <p>Né le 14 avril 1882, à Armbouts-Cappel (Nord), soldat au 310<hi rend="superscript">°</hi> Rég. d'Infanterie, notre camarade fut blessé le 6
+                <p>Né le 14 avril 1882, à Armbouts-Cappel (Nord), soldat au 310<hi
+                    rend="superscript">°</hi> Rég. d'Infanterie, notre camarade fut blessé le 6
                   octobre 1915 à Souain. Réformé à 150%, art. 10 et 12 pour cécité et blessures
                   multiples, il était Chevalier de la Légion d'Honneur et titulaire de la Médaille
                   Militaire.</p>
@@ -726,7 +733,8 @@
                 L'Evesque, Trésorier, en vertu des pouvoirs qu'il détient de l'article 9, des
                 statuts, suivant acte reçu par Me Pain, notaire à Aulnay-sous-Bois (S.-et-O.), le 13
                 décembre 1933, de l'inscription d'hypothèque conventionnelle et légale, prise au
-                Bureau des Hypothèques de Pontoise, le 26 décembre 1933, volume 637., n <hi rend="superscript">°</hi> 95, contre M. Gaston-Edouard Lapoule et Mme Adèle
+                Bureau des Hypothèques de Pontoise, le 26 décembre 1933, volume 637., n <hi
+                  rend="superscript">°</hi> 95, contre M. Gaston-Edouard Lapoule et Mme Adèle
                 Leblay, son épouse, demeurant ensemble à Sevran (S.-et-O.), 17, rue
                 Maurice-Berteaux, pour sûreté de la somme de 5.000 francs, montant principal d'une
                 obligation reçue par ledit Maître Pain, le 13 décembre 1933.</p>
@@ -1148,7 +1156,8 @@
                 trimestre de pension en cours, au décès du camarade, ainsi que des droits sur les
                 assurances vie. Ces vœux sont présentés et adoptés. Le camarade Chalendar, venu
                 d'Auch, apporte l'étude d'un projet sur une assurance vie collective qui assurerait
-                à tous les camarades de l'U.A.G., une somme de 10.000 <hi rend="superscript">fr</hi>. à leur décès, moyennant un versement par chacun des sociétaires, de 200
+                à tous les camarades de l'U.A.G., une somme de 10.000 <hi rend="superscript"
+                >fr</hi>. à leur décès, moyennant un versement par chacun des sociétaires, de 200
                 fr., jusqu'à 65 ans. Le projet mis aux voix, est adopté à l'unanimité.</p>
               <p>Vient ensuite le renouvellement du Bureau: Galis annonce qu'il lui avait été
                 impossible, durant l'année écoulée, de remplir ses fonctions de Président, qu'il lui

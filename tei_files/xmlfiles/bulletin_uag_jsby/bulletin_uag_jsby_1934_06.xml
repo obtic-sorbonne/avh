@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -103,6 +108,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2025-12-17" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2025-12-16" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -257,46 +264,44 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Les jours à venir.</item>
-                    <item>Le vieux militant.</item>
-                    <item>Dans nos Maisons de Repos.</item>
-                    <item>Revision des conditions d'attribution de la Carte du Combattant.</item>
-                    <item>L'Unité Combattante.</item>
-                    <item>La Maison Familiale de Lisieux.</item>
-                    <item>Légion d'Honneur.</item>
-                    <item>Souscription pour le Buste de Brieux.</item>
-                    <item>Les "Amis des Soldats Aveugles".</item>
-                    <item>Bibliothèque.</item>
-                    <item>Tribune libre: lettre de Masselier.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Entre Nous.</item>
-                    <item>Cotisations.</item>
-                    <item>Procès-verbal de la réunion du Conseil d'Administration du 26 Avril
-                      1934.</item>
-                    <item>Procès-verbal de l'Assemblée plénière de clôture du dimanche 29 Avril
-                      1934.</item>
-                    <item>Procès-verbal de la réunion du Conseil d'Administration du 12 Mai
-                      1934.</item>
-                    <item>Procès-verbal de la réunion du Comité d'Administration de la Section des
-                      Alpes-Maritimes du 17 Avril 1934.</item>
-                    <item>Aux camarades de la Section du Finistère.</item>
-                    <item>Avis divers.</item>
-                    <item>Liste des donateurs.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Les jours à venir.</item>
+                <item>Le vieux militant.</item>
+                <item>Dans nos Maisons de Repos.</item>
+                <item>Revision des conditions d'attribution de la Carte du Combattant.</item>
+                <item>L'Unité Combattante.</item>
+                <item>La Maison Familiale de Lisieux.</item>
+                <item>Légion d'Honneur.</item>
+                <item>Souscription pour le Buste de Brieux.</item>
+                <item>Les "Amis des Soldats Aveugles".</item>
+                <item>Bibliothèque.</item>
+                <item>Tribune libre: lettre de Masselier.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Caisse Fraternelle.</item>
+                <item>Entre Nous.</item>
+                <item>Cotisations.</item>
+                <item>Procès-verbal de la réunion du Conseil d'Administration du 26 Avril
+                  1934.</item>
+                <item>Procès-verbal de l'Assemblée plénière de clôture du dimanche 29 Avril
+                  1934.</item>
+                <item>Procès-verbal de la réunion du Conseil d'Administration du 12 Mai 1934.</item>
+                <item>Procès-verbal de la réunion du Comité d'Administration de la Section des
+                  Alpes-Maritimes du 17 Avril 1934.</item>
+                <item>Aux camarades de la Section du Finistère.</item>
+                <item>Avis divers.</item>
+                <item>Liste des donateurs.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -308,12 +313,11 @@
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h5">COMITÉ DE PATRONAGE</head>
-            <p><g rend="obele">†</g> M. Eugène Brieux, de l'Académie Française, Président
-              honoraire. M. Barthou, de l'Académie Française, ancien Président du Conseil. M. le
-              colonel Fabry, ancien ministre. <g rend="obele">†</g> M. le général Balfourier;
-              M. Bribac, préfet; M. J. Ridgely Carter; M. Paul de Cassagnac, ancien député; M.
-              Maurice Donnay, de l'Académie Française; M. Duco, médecin-inspecteur; M. Fribourg,
-              député;</p>
+            <p><g rend="obele">†</g> M. Eugène Brieux, de l'Académie Française, Président honoraire.
+              M. Barthou, de l'Académie Française, ancien Président du Conseil. M. le colonel Fabry,
+              ancien ministre. <g rend="obele">†</g> M. le général Balfourier; M. Bribac, préfet; M.
+              J. Ridgely Carter; M. Paul de Cassagnac, ancien député; M. Maurice Donnay, de
+              l'Académie Française; M. Duco, médecin-inspecteur; M. Fribourg, député;</p>
             <p>Miss Alice Getty; M. Justin Godart, ancien ministre;</p>
             <p>Miss Grace Harper; Miss Winifred Holt; Mme Léopold Kahn; M. Krug; M. Lugol,
               sénateur;</p>
@@ -667,8 +671,7 @@
                   <cell>6. Baudin. </cell>
                   <cell>6. Baudin.</cell>
                 </row>
-                <!-- <pb n="8"/>
-              <note type="foliation">— 6 —</note>-->
+
                 <row>
                   <cell>Pavillon C</cell>
                   <cell/>
@@ -835,13 +838,15 @@
               <list>
                 <head>Du 15 Juin au 15 Juillet</head>
                 <item>Vendeville, chez Mme Blanckaert, 115, rue Pasteur (du 15 au 30 juin). </item>
-                <item>Demalaine, chez Mme Blanckaert, 115, rue Pasteur (du 1<hi rend="superscript">er</hi> au 15 juillet). </item>
+                <item>Demalaine, chez Mme Blanckaert, 115, rue Pasteur (du 1<hi rend="superscript"
+                    >er</hi> au 15 juillet). </item>
                 <item>Douale, chez M. Rouxel, 28, avenue de la Mer. </item>
                 <item>Thuilliez, chez Mme Fournestreaux, 103, rue des Poilus.</item>
               </list>
               <list>
                 <head>Du 16 juilet au 15 Aout</head>
-                <item>Lecomte, chez Mme Blanckaert, 115, rue Pasteur (du 1<hi rend="superscript">er</hi> au 15 août). </item>
+                <item>Lecomte, chez Mme Blanckaert, 115, rue Pasteur (du 1<hi rend="superscript"
+                    >er</hi> au 15 août). </item>
                 <item>Boé, chez Mme Blanckaert, 115, rue Pasteur (du 16 au 31 juillet). </item>
                 <item>Dubois, chez M. Rouxel, 28, avenue de la Mer. </item>
                 <item>Boulert, chez Mme Fournestreaux, 103, rue des Poilus.</item>
@@ -849,7 +854,8 @@
               <list>
                 <head>Du 16 Aout au 15 Septembre</head>
                 <item>Pottier, chez Mme Blanckaert, 116, rue Pasteur (du 16 au 31 août). </item>
-                <item>Mariet, chez Mme Blanckaert, 115, rue Pasteur (du 1<hi rend="superscript">er</hi> au 15 septembre). </item>
+                <item>Mariet, chez Mme Blanckaert, 115, rue Pasteur (du 1<hi rend="superscript"
+                    >er</hi> au 15 septembre). </item>
                 <item>Dozinel, chez M. Rouxel, 28, avenue de la Mer (du 16 au 31 août). </item>
                 <item>Bonamy, chez Mme Fournestreaux, 103, rue des Poilus.</item>
               </list>
@@ -993,7 +999,8 @@
             <pb n="13"/>
             <note type="foliation">— 11 —</note>
             <p>l'Office national des mutilés, combattants et victimes de la guerre, les
-              modifications à apporter aux articles 2 et 3 du décret du 1<hi rend="superscript">er</hi> juillet 1930, ainsi qu'aux tableaux annexés.</p>
+              modifications à apporter aux articles 2 et 3 du décret du 1<hi rend="superscript"
+                >er</hi> juillet 1930, ainsi qu'aux tableaux annexés.</p>
             <p>Art. 2. - Les retraits de cartes prononcés, tant au titre de l'article 11 du décret
               du 1<hi rend="superscript">er</hi> juillet 1930 qu'en exécution de l'article premier
               du présent décret, seront immédiatement notifiés aux autorités compétentes en vue de
@@ -1026,7 +1033,8 @@
             <p>Le Secrétaire Général de l'Office National des Mutilés Combattants et Victimes de la
               Guerre nous a fait savoir que des pourparlers ont été engagés avec l'Office Public
               d'Habitations à bon marché du <pb n="14"/>
-              <note type="foliation">— 12 —</note> Calvados, en vue d'obtenir qu'à partir du 1<hi rend="superscript">er</hi> janvier prochain, dix appartements soient réservés à son
+              <note type="foliation">— 12 —</note> Calvados, en vue d'obtenir qu'à partir du 1<hi
+                rend="superscript">er</hi> janvier prochain, dix appartements soient réservés à son
               établissement public dans l'immeuble dénommé "La Maison Familiale de Lisieux ".</p>
             <p>Cet édifice est situé dans la banlieue de la ville, à environ 10 mi nutes de la gare
               et à 20 minutes du centre de la localité. Il est entouré de jardins et d'un vaste
@@ -1075,19 +1083,25 @@
               certifiée conforme du titre de pension et de la carte du combattant ou, s'il y a lieu,
               de cette dernière seulement; 6<hi rend="superscript">°</hi> Engagement de se conformer
               au réglement intérieur de la Maison (ce dernier pourra être fourni par l'Office Public
-              d'Habitations à bon marché du Calvados, 28, rue Jean-Eudes, à Caen); 7<hi rend="superscript">°</hi> Engagement de payer régulièrement le loyer et les charges,
+              d'Habitations à bon marché du Calvados, 28, rue Jean-Eudes, à Caen); 7<hi
+                rend="superscript">°</hi> Engagement de payer régulièrement le loyer et les charges,
               suivant les conditions arrêtées par l'Office National.</p>
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h20">Légion d'honneur</head>
             <p>Au Journal Officiel du 25 mai 1934, publiant le décret du 17 mai, sont promus :</p>
-            <p>Au grade d'Officier : Archambault (Louis), ancien soldat du 160<hi rend="superscript">°</hi> Régiment d'Inf. Benoit (Jean), ancien caporal du 228<hi rend="superscript">°</hi> R. I. Denis (Joseph), ancien soldat du 5<hi rend="superscript">e</hi>
-              Bataillon de Chasseurs à pied. Duquenne-Agastan (Félix), ancien soldat du 120<hi rend="superscript">°</hi> R. I. Foce ((Désiré-Régis), ancien soldat du 24<hi rend="superscript">e</hi> Bataillon de Chasseurs à pied.</p>
+            <p>Au grade d'Officier : Archambault (Louis), ancien soldat du 160<hi rend="superscript"
+                >°</hi> Régiment d'Inf. Benoit (Jean), ancien caporal du 228<hi rend="superscript"
+                >°</hi> R. I. Denis (Joseph), ancien soldat du 5<hi rend="superscript">e</hi>
+              Bataillon de Chasseurs à pied. Duquenne-Agastan (Félix), ancien soldat du 120<hi
+                rend="superscript">°</hi> R. I. Foce ((Désiré-Régis), ancien soldat du 24<hi
+                rend="superscript">e</hi> Bataillon de Chasseurs à pied.</p>
             <pb n="16"/>
             <note type="foliation">— 14 —</note>
             <p>Goethel (Georges), ancien soldat du 226<hi rend="superscript">°</hi> R. I. Hémery
               (Aimé-Pierre-Marie), ancien soldat du 116 R. I. Horlon (Arthus-Octave), ancien soldat
-              du 72<hi rend="superscript">°</hi> R. I. Jeannin (René), ancien soldat du 507<hi rend="superscript">°</hi> Régiment d'artillerie d'assaut. Lalœuf (Lucien), ancien
+              du 72<hi rend="superscript">°</hi> R. I. Jeannin (René), ancien soldat du 507<hi
+                rend="superscript">°</hi> Régiment d'artillerie d'assaut. Lalœuf (Lucien), ancien
               soldat du 55<hi rend="superscript">°</hi> R. I. Panterne (René-Alphonse-Claude),
               ancien sergent du 232<hi rend="superscript">°</hi> R. I. Pierret
               (Adrien-Auguste-Ferdinand), ancien soldat du régiment de marche de la Légion
@@ -1184,7 +1198,8 @@
               un ensemble d'avantages, dont les autres organisations fédérées sont bien en droit
               d'exiger qu' " elle ne prétende pas en abuser ". Or, de par le texte de ses actuels
               statuts, et surtout de par le "privilège inacceptable " qu'ils confèrent à la langue
-              française ", Cette "Fédération Internationale " prend tout à fait l'aspect, pour <pb n="19"/>
+              française ", Cette "Fédération Internationale " prend tout à fait l'aspect, pour <pb
+                n="19"/>
               <note type="foliation">— 17 —</note> nos camarades étrangers, d'un " protectorat " de
               toutes leurs Unions Nationales sous l' " autorité ") de notre "Fédération Nationale
               des Aveugles Civils ", quelques chefs d'Unions étrangères, comme celui de l'Union
@@ -1304,7 +1319,8 @@
                   veuve et huit enfants.</p>
                 <p>De notre camarade Tessier (Marcel), de Longeville (Vendée), décédé le 4 juin 1934
                   dans sa 51<hi rend="superscript">°</hi> année.</p>
-                <p>Né le 28 novembre 1883, au Bernard (Vendée), soldat au 3<hi rend="superscript">°</hi> R.I. coloniale, notre camarade fut blessé par éclat d'obus au. Fortin de
+                <p>Né le 28 novembre 1883, au Bernard (Vendée), soldat au 3<hi rend="superscript"
+                    >°</hi> R.I. coloniale, notre camarade fut blessé par éclat d'obus au. Fortin de
                   Beauséjour, le 28 février 1915. Réformé à 100%, article 10 , le 3 décembre 1915
                   pour cécité, Tessier était Chevalier de la Légion d'honneur et titulaire de la
                   Croix de guerre et de la Médaille militaire. Notre camarade laisse une veuve et
@@ -1411,7 +1427,8 @@
               <p>L'ordre du jour appelle la lecture du rapport moral. Le Président informe les
                 camarades que ce rapport a été publié dans le bulletin de février et leur demande
                 s'ils en désirent la lecture. Sur réponse négative, le rapport moral est mis aux
-                voix et adopté moins 11 voix contre (Aubert, Béda, Boudant, Desgrippes, Jougue- <pb n="27" break="no"/>
+                voix et adopté moins 11 voix contre (Aubert, Béda, Boudant, Desgrippes, Jougue- <pb
+                  n="27" break="no"/>
                 <note type="foliation">— 25 —</note> laird, Le Gouat, Malingre, Masselier, Mézières,
                 Rémy, Rochelet, et 3 abstentions (Bouzit, Cailleau, Drapeau).</p>
               <p>Lecture est donnée du rapport des commissaires aux comptes, qui est adopté à
@@ -1479,10 +1496,12 @@
                 Publics pour que, dans le budget de 1935, ils recouvrent leurs droits, comptant bien
                 que l'Etat français voudra traiter les Aveugles de Guerre aussi bien que les Etats
                 voisins et alliés. "</p>
-              <p>Adopté à l'unanimité, moins 3 voix contre : Masselier, Béda, Le Gouar. Voeu n<hi rend="superscript">°</hi> 7 .- "L'Assemblée générale fait confiance à son Conseil
+              <p>Adopté à l'unanimité, moins 3 voix contre : Masselier, Béda, Le Gouar. Voeu n<hi
+                  rend="superscript">°</hi> 7 .- "L'Assemblée générale fait confiance à son Conseil
                 d'administration et lui laisse le soin de prendre toutes décisions opportunes
                 relativement à son action au sein de la Confédération Nationale. "</p>
-              <p>Adopté à l'unanimité moins 3 voix contre : Béda, Le Gouar, Masselier. Voeu n<hi rend="superscript">°</hi> 8 .- "Les Aveugles de Guerre, réunis en Assemblée
+              <p>Adopté à l'unanimité moins 3 voix contre : Béda, Le Gouar, Masselier. Voeu n<hi
+                  rend="superscript">°</hi> 8 .- "Les Aveugles de Guerre, réunis en Assemblée
                 générale, constatant que le sacrifice qui leur est demandé par un prélèvement sur
                 leur pension est d'autant plus grand que celle-ci est déjà insuffisante, demandent
                 que le statut des Grands Invalides, les replaçant dans une position meilleure, soit
@@ -1515,14 +1534,17 @@
                 "</p>
               <p>Adopté à l'unanimité, moins 1 voix contre: Masselier. Commission des services
                 intérieurs. Rapporteur: Favret (en l'absence du Secrétaire général souffrant.)</p>
-              <p>Modification de l'article 3 du Règlement intérieur : Voeu n<hi rend="superscript">°</hi> 1. - "Le Bureau est composé de cinq administrateurs élus à la majorité
+              <p>Modification de l'article 3 du Règlement intérieur : Voeu n<hi rend="superscript"
+                  >°</hi> 1. - "Le Bureau est composé de cinq administrateurs élus à la majorité
                 simple par les membres du Conseil, le trésorier étant élu par l'Assemblée générale.
                 "Les élus répartissent entre eux les fonctions de Président, VicePrésident et
                 Secrétaire général. "Sont candidats à cette élection tous les administrateurs, à
-                l'exception de ceux qui auront fait connaître, dans un délai de cinq jours <pb n="31"/>
+                l'exception de ceux qui auront fait connaître, dans un délai de cinq jours <pb
+                  n="31"/>
                 <note type="foliation">— 29 —</note> après l'Assemblée générale, leur désir de ne
                 pas figurer sur la liste des candidats. »</p>
-              <p>Adopté à l'unanimité, moins 1 abstention: Masselier. Vœu n<hi rend="superscript">°</hi> 2. - "Les Aveugles de Guerre, réunis en Assemblée générale, demandent au
+              <p>Adopté à l'unanimité, moins 1 abstention: Masselier. Vœu n<hi rend="superscript"
+                  >°</hi> 2. - "Les Aveugles de Guerre, réunis en Assemblée générale, demandent au
                 Conseil d'administration de leur présenter l'année prochaine un rapport documenté,
                 qui permettra à l'Assemblée générale de prendre une décision en ce qui concerne:
                   1<hi rend="superscript">°</hi> Les Aveugles non titulaires de la Carte du
@@ -1540,7 +1562,8 @@
                 dépenses engagées, avec abattement à la base de 500 francs. " Porter le
                 remboursement des frais d'opération et de clinique au taux de 50%, au lieu de 20%
                 prévus précédemment. "</p>
-              <p>Adopté à l'unanimité. L'Assemblée générale décide : Voeu n<hi rend="superscript">°</hi> 5. - "Qu'en cas de décès de la tierce personne désignée sur la fiche de
+              <p>Adopté à l'unanimité. L'Assemblée générale décide : Voeu n<hi rend="superscript"
+                  >°</hi> 5. - "Qu'en cas de décès de la tierce personne désignée sur la fiche de
                 Caisse-Mutuelle, le camarade aura droit, s'il le réclame, à une allocation de mille
                 francs, prise sur celle de 4.000 fr . primitivement destinée à cette tierce
                 personne, mais en tout état de cause, une somme de 3.000 francs restera disponible
@@ -1563,7 +1586,8 @@
                 approuve les opérations effectuées par le Conseil d'administration concernant la
                 propriété du 49, rue Blanche, où sera édifiée la "Maison des Aveugles de Guerre
                 ».</p>
-              <p>Adopté à l'unanimité, moins 1 voix contre: Masselier. Voeu n<hi rend="superscript">°</hi> 2. - "L'Assemblée générale donne tous pouvoirs au Conseil d'administration
+              <p>Adopté à l'unanimité, moins 1 voix contre: Masselier. Voeu n<hi rend="superscript"
+                  >°</hi> 2. - "L'Assemblée générale donne tous pouvoirs au Conseil d'administration
                 pour mener à bien la réalisation de la "Maison des Aveugles de Guerre, telle qu'elle
                 a été exposée au cours des Commissions. "</p>
               <p>Adopté à l'unanimité, moins 1 voix contre: Masselier. Commission de Propagande.
@@ -1584,7 +1608,8 @@
                 pour les titulaires du grade d'Officier dans l'Ordre de la Légion d'honneur, ne soit
                 pas appliqué aux bénéficiaires de la loi du 2 janvier 1932, à condition que les
                 intéressés aient fait leur demande avant la date du dit décret. "</p>
-              <p>Adopté à l'unanimité, moins 1 abstention : Masselier. Voeu n<hi rend="superscript">°</hi> 2 .- "L'Assemblée générale renouvelle le vœu précédemment émis que
+              <p>Adopté à l'unanimité, moins 1 abstention : Masselier. Voeu n<hi rend="superscript"
+                  >°</hi> 2 .- "L'Assemblée générale renouvelle le vœu précédemment émis que
                 l'article 64 soit appliqué aux Aveugles de Guerre pour toutes leurs maladies. "</p>
               <p>Adopté à l'unanimité. Voeu n<hi rend="superscript">°</hi> 3 .- "L'Assemblée
                 générale demande que tous les Aveugles de Guerre, réformés à 100%, art. 10,
@@ -1615,10 +1640,12 @@
                 Approuve et ratifie la cession d'antériorité consentie, dans le prêt Monnier, par le
                 trésorier de l'Union des Aveugles de Guerre, au profit de l'Association des "Amis
                 des Soldats Aveugles " de telle sorte que l'inscription prise au profit de l'U.A.G.
-                soit primée par celle profitant aux "Amis des Soldats Aveugles ". 2<hi rend="superscript">°</hi> Approuve et ratifie également la cession d'antériorité
+                soit primée par celle profitant aux "Amis des Soldats Aveugles ". 2<hi
+                  rend="superscript">°</hi> Approuve et ratifie également la cession d'antériorité
                 consentie dans le prêt Epaud, par le trésorier de l'U.A.G. au profit des "Amis des
                 Soldats Aveugles ", de telle sorte que l'inscription prise au profit de l'U.A.G.
-                soit primée par celle profitant aux "Amis des Soldats Aveugles ". 3<hi rend="superscript">°</hi> L'Assemblée générale ratifie la vente faite par le
+                soit primée par celle profitant aux "Amis des Soldats Aveugles ". 3<hi
+                  rend="superscript">°</hi> L'Assemblée générale ratifie la vente faite par le
                 trésorier de l'U.A.G., M. Gaston L'Evesque, de 5 actions Banque de France, provenant
                 du Legs Ransons.</p>
               <p>Lagarde demande au Bureau et particulièrement au Président qu'en cas de
@@ -1657,7 +1684,8 @@
               <p>Ont donné leurs pouvoirs : A Amblard : Lauté, Noireaux, Roy (G.), Satgé. A Favret :
                 Brusson, Cabasson, Laffargue. A Noireaux : Derunder. A Scapini : Conan, Robert (M.).
                 N'a pas écrit : Nicolaï. 1<hi rend="superscript">°</hi> Procès-verbal du Conseil
-                d'administration du 26 avril 1934. Adopté à l'unanimité. 2<hi rend="superscript">°</hi> Après intervention de Muller au sujet de la Commission de <pb n="36"/>
+                d'administration du 26 avril 1934. Adopté à l'unanimité. 2<hi rend="superscript"
+                  >°</hi> Après intervention de Muller au sujet de la Commission de <pb n="36"/>
                 <note type="foliation">— 34 —</note> Propagande et explications données par Favret,
                 le procès-verbal de l'Assemblée générale du 29 avril 1934 est adopté à l'unanimité.
                   3<hi rend="superscript">°</hi> La situation financière d'avril 1934 est adoptée à
@@ -1671,7 +1699,9 @@
                 nouvel administrateur, et prie les membres du Bureau de se réunir pour se répartir
                 les différentes fonctions, qui sont attribuées comme suit :</p>
               <p>Président : Scapini. Vice-présidents : Favret, Leveau, Noireaux. Secrétaire général
-                : Amblard. Trésorier (désigné par l'Assemblée générale) : L'Evesque. 5<hi rend="superscript">°</hi> Le Comité d'Action et son Bureau sont réélus. 6<hi rend="superscript">°</hi> Renouvellement des Commissions. - A ce sujet, Guillam
+                : Amblard. Trésorier (désigné par l'Assemblée générale) : L'Evesque. 5<hi
+                  rend="superscript">°</hi> Le Comité d'Action et son Bureau sont réélus. 6<hi
+                  rend="superscript">°</hi> Renouvellement des Commissions. - A ce sujet, Guillam
                 avait déposé une proposition tendant à ce que chaque vice-président s'occupe
                 spécialement d'une des Commissions suivantes : Pensions, Propagande et "Maison de
                 l'Aveugle».</p>
@@ -1713,7 +1743,8 @@
                 L'Evesque, Malgat.</p>
               <p>3 voix contre : Lagarde, Muller, Robert (M.). 7 abstentions: Amblard, Bertrand,
                 Courteix, Favret, Grillet, Guillam, Leveau.</p>
-              <p>Ont exprimé leur opinion sur la procédure à employer : Cabasson, Satgé. N<hi rend="superscript">′</hi> ont pas pris part au vote (9) : Bardoux, Bloncourt,
+              <p>Ont exprimé leur opinion sur la procédure à employer : Cabasson, Satgé. N<hi
+                  rend="superscript">′</hi> ont pas pris part au vote (9) : Bardoux, Bloncourt,
                 Brusson, Conan, Laffargue, Nicolaï, Noireaux, Roy (G.), Scapini.</p>
               <p>Les camarades qui avaient voté contre cette proposition ou s'étaient abstenus,
                 indiquèrent qu'ils avaient pris ces attitudes, soit parce que <pb n="38"/>
@@ -1803,7 +1834,8 @@
               <p>Notre camarade Olivier, avenue des Sports, Hazebrouck, nous fait savoir qu'il
                 serait acquéreur d'un vélo-car d'occasion.</p>
               <p>Faire offre directement à M. Olivier, avenue des Sports, Hazebrouck (Nord).</p>
-              <p>Grands vins de Bordeaux (blanc). Clos Champon, haut Loupiac grande réserve, 1<hi rend="superscript">er</hi> choix 1929 : 25 francs la bouteille.</p>
+              <p>Grands vins de Bordeaux (blanc). Clos Champon, haut Loupiac grande réserve, 1<hi
+                  rend="superscript">er</hi> choix 1929 : 25 francs la bouteille.</p>
               <pb n="41"/>
               <note type="foliation">— 39 —</note>
               <p>Clos Champor haut Loupiac 1926: 11 francs la bouteille. Clos Champon, haut Loupiac
@@ -1811,7 +1843,8 @@
                 bouteille. Clos de Grand Bonneau, haut Cabarnac 1928: 7 francs la bout. Toutes ces
                 qualités en vente par caisse de 12-18-25-36-50 bouteilles, emballage, régie à la
                 charge du vendeur. Port dû.</p>
-              <p>Vin blanc en fût de 112 litres. Château du Gard, haut Cadillac 14<hi rend="superscript">e</hi>, rendu gare destinataire: 4 fr. 50 le litre.</p>
+              <p>Vin blanc en fût de 112 litres. Château du Gard, haut Cadillac 14<hi
+                  rend="superscript">e</hi>, rendu gare destinataire: 4 fr. 50 le litre.</p>
               <p>Monprimblanc grand ordinaire 10<hi rend="superscript">°</hi> 5, mêmes conditions: 2
                 fr. 50 le litre.</p>
               <p>Consigne des fûts, 70 francs, repris pour valeur égale dans un délai de 60 jours,

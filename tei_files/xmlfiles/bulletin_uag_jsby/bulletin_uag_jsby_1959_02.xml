@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -67,7 +67,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -102,6 +107,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-20" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-20" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -219,34 +226,33 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Proche avenir.</item>
-                    <item>Un premier résultat.</item>
-                    <item>M. Triboulet, ministre des Anciens Combattants et Victimes de
-                      Guerre.</item>
-                    <item>Audience ministérielle.</item>
-                    <item>Retraite du combattant.</item>
-                    <item>Rapport constant.</item>
-                    <item>Réorganisation de l'Office national.</item>
-                    <item>A l'attention de nos camarades sourds ou amputés.</item>
-                    <item>Pour les vacances.</item>
-                    <item>Un repas organisé par le Comité d'Entente.</item>
-                    <item>Assurance-Groupe.</item>
-                    <item>Apport de nos sections.</item>
-                    <item>Mariages.</item>
-                    <item>Naissances.</item>
-                    <item>Décès.</item>
-                    <item>Pour tenir l'annuaire à jour.</item>
-                    <item>Cotisations.</item>
-                    <item>Petites annonces.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Proche avenir.</item>
+                <item>Un premier résultat.</item>
+                <item>M. Triboulet, ministre des Anciens Combattants et Victimes de Guerre.</item>
+                <item>Audience ministérielle.</item>
+                <item>Retraite du combattant.</item>
+                <item>Rapport constant.</item>
+                <item>Réorganisation de l'Office national.</item>
+                <item>A l'attention de nos camarades sourds ou amputés.</item>
+                <item>Pour les vacances.</item>
+                <item>Un repas organisé par le Comité d'Entente.</item>
+                <item>Assurance-Groupe.</item>
+                <item>Apport de nos sections.</item>
+                <item>Mariages.</item>
+                <item>Naissances.</item>
+                <item>Décès.</item>
+                <item>Pour tenir l'annuaire à jour.</item>
+                <item>Cotisations.</item>
+                <item>Petites annonces.</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>
@@ -471,7 +477,8 @@
               individuel de leur demande et sur autorisation spéciale, selon la méthode employée
               jusqu'à présent, en règle générale.</p>
             <p>Une deuxième décision concerne les amputés de guerre du membre inférieur : fondée sur
-              les constatations faites pendant la période d'essai, elle autorise, à partir du 1<hi rend="superscript">er</hi> janvier 1959, l'attribution annuelle de trois gaines
+              les constatations faites pendant la période d'essai, elle autorise, à partir du 1<hi
+                rend="superscript">er</hi> janvier 1959, l'attribution annuelle de trois gaines
               «DAW» au lieu de deux.</p>
           </div>
           <div type="section">
@@ -516,7 +523,8 @@
           </div>
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h17">NOTRE ASSURANCE-GROUPE</head>
-            <p>Cette assurance, qui est entrée dans sa huitième année le 1<hi rend="superscript">er</hi> janvier dernier, continue de procurer fidèlement aux personnes désignées
+            <p>Cette assurance, qui est entrée dans sa huitième année le 1<hi rend="superscript"
+                >er</hi> janvier dernier, continue de procurer fidèlement aux personnes désignées
               par nos camarades disparus en cours d'exercice le secours financier pour lequel ils
               s'étaient sagement garantis. L'année s'est terminée avec des résultats relativement
               satisfaisants.</p>
@@ -604,7 +612,8 @@
               Henri-Jullien, Nantes (LoireAtlantique).</p>
             <p>Munoz Lucien, 29, chemin de Cabestany, Perpignan (PyrénéesOrientales).</p>
             <p>Roger Maurice, rue du Maréchal-Leclerc, Auneau (Eure-et-Loire). Thubeuf Henri, chez
-              Mme Isnard, traverse Bonnet, Plateau de la Viste, Marseille- 15<hi rend="superscript">°</hi> (Bouches-du-Rhône).</p>
+              Mme Isnard, traverse Bonnet, Plateau de la Viste, Marseille- 15<hi rend="superscript"
+                >°</hi> (Bouches-du-Rhône).</p>
             <p>Tonet Henri, dit Amel, 75, boulevard Charles-Livon, Marseille (Bouches-du-Rhône).</p>
             <pb n="16"/>
             <note type="foliation">— 16 —</note>
@@ -859,13 +868,14 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h33">LISTE DES MEMBRES DU COMITÉ
               D'ACTION</head>
-            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M <hi rend="superscript">°</hi> MASSON. Vice-Présidentes : Mmes CONTAMIN et DU BOS.
+            <p>Présidents : le Maréchal et Mme la Maréchale JUIN. Vice-Président : M <hi
+                rend="superscript">°</hi> MASSON. Vice-Présidentes : Mmes CONTAMIN et DU BOS.
               Secrétaire : M. COLLIER. Vice-Présidente honoraire : Mlle ARBEL. Trésorier honoraire :
               M. MAYER.</p>
             <p>MEMBRES</p>
             <p>Mlle BOUILLON, Mme BRISSET, M <hi rend="superscript">°</hi> BRULLIARD, MM. DE
               CHAUMONT-QUITRY, CHEPFER, Mme COLLIER, D<hi rend="superscript">r</hi> COUTELA, Mme
-              DIAN, M. GUICHARD, Mlle JALAGUIER, Mme LACOURTE, Mlle LEDOUX, D' RICORD, Mmes ROUX,
+              DIAN, M. GUICHARD, Mlle JALAGUIER, Mme LACOURTE, Mlle LEDOUX, Dr RICORD, Mmes ROUX,
               TALBOT, MM. CARRUT, délégué au Brésil, DUBERNARD, délégué au Mexique, le Président de
               l'Association des Anciens Combattants Français en Argentine.</p>
             <pb n="24"/>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -101,6 +106,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-20" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-20" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -210,42 +217,40 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Le 11 Novembre.</item>
-                    <item>Une belle manifestation.</item>
-                    <item>Hommage à Brieux.</item>
-                    <item>Le statut des Grands Invalides. La prorogation des délais.</item>
-                    <item>Notre Maison.</item>
-                    <item>Le Foyer des Veuves de Guerre.</item>
-                    <item>Légion d'Honneur.</item>
-                    <item>A Sainte-Maxime.</item>
-                    <item>Renouvellement des cartes d'invalidité.</item>
-                    <item>Un avis à lire.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Entre Nous.</item>
-                    <item>Inauguration du Monument au Maréchal Foch à Tarbes le 27 Octobre
-                      1935.</item>
-                    <item>Procès-verbal de la réunion de la Départementale du Tarn le 13 Octobre
-                      1935.</item>
-                    <item>Compte rendu de l'Assemblée de la Régionale de Limoges le 20 Octobre
-                      1935.</item>
-                    <item>Avis divers.</item>
-                    <item>Listes de donateurs.</item>
-                    <item>"Pour Eux».</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Le 11 Novembre.</item>
+                <item>Une belle manifestation.</item>
+                <item>Hommage à Brieux.</item>
+                <item>Le statut des Grands Invalides. La prorogation des délais.</item>
+                <item>Notre Maison.</item>
+                <item>Le Foyer des Veuves de Guerre.</item>
+                <item>Légion d'Honneur.</item>
+                <item>A Sainte-Maxime.</item>
+                <item>Renouvellement des cartes d'invalidité.</item>
+                <item>Un avis à lire.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Caisse Fraternelle.</item>
+                <item>Entre Nous.</item>
+                <item>Inauguration du Monument au Maréchal Foch à Tarbes le 27 Octobre 1935.</item>
+                <item>Procès-verbal de la réunion de la Départementale du Tarn le 13 Octobre
+                  1935.</item>
+                <item>Compte rendu de l'Assemblée de la Régionale de Limoges le 20 Octobre
+                  1935.</item>
+                <item>Avis divers.</item>
+                <item>Listes de donateurs.</item>
+                <item>"Pour Eux».</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -374,7 +379,8 @@
               dorénavant de percevoir, toujours à titre d'avance et toujours avec l'engagement du
               camarade de rembourser, au cas où ses droits ne seraient pas reconnus, des avances à
               partir du 1<hi rend="superscript">er</hi> janvier 1935. Les carnets provisoires qui
-              seront délivrés comporteront un premier coupon de rappel avec jouissance du 1<hi rend="superscript">er</hi> janvier 1935 et ceux de nos camarades qui ont déjà reçu
+              seront délivrés comporteront un premier coupon de rappel avec jouissance du 1<hi
+                rend="superscript">er</hi> janvier 1935 et ceux de nos camarades qui ont déjà reçu
               leur carnet provisoire d'avance se le verront <pb n="6"/>
               <note type="foliation">— 6 —</note> réclamé par la Sous-Intendance qui le leur
               échangera contre un carnet comportant un coupon de rappel, ainsi qu'il vient d'être
@@ -460,7 +466,8 @@
               d'évacuation est en cours et, avant peu, nous espérons que les essais de chauffage et
               de distribution d'eau pourront être effectués.</p>
             <p>Au cours d'une des dernières réunions de la Commission de la Maison, l'architecte
-              s'est engagé à nous livrer les étages complètement terminés pour le 1<hi rend="superscript">er</hi> décembre, et la Maison prête à recevoir son ameublement
+              s'est engagé à nous livrer les étages complètement terminés pour le 1<hi
+                rend="superscript">er</hi> décembre, et la Maison prête à recevoir son ameublement
               pour le 1<hi rend="superscript">er</hi> janvier.</p>
             <p>Si ces engagements sont tenus, comme nous l'espérons, notre Maison pourra donc, dès
               les premiers mois de l'an prochain, être mise à la disposition de nos camarades.</p>
@@ -515,7 +522,8 @@
               soldat du 1<hi rend="superscript">er</hi> Régiment de Zouaves. Bourotte (Edgar-Mary),
               ancien soldat du 4<hi rend="superscript">e</hi> Régiment d'Infanterie. Capelle
               (Julien-Henri), ancien soldat du 101<hi rend="superscript">e</hi> Régiment
-              d'Artillerie lourde. Gerbelli (Georges-Auguste-Marie), ancien soldat du 2<hi rend="superscript">°</hi> Régiment de Zouaves. Masson (René-Marie), ancien soldat du
+              d'Artillerie lourde. Gerbelli (Georges-Auguste-Marie), ancien soldat du 2<hi
+                rend="superscript">°</hi> Régiment de Zouaves. Masson (René-Marie), ancien soldat du
                 407<hi rend="superscript">°</hi> Régiment d'Infanterie. Truffert (Louis-Auguste),
               ancien soldat du 2<hi rend="superscript">°</hi> Régiment de Zouaves. Verdelet
               (Henri-Raymond), ancien soldat au 152<hi rend="superscript">°</hi> Rég. d'Infant.</p>
@@ -597,7 +605,8 @@
                 <p>Nous apprenons le décès : De notre camarade Girard (Auguste), de La
                   Guerche-de-Bretagne (Ille-et-Vilaine), décédé le 16 octobre 1935, à l'âge de 53
                   ans.</p>
-                <p>Né le 2 février 1882, à La Guerche (Ille-et-Vilaine), soldat au 71<hi rend="superscript">°</hi> Rég. d'Infanterie, notre camarade fut blessé à Verdun
+                <p>Né le 2 février 1882, à La Guerche (Ille-et-Vilaine), soldat au 71<hi
+                    rend="superscript">°</hi> Rég. d'Infanterie, notre camarade fut blessé à Verdun
                   (Cote 344), le 27 septembre 1917. Réformé à 100% art. 10, pour cécité complète,
                   Chevalier de la Légion d'Honneur, titulaire de la Médaille Militaire, il laisse
                   une veuve et quatre enfants.</p>
@@ -690,10 +699,12 @@
                 Cluzeleau, secrétaire général; Mme Cluzeleau, trésorière. Délégués départementaux:
                 pour la Creuse : Fauconnet; pour la Charente : Montbœuf; pour la Vienne:
                 Desbancs.</p>
-              <p>Les vœux suivants présentés à l'Assemblée sont adoptés à l'unanimité : " 1<hi rend="superscript">°</hi> Demande que l'allocation servie annuellement aux cama"
+              <p>Les vœux suivants présentés à l'Assemblée sont adoptés à l'unanimité : " 1<hi
+                  rend="superscript">°</hi> Demande que l'allocation servie annuellement aux cama"
                 rades privés de pension soit doublée; " 2<hi rend="superscript">°</hi> Que les
                 locaux des Maisons de repos de Franceville soient libres le matin à 9 heures au plus
-                tard, le 1<hi rend="superscript">er</hi> et le 16 de chaque mois; " 3<hi rend="superscript">°</hi> Que le Bureau de l'Union travaille à améliorer certains
+                tard, le 1<hi rend="superscript">er</hi> et le 16 de chaque mois; " 3<hi
+                  rend="superscript">°</hi> Que le Bureau de l'Union travaille à améliorer certains
                 "décrets-lois : " a) Celui qui ramène le coefficient de 1,40 à 1 pour les cama"
                 rades non titulaires de la carte du combattant, qui sont touchés ainsi " par ce
                 décret et par le Statut; " b) Révision des pensions des titulaires de la carte; " c)

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -101,6 +106,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2025-12-09" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2025-12-08" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -197,36 +204,35 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
-                  <list>
-                    <item>Rapport moral.</item>
-                    <item>Rapport financier du Trésorier.</item>
-                    <item>Bilan au 31 août 1924.</item>
-                    <item>Copie du bulletin de vote.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h4">Notes et Informations</head>
-                  <list>
-                    <item>Les victimes de la guerre représentées à la S. D. N.</item>
-                    <item>Le rôle des militants et le sort des victimes de la guerre.</item>
-                    <item>Transports.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h5">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Entre nous.</item>
-                    <item>Lettre de camarade.</item>
-                    <item>Décorations.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
+              <list>
+                <item>Rapport moral.</item>
+                <item>Rapport financier du Trésorier.</item>
+                <item>Bilan au 31 août 1924.</item>
+                <item>Copie du bulletin de vote.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Notes et Informations</head>
+              <list>
+                <item>Les victimes de la guerre représentées à la S. D. N.</item>
+                <item>Le rôle des militants et le sort des victimes de la guerre.</item>
+                <item>Transports.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h5">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Entre nous.</item>
+                <item>Lettre de camarade.</item>
+                <item>Décorations.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -249,7 +255,7 @@
               ; M. Lugol, sénateur ;</p>
             <p>Mme la maréchale Maunoury ; M. le docteur Morax ; M. Meyer, conseiller d'Etat ; M.
               Henry Paté, député; M. Pierre Rameil, député ;</p>
-            <p>M* Henri-Robert, de l'Académie Française, ancien bâtonnier de l'Ordre des Avocats;
+            <p>Me Henri-Robert, de l'Académie Française, ancien bâtonnier de l'Ordre des Avocats;
               Général Sainte-Claire-Deville ; M. Vallery-Radot ; M. Constant Verlot, député; M. le
               Professeur Walther, membre de l'Académie de Médecine.</p>
             <pb n="3"/>
@@ -283,7 +289,8 @@
               ne comportait aucun point de départ, dans ces conditions elle était applicable à dater
               du jour de sa promulgation.</p>
             <p>A ce sujet, nous remercions vivement M. l'intendant Zaigue et le commandant Lardy,
-              dont les efforts ont tendu à faire promulguer la loi dans le Journal Officiel du 1<hi rend="superscript">er</hi> mai.</p>
+              dont les efforts ont tendu à faire promulguer la loi dans le Journal Officiel du 1<hi
+                rend="superscript">er</hi> mai.</p>
             <p>Dès cette date, des démarches furent faites pour obtenir la rétroactivité à dater du
                 1<hi rend="superscript">er</hi> janvier 1924. Satisfaction nous a été donnée et nous
               remercions à nouveau MM. les Ministres des Pensions et des Finances qui ont tenu les
@@ -450,7 +457,8 @@
               Groupement. Ce service a été assuré par M <hi rend="superscript">°</hi> Marcel Bloch
               et notre président.</p>
             <p>Nous les remercions bien vivement. Nous témoignons également notre reconnaissance à
-                M<hi rend="superscript">e</hi> Burthe, notre notaire, à M<hi rend="superscript">e</hi> Castagnet, avoué, qui se chargent toujours bénévolement des affaires de
+                M<hi rend="superscript">e</hi> Burthe, notre notaire, à M<hi rend="superscript"
+                >e</hi> Castagnet, avoué, qui se chargent toujours bénévolement des affaires de
               notre Groupement.</p>
             <p>Bulletin. - Notre Bulletin est toujours attendu avec impatience, car nombreuses sont
               les lettres qui le réclament dès qu'il est en retard.</p>
@@ -749,7 +757,7 @@
             <p>Dans la liste des candidats ci-après, dix noms au plus devront être laissés. Les
               candidats non désirés comme administrateurs devront être soigneusement rayés.
               Laffargue (Aristide), né le 29 janvier 1887, à Bretagne-d'Armagnac (Gers). - 22, quai
-              Queyries, à Bordeaux (Gironde). Administra- teur sortant. Cabasson (Maurice), né le 31
+              Queyries, à Bordeaux (Gironde). Administrateur sortant. Cabasson (Maurice), né le 31
               janvier 1892, à Marseille (Bouches-du-Rhône). - 29, Chemin des Chartreux, Marseille.
               Courteix (Joseph), né le 15 mars 1892, à Faux-la-Montagne (Creuse). - 41, rue de
               Maistre, à Paris. Brossier. Administrateur sortant. Satge (Charles), né le 11 août
@@ -796,7 +804,8 @@
               <head type="subsection" rend="align(center)" xml:id="h14">Les victimes de la guerre
                 représentées à la S.D.N.</head>
               <p>M. René Cassin, président honoraire de l'Union Fédérale, a été désigné par le
-                Gouvernement comme membre de la délégation française à la V <hi rend="superscript">°</hi> Assemblée de la Société des Nations.</p>
+                Gouvernement comme membre de la délégation française à la V <hi rend="superscript"
+                  >°</hi> Assemblée de la Société des Nations.</p>
               <p>Nous sommes persuadés que M. René Cassin a su s'acquitter de cette haute mission
                 pour le plus grand bien des victimes de la guerre, des anciens combattants et dans
                 l'intérêt supérieur de la France.</p>
@@ -842,7 +851,8 @@
             <div type="subsection">
               <head type="subsection" rend="align(center)" xml:id="h16">TRANSPORTS</head>
               <div type="subsubsection">
-                <head type="subsubsection" rend="align(center)" xml:id="h17">1<hi rend="superscript">°</hi> Navigation</head>
+                <head type="subsubsection" rend="align(center)" xml:id="h17">1<hi rend="superscript"
+                    >°</hi> Navigation</head>
                 <p>La Compagnie de Navigation Paquet, 43, rue Lafayette, à Paris, siège social : 4,
                   place Sadi-Carnot, à Marseille (Bouches-du-Rhône), nous informe que la réduction
                   de 50% sur le prix du passage aux Aveugles, et 20% à la personne les accompagnant,
@@ -850,7 +860,8 @@
                   Compagnie.</p>
               </div>
               <div type="subsubsection">
-                <head type="subsubsection" rend="align(center)" xml:id="h18">2<hi rend="superscript">°</hi> Avis à nos camarades du Maine-et-Loire</head>
+                <head type="subsubsection" rend="align(center)" xml:id="h18">2<hi rend="superscript"
+                    >°</hi> Avis à nos camarades du Maine-et-Loire</head>
                 <p>Sur l'intervention de notre section départementale, la Compagnie des Chemins de
                   fer d'intérêt local de l'Anjou veut bien accorder, sur présentation de la carte
                   d'invalidité, le demi-tarif à l'aveugle et la gratuité à son guide.</p>
@@ -859,7 +870,8 @@
                 <note type="foliation">— 19 —</note>
               </div>
               <div type="subsubsection">
-                <head type="subsubsection" rend="align(center)" xml:id="h19">3<hi rend="superscript">°</hi> Avis aux camarades du Nord</head>
+                <head type="subsubsection" rend="align(center)" xml:id="h19">3<hi rend="superscript"
+                    >°</hi> Avis aux camarades du Nord</head>
                 <p>Nous donnons ci-dessous les réductions accordées et les lignes exploitées par les
                   différentes Compagnies de Transports du département du Nord.</p>
                 <p>Toutes ces réductions sont consenties sur simple présentation de la carte
@@ -927,7 +939,8 @@
               <p>Un violon imitation Gouarnerius, avec boîte noyer, sans archet. Prix à débattre. -
                 S'adresser au camarade Desangles, chez M. Giserand, menuisier, 36, rue de la
                 Montagne-Sainte-Geneviève, Paris ( 5<hi rend="superscript">°</hi> ).</p>
-              <p>Possédant un lot important de belles couvertures en laine blanche ( <formula notation="TeX">1 m. 80 \times 2 m. 30</formula> ), prix : 75 francs ; laine et
+              <p>Possédant un lot important de belles couvertures en laine blanche ( <formula
+                  notation="TeX">1 m. 80 \times 2 m. 30</formula> ), prix : 75 francs ; laine et
                 coton, couleurs variées, dites "jacquard" ( <formula notation="TeX">1 m. 80 \times 2
                   m. 25</formula> ), prix : 65 francs, - je me tiens à la disposition des camarades
                 pour leur livrer toutes commandes qu'ils voudront bien me passer. - Ecrire à
@@ -1119,7 +1132,7 @@
             <p>M. Kelikian, Plombières (Vosges) ..... 100 " A. Metal, Lyon ..... 10 " Mlles Gringeat
               ..... 50 " Mme Cunivot, Paris ..... 15 " Ecole de Clairfayts (Nord) ..... 5 " Mme la
               marquise de Villedeuil, Madrid (Espagne) ..... 100 " Produit d'une représentation
-              organisée par Mme Cheva- lier, Les Praz de Chamonix ..... 500 " M. André Roeser,
+              organisée par Mme Chevalier, Les Praz de Chamonix ..... 500 " M. André Roeser,
               Crécy-en-Brie (Seine-et-Marne) ..... 500 " M. Zirak, Lyon ..... 20 " Mlle Perrin,
               Dammartin (Seine-et-Marne) ..... 15 " La commune de Saint--André, Ile de la Réunion
               ..... 200 " Mlle E. Banzel, Papeete (Tahiti) ..... 20 " M. et Mme Darthiailh,
@@ -1127,7 +1140,8 @@
               Marseille ..... 20 " Mme H. Canevet Stubbs, Audruicq (P.-de-C.) ..... 200 " M.
               Goolioin, Paris ..... 100 Anonyme n <hi rend="superscript">°</hi> 18.645 ..... 50 " M.
               Ficatier, Pont-Audemer (Eure) ..... 25 " Mme Louise Pouiles, Pamiers (Ariège) ..... 10
-              " Les élèves de l'école de filles, 2, rue Roussel, La Garenne-Colombes ..... 80<hi rend="superscript">′</hi> "</p>
+              " Les élèves de l'école de filles, 2, rue Roussel, La Garenne-Colombes ..... 80<hi
+                rend="superscript">′</hi> "</p>
           </div>
         </div>
       </div>

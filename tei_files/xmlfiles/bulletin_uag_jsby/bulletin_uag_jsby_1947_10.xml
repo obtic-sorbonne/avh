@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -69,7 +69,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -108,6 +113,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2026-01-16" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2026-01-16" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -219,29 +226,29 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Pensions</item>
-                    <item>Allocations Familiales</item>
-                    <item>Securite Sociale</item>
-                    <item>Cartes d'Invalidité</item>
-                    <item>Accès au Métro</item>
-                    <item>Distinctions</item>
-                    <item>Radio</item>
-                    <item>A nos Camarades Brossiers</item>
-                    <item>Bibliothèque</item>
-                    <item>Lectures par le Disque</item>
-                    <item>Naissances - Mariages - Décès</item>
-                    <item>Avis</item>
-                    <item>Dans nos Sections</item>
-                    <item>Cotisations</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Pensions</item>
+                <item>Allocations Familiales</item>
+                <item>Securite Sociale</item>
+                <item>Cartes d'Invalidité</item>
+                <item>Accès au Métro</item>
+                <item>Distinctions</item>
+                <item>Radio</item>
+                <item>A nos Camarades Brossiers</item>
+                <item>Bibliothèque</item>
+                <item>Lectures par le Disque</item>
+                <item>Naissances - Mariages - Décès</item>
+                <item>Avis</item>
+                <item>Dans nos Sections</item>
+                <item>Cotisations</item>
+              </list>
             </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> SIEGE DE l'U. A. G., 49, RUE
             BLANCHE, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : TRINITE 85-83 — Chèque
             postal 160-31</fw>

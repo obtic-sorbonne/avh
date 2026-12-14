@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -66,7 +66,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -100,6 +105,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2025-12-11" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2025-12-11" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -250,42 +257,41 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
-                  <list>
-                    <item>Les Etats Généraux de la France meurtrie.</item>
-                    <item>Les mutilés français à Namur.</item>
-                    <item>Assemblée générale de 1927.</item>
-                    <item>Rajustement des pensions.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">Informations</head>
-                  <list>
-                    <item>Les « Amis des Soldats Aveugles ».</item>
-                    <item>Avis.</item>
-                    <item>A vendre.</item>
-                    <item>Aux vanniers.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Entre nous.</item>
-                    <item>Cotisations.</item>
-                    <item>Procès-verbaux : de l'Assemblée générale des Masseurs, de la Section
-                      départementale de Maine-et-Loire, de la Section départementale du Tarn, de la
-                      Régionale du Nord, de la Régionale du Rhône, de la séance du Conseil
-                      d'Administration du 21 mai 1927.</item>
-                    <item>Bibliothèque.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h1">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h2">SOMMAIRE</head>
+              <list>
+                <item>Les Etats Généraux de la France meurtrie.</item>
+                <item>Les mutilés français à Namur.</item>
+                <item>Assemblée générale de 1927.</item>
+                <item>Rajustement des pensions.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">Informations</head>
+              <list>
+                <item>Les « Amis des Soldats Aveugles ».</item>
+                <item>Avis.</item>
+                <item>A vendre.</item>
+                <item>Aux vanniers.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Caisse Fraternelle.</item>
+                <item>Entre nous.</item>
+                <item>Cotisations.</item>
+                <item>Procès-verbaux : de l'Assemblée générale des Masseurs, de la Section
+                  départementale de Maine-et-Loire, de la Section départementale du Tarn, de la
+                  Régionale du Nord, de la Régionale du Rhône, de la séance du Conseil
+                  d'Administration du 21 mai 1927.</item>
+                <item>Bibliothèque.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -308,9 +314,9 @@
               LugoL, sénateur;</p>
             <p>Mme la maréchale Maunoury; M. le docteur Morax; M. Meyer, conseiller d'Etat; M. Henry
               Paté, député; M. Pierre Rambil, député;</p>
-            <p>M  Henbi-Robert, de l'Académie Française, ancien bâtonnier de l'Ordre ue
-              Avocate; Général Sainte-Claire-Deville; M. Vallery-Radot; M. Constant Verlot, député;
-              M. le professeur Walrder, membre de l'Académie de Médecine.</p>
+            <p>M Henbi-Robert, de l'Académie Française, ancien bâtonnier de l'Ordre ue Avocate;
+              Général Sainte-Claire-Deville; M. Vallery-Radot; M. Constant Verlot, député; M. le
+              professeur Walrder, membre de l'Académie de Médecine.</p>
             <pb n="3"/>
             <p>Nous informons nos camarades et tous nos lecteurs, qu'en raison de la période des
               vacances, et ainsi que les années précédentes, le Bulletin ne paraîtra pas au mois
@@ -375,7 +381,8 @@
               réceptions auxquelles nous primes part furent toutes aussi magmifiques qu'émouvantes.
               A côté des cérémonies officielles, la section de Namur de la Fédération Nationale des
               Anciens Combattants et Invalides belges avait tenu à nous recevoir plus intimement, et
-              toute la journée du lundi 30 fut consacrée à nos vaillants camarades. En leur <pb n="5"/>
+              toute la journée du lundi 30 fut consacrée à nos vaillants camarades. En leur <pb
+                n="5"/>
               <note type="foliation">— 3 —</note> compagnie, nous fîmes un pieux pèlerinage dans
               cette vallée de la Meuse qui fut le théâtre de tant d'opérations meurtrières et
               partout, à Waulsort, à Dinant, la ville martyre où coula un sang généreux d'innocentes
@@ -443,7 +450,8 @@
                 d'articles-types pour les journaux d'information. C'est ceux-là surtout qu'il faut
                 toucher ; 3<hi rend="superscript">°</hi> De rechercher un moyen de faire faire des
                 conférences dans les différents postes de diffusion par la T, S. F.</p>
-              <p>Ces articles et ces conférences doivent tendre à prouver : 1<hi rend="superscript">°</hi> Que l'indice de rajustement que nous avons indiqué est, à la vérité, à
+              <p>Ces articles et ces conférences doivent tendre à prouver : 1<hi rend="superscript"
+                  >°</hi> Que l'indice de rajustement que nous avons indiqué est, à la vérité, à
                 peine égal à l'augmentation du coût de la vie ; 2<hi rend="superscript">°</hi> Que
                 les modalités de répartition constituent une violation fla-</p>
               <pb n="7"/>
@@ -805,10 +813,12 @@
                 délivrance des cartes de circulation gratuite par la Compagnie des Tramways
                 électriques d'Angers ; 4<hi rend="superscript">°</hi> soirée de gala du 17 février,
                 au Théâtre d'Angers, organisée par le Comité de Patronage, sous la présidence de M.
-                de la Villebiot, au profit de la Caisse départementale ; 5<hi rend="superscript">°</hi> rappel d'une lettre de la Société des Amis des Soldats Aveugles concernant
+                de la Villebiot, au profit de la Caisse départementale ; 5<hi rend="superscript"
+                  >°</hi> rappel d'une lettre de la Société des Amis des Soldats Aveugles concernant
                 le lit qui est mis à la disposition de nos camarades et de leur famille à l'Hôpital
                 SaintJoseph à Paris ; 6<hi rend="superscript">°</hi> en mars, réception de la
-                subvention annuelle de la Municipalité du May-sur-Evre ; 7<hi rend="superscript">°</hi> vœu du camarade Chupin concernant les pensions de nos veuves : ce vœu a
+                subvention annuelle de la Municipalité du May-sur-Evre ; 7<hi rend="superscript"
+                  >°</hi> vœu du camarade Chupin concernant les pensions de nos veuves : ce vœu a
                 été adopté à l'unanimité avec un ordre de priorité lors de la dernière Assemblée
                 générale de l'U. A. G. ; 8<hi rend="superscript">°</hi> au sujet du château, situé
                 près de Saumur, qui avait été offert à l'U. A. G. et dont le bureau de la Section
@@ -825,7 +835,7 @@
                 de bienveillante sympathie à nos camarades ainsi qu'à leurs familles. Cette journée
                 se termine joyeusement par un <pb n="18"/>
                 <note type="foliation">— 16 —</note> peu de musique et quelques chansonnettes pour
-                la plus grand satisfac- tion de tous.</p>
+                la plus grand satisfaction de tous.</p>
             </div>
             <div type="subsection">
               <head type="subsection" rend="align(center)" xml:id="h32">SITUATION FINANCIERE DU 10
@@ -833,8 +843,8 @@
               <p>Recettes :</p>
               <p>En caisse au 9 octobre 1926....................... Fr. 1.023 50 15 octobre. —
                 Subvention du Comité Interfédéral des Mutilés d'Angers perçue en octobre 1925 et non
-                por- tée par erreur dans la précédente situation............ 50 ¤ 4 novembre. —
-                Envoi de la Société de Géographie Com- merciale par l'entremise de M. le docteur
+                portée par erreur dans la précédente situation............ 50 ¤ 4 novembre. — Envoi
+                de la Société de Géographie Commerciale par l'entremise de M. le docteur
                 Barot........ 50 ¤ 17 février. — Soirée de gala au Théâtre d'Angers........ 1.452 55
                 Mars. — Intérêts Bons de la Défense Nationale.......... 31 25</p>
               <p>Total.................................... Fr. 2.607 30</p>
@@ -877,7 +887,8 @@
                 possible pour qu'un projet définitif puisse être soumis aux réunions des
                 départementales régionales et à l'Assemblée générale. Les camarades désirant faire
                 partie de la C. R. devront en faire leur demande et verser, pour alimenter cette
-                dernière, une cotisation de cent francs par an payables au 1<hi rend="superscript">er</hi> janvier.</p>
+                dernière, une cotisation de cent francs par an payables au 1<hi rend="superscript"
+                  >er</hi> janvier.</p>
               <p>Les rentes servies à la veuve et aux orphelins pourraient, comme le dit le projet,
                 être calculées sur les bases de la loi des accidents du travail et augmentées si la
                 cotisation prévue le rendait possible. Leurs versements pourraient se faire
@@ -993,8 +1004,11 @@
               <p>Ont donné leurs pouvoirs : Au président : Antoine, Izaac, Lallement, Toudouri. A
                 Favret : Arnault, Bois, Cabasson, Fauvel, Noireaux, Robert. A Guillam : Conan. A
                 Laffargue : Lagarde. 1<hi rend="superscript">°</hi> Lecture du procès-verbal de la
-                dernière séance. Ce procès-verbal est adopté à l'unanimité. 2<hi rend="superscript">°</hi> Lecture de la situation financière. Adoptée à l'unanimité. 3<hi rend="superscript">°</hi> Election d'un membre du Bureau et d'un administrateur.
-                Le trésorier et M. de Traversay procèdent au dépouillement du scrutin. 1<hi rend="superscript">°</hi> Election d'un membre du Bureau : Les voix sont ainsi
+                dernière séance. Ce procès-verbal est adopté à l'unanimité. 2<hi rend="superscript"
+                  >°</hi> Lecture de la situation financière. Adoptée à l'unanimité. 3<hi
+                  rend="superscript">°</hi> Election d'un membre du Bureau et d'un administrateur.
+                Le trésorier et M. de Traversay procèdent au dépouillement du scrutin. 1<hi
+                  rend="superscript">°</hi> Election d'un membre du Bureau : Les voix sont ainsi
                 départagées : 29 bulletins ont été reçus, 28 suffrages ont été exprimés, Bloncourt
                 est élu avec 25 voix. Les administrateurs Lauté, Nicolaï et Virot ont obtenu
                 respectivement une voix. 2<hi rend="superscript">°</hi> Election d'un administrateur
@@ -1012,7 +1026,8 @@
                 réformé 100%, art. 10, titre provisoire. Charles (Gabriel), Petit (Louis),
                 Cordonnier (Léon), Garnaud (André), Lebon (Louis), Denner (Robert), Houpert
                 (Marius), Boulanger (Gustave), 100%, art. 10, victime civile, titre définitif. Peil
-                (Nicolas), 5<hi rend="superscript">°</hi> Questions diverses : 1<hi rend="superscript">°</hi> Lecture d'une lettre du camarade Remia, qui demande
+                (Nicolas), 5<hi rend="superscript">°</hi> Questions diverses : 1<hi
+                  rend="superscript">°</hi> Lecture d'une lettre du camarade Remia, qui demande
                 qu'une section de sans-filistes soit créée au sein de l'Union. La question est
                 ajournée et reportée au prochain Conseil. 2<hi rend="superscript">°</hi> Lecture
                 d'une lettre de l'Union Fédérale, invitant le président de l'U. A. G. à assister au
@@ -1020,7 +1035,8 @@
                 juin prochain.</p>
               <p>Le président accepte cette invitation et se rendra au Congrès pour y représenter
                 l'Union. 3<hi rend="superscript">°</hi> L'invitation que le Phare de France adresse
-                à l'Union pour sa soirée du 23 mai 1927 est communiquée aux membres du Conseil. 4<hi rend="superscript">°</hi> Lecture d'une lettre que l'Association Valentin Hauy
+                à l'Union pour sa soirée du 23 mai 1927 est communiquée aux membres du Conseil. 4<hi
+                  rend="superscript">°</hi> Lecture d'une lettre que l'Association Valentin Hauy
                 envoie au Président de l'Union pour l'inviter à assister à son Assemblée générale
                 qui aura lieu le 22 mai 1927. 5<hi rend="superscript">°</hi> Lecture d'une lettre
                 que le Comité de l'Hartmannswillerkopf adresse à l'U. A. G. pour l'inviter à se
@@ -1043,7 +1059,9 @@
                 adoptée à l'unanimité en ce qui concerne l'impression et la traduction du Bulletin
                 en dialecte alsacien. Il est bien entendu que la subvention de 1.000 francs n'est
                 votée que pour une année à l'expiration de laquelle le Conseil examinera les
-                nouvelles propositions qui pourraient lui être faites. 9<hi rend="superscript">°</hi> Lecture d'une lettre du camarade Lagarde qui rend compte du 8<hi rend="superscript">°</hi> Congrès de l'U. N. C. à Clermont-Ferrand, auquel il a
+                nouvelles propositions qui pourraient lui être faites. 9<hi rend="superscript"
+                  >°</hi> Lecture d'une lettre du camarade Lagarde qui rend compte du 8<hi
+                  rend="superscript">°</hi> Congrès de l'U. N. C. à Clermont-Ferrand, auquel il a
                 assisté en qualité de délégué de l'Union.</p>
               <p>Les grandes questions abordées ont été : révision des pensions des malades de
                 l'intérieur; office du combattant; action civique des anciens combattants;
@@ -1063,7 +1081,7 @@
               <head type="subsection" rend="align(center)" xml:id="h37">BIBLIOTHEQUE</head>
               <p>Nous mettons à la disposition des camarades et des membres de leur famille les
                 livres en noir dont nous publions la liste ci-dessous et que nous devons à la
-                générosité de  notre président honoraire, M. Brieux :</p>
+                générosité de notre président honoraire, M. Brieux :</p>
               <p>Anet (Claude). Quand la terre trembla. About. L'Homme à l'oreille cassée. Aicard
                 (Jean). Maurin des Maures. Alain. Les Propos sur l'esthétique. D'Annunzio. Forse que
                 si forse che no.</p>
@@ -1158,7 +1176,7 @@
             <p>Mlle Jalaguier. Baronue de Grottiniss-Gernandt. Mme Henri. Mme Kalt. Mme L'Evesque.
               Mme Lévy-Weiss. M. Mayer.</p>
             <p>Mme Meyer. Mme Mus. M. Fiscal.</p>
-            <p>D' Scineider Colonel de Traversay.</p>
+            <p>Dr Schneider Colonel de Traversay.</p>
             <pb n="32"/>
             <note type="foliation">— 30 —</note>
           </div>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
@@ -69,7 +69,12 @@
         <quotation>
           <p>Tous les guillemets du texte ont été transformés en guillemets anglais</p>
         </quotation>
-      <interpretation><p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été rajoutés à certains tableaux, et les tirets représentant des répétitions ont été remplacés par l'information même qu'ils désignaient.</p></interpretation></editorialDecl>
+        <interpretation>
+          <p>Pour aider à la compréhension et à l'accessibilité du texte, des en-têtes ont été
+            rajoutés à certains tableaux, et les tirets représentant des répétitions ont été
+            remplacés par l'information même qu'ils désignaient.</p>
+        </interpretation>
+      </editorialDecl>
     </encodingDesc>
     <profileDesc>
       <textClass>
@@ -109,6 +114,8 @@
       </creation>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-10-19" who="#fchiffol">Corrections de divers éléments (balises, erreurs
+        ORC, coupures de mots, etc.)</change>
       <change when="2025-12-17" who="#fchiffol">Corrections structurelles et génération de la table
         des matières</change>
       <change when="2025-12-16" who="#fchiffol">Conversion du texte en XML-TEI</change>
@@ -238,52 +245,49 @@
             <hi rend="underline">POUR LES AVEUGLES PAR LES AVEUGLES</hi>
           </fw>
           <div type="section">
-            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de
-                <lb/>L'UNION DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9
-                avril 1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
-                  <list>
-                    <item>Election de Scapini.</item>
-                    <item>Une Commission mixte des Anciens Combattants.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h4">Informations</head>
-                  <list>
-                    <item>Une distinction méritée.</item>
-                    <item>Une circulaire du Ministère des Pensions au sujet du point de départ d'une
-                      augmentation de pension pour affection aggravée.</item>
-                    <item>Traitement de la Légion d'Honneur.</item>
-                    <item>Taxe civique des veuves.</item>
-                    <item>Avantages accordés par les chemins de fer en faveur des familles
-                      nombreuses.</item>
-                    <item>La carte du combattant.</item>
-                    <item>Nos délégations.</item>
-                    <item>Pour nos camarades de Franceville.</item>
-                    <item>Bibliothèque.</item>
-                  </list>
-                </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h5">Les Glanures du Mois</head>
-              </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h6">La Page des
-                  Sans-Filistes</head>
-              </div>
-              <div type="section">
-                <head type="section" rend="align(center)" xml:id="h7">Chronique de l'U. A.
-                    G.</head>
-                  <list>
-                    <item>Entre nous.</item>
-                    <item>Caisse Fraternelle.</item>
-                    <item>Cotisations volontaires.</item>
-                    <item>Procès-verbal de la séance du Conseil d'Administration du 3 Mars
-                      1928.</item>
-                    <item>Avis divers.</item>
-                  </list>
-                </div>
+            <head type="main" rend="align(center)" xml:id="h2">BULLETIN MENSUEL <lb/>de <lb/>L'UNION
+              DES AVEUGLES DE GUERRE <lb/>Reconnue d'utilité publique par décret du 9 avril
+              1921<lb/> et <lb/>Journal des Soldats Blessés aux Yeux</head>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h3">SOMMAIRE</head>
+              <list>
+                <item>Election de Scapini.</item>
+                <item>Une Commission mixte des Anciens Combattants.</item>
+              </list>
             </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h4">Informations</head>
+              <list>
+                <item>Une distinction méritée.</item>
+                <item>Une circulaire du Ministère des Pensions au sujet du point de départ d'une
+                  augmentation de pension pour affection aggravée.</item>
+                <item>Traitement de la Légion d'Honneur.</item>
+                <item>Taxe civique des veuves.</item>
+                <item>Avantages accordés par les chemins de fer en faveur des familles
+                  nombreuses.</item>
+                <item>La carte du combattant.</item>
+                <item>Nos délégations.</item>
+                <item>Pour nos camarades de Franceville.</item>
+                <item>Bibliothèque.</item>
+              </list>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h5">Les Glanures du Mois</head>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h6">La Page des Sans-Filistes</head>
+            </div>
+            <div type="section">
+              <head type="section" rend="align(center)" xml:id="h7">Chronique de l'U. A. G.</head>
+              <list>
+                <item>Entre nous.</item>
+                <item>Caisse Fraternelle.</item>
+                <item>Cotisations volontaires.</item>
+                <item>Procès-verbal de la séance du Conseil d'Administration du 3 Mars 1928.</item>
+                <item>Avis divers.</item>
+              </list>
+            </div>
+          </div>
           <fw type="footer" rend="align(center)">Administration :<lb/> Siège de l'U. A. G., 25, rue
             Ballu, PARIS (9<hi rend="superscript">e</hi>) <lb/> TÉLÉPH. : Central 44-88 — Chèque
             postal 160-31</fw>
@@ -314,8 +318,10 @@
           <div type="section">
             <head type="section" rend="align(center)" xml:id="h10">L'élection de Scapini</head>
             <p>Georges Scapini, Président de notre Association, candidat aux élections législatives
-              de 1928 dans la 1<hi rend="superscript">re</hi> circonscription du XVII<hi rend="superscript">e</hi> arrondissement de Paris, a remporté un succès éclatant. Au
-              scrutin de ballotage du dimanche 29 avril, Scapini qui, au 1<hi rend="superscript">er</hi> tour, avait groupé sur son nom 5.809 suffrages, a obtenu 10.550 voix, la
+              de 1928 dans la 1<hi rend="superscript">re</hi> circonscription du XVII<hi
+                rend="superscript">e</hi> arrondissement de Paris, a remporté un succès éclatant. Au
+              scrutin de ballotage du dimanche 29 avril, Scapini qui, au 1<hi rend="superscript"
+                >er</hi> tour, avait groupé sur son nom 5.809 suffrages, a obtenu 10.550 voix, la
               quasi-unanimité des suffrages exprimés. M. Pugliesi-Conti, le principal concurrent de
               Scapini, qui, dès le 1<hi rend="superscript">er</hi> tour de scrutin, avait été
               distancé par notre camarade, s'était retiré purement et simplement pour éviter une
@@ -401,7 +407,8 @@
             <p>Sur la proposition de M. Cassin, représentant l'Union Fédérale des Associations
               Francaises de Mutilés et Anciens Combattants (France), M. Sansanelli fut élu, à
               l'unanimité, président de ladite Commission.</p>
-            <p>Après discussion, la Commission décida, à l'unanimité : 1<hi rend="superscript">°</hi> de convoquer une Conférence Internationale; 2<hi rend="superscript">°</hi>
+            <p>Après discussion, la Commission décida, à l'unanimité : 1<hi rend="superscript"
+                >°</hi> de convoquer une Conférence Internationale; 2<hi rend="superscript">°</hi>
               que les convocations à la Conférence Internationale seraient faites au nom de la
               Commission</p>
             <pb n="6"/>
@@ -426,7 +433,8 @@
               affiliées à la C.I.A.M.A.C.; c) Les Associations étrangères qui se sont fait
               représenter à la Commission mixte et qui n'appartiennent ni à la C.I.A.M.A.C. ni à la
               F.I.D.A.C.</p>
-            <p>La Commission vota ensuite, à l'unanimité, les résolutions suivantes : 6<hi rend="superscript">°</hi> Résolution. - Quatre Commissions seront nommées pour ce
+            <p>La Commission vota ensuite, à l'unanimité, les résolutions suivantes : 6<hi
+                rend="superscript">°</hi> Résolution. - Quatre Commissions seront nommées pour ce
               Congrès :</p>
             <list type="ordered">
               <item>La Commission de la Paix, chargée : a) de l'action internationale des anciens
@@ -434,16 +442,16 @@
                 extérieures.</item>
               <item>Commission de Propagande chargée : a) de la diffusion des décisions prises par
                 le Congrès; b) de combattre les nouvelles tendancieuses.</item>
-            <pb n="7"/>
-            <note type="foliation">— 5 —</note>
+              <pb n="7"/>
+              <note type="foliation">— 5 —</note>
               <item>Commission des Victimes de la Guerre : a) Législation comparée; b) Entretien des
                 tombes.</item>
               <item>Commission des Prisonniers de guerre : a) Statut des prisonniers de guerre; b)
                 Prisonniers de la guerre 1914-18 encore en captivité.</item>
             </list>
-            <p>7<hi rend="superscript">°</hi>  Résolution. - Les votes auront lieu par Etat. La voix de chaque Etat sera acquise à
-              la majorité des Associations de cet Etat participant au Congrès, Associations
-              existantes à la date du 31 mars 1928.</p>
+            <p>7<hi rend="superscript">°</hi> Résolution. - Les votes auront lieu par Etat. La voix
+              de chaque Etat sera acquise à la majorité des Associations de cet Etat participant au
+              Congrès, Associations existantes à la date du 31 mars 1928.</p>
             <p>La Commission exprime le désir que les votes des Etats aient lieu à l'unanimité; au
               cas où l'unanimité serait impossible, le vote serait acquis à la majorité des deux
               tiers des Etats présents au Congrès.</p>
@@ -510,11 +518,13 @@
               <p>Cette manière de voir est nettement contraire, d'une part, aux dispositions de
                 l'article 7 de la loi du 31 mars 1919, qui ne prévoient aucun délai pour la
                 production des demandes de revision de pension temporaire pour aggravation, et,
-                d'autre part, aux dispositions des 10<hi rend="superscript">°</hi> et 12<hi rend="superscript">°</hi> circulaires mensuelles (Titre III, paragraphe 3) qui
+                d'autre part, aux dispositions des 10<hi rend="superscript">°</hi> et 12<hi
+                  rend="superscript">°</hi> circulaires mensuelles (Titre III, paragraphe 3) qui
                 indiquent le mode de liquidation des droits d'un pensionné temporaire ayant demandé
                 une revision pour aggravation dans les six mois qui précèdent l'expiration de sa
                 pension temporaire.</p>
-              <p>La réponse faite au paragraphe A de la 'circulaire N<hi rend="superscript">°</hi>3.252 / <hi rend="superscript">AD</hi> ne concerne que le classement à donner
+              <p>La réponse faite au paragraphe A de la 'circulaire N<hi rend="superscript"
+                >°</hi>3.252 / <hi rend="superscript">AD</hi> ne concerne que le classement à donner
                 aux dossiers dans l'envoi à la Commission consultative médicale, mais ne peut porter
                 atteinte aux droits ouverts par la loi aux pensionnés temporaires; elle ne saurait
                 avoir pour effet d'interdire à un pensionné temporaire qui a passé une visite
@@ -528,7 +538,8 @@
                 revision pour aggravation ", la demande pour aggravation étant jointe au
                 dossier.</p>
               <p>Le dossier sera adressé à la Commission consultative médicale dans le premier lot
-                (paragraphe II de la circulaire N<hi rend="superscript">°</hi>0143 / <hi rend="superscript">Ad</hi> et 61 E.M./P, du 5 janvier 1925.</p>
+                (paragraphe II de la circulaire N<hi rend="superscript">°</hi>0143 / <hi
+                  rend="superscript">Ad</hi> et 61 E.M./P, du 5 janvier 1925.</p>
               <p>Les sous-intendants départementaux des pensions se conformeront pour la délivrance
                 d'un titre d'allocation provisoire d'attente aux pres- <pb n="10" break="no"/>
                 <note type="foliation">— 8 —</note> criptions des 10<hi rend="superscript">°</hi> et
@@ -560,7 +571,8 @@
                 d'Honneur</head>
               <p>En son article 44, la loi des finances du 28 décembre 1927 stipule ce qui suit : "A
                 partir du 1<hi rend="superscript">er</hi> janvier 1928, les traitements de la Légion
-                d'honneur et de la Médaille militaire sont payables en un seul terme fixé au 1<hi rend="superscript">er</hi> décembre. "</p>
+                d'honneur et de la Médaille militaire sont payables en un seul terme fixé au 1<hi
+                  rend="superscript">er</hi> décembre. "</p>
               <pb n="11"/>
               <note type="foliation">— 9 —</note>
             </div>
@@ -587,18 +599,18 @@
               <p>Au moment où la période de vacances va commencer, nous croyons devoir rappeler à
                 nos camarades certains avantages qui sont accordés par les Compagnies de chemins de
                 fer et dont beaucoup d'entre eux sont susceptibles de bénéficier :</p>
-                <p>Taux de la réduction. - Dans les familles comptant au minimum 3 enfants de
-                  moins de 18 ans, le père, la mère et chacun des enfants de moins de 18 ans
-                  bénéficieront, sur présentation d'une carte d'identité strictement personnelle, de
-                  la réduction ci-après sur les prix (majorations et impôt compris) des billets
-                  simples à place entière (ou des billets simples à demi-place pour les enfants de 3
-                  à 7 ans) et sur les prix (majorations et impôt compris) des billets d'aller et
-                  retour ordinaires :
-                  <list><item>30 0/0 pour les membres des families de 3 enfants</item>
-                    <item>40 0/0 - - 4 -</item>
-                    <item>50 0/0 - - 5 -</item>
-                    <item>60 0/0 - - 6 -</item>
-                    <item>70 0/0 - - 7 - et plus.</item></list></p>
+              <p>Taux de la réduction. - Dans les familles comptant au minimum 3 enfants de moins de
+                18 ans, le père, la mère et chacun des enfants de moins de 18 ans bénéficieront, sur
+                présentation d'une carte d'identité strictement personnelle, de la réduction
+                ci-après sur les prix (majorations et impôt compris) des billets simples à place
+                entière (ou des billets simples à demi-place pour les enfants de 3 à 7 ans) et sur
+                les prix (majorations et impôt compris) des billets d'aller et retour ordinaires : <list>
+                  <item>30 0/0 pour les membres des families de 3 enfants</item>
+                  <item>40 0/0 - - 4 -</item>
+                  <item>50 0/0 - - 5 -</item>
+                  <item>60 0/0 - - 6 -</item>
+                  <item>70 0/0 - - 7 - et plus.</item>
+                </list></p>
               <pb n="12"/>
               <note type="foliation">— 10 —</note>
               <p>Demande de cartes d'identité. - La demande de cartes d'identité doit être adressée
@@ -610,7 +622,8 @@
                 maire.</p>
               <p>Il doit être produit, à l'appui de la demande : 1<hi rend="superscript">°</hi> Un
                 livret de famille ou tout autre pièce équivalente (extraits d'actes de l'état civil,
-                etc.), justifiant du lien de parenté entre les intéressés; 2<hi rend="superscript">°</hi> Une pièce officielle (livret militaire, carte d'électeur, carte d'identité
+                etc.), justifiant du lien de parenté entre les intéressés; 2<hi rend="superscript"
+                  >°</hi> Une pièce officielle (livret militaire, carte d'électeur, carte d'identité
                 délivrée par les préfectures, certificat de nationalité, acte de naturalisation,
                 titre de pension, ou toutes autres pièces équivalentes) justifiant de la nationalité
                 des intéressés. 3<hi rend="superscript">°</hi> Un certificat de vie, établi par le
@@ -828,7 +841,8 @@
                 Emile Felse, Jean Ferrandi, Louis Hubert et Léon Maria, juge sévèrement cet
                 organisme. Ecoutez, par exemple, Jean Brière parler de l'élection des membres du
                 Bureau de la Confédération : "Deux groupes de candidats se sont trouvés en présence
-                : l'un tendant à l'orientation directe vers l'action civique, l'autre imbu de la <pb n="19"/>
+                : l'un tendant à l'orientation directe vers l'action civique, l'autre imbu de la <pb
+                  n="19"/>
                 <note type="foliation">— 17 —</note> tendance dite administrative, ne prétendant
                 qu'au terrain des seules revendications matérielles. " Ont été élus du Bureau, les
                 hommes de la conception " vieille " équipe ". " La Confédération Nationale se refuse
@@ -892,7 +906,8 @@
                 pour que le public sache où trouver, pour les employer, ceux qui ne demandent qu'à
                 travailler; 2<hi rend="superscript">°</hi> La R. A. offrira gratuitement, à tous les
                 aveugles, des postes récepteurs qui leur permettront d'écouter les radio-concerts, à
-                la suite de souscriptions, qui seront réalisées prochainement; 3<hi rend="superscript">°</hi> Elle éditera, chaque semaine, Le Journal de la R. A.
+                la suite de souscriptions, qui seront réalisées prochainement; 3<hi
+                  rend="superscript">°</hi> Elle éditera, chaque semaine, Le Journal de la R. A.
                 mentionné ci-dessus, qui fournira des renseignements sur le mouvement radiophonique
                 en général, et une sélection des programmes par T.S.F., tout d'abord ceux des six
                 postes parisiens et, par la suite, ceux de province et de l'étranger. On y trouvera
@@ -1111,7 +1126,8 @@
                 nouveau versement.</p>
               <p>Defours (C.), 5 fr.; Patisson, 10 fr.; Soubié, 5 fr.; Mouillé, 30 fr. ; Moricel, 10
                 fr. ; Grelaud, 20 fr.</p>
-              <p>Cotisations pour l'année 1928, envoyées à la date du 1<hi rend="superscript">er</hi> mai, par les camarades : <pb n="27"/>
+              <p>Cotisations pour l'année 1928, envoyées à la date du 1<hi rend="superscript"
+                  >er</hi> mai, par les camarades : <pb n="27"/>
                 <note type="foliation">— 25 —</note> Peuchamiel, Charrier, Rouhaud, Deboulet, Lamy,
                 Viguier, Kolb, Martin (M.), Reyné, Aubineau, Arnould, Duplan, Girou, Prévost (G.),
                 Bois, Erbetta, Coinchelin, Paulin, Briel, Guilbert, Masselier, Lacombe, Freidinger,
@@ -1160,7 +1176,8 @@
               <p>Ont donné leurs pouvoirs: Au président: Antoine, Goubin, Izaac, Lallement. A
                 Favret: Amault, Cabasson, Grillet, Robert (Maurice). A Noireaux : Derunder. A
                 Bloncourt: Courteix, Satgé. A Laffargue : Lagarde. 1<hi rend="superscript">°</hi>
-                Lecture du procès-verbal de la séance du 28 janvier 1928. Adopté à l'unanimité. 2<hi rend="superscript">°</hi> Lecture de la situation financière des mois de janvier
+                Lecture du procès-verbal de la séance du 28 janvier 1928. Adopté à l'unanimité. 2<hi
+                  rend="superscript">°</hi> Lecture de la situation financière des mois de janvier
                 et février 1928.</p>
               <p>Adoptée à l'unanimité. 3<hi rend="superscript">°</hi> Examen de la situation des
                 aveugles non pensionnés. Communication est donnée des lettres de sept aveugles dont
@@ -1183,7 +1200,8 @@
                 de la Seine et les Sections de la Seine des Associations Nationales, le Conseil
                 estime qu'il n'est pas utile de créer dans la Seine une Section de l'U. A. G.
                 uniquement pour permettre son adhésion à l'Union Départementale et décide de ne
-                donner aucune suite à la demande qui a été soumise à son examen. 5<hi rend="superscript">°</hi> Action civique des anciens combattants. Lecture des
+                donner aucune suite à la demande qui a été soumise à son examen. 5<hi
+                  rend="superscript">°</hi> Action civique des anciens combattants. Lecture des
                 lettres des administrateurs de province. Lecture est ensuite donnée d'une motion,
                 déposée par Muller, préconisant la nécessité d'une action civique des anciens
                 combattants et précisant dans quelles conditions cette action devrait être menée.
@@ -1192,9 +1210,12 @@
                 tendant à surseoir au vote de la motion Muller, qui nécessite un examen approfondi,
                 en raison même des nombreuses questions qu'elle considère.</p>
               <p>Le Conseil donne mandat au délégué de l'U. A. G. au Conseil National des 10 et 11
-                mars 1928, de se prononcer éventuellement sur les trois points suivants : 1<hi rend="superscript">°</hi> Action civique, seulement à propos des questions ayant
+                mars 1928, de se prononcer éventuellement sur les trois points suivants : 1<hi
+                  rend="superscript">°</hi> Action civique, seulement à propos des questions ayant
                 rallié l'adhésion unanime des anciens combattants. 2<hi rend="superscript">°</hi>
-                Non ratification des accords de Washington et de Londres. 3<hi rend="superscript">°</hi> Maintien de la paix par le respect des traités. 6<hi rend="superscript">°</hi> Questions diverses. Lecture est donnée des demandes d'adhésion de :
+                Non ratification des accords de Washington et de Londres. 3<hi rend="superscript"
+                  >°</hi> Maintien de la paix par le respect des traités. 6<hi rend="superscript"
+                  >°</hi> Questions diverses. Lecture est donnée des demandes d'adhésion de :
                 Serdobel (Paul), 13, rue des Fusiliers-Marins, Rosendael (Nord), ancien combattant,
                 réformé à 1000 / 0, article 10 , titre définitif.</p>
               <p>Dysserinck (Marceau), cité Alsacienne, Avesnes-sur-Helpe (Nord), victime civile,
