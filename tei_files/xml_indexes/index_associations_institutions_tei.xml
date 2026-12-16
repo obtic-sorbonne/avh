@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/ns/1.0" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Index des asssociations, institutions, œuvres et fédérations du fonds "Aveugles de
+          Guerre"</title>
+        <respStmt>
+          <resp>Création et remplissage</resp>
+          <name>Gemini Notebook</name>
+        </respStmt>
+        <respStmt>
+          <resp>Relecture et corrections</resp>
+          <name>Floriane Chiffoleau</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Sorbonne Université</publisher>
+        <date>2026</date>
+        <availability>
+          <licence target="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution
+            4.0 International</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Indexation et définition établies d'après le dépouillement des documents du fonds
+          "Aveugles de guerre" de l'AVH (Journal des Soldats Blessés aux Yeux, Pour le Foyer du
+          Soldat Aveugle, Bulletins mensuels de l'Union des Aveugles de Guerre 1919-1959).</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Mise en place d'un index dans le cadre du projet de création d'une édition numérique du
+          fonds "Aveugles de guerre" de la bibliothèque patrimoniale de l'AVH.</p>
+      </projectDesc>
+    </encodingDesc>
+    <revisionDesc>
+      <change when="2026-12-15" who="#fchiffol">Ajout de nouvelles entités</change>
+      <change when="2026-10-16" who="#fchiffol">Création de l'index</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <head>Index des Associations, Institutions et Fédérations (TEI P5)</head>
+      <!-- CATEGORIE 1 : ASSOCIATIONS ET OEUVRES FRANCAISES POUR LES AVEUGLES -->
+      <listOrg type="orgGroup">
+        <head>1. Associations et Œuvres françaises pour les Aveugles (Guerre et Civils)</head>
+        <org xml:id="org_uag">
+          <orgName>Union des Aveugles de Guerre (U.A.G.)</orgName>
+          <orgName type="variant">Union Nationale des Aveugles de Guerre / Groupement National des
+            Aveugles de Guerre</orgName>
+          <label type="domain">Association nationale de grands invalides</label>
+          <desc>Fondée en 1918 (décret de reconnaissance d'utilité publique en 1921), l'UAG est la
+            principale association créée "par les aveugles, pour les aveugles". Basée rue Ballu puis
+            au 49, rue Blanche à Paris, elle assure la défense des droits (pensions, allocations),
+            le secours mutuel, l'approvisionnement en matières premières et le développement
+            culturel (Livre Parlé, Franceville).</desc>
+        </org>
+        <org xml:id="org_fsa">
+          <orgName>Pour le Foyer du Soldat Aveugle (F.S.A.)</orgName>
+          <orgName type="variant">Association dite "Pour le Foyer du Soldat Aveugle" / Le Foyer du
+            Soldat Aveugle / Foyer du Soldat Aveugle / Œuvre Pour le Foyer du Soldat
+            Aveugle</orgName>
+          <label type="domain">Œuvre d'assistance et de secours</label>
+          <desc>Œuvre d'assistance fondée pendant la Grande Guerre par Justin Godart, Maurice Donnay
+            et Eugène Brieux, reconnue d'utilité publique en 1917. Elle attribue des rentes
+            annuelles, des secours d'urgence et du matériel aux soldats devenus aveugles au
+            combat.</desc>
+        </org>
+        <org xml:id="org_avh">
+          <orgName>Association Valentin Haüy (A.V.H.)</orgName>
+          <orgName type="variant">Association Valentin Haüy pour le bien des aveugles</orgName>
+          <label type="domain">Institution historique d'assistance aux aveugles</label>
+          <desc>Fondée en 1889 par Maurice de La Sizeranne, l'AVH fournit aux aveugles de guerre ses
+            ateliers de rééducation (brosserie, cannage), sa vaste bibliothèque en Braille (rue
+            Duroc à Paris) et ses comptoirs de fournitures techniques.</desc>
+        </org>
+        <org xml:id="org_sirla">
+          <orgName>Société d'Impression et de Reliure du Livre pour les Aveugles (SIRLA / Le Livre
+            de l'Aveugle)</orgName>
+          <orgName type="variant">Le Livre de l'Aveugle / Association dite "Le Livre de l'Aveugle" /
+            Bibliothèque du Livre de l'Aveugle</orgName>
+          <label type="domain">Imprimerie et bibliothèque Braille</label>
+          <desc>Organisme d'édition, d'impression et de prêt de livres en relief Braille au service
+            des aveugles de guerre et civils, collaborant étroitement avec les bibliothèques
+            spécialisées.</desc>
+        </org>
+        <org xml:id="org_asa">
+          <orgName>Les Amis des Soldats Aveugles (A.S.A.)</orgName>
+          <orgName type="variant">Société "Les Amis des Soldats Aveugles"</orgName>
+          <label type="domain">Société de secours et de patronage</label>
+          <desc>Société de bienfaisance apportant un soutien financier, moral et matériel individuel
+            aux blessés aux yeux et à leurs familles.</desc>
+        </org>
+        <org xml:id="org_abri">
+          <orgName>L'Abri du Soldat Aveugle</orgName>
+          <label type="domain">Maison d'accueil et atelier collectif</label>
+          <desc>Établissement d'hébergement et d'apprentissage artisanal (rue du Commandant-Marchand
+            à Paris puis à Boulogne-sur-Seine) offrant un foyer permanent aux aveugles de guerre
+            isolés ou sans famille.</desc>
+          <label type="domain">Foyer communautaire et atelier</label>
+          <desc>Œuvre et foyer d'hébergement permanent fondé à Paris (10, rue du
+            Commandant-Marchand) puis déplacé à Boulogne-sur-Seine. Conçu comme une maison familiale
+            et un atelier artisanal (brosserie, vannerie) pour les aveugles sans famille ou
+            isolés.</desc>
+        </org>
+        <org xml:id="org_ateliers_aveugles">
+          <orgName>Société des Ateliers d'Aveugles</orgName>
+          <orgName type="variant">Les Ateliers d'Aveugles</orgName>
+          <label type="domain">Ateliers de travail protégé</label>
+          <desc>Structure industrielle et artisanale organisant le travail manuel rémunéré des
+            aveugles (brosserie, vannerie, sparterie).</desc>
+        </org>
+        <org xml:id="org_ecole_massage">
+          <orgName>École de massage des soldats aveugles / Œuvre des Masseurs</orgName>
+          <label type="domain">Centre de formation professionnelle médicale</label>
+          <desc>Établissement spécialisé formant les aveugles de guerre aux techniques du massage
+            médical et rééducatif en vue de l'obtention du diplôme d'État et d'un placement en
+            milieu hospitalier ou thermal.</desc>
+        </org>
+        <org xml:id="org_aaf">
+          <orgName>Amitié des Aveugles de France (A.A.F.)</orgName>
+          <label type="domain">Groupement de solidarité fraternelle</label>
+          <desc>Association d'entraide regroupant aveugles civils et militaires pour la défense de
+            leurs intérêts sociaux et culturels.</desc>
+        </org>
+        <org xml:id="org_olsa">
+          <orgName>Œuvre Nationale du Livre des Aveugles de Guerre (O.L.S.A.)</orgName>
+          <orgName type="variant">Œuvre Nationale du Livre des Aveugles de Guerre / Comité Central
+            de l'Œuvre du Livre des Aveugles de Guerre / Imprimerie Beaunoise du Livre des Aveugles
+            de Guerre</orgName>
+          <label type="domain">Édition Braille et centrale d'impression (Nantes)</label>
+          <desc>Comité central et imprimerie (notamment Beaunoise à Nantes) dédiés à la
+            transcription, la frappe et la diffusion gratuite d'ouvrages littéraires et
+            scientifiques en Braille pour les aveugles de guerre.</desc>
+        </org>
+        <org xml:id="org_fede_mutiles_yeux">
+          <orgName>Fédération des Mutilés des Yeux</orgName>
+          <orgName type="variant">Société des Mutilés des Yeux / Association des Mutilés des Yeux /
+            Fédération des Aveugles de guerre, des blessés et malades des yeux</orgName>
+          <label type="domain">Fédération syndicale et corporative</label>
+          <desc>Groupement unifiant les associations de mutilés visuels, borgnes et blessés de la
+            face pour la revendication de barèmes de pensions adaptés.</desc>
+        </org>
+        <org xml:id="org_unac">
+          <orgName>Union Nationale des Aveugles Civils (U.N.A.C.)</orgName>
+          <label type="domain">Association nationale d'invalides civils</label>
+          <desc>Organisation représentant les aveugles de la vie civile (naissance, maladie,
+            accidents du travail), militant pour l'extension des droits d'assistance et du statut de
+            la cécité.</desc>
+        </org>
+        <org xml:id="org_fabe">
+          <orgName>Association Française des Espérantistes Aveugles</orgName>
+          <orgName type="variant">F.A.B.E. (Franca Asocio de Blindaj Esperantistoj)</orgName>
+          <label type="domain">Association d'aveugles / Mouvement espérantiste</label>
+          <desc>Association fondée le 1er juin 1929 à l'INJA sous le parrainage de Gabriel
+            Grosjean-Maupin, Théophile Cart, Edgard Guilbeau et Pierre Villey. Elle regroupe les
+            aveugles espérantistes français (F.A.B.E. étant le sigle en espéranto pour Franca Asocio
+            de Blindaj Esperantistoj) pour promouvoir la pratique de la langue auxiliaire et les
+            échanges mondiaux en Braille.</desc>
+        </org>
+      </listOrg>
+      <!-- CATEGORIE 2 : CONFEDERATIONS ET UNIONS DE COMBATTANTS ET MUTILES EN FRANCE -->
+      <listOrg type="orgGroup">
+        <head>2. Confédérations et Unions de Combattants et Mutilés de Guerre (France)</head>
+        <org xml:id="org_ufac">
+          <orgName>Union Française des Associations de Combattants (U.F.A.C.)</orgName>
+          <orgName type="variant">Union Française des Associations de Combattants, Prisonniers,
+            Combattants de la Libération et Victimes des deux guerres</orgName>
+          <label type="domain">Organisme faîtier des anciens combattants et victimes de
+            guerre</label>
+          <desc>Organisme coordinateur créé au lendemain de la Seconde Guerre mondiale regroupant
+            toutes les associations de combattants, déportés, résistants et mutilés des deux guerres
+            pour la défense de leurs droits statutaires.</desc>
+        </org>
+        <org xml:id="org_uf">
+          <orgName>Union Fédérale des Associations Françaises de Mutilés et Réformés
+            (U.F.)</orgName>
+          <orgName type="variant">Union Fédérale des Associations de Mutilés</orgName>
+          <label type="domain">Grande fédération de mutilés de guerre</label>
+          <desc>L'une des plus importantes confédérations démocratiques de mutilés et réformés de la
+            Grande Guerre, partenaire majeur de l'UAG dans les campagnes d'action
+            parlementaire.</desc>
+        </org>
+        <org xml:id="org_unc">
+          <orgName>Union Nationale des Combattants (U.N.C.)</orgName>
+          <label type="domain">Grande association nationale de combattants</label>
+          <desc>Mouvement civique et patriotique d'anciens combattants fondé en 1918 sous le
+            patronage de Clemenceau et du Père Brottier.</desc>
+        </org>
+        <org xml:id="org_unmr">
+          <orgName>Union Nationale des Mutilés et Réformés (U.N.M.R.)</orgName>
+          <label type="domain">Fédération nationale d'invalides militaires</label>
+          <desc>Groupement national d'invalides de guerre axé sur la revalorisation des pensions et
+            la protection de la famille de l'invalide.</desc>
+        </org>
+        <org xml:id="org_agmg">
+          <orgName>Association Générale des Mutilés de la Guerre (A.G.M.G.)</orgName>
+          <label type="domain">Association pionnière de grands mutilés</label>
+          <desc>Créée dès 1915 pour regrouper les blessés militaires et lutter contre l'insuffisance
+            de la législation de 1831.</desc>
+        </org>
+        <org xml:id="org_confederation_nationale">
+          <orgName>Confédération Nationale des Anciens Combattants et Victimes de la Guerre / de la
+            France Meurtrie</orgName>
+          <label type="domain">Rassemblement du "Front Unique" des victimes de guerre</label>
+          <desc>Organisme né des "États Généraux de la France Meurtrie" (1927-1928) unifiant toutes
+            les fédérations de mutilés pour imposer la revalorisation des pensions face à
+            l'inflation.</desc>
+        </org>
+        <org xml:id="org_comite_entente">
+          <orgName>Comité d'Entente des Grandes Associations Nationales de Combattants et des Grands
+            Invalides de Guerre</orgName>
+          <orgName type="variant">Comité d'Entente des Grands Invalides de Guerre</orgName>
+          <label type="domain">Cartel de concertation inter-associations</label>
+          <desc>Instance permanente de concertation entre les présidents des grandes associations de
+            grands mutilés (aveugles, grands amputés, grands brûlés, alités) pour mener des
+            négociations directes avec le Ministère des Finances et des Anciens Combattants.</desc>
+        </org>
+      </listOrg>
+      <!-- CATEGORIE 3 : FONDATIONS, OEUVRES ET INSTITUTIONS INTERNATIONALES ET ETRANGERES -->
+      <listOrg type="orgGroup">
+        <head>3. Fondations, Œuvres et Institutions Internationales et Étrangères</head>
+        <org xml:id="org_pbrwf">
+          <orgName>Permanent Blind Relief War Fund (P.B.R.W.F.)</orgName>
+          <orgName type="variant">Permanent Blind Relief War Fund for Soldiers and Sailors /
+            Permanent Blind Relief War Fund Incorporated / Permanent Blind Relief War Fund to the
+            Alliés</orgName>
+          <label type="domain">Fondation philanthropique franco-américaine</label>
+          <desc>Fondation américaine créée à New York en 1916 par M. et Mme George Kessler et Mme
+            Webster. Elle a financé l'équipement des écoles de Neuilly et Rochecorbon, la création
+            du magasin de vente et le soutien financier direct des aveugles alliés.</desc>
+        </org>
+        <org xml:id="org_red_cross">
+          <orgName>American Red Cross / Croix-Rouge Américaine</orgName>
+          <label type="domain">Organisation humanitaire américaine</label>
+          <desc>Présente en France dès 1917, elle a fourni des subsides considérables, du matériel
+            médical, des prothèses et du personnel sanitaire pour les rééducations
+            d'aveugles.</desc>
+        </org>
+        <org xml:id="org_abp_afob">
+          <orgName>American Braille Press (A.B.P.) / American Foundation for Overseas Blind
+            (A.F.O.B.)</orgName>
+          <orgName type="variant">American Braille Press for War Disabled</orgName>
+          <label type="domain">Fondation internationale d'édition Braille et du Livre Parlé</label>
+          <desc>Successeure du PBRWF dirigée par William Nelson Cromwell et Georges Raverat, l'ABP
+            (devenue AFOB) a développé la production industrielle de livres en Braille et financé
+            l'émergence du "Livre Parlé" sur disque microsillon.</desc>
+        </org>
+        <org xml:id="org_phare_france">
+          <orgName>Le Phare de France (Comité Franco-Américain pour les Aveugles de
+            Guerre)</orgName>
+          <label type="domain">Centre d'accueil et de rééducation franco-américain</label>
+          <desc>Établissement fondé rue Daru à Paris par Miss Winifred Holt et Miss Grace Harper,
+            offrant hébergement, cours d'anglais, escrime, musique et rééducation artisanale.</desc>
+          <label type="domain">Centre d'accueil et de rééducation</label>
+          <desc>Établissement parisien (14, rue Daru) fondé par le Comité Franco-Américain (Miss
+            Winifred Holt et Miss Grace Harper). Il proposait un hébergement, un restaurant
+            communautaire, des ateliers d'apprentissage, des cours de musique et d'escrime, ainsi
+            qu'un club de loisirs pour les aveugles de guerre.</desc>
+        </org>
+        <org xml:id="org_st_dunstans">
+          <orgName>St Dunstan's</orgName>
+          <label type="domain">Institution britannique pour aveugles de guerre</label>
+          <desc>Organisme britannique de référence créé à Londres par Sir Arthur Pearson pour la
+            rééducation, l'appareillage et le suivi à vie des soldats et marins aveugles de l'Empire
+            britannique, modèle d'organisation pour l'UAG.</desc>
+        </org>
+        <org xml:id="org_nib">
+          <orgName>National Institute for the Blind</orgName>
+          <label type="domain">Institut national britannique pour aveugles</label>
+          <desc>Organisme central du Royaume-Uni gérant les impressions Braille, les innovations
+            matérielles et le soutien aux déficients visuels civils et militaires.</desc>
+        </org>
+        <org xml:id="org_cib">
+          <orgName>Canadian National Institute for the Blind (C.N.I.B.)</orgName>
+          <label type="domain">Institut national canadien pour les aveugles</label>
+          <desc>Institution canadienne assurant les services de rééducation et la distribution
+            d'ouvrages enregistrés et en relief pour les aveugles du Canada.</desc>
+        </org>
+        <org xml:id="org_conseil_mondial">
+          <orgName>Conseil Mondial pour la Protection Sociale des Aveugles (World Council for the
+            Welfare of the Blind)</orgName>
+          <label type="domain">Organisation internationale non gouvernementale</label>
+          <desc>Instance internationale coordonnant les politiques publiques, la standardisation du
+            Braille et les technologies d'assistance à l'échelle globale.</desc>
+        </org>
+        <org xml:id="org_sweepstake_luxembourgeois">
+          <orgName>Sweepstake Luxembourgeois</orgName>
+          <label type="domain">Loterie internationale / Souscription d'entraide</label>
+          <desc>Loterie internationale combinée à des courses hippiques organisée au début des
+            années 1930 par la Croix-Rouge luxembourgeoise. Une fraction importante de ses bénéfices
+            était reversée aux grandes associations de mutilés de guerre français (dont l'UAG et les
+            Gueules Cassées) avant la création de la Loterie Nationale en 1933.</desc>
+        </org>
+      </listOrg>
+      <!-- CATEGORIE 4 : FEDERATIONS ET LIGUES INTERNATIONALES DE VETERANS -->
+      <listOrg type="orgGroup">
+        <head>4. Fédérations et Ligues Internationales de Vétérans</head>
+        <org xml:id="org_fidac">
+          <orgName>Fédération Interalliée des Anciens Combattants (F.I.D.A.C.)</orgName>
+          <label type="domain">Fédération internationale d'anciens combattants alliés</label>
+          <desc>Créée en 1920 à Paris pour réunir les associations de vétérans des nations alliées
+            (France, USA, Grande-Bretagne, Belgique, Italie, Pologne, Tchécoslovaquie, Roumanie,
+            Serbie) afin de maintenir la paix et soutenir les invalides de guerre.</desc>
+        </org>
+        <org xml:id="org_ciamac">
+          <orgName>Conférence Internationale des Associations de Mutilés et d'Anciens Combattants
+            (C.I.A.M.A.C.)</orgName>
+          <label type="domain">Conférence internationale de victimes de la guerre</label>
+          <desc>Organisation internationale œuvrant pour le rapprochement des peuples, la paix
+            mondiale et l'harmonisation de la législation des pensions d'invalidité en
+            Europe.</desc>
+        </org>
+        <org xml:id="org_american_legion">
+          <orgName>American Legion</orgName>
+          <label type="domain">Organisation de vétérans des États-Unis</label>
+          <desc>Association patriotique majeure des vétérans américains de la Première Guerre
+            mondiale, apportant régulièrement des dons et du soutien moral aux mutilés
+            français.</desc>
+        </org>
+        <org xml:id="org_british_legion">
+          <orgName>British Legion</orgName>
+          <label type="domain">Organisation de vétérans du Royaume-Uni</label>
+          <desc>Principale association d'anciens combattants et d'invalides des forces armées
+            britanniques.</desc>
+        </org>
+      </listOrg>
+    </body>
+  </text>
+</TEI>
