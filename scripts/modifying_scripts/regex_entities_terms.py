@@ -142,6 +142,9 @@ legislation = {
     r"[Cc]revaison\s+du\s+plafond" : {
         "crevaison_plafond": "Expression désignant la suppression légale du plafond maximum d'indemnisation de 200 % d'invalidité (loi du 31 décembre 1953), permettant d'évaluer et de rémunérer l'intégralité des blessures supplémentaires des grands invalides à mutilations multiples."
         },
+        r"\blivret\s+militaire\s+de\s+santé\b" : {
+        "livret_militaire_sante": "Document officiel individuel consignant le parcours médical du soldat, ses blessures au combat, évacuations, hospitalisations, décisions des commissions de réforme et taux d'invalidité attribués. Pièce essentielle pour la constitution des dossiers de pension au titre de la loi du 31 mars 1919."
+        },
 }
 
 glossary = {
@@ -400,6 +403,33 @@ glossary = {
     r"\b[Aa]veugles?\s+célibataires?\b" : {
         "typ_celibataire": "Aveugle de guerre non marié (avec ou sans ascendants à charge). Pour cette catégorie, l'UAG et les œuvres associées proposaient l'accueil en foyers communautaires et l'attribution de gardes/guides ou tierces personnes rémunérées."
         },
+        r"\bUnion\s+Sacr[ée]e\b" : {
+        "term_union_sacree": "Rapprochement politique et patriotique de toutes les tendances françaises instauré en 1914. Dans les archives de l'UAG, le terme désigne également l'alliance fraternelle et le « Front Unique » maintenant l'union sacrée entre toutes les catégories d'invalides et victimes de guerre au-delà des divergences civiques."
+        },
+        r"\banciens?\s+voyants?\b" : {
+        "typ_anciens_voyants": "Catégorie de non-voyants ayant perdu la vue à l'âge adulte (notamment les aveugles de guerre suite à des blessures ou maladies de combat). Distingués des aveugles de naissance ou d'enfance, les anciens voyants conservent une mémoire visuelle et des habitudes représentatives qui influencent leur rééducation spatiale et professionnelle."
+        },
+        r"\baveugles?\s+d'enfance\b" : {
+        "typ_aveugles_enfance": "Personnes ayant perdu la vue durant les premières années de la vie ou au cours de l'enfance. Cette catégorie est distinguée par les rééducateurs des anciens voyants et des aveugles de guerre en raison de l'absence ou du faible développement des souvenirs visuels dans leur apprentissage du Braille et du toucher."
+        },
+        r"\bchiens?[- ]guides?\b" : {
+        "term_chien_guide": "Chien spécialement dressé (initialement dans les centres allemands puis développé en France après 1918) pour guider les aveugles dans leurs déplacements, détecter les obstacles et assurer leur sécurité dans la circulation urbaine."
+        },
+        r"\bfaçonnier\b" : {
+        "term_faconnier": "Artisan travaillant à son propre compte ou à domicile pour le compte de marchands et d'ateliers centraux, réalisant le garnissage, le montage ou la finition des articles de brosserie et rempaillage à partir des matières premières fournies par des entrepôts collectifs."
+        },
+        r"\btyphlophilie\b" : {
+        "term_typhlophilie": "Ensemble des études, œuvres de bienfaisance et dévouements sociaux apportés par des personnes voyantes ou des institutions spécialisées pour venir en aide aux aveugles, soutenir leur instruction, leur rééducation professionnelle et leur bien-être moral."
+        },
+        r"\bespéranto\b" : {
+        "term_esperanto": "Langue auxiliaire internationale créée en 1887 par L. L. Zamenhof. Très pratiquée par les aveugles de guerre et civils en raison de sa structure régulière et de sa transcription aisée en Braille, elle favorisait les correspondances et la fraternité internationale via des revues comme Esperanta Ligilo."
+        },
+        r"\bneuro[- ]psychiatrie\b" : {
+        "typ_neuro_psychiatrie": "Spécialité médicale traitant des atteintes nerveuses centrales, des commotions par obus (shell-shock) et des troubles psychiques consécutifs aux traumatismes crâniens et maxillo-faciaux fréquemment associés aux blessures oculaires des aveugles de guerre."
+        },
+        r"\bstomatologie\b" : {
+        "typ_stomatologie": "pécialité médico-chirurgicale consacrée au traitement des lésions de la bouche, des mâchoires et du visage. Elle est intervenue de façon majeure auprès des grands mutilés de la face et blessés aux yeux (notamment au Val-de-Grâce et aux Quinze-Vingts) pour la reconstruction osseuse et la prothèse maxillo-faciale."
+        },
 }
 
 # Dictionnaire des motifs : chaque clé = identifiant TEI, chaque valeur = liste de regex
@@ -558,6 +588,12 @@ ORG_PATTERNS = {
     "struct_livre_parle": [
      r"\b[Ll]ivre\s+[Pp]arlé\b",
     ],
+
+    "org_fabe": [
+    r'\bF\.A\.B\.E\.?\b',
+    r'\bAssociation\s+Française\s+des\s+Esp[ée]rantistes\s+Aveugles\b',
+],
+"org_sweepstake_luxembourgeois": [r"\bSweepstake\s+Luxembourgeois\b",],
 }
 
 PERS_PATTERNS = {
@@ -597,10 +633,14 @@ PERS_PATTERNS = {
      r"\b(?:M\.\s+)?Barbier\s+de\s+La\s+Serre\b",
     ],
 
-    "pers_bardonnet": [
+    "pers_bardonnet_claude": [
+     r"\b(?:M\.\s+)?Claude\s+Bardonnet\b",
+     r"\b(?:M\.\s+)?Bardonnet\s+\(?Claude\)?\b",
+    ],
+
+    "pers_bardonnet_marcel": [
      r"\b(?:M\.\s+)?Marcel\s+Bardonnet\b",
      r"\b(?:M\.\s+)?Bardonnet\s+\(?Marcel\)?\b",
-     r"\b(?:M\.\s+)?Bardonnet\s+\(?Claude\)?\b",
     ],
 
     "pers_bigo_dr": [
@@ -718,9 +758,13 @@ PERS_PATTERNS = {
      r"\b(?:M\.\s+)?(Roger\s+)?Dubrac(\s+\(?Roger\)?)?\b",
     ],
 
-    "pers_dupuis": [
+    "pers_dupuis_joseph": [
      r"\b(?:M\.\s+)?Joseph\s+Dupuis\b",
      r"\b(?:M\.\s+)?Dupuis\s+\(?Joseph\)?\b",
+    ],
+
+    "pers_dupuis_rene": [
+     r"\b(?:M\.\s+)?René\s+Dupuis\b",
      r"\b(?:M\.\s+)?Dupuis\s+\(?René\)?\b",
     ],
 
@@ -841,8 +885,12 @@ PERS_PATTERNS = {
      r"\b(?:M\.\s+)?(Léon\s+)?Lapôtre(\s+\(?Léon\)?)?\b",
     ],
 
-    "pers_lardiere": [
+    "pers_lardiere_nestor": [
      r"\b(?:M\.\s+)?Lardière\s+\(?Nestor\)?\b",
+     r"\b(?:M\.\s+)?Nestor\s+Lardière\b",
+    ],
+
+    "pers_lardiere_roger": [
      r"\b(?:M\.\s+)?Lardière\s+\(?Roger\)?\b",
      r"\b(?:M\.\s+)?Roger\s+Lardière\b",
     ],
@@ -900,8 +948,11 @@ PERS_PATTERNS = {
      r"\b(?:Dr|Docteur|Professeur)\s*(?:V\.\s*)?Morax\b",
     ],
 
-    "pers_noirot": [
+    "pers_noirot_marguerite": [
      r"\b(?:(Mme|Madame)\s+)?Marguerite\s+Noirot\b",
+    ],
+
+    "pers_noirot_maurice": [
      r"\b(?:M\.\s+)?Noirot\s+\(?Maurice\)?\b",
      r"\b(?:M\.\s+)?Maurice\s+Noirot\b",
     ],
@@ -940,11 +991,17 @@ PERS_PATTERNS = {
      r"\b(?:(Me|bâtonnier)\s+)?Henri[- ]Robert\b",
     ],
 
-    "pers_roche": [
+    "pers_roche_abel": [
      r"\b(?:M\.\s+)?Abel\s+Roche\b",
      r"\b(?:M\.\s+)?Roche\s+\(?Abel\)?\b",
+    ],
+
+    "pers_roche_jean": [
      r"\b(?:M\.\s+)?Jean\s+Roche\b",
      r"\b(?:M\.\s+)?Roche\s+\(?Jean\)?\b",
+    ],
+
+    "pers_roche_louis": [
      r"\b(?:M\.\s+)?Louis\s+Roche\b",
      r"\b(?:M\.\s+)?Roche\s+\(?Louis\)?\b",
     ],
@@ -953,9 +1010,12 @@ PERS_PATTERNS = {
      r"\b(?:M\.\s+)?(Ambroise\s+)?Roubaud(\s+\(?Ambroise\)?)?\b",
     ],
 
-    "pers_roy": [
+    "pers_roy_georges": [
      r"\b(?:M\.\s+)?Georges\s+Roy\b",
      r"\b(?:M\.\s+)?Roy\s+\(?Georges\)?\b",
+    ],
+
+    "pers_roy_rene": [
      r"\b(?:M\.\s+)?René\s+Roy\b",
      r"\b(?:M\.\s+)?Roy\s+\(?René\)?\b",
     ],
@@ -991,11 +1051,13 @@ PERS_PATTERNS = {
     ],
 
     "pers_toutain_lucien": [
+     r"\b(?:M\.\s+)?Lucien\s+Toutain\b",
      r"\b(?:M\.\s+)?Toutain\s+\(?Lucien\)?\b",
     ],
 
     "pers_toutain_paul": [
-     r"\b(?:M\.\s+)?(Paul\s+)?Toutain(\s+\(?Paul\)?)?\b",
+     r"\b(?:M\.\s+)?Paul\s+Toutain\b",
+     r"\b(?:M\.\s+)?Toutain\s+\(?Paul\)?\b",
     ],
 
     "pers_truy_gustave": [
@@ -1013,6 +1075,463 @@ PERS_PATTERNS = {
     "pers_villey_pierre": [
      r"\b(?:M\.\s+)?Pierre\s+Villey\b",
     ],
+    "pers_poincare": [
+    r"\b(?:(Président|Raymond)\s+)Poincar[ée]\b",
+    ],
+
+    "pers_millerand": [
+        r"\b(?:(M\.|Président|Alexandre)\s+)?Millerand\b",
+    ],
+
+    "pers_lebrun": [
+        r"\b(?:(M\.|Président|Albert)\s+)Lebrun\b",
+    ],
+
+    "pers_deschanel": [
+        r"\b(?:(M\.|Président|Paul)\s+)Deschanel\b",
+    ],
+
+    "pers_foch": [
+        r"\bMar[ée]chal\s+(?:Ferdinand\s+)?Foch\b",
+    ],
+
+    "pers_maunoury": [
+        r"\b(?:G[ée]n[ée]ral|(?:Mme\s+la\s+)?Mar[ée]chale)\s+Maunoury\b",
+    ],
+
+    "pers_sainte_claire_deville": [
+        r"\b(?:G[ée]n[ée]ral\s+)?Sainte[- ]Claire[- ]Deville\b",
+    ],
+
+    "pers_malleterre": [
+        r"\b(?:G[ée]n[ée]ral\s+)?Malleterre\b",
+    ],
+
+    "pers_larminat": [
+        r"\bG[ée]n[ée]ral\s+(?:Ren[ée]\s+)?de\s+Larminat\b",
+    ],
+
+    "pers_weygand": [
+        r"\b(?:G[ée]n[ée]ral\s+)?Weygand\b",
+    ],
+
+    "pers_balfourie": [
+        r"\b(?:G[ée]n[ée]ral\s+)?Balfouri[ée]\b",
+    ],
+
+    "pers_maudhuy": [
+        r"\b(?:G[ée]n[ée]ral\s+de\s+)Maud'huy\b",
+    ],
+
+    "pers_fabry": [
+        r"\b(?:(Colonel|Jean)\s+)?Fabry(\s+\(?Jean\)?)?\b",
+    ],
+
+    "pers_gourdon": [
+        r"\b(?:Lieutenant\s+)Gourdon\b",
+    ],
+
+    "pers_barthou": [
+        r"\b(?:M\.\s+)?(Louis\s+)?Barthou(\s+\(?Louis\)?)?\b",
+    ],
+
+    "pers_mendes_france": [
+        r"\b(?:M\.|Pierre\s+)?Mend[èe]s[- ]France\b",
+    ],
+
+    "pers_michelet": [
+        r"\b(?:M\.|Edmond\s+)Michelet\b",
+    ],
+
+    "pers_triboulet": [
+        r"\b(?:M\.\s+)?(Raymond\s+)?Triboulet(\s+\(?Raymond\)?)?\b",
+    ],
+
+    "pers_cassagnac": [
+        r"\b(?:M\.|Paul\s+)?de\s+Cassagnac\b",
+    ],
+
+    "pers_fribourg": [
+        r"\b(?:M\.\s+)?(Georges\s+)?(André[- ])?Fribourg(\s+\(?Georges\)?)?\b",
+    ],
+
+    "pers_pate": [
+        r"\b(?:M\.\s+)?(Henry\s+)?Pat[ée](\s+\(?Henry\)?)?\b",
+    ],
+
+    "pers_bourgeois": [
+        r"\b(?:M\.\s+)?(L[ée]on\s+)?Bourgeois(\s+\(?L[ée]on\)?)?\b",
+    ],
+
+    "pers_verlot": [
+        r"\b(?:M\.\s+)?(Constant\s+)?Verlot(\s+\(?Constant\)?)?\b",
+    ],
+
+    "pers_rameil": [
+        r"\b(?:M\.\s+)?(Pierre\s+)?Rameil(\s+\(?Pierre\)?)?\b",
+    ],
+
+    "pers_borrel": [
+        r"\b(?:M\.|Monsieur\s+)?(?:Borrel|Boret)\b",
+    ],
+
+    "pers_francois_marsal": [
+        r"\b(?:Fr[ée]d[ée]ric\s+)?Fran[çc]ois[- ]Marsal\b",
+    ],
+    "pers_barres": [
+        r"\b(?:M\.\s+)?(Maurice\s+)?Barrès(\s+\(?Maurice\)?)?\b",
+    ],
+
+    "pers_flers": [
+        r"\b(?:M\.\s+)?(Robert\s+)?de\s+Flers(\s+\(?Robert\)?)?\b",
+    ],
+
+    "pers_reinach": [
+        r"\b(?:M\.\s+)?(Joseph\s+)?Reinach(\s+\(?Joseph\)?)?\b",
+    ],
+
+    "pers_gauthier_de_clagny": [
+        r"\b(Gauthier\s+)?de\s+Clagny(\s+\(?Gauthier\)?)?\b",
+    ],
+
+    "pers_cart": [
+        r"\b(?:M\.\s+)?(Th[ée]ophile\s+)?Cart(\s+\(?Th[ée]ophile\)?)?\b",
+    ],
+
+    "pers_grosjean_maupin": [
+        r"\b(?:M\.\s+)?(Gabriel\s+)?Grosjean[- ]Maupin(\s+\(?Gabriel\)?)?\b",
+    ],
+
+    "pers_guilbeau": [
+        r"\b(?:M\.\s+)?(Edgard?\s+)?Guilbeau(\s+\(?Edgard?\)?)?\b",
+    ],
+
+    "pers_gerardin": [
+        r"\b(?:(M\.|Monsieur)\s+)?G[ée]rardin\b",
+    ],
+
+    "pers_coutela": [
+        r"\b(?:Dr|Docteur)\s+Coutela\b",
+    ],
+
+    "pers_ricord": [
+        r"\b(?:Dr|Docteur)\s+Ricord\b",
+    ],
+
+    "pers_schneider": [
+        r"\b(?:Dr|Docteur)\s+Schneider\b",
+    ],
+
+    "pers_walther": [
+        r"\bProfesseur\s+Walther\b",
+    ],
+
+    "pers_duco": [
+        r"\b(?:M\.|Dr|Docteur)\s+Duco\b",
+    ],
+
+    "pers_guespereau": [
+        r"\b(?:M\.\s+)?(?:H\.|Henri\s+)?Guespereau(\s+\(?(?:H\.|Henri)\)?)?\b",
+    ],
+
+    "pers_traversay": [
+        r"\b(?:Baron\s+|Colonel\s+)?de\s+Traversay(\s+\(?(?:Baron|Colonel)\)?)?\b",
+    ],
+
+    "pers_laute": [
+        r"\b(?:M\.\s+)?(Robert\s+)?Laut[ée](\s+\(?Robert\)?)?\b",
+    ],
+
+    "pers_roque": [
+        r"\b(?:M\.\s+)?Léonce\s+Roque\b",
+        r"\b(?:M\.\s+)?Roque\s+\(?Léonce\)?\b",
+    ],
+
+    "pers_audry": [
+        r"\b(?:M\.\s+)?(Bernard\s+)?Audry(\s+\(?Bernard\)?)?\b",
+    ],
+
+    "pers_manet": [
+        r"\b(?:M\.\s+)?(Paul\s+)?Manet(\s+\(?Paul\)?)?\b",
+    ],
+
+    "pers_bloch": [
+        r"\b(?:M\.\s+)?Oscar\s+Bloch\b",
+        r"\b(?:M\.\s+)?Bloch\s+\(?Oscar\)?\b",
+    ],
+
+    "pers_iweins": [
+        r"\b(?:M\.\s+)?(Maurice\s+)?Iweins(\s+\(?Maurice\)?)?\b",
+    ],
+
+    "pers_mayer": [
+        r"\b(?:M\.\s+)?Julien\s+Mayer\b",
+        r"\b(?:M\.\s+)?Mayer\s+\(?Julien\)?\b",
+    ],
+
+    "pers_meynadier": [
+        r"\b(?:(M\.|Monsieur)\s+)?Meynadier\b",
+    ],
+
+    "pers_masson": [
+        r"\bMa[îi]tre\s+Masson\b",
+    ],
+
+    "pers_voigt": [
+        r"\b(?:M\.\s+)?(Charles\s+)?Voigt(\s+\(?Charles\)?)?\b",
+    ],
+
+    "pers_duroueix": [
+        r"\b(?:(M\.|Jean)\s+)?Duroueix\b",
+    ],
+
+    "pers_bauduin": [
+        r"\b(?:(M\.|Président)\s+)?Bauduin\b",
+    ],
+    "pers_herbemont": [
+        r"\b(?:Mlle|Mademoiselle)\s+d'Herbemont\b",
+    ],
+
+    "pers_meyer_mme": [
+        r"\b(?:Mme|Madame)\s+Meyer\b",
+    ],
+
+    "pers_dubos": [
+        r"\b(?:Mme|Madame)\s+du\s+Bos\b",
+    ],
+
+    "pers_boucher": [
+        r"\b(?:Mme|Madame)\s+Boucher\b",
+    ],
+
+    "pers_franqueville": [
+        r"\b(?:Mme|Madame)\s+(?:B\.\s+)?Franqueville\b",
+    ],
+
+    "pers_grotthuss": [
+        r"\bBaronne\s+de\s+Grotthuss[- ]Gernandt\b",
+    ],
+
+    "pers_ghys": [
+        r"\bMlles?\s+(?:[LR]\.\s+)?Ghys\b",
+    ],
+
+    "pers_legrand": [
+        r"\b(?:Mme|Madame)\s+Legrand\b",
+    ],
+
+    "pers_croisset": [
+        r"\b(?:Mme|Madame)\s+Francis\s+de\s+Croisset\b",
+    ],
+
+    "pers_manheim": [
+        r"\b(?:Mme|Madame)\s+?Eug[èe]ne\s+Manheim\b",
+    ],
+
+    "pers_segur": [
+        r"\bMarquis\s+de\s+S[ée]gur\b",
+    ],
+
+    "pers_chaumont_quitry": [
+        r"\bMarquis\s+de\s+Chaumont[- ]Quitry\b",
+    ],
+
+    "pers_grammont": [
+        r"\bComte\s+de\s+Grammont\b",
+    ],
+
+    "pers_carter": [
+        r"\b(?:M\.\s+)?((John|J\.)\s+)?Ridgely\s+Carter(\s+\(?(John|J\.)\)?)?\b",
+    ],
+
+    "pers_milbank": [
+        r"\b(?:M\.\s+)?(Samuel\s+)?Milbank(\s+\(?Samuel\)?)?\b",
+    ],
+
+    "pers_cottin": [
+        r"\b(?:(M\.|Monsieur)\s+)?Cottin\b",
+    ],
+
+    "pers_krug": [
+        r"\b(?:(M\.|Monsieur)\s+)?Krug\b",
+    ],
+
+    "pers_thomas": [
+        r"\b(?:M\.|Monsieur)\s+Thomas\b",
+    ],
+
+    "pers_vallon": [
+        r"\b(?:M\.|Monsieur)\s+Vallon\b",
+    ],
+
+    "pers_agasse": [
+        r"\b(?:(M\.|Monsieur)\s+)?Agasse\b",
+    ],
+
+    "pers_aron": [
+        r"\b(?:(M\.|Chef\s+d'escadron)\s+)?Aron\b",
+    ],
+
+    "pers_auterbe": [
+        r"\b(?:(M\.|Monsieur)\s+)?Auterbe\b",
+    ],
+
+    "pers_bonzom": [
+        r"\b(?:(M\.|R\.)\s+)?Bonzom\b",
+    ],
+
+    "pers_brulliard": [
+        r"\bMa[îi]tre\s+Brulliard\b",
+    ],
+
+    "pers_carrut": [
+        r"\b(?:(M\.|Monsieur)\s+)?Carrut\b",
+    ],
+
+    "pers_chepfer": [
+        r"\b(?:(M\.|Georges)\s+)?(?:Chepfer|Schepfer)\b",
+    ],
+
+    "pers_cherot": [
+        r"\b(?:M\.\s+)?(Pierre\s+)?Ch[ée]rot(\s+\(?Pierre\)?)?\b",
+    ],
+
+    "pers_claverie": [
+        r"\b(?:M\.|Mme)\s+Claverie\b",
+    ],
+
+    "pers_collier": [
+        r"\b(?:M\.\s+)?Pierre\s+Collier\b",
+        r"\b(?:Mme|Madame)\s+Collier\b",
+    ],
+
+    "pers_roux": [
+        r"\b(?:M\.\s+)?Joseph\s+Roux\b",
+        r"\b(?:M\.\s+)?Roux\s+\(?Joseph\)?\b",
+    ],
+
+    "pers_dubernard": [
+        r"\b(?:(M\.|Monsieur)\s+)?Dubernard\b",
+    ],
+
+    "pers_dubranle": [
+        r"\b(?:(M\.|Monsieur)\s+)?Dubranle\b",
+    ],
+
+    "pers_guichard": [
+        r"\b(?:(M\.|Monsieur)\s+)?Guichard\b",
+    ],
+
+    "pers_montel": [
+        r"\b(?:(M\.|Monsieur)\s+)?Montel\b",
+    ],
+
+    "pers_neumann": [
+        r"\b(?:(M\.|Monsieur)\s+)?Neumann\b",
+    ],
+
+    "pers_pascal": [
+        r"\b(?:M\.|Monsieur)\s+Pascal\b",
+    ],
+    "pers_pichon": [
+        r"\b(?:(M\.|Monsieur)\s+)?Pichon\b",
+    ],
+
+    "pers_sollar": [
+        r"\b(?:(M\.|Monsieur)\s+)?Sollar\b",
+    ],
+
+    "pers_baudoin": [
+        r"\b(?:Mme|Madame)\s+Baudoin\b",
+    ],
+
+    "pers_bouillon": [
+        r"\b(?:Mlle|Mademoiselle)\s+Bouillon\b",
+    ],
+
+    "pers_boylesve": [
+        r"\b(?:Mme|Madame)\s+Boylesve\b",
+    ],
+
+    "pers_brisset": [
+        r"\b(?:Mme|Madame)\s+Brisset\b",
+    ],
+
+    "pers_broquin": [
+        r"\b(?:Mme|Madame)\s+Broquin\b",
+    ],
+
+    "pers_dian": [
+        r"\b(?:Mme|Madame)\s+Dian\b",
+    ],
+
+    "pers_fron": [
+        r"\b(?:Mlle|Mademoiselle)\s+Fron\b",
+    ],
+
+    "pers_hebmann": [
+        r"\b(?:Mme|Madame)\s+Hebmann\b",
+    ],
+
+    "pers_henin": [
+        r"\b(?:Mme|Madame)\s+Henri\b",
+    ],
+
+    "pers_kalt": [
+        r"\b(?:Mme|Madame)\s+Kalt\b",
+    ],
+
+    "pers_jalaguier": [
+        r"\b(?:Mlle|Mademoiselle)\s+Jalaguier\b",
+    ],
+
+    "pers_lantier": [
+        r"\b(?:Mme|Madame)\s+de\s+Lantier\b",
+    ],
+
+    "pers_latour": [
+        r"\b(?:Mme|Madame)\s+Latour\b",
+    ],
+
+    "pers_lacourte": [
+        r"\b(?:Mme|Madame)\s+Lacourte\b",
+    ],
+
+    "pers_ledoux": [
+        r"\b(?:Mlle|Mademoiselle)\s+Ledoux\b",
+    ],
+
+    "pers_levy_weiss": [
+        r"\b(?:Mme\s+)?L[ée]vy[- ]Weiss\b",
+    ],
+
+    "pers_lyon": [
+        r"\b(?:Mme|Madame)\s+Lyon\b",
+    ],
+
+    "pers_mouraux": [
+        r"\b(?:Mme|Madame)\s+(Pierre\s+)?Mouraux\b",
+    ],
+
+    "pers_mus": [
+        r"\b(?:Mme|Madame)\s+Mus\b",
+    ],
+
+    "pers_talbot": [
+        r"\b(?:Mme|Madame)\s+Talbot\b",
+    ],
+
+    "pers_touret_pialat": [
+        r"\b(?:Mme|Madame)\s+Touret[- ]Pialat\b",
+    ],
+
+    "pers_valton": [
+        r"\b(?:Mme|Madame)\s+Valton\b",
+    ],
+
+    "pers_yves": [
+        r"\b(?:Mme|Madame)\s+Yves\b",
+    ]
 }
 
 def persName(text):
@@ -1027,7 +1546,12 @@ def persName(text):
 
     for ref, patterns in PERS_PATTERNS.items():
         for pattern in patterns:
-            regex = re.compile(pattern, flags=re.IGNORECASE)
+            try:
+                regex = re.compile(pattern, flags=re.IGNORECASE)
+            except re.error as e:
+                print(f"ERREUR REGEX : {pattern}")
+                print(e)
+                raise
 
             # On récupère les correspondances AVANT substitution
             for match in regex.finditer(text):
